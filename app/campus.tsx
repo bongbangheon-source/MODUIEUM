@@ -241,7 +241,7 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
   const displayExternal=externalChoice===null?undefined:
     rankedRoutes?.find(r=>r.id===externalChoice)??(autoAlternate?rankedRoutes?.[1]??rankedRoutes?.[0]:
       readyForWheelchair||readyForOutdoor?rankedRoutes?.[0]:undefined);
-  const findExternal=async()=>{
+  const findExternal=async(localOnly=false)=>{
     externalRequest.current?.abort();
     const controller=new AbortController();
     externalRequest.current=controller;
@@ -249,10 +249,14 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
     setExternal({key:externalPayload,pending:true});
     try{
       const response=await fetch("/api/external-routes",{method:"POST",headers:{"Content-Type":"application/json"},
-        body:externalPayload,signal:AbortSignal.any([controller.signal,AbortSignal.timeout(15_000)])});
+        body:localOnly?JSON.stringify({...JSON.parse(externalPayload),localOnly:true}):externalPayload,
+        signal:AbortSignal.any([controller.signal,AbortSignal.timeout(15_000)])});
       const body=await response.json() as ExternalSearchResponse;
-      if(!response.ok)throw new Error("경로 후보를 조회하지 못했습니다.");
       if(controller.signal.aborted)return;
+      if(!response.ok){
+        setExternal({key:externalPayload,pending:false,error:body.reason??"경로 후보를 조회하지 못했습니다."});
+        return;
+      }
       setExternal({key:externalPayload,pending:false,response:body});
       if((!route||readyForWheelchair)&&body.routes[0]){
         setExternalChoice(body.routes[0].id);
@@ -261,7 +265,10 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
       if(!controller.signal.aborted)setExternal({key:externalPayload,pending:false,error:requestFailure(error)});
     }
   };
-  const question=loading?"보행 데이터를 불러오는 중입니다.":error?"지도 데이터를 다시 불러와 주세요.":input.ready?undefined:input.question;
+  const usePlaceRouting=!!origin&&!!destination&&(!endpoints.start||!endpoints.end);
+  const missingSlope=travel.conditions.avoidSteep===true&&travel.conditions.maxSlope===null;
+  const question=usePlaceRouting&&!missingSlope?"선택한 장소 좌표로 보행 후보를 조회할 수 있습니다.":
+    loading?"보행 데이터를 불러오는 중입니다.":error?"지도 데이터를 다시 불러와 주세요.":input.ready?undefined:input.question;
   const handlePoint = useCallback((point: Point) => {
     setDetail({point});
     if (pick) select(point,pick);
@@ -406,12 +413,17 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
             onClose={closePicker} onSupport={openSupport} onResults={setSearchPins}
             onMap={()=>{showMobile("map");document.getElementById("map-title")?.scrollIntoView({block:"nearest"});}}/>}
           <p className="route-note">장소를 선택하면 지도에 인근 보행 지점을 표시합니다. 건물 출입구까지의 연결은 확인되지 않았습니다.</p>
-          <RouteControls network={data} start={endpoints.start} end={endpoints.end}
+          <RouteControls
+            canCalculate={!missingSlope&&(usePlaceRouting||!!(data&&endpoints.start&&endpoints.end))}
+            calculating={usePlaceRouting&&shownExternal?.pending===true}
             conditions={travel.conditions} profile={travel.profile} question={question}
             wheelchairComparison={wheelchairComparison} result={result} selected={routeChoice}
             onConditions={changeConditions} onProfile={chooseProfile}
             onSelect={index=>{setRouteChoice(index);setExternalChoice(null);}}
-            onCalculate={()=>{setRouteChoice(0);setExternalChoice(null);document.getElementById("route-results-title")?.focus();}}/>
+            onCalculate={()=>{
+              if(usePlaceRouting){void findExternal(true);return;}
+              setRouteChoice(0);setExternalChoice(null);document.getElementById("route-results-title")?.focus();
+            }}/>
           <section aria-label="신촌 보행 후보" className="route-results">
             <MetroElevatorPanel />
             {(readyForWheelchair||readyForOutdoor)&&!shownExternal&&<p role="status">보행 후보를 계산 중입니다.</p>}

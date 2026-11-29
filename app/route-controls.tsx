@@ -3,11 +3,10 @@
 import { routeFailures, type Conditions } from "./mobility-chat";
 import { wheelchairModes, type WheelchairMode } from "./wheelchair";
 import type { compareWheelchairRoutes, planRoute } from "./routing";
-import type { Network, Point } from "./network";
 import { routeSources } from "./travel-state";
 
 type Props = {
-  network?:Network; start?:Point; end?:Point;
+  canCalculate:boolean; calculating:boolean;
   conditions:Conditions; profile:"solo"|"accompanied"; question?:string;
   result?:ReturnType<typeof planRoute>; selected:number;
   wheelchairComparison?:ReturnType<typeof compareWheelchairRoutes>;
@@ -16,7 +15,7 @@ type Props = {
 };
 
 export function RouteControls(props:Props) {
-  const {network,start,end,conditions,result,selected}=props;
+  const {conditions,result,selected}=props;
   return <div className="route-form">
     <form className="route-form route-inputs" onSubmit={event=>{event.preventDefault();props.onCalculate();}}>
       <fieldset>
@@ -59,7 +58,9 @@ export function RouteControls(props:Props) {
         {conditions.avoidSteep===true&&conditions.maxSlope===null&&
           <button type="button" className="chat-recalculate" onClick={()=>props.onConditions({avoidSteep:false})}>경사 수치 제한 없이 계산</button>}
       </fieldset>
-      <button className="find-route" disabled={!start||!end||!network}>경로 계산</button>
+      <button className="find-route" disabled={!props.canCalculate||props.calculating}>
+        {props.calculating?"경로 계산 중":"경로 계산"}
+      </button>
     </form>
     <section aria-labelledby="route-results-title">
       <h3 id="route-results-title" tabIndex={-1}>경로 비교</h3>
