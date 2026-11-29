@@ -1,0 +1,12 @@
+{
+  "testedRows": 110,
+  "verifiedFacilityEntries": 0,
+  "failedInvariantCount": 0,
+  "statusCounts": {
+    "complete_connected": 7,
+    "approach_only": 11,
+    "endpoint_unverified": 6,
+    "blocked": 55,
+    "no_route": 31
+  }
+}

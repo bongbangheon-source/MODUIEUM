@@ -1,0 +1,4 @@
+{
+  "candidate_distances_m": [2, 5, 10, 15],
+  "landmark_review_radius_m": 150
+}

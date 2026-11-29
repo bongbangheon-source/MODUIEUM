@@ -1,0 +1,575 @@
+{
+  "summaries": {
+    "ae": {
+      "requests": 5,
+      "before": 5,
+      "after": 5,
+      "gradeA": 1,
+      "gradeB": 4,
+      "preservedPrimary": 5,
+      "totalPreviouslyValid": 5,
+      "multipleAdmittedEndpoints": 0,
+      "originSnapPass": 5,
+      "destinationSnapPass": 1
+    },
+    "service": {
+      "requests": 34,
+      "before": 4,
+      "after": 4,
+      "gradeA": 4,
+      "gradeB": 0,
+      "preservedPrimary": 4,
+      "totalPreviouslyValid": 4,
+      "multipleAdmittedEndpoints": 0,
+      "originSnapPass": 11,
+      "destinationSnapPass": 17
+    }
+  },
+  "rows": [
+    {
+      "id": "A",
+      "requests": [
+        {
+          "originCandidates": [
+            "5799952872"
+          ],
+          "destinationCandidates": [
+            "3404915395"
+          ],
+          "evaluatedPairs": [
+            {
+              "originId": "5799952872",
+              "destinationId": "3404915395",
+              "candidateCount": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "requests": [
+        {
+          "originCandidates": [
+            "3404915395"
+          ],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "requests": [
+        {
+          "originCandidates": [
+            "3404915395"
+          ],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "requests": [
+        {
+          "originCandidates": [
+            "5799952872"
+          ],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "requests": [
+        {
+          "originCandidates": [
+            "5799952872"
+          ],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-01",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [
+            "13754452392"
+          ],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-02",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [
+            "13754452392"
+          ],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-03",
+      "requests": [
+        {
+          "originCandidates": [
+            "3404915398"
+          ],
+          "destinationCandidates": [
+            "13754452392"
+          ],
+          "evaluatedPairs": [
+            {
+              "originId": "3404915398",
+              "destinationId": "13754452392",
+              "candidateCount": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P8-04",
+      "requests": [
+        {
+          "originCandidates": [
+            "3404915397"
+          ],
+          "destinationCandidates": [
+            "13754452392"
+          ],
+          "evaluatedPairs": [
+            {
+              "originId": "3404915397",
+              "destinationId": "13754452392",
+              "candidateCount": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P8-05",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-06",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-07",
+      "requests": [
+        {
+          "originCandidates": [
+            "3404915400"
+          ],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-08",
+      "requests": [
+        {
+          "originCandidates": [
+            "5799952872"
+          ],
+          "destinationCandidates": [
+            "13754452392"
+          ],
+          "evaluatedPairs": [
+            {
+              "originId": "5799952872",
+              "destinationId": "13754452392",
+              "candidateCount": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P8-09",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [
+            "13754452392"
+          ],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-10",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [
+            "13754452392"
+          ],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-11",
+      "requests": [
+        {
+          "originCandidates": [
+            "5799952872"
+          ],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-12",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-13",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-14",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-15",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-16",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-17",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [
+            "13188295732"
+          ],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-18",
+      "requests": [
+        {
+          "originCandidates": [
+            "12556885288"
+          ],
+          "destinationCandidates": [
+            "12799886474"
+          ],
+          "evaluatedPairs": [
+            {
+              "originId": "12556885288",
+              "destinationId": "12799886474",
+              "candidateCount": 0,
+              "failure": "disconnected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P8-19",
+      "requests": [
+        {
+          "originCandidates": [
+            "5799952872"
+          ],
+          "destinationCandidates": [
+            "12799886463"
+          ],
+          "evaluatedPairs": [
+            {
+              "originId": "5799952872",
+              "destinationId": "12799886463",
+              "candidateCount": 0,
+              "failure": "steps"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P8-20",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-21",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [
+            "13188295732"
+          ],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-22",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-23",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [
+            "12556885288"
+          ],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-24",
+      "requests": [
+        {
+          "originCandidates": [
+            "12799886463"
+          ],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-25",
+      "requests": [
+        {
+          "originCandidates": [
+            "11662278287"
+          ],
+          "destinationCandidates": [
+            "11662278292"
+          ],
+          "evaluatedPairs": [
+            {
+              "originId": "11662278287",
+              "destinationId": "11662278292",
+              "candidateCount": 0,
+              "failure": "steps"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P8-26",
+      "requests": [
+        {
+          "originCandidates": [
+            "12674932114"
+          ],
+          "destinationCandidates": [
+            "13227209317"
+          ],
+          "evaluatedPairs": [
+            {
+              "originId": "12674932114",
+              "destinationId": "13227209317",
+              "candidateCount": 0,
+              "failure": "steps"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P8-27",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-28",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [
+            "12799886463"
+          ],
+          "evaluatedPairs": []
+        },
+        {
+          "originCandidates": [],
+          "destinationCandidates": [
+            "12799886474"
+          ],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-29",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        },
+        {
+          "originCandidates": [],
+          "destinationCandidates": [
+            "12799895039"
+          ],
+          "evaluatedPairs": []
+        },
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        },
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-30",
+      "requests": [
+        {
+          "originCandidates": [
+            "3404915398"
+          ],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        },
+        {
+          "originCandidates": [
+            "3404915398"
+          ],
+          "destinationCandidates": [
+            "13188295732"
+          ],
+          "evaluatedPairs": [
+            {
+              "originId": "3404915398",
+              "destinationId": "13188295732",
+              "candidateCount": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P8-31",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-32",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-33",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    },
+    {
+      "id": "P8-34",
+      "requests": [
+        {
+          "originCandidates": [],
+          "destinationCandidates": [],
+          "evaluatedPairs": []
+        }
+      ]
+    }
+  ]
+}

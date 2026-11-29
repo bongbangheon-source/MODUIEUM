@@ -1,0 +1,61 @@
+{
+  "alpha": [
+    0,
+    0.25,
+    0.5,
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "beta": [
+    0,
+    0.5,
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "gamma": [
+    0,
+    0.5,
+    1,
+    2,
+    4,
+    8
+  ],
+  "delta": [
+    0,
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "snapRadiusMeters": [
+    20,
+    50,
+    100,
+    150
+  ],
+  "maxSnapCandidates": [
+    1,
+    3,
+    5,
+    8
+  ],
+  "entrancePreferenceWeight": [
+    0,
+    0.5,
+    1,
+    2,
+    4
+  ],
+  "phase4Benchmarks": [
+    0,
+    1,
+    16
+  ],
+  "qRules": "Separate weight sweep in connection_evaluation.json. M is constant for an explicit shared-node graph."
+}

@@ -1,0 +1,489 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors (ODbL) | external geometry: Valhalla/FOSSGIS when labelled",
+  "crs": "WGS84",
+  "coordinateOrder": "longitude,latitude",
+  "coordinateUnit": "degree",
+  "distanceUnit": "m",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "5799952872",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9368064,
+          37.5604517
+        ]
+      },
+      "properties": {
+        "entranceId": "5799952872",
+        "placeId": "phase7:yonsei",
+        "entranceName": "연세대학교 정문",
+        "entrancePoint": [
+          126.9368064,
+          37.5604517
+        ],
+        "entranceType": "campus_gate",
+        "pedestrianAccess": "unknown",
+        "wheelchairAccessibility": "unknown",
+        "width": null,
+        "ramp": null,
+        "level": null,
+        "openingHours": null,
+        "source": {
+          "sourceId": "osm-node:5799952872",
+          "sourceType": "osm",
+          "sourceUrl": "https://www.openstreetmap.org/node/5799952872",
+          "license": "https://www.openstreetmap.org/copyright",
+          "observedAt": null,
+          "collectedAt": "2026-11-29T13:30:21Z",
+          "lastUpdatedAt": "2025-10-28T07:16:23Z",
+          "evidenceLevel": "recorded_osm_tag",
+          "verificationMethod": "OSM tag or explicitly shared OSM node in saved snapshot",
+          "osmVersion": 5,
+          "sourceResponse": "sinchon_osm_expanded.json"
+        },
+        "verificationStatus": "osm_entrance_position",
+        "connectionStatus": "verified_osm_topology",
+        "pointRole": "entrance"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "phase7:yonsei",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9368064,
+          37.5604517
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:yonsei",
+        "placeName": "연세대학교 정문",
+        "placeCategory": "university_gate",
+        "representativePoint": [
+          126.9368064,
+          37.5604517
+        ],
+        "source": "https://www.openstreetmap.org/node/5799952872",
+        "sourceTimestamp": "2025-10-28T07:16:23Z",
+        "pointRole": "representative_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "3404915395",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9370061,
+          37.5555878
+        ]
+      },
+      "properties": {
+        "entranceId": "3404915395",
+        "placeId": "phase7:sinchon",
+        "entranceName": "신촌역 2호선 3번 출구",
+        "entrancePoint": [
+          126.9370061,
+          37.5555878
+        ],
+        "entranceType": "subway_entrance",
+        "pedestrianAccess": "unknown",
+        "wheelchairAccessibility": "unknown",
+        "width": null,
+        "ramp": null,
+        "level": null,
+        "openingHours": null,
+        "source": {
+          "sourceId": "osm-node:3404915395",
+          "sourceType": "osm",
+          "sourceUrl": "https://www.openstreetmap.org/node/3404915395",
+          "license": "https://www.openstreetmap.org/copyright",
+          "observedAt": null,
+          "collectedAt": "2026-11-29T13:30:21Z",
+          "lastUpdatedAt": "2025-12-13T15:58:16Z",
+          "evidenceLevel": "recorded_osm_tag",
+          "verificationMethod": "OSM tag or explicitly shared OSM node in saved snapshot",
+          "osmVersion": 9,
+          "sourceResponse": "sinchon_osm_expanded.json"
+        },
+        "verificationStatus": "osm_entrance_position",
+        "connectionStatus": "verified_osm_topology",
+        "pointRole": "entrance"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "phase7:sinchon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9370061,
+          37.5555878
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:sinchon",
+        "placeName": "신촌역 2호선 3번 출구",
+        "placeCategory": "station_exit",
+        "representativePoint": [
+          126.9370061,
+          37.5555878
+        ],
+        "source": "https://www.openstreetmap.org/node/3404915395",
+        "sourceTimestamp": "2025-12-13T15:58:16Z",
+        "pointRole": "representative_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "3404904818",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9456142,
+          37.5568458
+        ]
+      },
+      "properties": {
+        "entranceId": "3404904818",
+        "placeId": "phase7:ewha",
+        "entranceName": "이대역 2호선 1번 출구",
+        "entrancePoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "entranceType": "subway_entrance",
+        "pedestrianAccess": "unknown",
+        "wheelchairAccessibility": "unknown",
+        "width": null,
+        "ramp": null,
+        "level": null,
+        "openingHours": null,
+        "source": {
+          "sourceId": "osm-node:3404904818",
+          "sourceType": "osm",
+          "sourceUrl": "https://www.openstreetmap.org/node/3404904818",
+          "license": "https://www.openstreetmap.org/copyright",
+          "observedAt": null,
+          "collectedAt": "2026-11-29T15:52:58.4195647+00:00",
+          "lastUpdatedAt": "2025-12-13T16:40:04Z",
+          "evidenceLevel": "recorded_osm_tag",
+          "verificationMethod": "OSM tag or explicitly shared OSM node in saved snapshot",
+          "osmVersion": 6,
+          "sourceResponse": "ewha_area.json"
+        },
+        "verificationStatus": "osm_entrance_position",
+        "connectionStatus": "disconnected",
+        "pointRole": "entrance"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "phase7:ewha",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9456142,
+          37.5568458
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:ewha",
+        "placeName": "이대역 2호선 1번 출구",
+        "placeCategory": "station_exit",
+        "representativePoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "source": "https://www.openstreetmap.org/node/3404904818",
+        "sourceTimestamp": "2025-12-13T16:40:04Z",
+        "pointRole": "representative_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "official:sogang-map-marker-1",
+      "geometry": null,
+      "properties": {
+        "entranceId": "official:sogang-map-marker-1",
+        "placeId": "phase7:sogang",
+        "entranceName": "서강대학교 정문",
+        "entrancePoint": null,
+        "entranceType": "official_gate_unmapped",
+        "pedestrianAccess": "unknown",
+        "wheelchairAccessibility": "unknown",
+        "width": null,
+        "ramp": null,
+        "level": null,
+        "openingHours": null,
+        "source": {
+          "sourceId": "sogang-official-campus-map-1",
+          "sourceType": "official_campus_map",
+          "sourceUrl": "https://new-cms.sogang.ac.kr/bbs/history/2474/109470/download.do",
+          "license": null,
+          "observedAt": null,
+          "collectedAt": null,
+          "lastUpdatedAt": null,
+          "evidenceLevel": "identity_only",
+          "verificationMethod": "Official label 1 identifies the main gate; no surveyed coordinates or accessible connector"
+        },
+        "verificationStatus": "official_identity_only",
+        "connectionStatus": "unknown",
+        "pointRole": "entrance"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "phase7:sogang",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937925314256,
+          37.5516352233547
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:sogang",
+        "placeName": "서강대학교 정문",
+        "placeCategory": "university_gate",
+        "representativePoint": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "source": "https://place.map.kakao.com/10043389",
+        "sourceTimestamp": null,
+        "pointRole": "representative_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm:station:ewha",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9458346,
+          37.5567733
+        ]
+      },
+      "properties": {
+        "placeId": "osm:station:ewha",
+        "placeName": "이대역 2호선",
+        "placeCategory": "subway_station",
+        "representativePoint": [
+          126.9458346,
+          37.5567733
+        ],
+        "source": "https://www.openstreetmap.org/node/5937884696",
+        "sourceTimestamp": "2026-11-15T23:12:52Z",
+        "pointRole": "station_representative_point",
+        "entranceIds": [
+          "3404904818",
+          "3404904819",
+          "3404904820",
+          "3404904821",
+          "3404904822",
+          "3404904823"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "3404904819",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9458014,
+          37.5570112
+        ]
+      },
+      "properties": {
+        "entranceId": "3404904819",
+        "placeId": "osm:station:ewha",
+        "entranceName": "이대역 2번출구",
+        "entrancePoint": [
+          126.9458014,
+          37.5570112
+        ],
+        "entranceType": "alternative_station_exit_inventory",
+        "pedestrianAccess": "unknown",
+        "wheelchairAccessibility": "unknown",
+        "source": {
+          "sourceId": "osm-node:3404904819",
+          "sourceType": "osm",
+          "sourceUrl": "https://www.openstreetmap.org/node/3404904819",
+          "license": "https://www.openstreetmap.org/copyright",
+          "observedAt": null,
+          "collectedAt": "2026-11-29T15:52:58.4195647+00:00",
+          "lastUpdatedAt": "2025-12-13T16:40:04Z",
+          "evidenceLevel": "recorded_osm_tag",
+          "verificationMethod": "OSM tag or explicitly shared OSM node in saved snapshot",
+          "osmVersion": 6,
+          "sourceResponse": "ewha_area.json"
+        },
+        "connectionStatus": "candidate_connection",
+        "pointRole": "other_station_exit",
+        "routingEligibleAsEntrance": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "3404904820",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9459597,
+          37.5570497
+        ]
+      },
+      "properties": {
+        "entranceId": "3404904820",
+        "placeId": "osm:station:ewha",
+        "entranceName": "이대역 3번출구",
+        "entrancePoint": [
+          126.9459597,
+          37.5570497
+        ],
+        "entranceType": "alternative_station_exit_inventory",
+        "pedestrianAccess": "unknown",
+        "wheelchairAccessibility": "unknown",
+        "source": {
+          "sourceId": "osm-node:3404904820",
+          "sourceType": "osm",
+          "sourceUrl": "https://www.openstreetmap.org/node/3404904820",
+          "license": "https://www.openstreetmap.org/copyright",
+          "observedAt": null,
+          "collectedAt": "2026-11-29T15:52:58.4195647+00:00",
+          "lastUpdatedAt": "2025-12-13T16:40:04Z",
+          "evidenceLevel": "recorded_osm_tag",
+          "verificationMethod": "OSM tag or explicitly shared OSM node in saved snapshot",
+          "osmVersion": 5,
+          "sourceResponse": "ewha_area.json"
+        },
+        "connectionStatus": "candidate_connection",
+        "pointRole": "other_station_exit",
+        "routingEligibleAsEntrance": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "3404904821",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9461923,
+          37.5568719
+        ]
+      },
+      "properties": {
+        "entranceId": "3404904821",
+        "placeId": "osm:station:ewha",
+        "entranceName": "이대역 4번출구",
+        "entrancePoint": [
+          126.9461923,
+          37.5568719
+        ],
+        "entranceType": "alternative_station_exit_inventory",
+        "pedestrianAccess": "unknown",
+        "wheelchairAccessibility": "unknown",
+        "source": {
+          "sourceId": "osm-node:3404904821",
+          "sourceType": "osm",
+          "sourceUrl": "https://www.openstreetmap.org/node/3404904821",
+          "license": "https://www.openstreetmap.org/copyright",
+          "observedAt": null,
+          "collectedAt": "2026-11-29T15:52:58.4195647+00:00",
+          "lastUpdatedAt": "2025-12-13T16:40:04Z",
+          "evidenceLevel": "recorded_osm_tag",
+          "verificationMethod": "OSM tag or explicitly shared OSM node in saved snapshot",
+          "osmVersion": 5,
+          "sourceResponse": "ewha_area.json"
+        },
+        "connectionStatus": "candidate_connection",
+        "pointRole": "other_station_exit",
+        "routingEligibleAsEntrance": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "3404904822",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9454723,
+          37.5566467
+        ]
+      },
+      "properties": {
+        "entranceId": "3404904822",
+        "placeId": "osm:station:ewha",
+        "entranceName": "이대역 6번출구",
+        "entrancePoint": [
+          126.9454723,
+          37.5566467
+        ],
+        "entranceType": "alternative_station_exit_inventory",
+        "pedestrianAccess": "unknown",
+        "wheelchairAccessibility": "unknown",
+        "source": {
+          "sourceId": "osm-node:3404904822",
+          "sourceType": "osm",
+          "sourceUrl": "https://www.openstreetmap.org/node/3404904822",
+          "license": "https://www.openstreetmap.org/copyright",
+          "observedAt": null,
+          "collectedAt": "2026-11-29T15:52:58.4195647+00:00",
+          "lastUpdatedAt": "2025-12-13T16:40:04Z",
+          "evidenceLevel": "recorded_osm_tag",
+          "verificationMethod": "OSM tag or explicitly shared OSM node in saved snapshot",
+          "osmVersion": 5,
+          "sourceResponse": "ewha_area.json"
+        },
+        "connectionStatus": "candidate_connection",
+        "pointRole": "other_station_exit",
+        "routingEligibleAsEntrance": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "3404904823",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9459536,
+          37.5563625
+        ]
+      },
+      "properties": {
+        "entranceId": "3404904823",
+        "placeId": "osm:station:ewha",
+        "entranceName": "이대역 5번출구",
+        "entrancePoint": [
+          126.9459536,
+          37.5563625
+        ],
+        "entranceType": "alternative_station_exit_inventory",
+        "pedestrianAccess": "unknown",
+        "wheelchairAccessibility": "unknown",
+        "source": {
+          "sourceId": "osm-node:3404904823",
+          "sourceType": "osm",
+          "sourceUrl": "https://www.openstreetmap.org/node/3404904823",
+          "license": "https://www.openstreetmap.org/copyright",
+          "observedAt": null,
+          "collectedAt": "2026-11-29T15:52:58.4195647+00:00",
+          "lastUpdatedAt": "2025-12-13T16:40:04Z",
+          "evidenceLevel": "recorded_osm_tag",
+          "verificationMethod": "OSM tag or explicitly shared OSM node in saved snapshot",
+          "osmVersion": 5,
+          "sourceResponse": "ewha_area.json"
+        },
+        "connectionStatus": "candidate_connection",
+        "pointRole": "other_station_exit",
+        "routingEligibleAsEntrance": false
+      }
+    }
+  ]
+}

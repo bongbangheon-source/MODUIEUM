@@ -1,0 +1,862 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors (ODbL) | external geometry: Valhalla/FOSSGIS when labelled",
+  "crs": "WGS84",
+  "coordinateOrder": "longitude,latitude",
+  "coordinateUnit": "degree",
+  "distanceUnit": "m",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ewha:entrance",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9456142,
+          37.5568458
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:ewha",
+        "pointRole": "mapped_entrance",
+        "connectionStatus": "disconnected"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewha:snap:0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.945615,
+          37.556837
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:ewha",
+        "pointRole": "external_snap",
+        "odId": "B",
+        "role": "destination",
+        "provider": "valhalla",
+        "profile": "walk",
+        "routeId": "valhalla-0cf0376ce15d54ac0fe2938d",
+        "sourceTimestamp": "2026-11-29T15:32:16.628Z",
+        "eligibleInPhase7": true,
+        "userRequestedPoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "providerSnappedPoint": [
+          126.945615,
+          37.556837
+        ],
+        "verifiedEntrancePoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "lastMeterConnectionStatus": "disconnected",
+        "representativeToSnapMeters": 0.9810545296204864,
+        "entranceToSnapMeters": 0.9810545296204864,
+        "phase7LastMeterStatus": "unknown",
+        "routingEligibleAsConnection": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewha:snap:1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.945615,
+          37.556837
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:ewha",
+        "pointRole": "external_snap",
+        "odId": "B",
+        "role": "destination",
+        "provider": "valhalla",
+        "profile": "walk",
+        "routeId": "valhalla-5d5e98a39d48d5ef1e551b14",
+        "sourceTimestamp": "2026-11-29T15:32:16.628Z",
+        "eligibleInPhase7": true,
+        "userRequestedPoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "providerSnappedPoint": [
+          126.945615,
+          37.556837
+        ],
+        "verifiedEntrancePoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "lastMeterConnectionStatus": "disconnected",
+        "representativeToSnapMeters": 0.9810545296204864,
+        "entranceToSnapMeters": 0.9810545296204864,
+        "phase7LastMeterStatus": "unknown",
+        "routingEligibleAsConnection": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewha:snap:2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.945615,
+          37.556837
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:ewha",
+        "pointRole": "external_snap",
+        "odId": "B",
+        "role": "destination",
+        "provider": "valhalla",
+        "profile": "wheelchair",
+        "routeId": "valhalla-2aa08f33ad4617803d2a7ca4",
+        "sourceTimestamp": "2026-11-29T15:32:18.423Z",
+        "eligibleInPhase7": true,
+        "userRequestedPoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "providerSnappedPoint": [
+          126.945615,
+          37.556837
+        ],
+        "verifiedEntrancePoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "lastMeterConnectionStatus": "disconnected",
+        "representativeToSnapMeters": 0.9810545296204864,
+        "entranceToSnapMeters": 0.9810545296204864,
+        "phase7LastMeterStatus": "unknown",
+        "routingEligibleAsConnection": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewha:snap:3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.945615,
+          37.556837
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:ewha",
+        "pointRole": "external_snap",
+        "odId": "B",
+        "role": "destination",
+        "provider": "valhalla",
+        "profile": "wheelchair",
+        "routeId": "valhalla-00c9d09992c9f4083fbda60b",
+        "sourceTimestamp": "2026-11-29T15:32:18.423Z",
+        "eligibleInPhase7": true,
+        "userRequestedPoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "providerSnappedPoint": [
+          126.945615,
+          37.556837
+        ],
+        "verifiedEntrancePoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "lastMeterConnectionStatus": "disconnected",
+        "representativeToSnapMeters": 0.9810545296204864,
+        "entranceToSnapMeters": 0.9810545296204864,
+        "phase7LastMeterStatus": "unknown",
+        "routingEligibleAsConnection": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewha:snap:4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.945615,
+          37.556837
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:ewha",
+        "pointRole": "external_snap",
+        "odId": "E",
+        "role": "destination",
+        "provider": "valhalla",
+        "profile": "walk",
+        "routeId": "valhalla-2e81faee90abf2e4f33f7cbb",
+        "sourceTimestamp": "2026-11-29T15:32:27.939Z",
+        "eligibleInPhase7": true,
+        "userRequestedPoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "providerSnappedPoint": [
+          126.945615,
+          37.556837
+        ],
+        "verifiedEntrancePoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "lastMeterConnectionStatus": "disconnected",
+        "representativeToSnapMeters": 0.9810545296204864,
+        "entranceToSnapMeters": 0.9810545296204864,
+        "phase7LastMeterStatus": "unknown",
+        "routingEligibleAsConnection": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewha:snap:5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.945615,
+          37.556837
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:ewha",
+        "pointRole": "external_snap",
+        "odId": "E",
+        "role": "destination",
+        "provider": "valhalla",
+        "profile": "walk",
+        "routeId": "valhalla-81b2d3d3b3add44a0ac54d23",
+        "sourceTimestamp": "2026-11-29T15:32:27.939Z",
+        "eligibleInPhase7": true,
+        "userRequestedPoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "providerSnappedPoint": [
+          126.945615,
+          37.556837
+        ],
+        "verifiedEntrancePoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "lastMeterConnectionStatus": "disconnected",
+        "representativeToSnapMeters": 0.9810545296204864,
+        "entranceToSnapMeters": 0.9810545296204864,
+        "phase7LastMeterStatus": "unknown",
+        "routingEligibleAsConnection": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewha:snap:6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.945615,
+          37.556837
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:ewha",
+        "pointRole": "external_snap",
+        "odId": "E",
+        "role": "destination",
+        "provider": "valhalla",
+        "profile": "wheelchair",
+        "routeId": "valhalla-977e54bd914fbd5c04741108",
+        "sourceTimestamp": "2026-11-29T15:32:29.720Z",
+        "eligibleInPhase7": true,
+        "userRequestedPoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "providerSnappedPoint": [
+          126.945615,
+          37.556837
+        ],
+        "verifiedEntrancePoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "lastMeterConnectionStatus": "disconnected",
+        "representativeToSnapMeters": 0.9810545296204864,
+        "entranceToSnapMeters": 0.9810545296204864,
+        "phase7LastMeterStatus": "unknown",
+        "routingEligibleAsConnection": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewha:snap:7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.945615,
+          37.556837
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:ewha",
+        "pointRole": "external_snap",
+        "odId": "E",
+        "role": "destination",
+        "provider": "valhalla",
+        "profile": "wheelchair",
+        "routeId": "valhalla-2c51efb73d5f7891dc3e0c7f",
+        "sourceTimestamp": "2026-11-29T15:32:29.720Z",
+        "eligibleInPhase7": true,
+        "userRequestedPoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "providerSnappedPoint": [
+          126.945615,
+          37.556837
+        ],
+        "verifiedEntrancePoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "lastMeterConnectionStatus": "disconnected",
+        "representativeToSnapMeters": 0.9810545296204864,
+        "entranceToSnapMeters": 0.9810545296204864,
+        "phase7LastMeterStatus": "unknown",
+        "routingEligibleAsConnection": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewha:reference:0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9462559,
+          37.5571735
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:ewha",
+        "id": "13891755868",
+        "position": [
+          126.9462559,
+          37.5571735
+        ],
+        "distanceMeters": 67.2862533289332,
+        "pointRole": "previous_diagnostic_candidate_not_exit",
+        "routingEligibleAsEntrance": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewha:reference:1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9462426,
+          37.5573655
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:ewha",
+        "id": "13891755869",
+        "position": [
+          126.9462426,
+          37.5573655
+        ],
+        "distanceMeters": 80.04912005037184,
+        "pointRole": "diagnostic_nearest_graph_node",
+        "routingEligibleAsEntrance": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewha:reference:2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9462645,
+          37.5562987
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:ewha",
+        "id": "13949724054",
+        "position": [
+          126.9462645,
+          37.5562987
+        ],
+        "distanceMeters": 83.58779296447672,
+        "pointRole": "diagnostic_nearest_graph_node",
+        "routingEligibleAsEntrance": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewha:reference:3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9465055,
+          37.5571833
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:ewha",
+        "id": "13891755867",
+        "position": [
+          126.9465055,
+          37.5571833
+        ],
+        "distanceMeters": 87.07045302668939,
+        "pointRole": "diagnostic_nearest_graph_node",
+        "routingEligibleAsEntrance": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewha:reference:4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9451376,
+          37.5560828
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:ewha",
+        "id": "8385741234",
+        "position": [
+          126.9451376,
+          37.5560828
+        ],
+        "distanceMeters": 94.67407699121453,
+        "pointRole": "diagnostic_nearest_graph_node",
+        "routingEligibleAsEntrance": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang:representative",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937925314256,
+          37.5516352233547
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:sogang",
+        "pointRole": "representative_point_not_mapped_entrance",
+        "connectionStatus": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang:snap:0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937931,
+          37.551676
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:sogang",
+        "pointRole": "external_snap",
+        "odId": "C",
+        "role": "destination",
+        "provider": "valhalla",
+        "profile": "walk",
+        "routeId": "valhalla-c5346f8588a6e0f6bed38cd6",
+        "sourceTimestamp": "2026-11-29T15:32:20.283Z",
+        "eligibleInPhase7": true,
+        "userRequestedPoint": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "providerSnappedPoint": [
+          126.937931,
+          37.551676
+        ],
+        "verifiedEntrancePoint": null,
+        "lastMeterConnectionStatus": "unknown",
+        "representativeToSnapMeters": 4.561782734329136,
+        "entranceToSnapMeters": null,
+        "phase7LastMeterStatus": "unknown",
+        "routingEligibleAsConnection": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang:snap:1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937931,
+          37.551676
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:sogang",
+        "pointRole": "external_snap",
+        "odId": "C",
+        "role": "destination",
+        "provider": "valhalla",
+        "profile": "walk",
+        "routeId": "valhalla-fa5df2e5b706ee430587b9d3",
+        "sourceTimestamp": "2026-11-29T15:32:20.283Z",
+        "eligibleInPhase7": true,
+        "userRequestedPoint": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "providerSnappedPoint": [
+          126.937931,
+          37.551676
+        ],
+        "verifiedEntrancePoint": null,
+        "lastMeterConnectionStatus": "unknown",
+        "representativeToSnapMeters": 4.561782734329136,
+        "entranceToSnapMeters": null,
+        "phase7LastMeterStatus": "unknown",
+        "routingEligibleAsConnection": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang:snap:2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937931,
+          37.551676
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:sogang",
+        "pointRole": "external_snap",
+        "odId": "C",
+        "role": "destination",
+        "provider": "valhalla",
+        "profile": "wheelchair",
+        "routeId": "valhalla-0ac636e1059df320a1ccc460",
+        "sourceTimestamp": "2026-11-29T15:32:22.074Z",
+        "eligibleInPhase7": true,
+        "userRequestedPoint": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "providerSnappedPoint": [
+          126.937931,
+          37.551676
+        ],
+        "verifiedEntrancePoint": null,
+        "lastMeterConnectionStatus": "unknown",
+        "representativeToSnapMeters": 4.561782734329136,
+        "entranceToSnapMeters": null,
+        "phase7LastMeterStatus": "unknown",
+        "routingEligibleAsConnection": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang:snap:3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937931,
+          37.551676
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:sogang",
+        "pointRole": "external_snap",
+        "odId": "C",
+        "role": "destination",
+        "provider": "valhalla",
+        "profile": "wheelchair",
+        "routeId": "valhalla-97fcdada6a21658aa5d43a50",
+        "sourceTimestamp": "2026-11-29T15:32:22.074Z",
+        "eligibleInPhase7": true,
+        "userRequestedPoint": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "providerSnappedPoint": [
+          126.937931,
+          37.551676
+        ],
+        "verifiedEntrancePoint": null,
+        "lastMeterConnectionStatus": "unknown",
+        "representativeToSnapMeters": 4.561782734329136,
+        "entranceToSnapMeters": null,
+        "phase7LastMeterStatus": "unknown",
+        "routingEligibleAsConnection": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang:snap:4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937931,
+          37.551676
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:sogang",
+        "pointRole": "external_snap",
+        "odId": "D",
+        "role": "destination",
+        "provider": "valhalla",
+        "profile": "walk",
+        "routeId": "valhalla-8efc329f32800aba4bc70bf8",
+        "sourceTimestamp": "2026-11-29T15:32:23.860Z",
+        "eligibleInPhase7": true,
+        "userRequestedPoint": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "providerSnappedPoint": [
+          126.937931,
+          37.551676
+        ],
+        "verifiedEntrancePoint": null,
+        "lastMeterConnectionStatus": "unknown",
+        "representativeToSnapMeters": 4.561782734329136,
+        "entranceToSnapMeters": null,
+        "phase7LastMeterStatus": "unknown",
+        "routingEligibleAsConnection": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang:snap:5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937931,
+          37.551676
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:sogang",
+        "pointRole": "external_snap",
+        "odId": "D",
+        "role": "destination",
+        "provider": "valhalla",
+        "profile": "walk",
+        "routeId": "valhalla-53f3ecf64ea988a8080e1476",
+        "sourceTimestamp": "2026-11-29T15:32:23.860Z",
+        "eligibleInPhase7": true,
+        "userRequestedPoint": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "providerSnappedPoint": [
+          126.937931,
+          37.551676
+        ],
+        "verifiedEntrancePoint": null,
+        "lastMeterConnectionStatus": "unknown",
+        "representativeToSnapMeters": 4.561782734329136,
+        "entranceToSnapMeters": null,
+        "phase7LastMeterStatus": "unknown",
+        "routingEligibleAsConnection": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang:snap:6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937931,
+          37.551676
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:sogang",
+        "pointRole": "external_snap",
+        "odId": "D",
+        "role": "destination",
+        "provider": "valhalla",
+        "profile": "wheelchair",
+        "routeId": "valhalla-59bc5a4d9d52463c08934dfa",
+        "sourceTimestamp": "2026-11-29T15:32:25.910Z",
+        "eligibleInPhase7": true,
+        "userRequestedPoint": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "providerSnappedPoint": [
+          126.937931,
+          37.551676
+        ],
+        "verifiedEntrancePoint": null,
+        "lastMeterConnectionStatus": "unknown",
+        "representativeToSnapMeters": 4.561782734329136,
+        "entranceToSnapMeters": null,
+        "phase7LastMeterStatus": "unknown",
+        "routingEligibleAsConnection": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang:snap:7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937931,
+          37.551676
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:sogang",
+        "pointRole": "external_snap",
+        "odId": "D",
+        "role": "destination",
+        "provider": "valhalla",
+        "profile": "wheelchair",
+        "routeId": "valhalla-3aff79731df3674ecce359ae",
+        "sourceTimestamp": "2026-11-29T15:32:25.910Z",
+        "eligibleInPhase7": false,
+        "userRequestedPoint": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "providerSnappedPoint": [
+          126.937931,
+          37.551676
+        ],
+        "verifiedEntrancePoint": null,
+        "lastMeterConnectionStatus": "unknown",
+        "representativeToSnapMeters": 4.561782734329136,
+        "entranceToSnapMeters": null,
+        "phase7LastMeterStatus": "unknown",
+        "routingEligibleAsConnection": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang:reference:0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937961,
+          37.5514949
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:sogang",
+        "id": "9958202193",
+        "position": [
+          126.937961,
+          37.5514949
+        ],
+        "distanceMeters": 15.91724547451623,
+        "pointRole": "diagnostic_approach_not_main_gate",
+        "routingEligibleAsEntrance": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang:reference:1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9379359,
+          37.5517274
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:sogang",
+        "id": "5235961707",
+        "position": [
+          126.9379359,
+          37.5517274
+        ],
+        "distanceMeters": 10.291984189571172,
+        "pointRole": "diagnostic_nearest_graph_node",
+        "routingEligibleAsEntrance": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang:reference:2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9378795,
+          37.5515389
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:sogang",
+        "id": "5235961706",
+        "position": [
+          126.9378795,
+          37.5515389
+        ],
+        "distanceMeters": 11.446862179885942,
+        "pointRole": "diagnostic_nearest_graph_node",
+        "routingEligibleAsEntrance": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang:reference:3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9379921,
+          37.5515288
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:sogang",
+        "id": "1846382807",
+        "position": [
+          126.9379921,
+          37.5515288
+        ],
+        "distanceMeters": 13.21745590979542,
+        "pointRole": "diagnostic_nearest_graph_node",
+        "routingEligibleAsEntrance": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang:reference:4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9378253,
+          37.5515394
+        ]
+      },
+      "properties": {
+        "placeId": "phase7:sogang",
+        "id": "5235961705",
+        "position": [
+          126.9378253,
+          37.5515394
+        ],
+        "distanceMeters": 13.829961030849788,
+        "pointRole": "diagnostic_nearest_graph_node",
+        "routingEligibleAsEntrance": false
+      }
+    }
+  ]
+}

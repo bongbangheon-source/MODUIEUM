@@ -1,0 +1,17 @@
+{
+  "newConfirmedMatches": [],
+  "probablePairs": [
+    {"stationCode": "0240", "exit": 4, "levels": ["B1", "ground"], "status": "probable"},
+    {"stationCode": "0240", "exit": 6, "levels": ["B1", "ground"], "status": "probable"},
+    {"stationCode": "0241", "exit": 2, "levels": ["B1", "ground"], "status": "probable"},
+    {"stationCode": "0241", "exit": 6, "levels": ["B1", "ground"], "status": "probable"}
+  ],
+  "interiorRowsWithoutSharedId": {"count": 3, "status": "ambiguous"},
+  "serviceEquipmentInPreviousPhase": 7,
+  "installationObservations": 7,
+  "municipalLocationSamples": {
+    "sinchonCombinedStationGroup": 4,
+    "ewhaExactName": 1
+  },
+  "reason": "No common equipment identity across status, installation and spatial datasets; location/floors alone insufficient"
+}

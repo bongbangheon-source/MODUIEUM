@@ -1,0 +1,185 @@
+{
+  "baseline": {
+    "phase8/ae_route_results.json": "a9855ba7575f787e773dfd6cb284e66c3d8b0b862ca48177a8abeb9beeeb6150",
+    "phase8/service_benchmark_results.json": "75fd3f8473ccb07b2012ef3ab83a301322647713290cd5f56b6460b0a86e989a",
+    "phase7/route_candidate_validation.json": "1ed5ecc04d6b57224f7e222cc03c41d74ce0793a5387d48cd3705bd896464a35",
+    "phase6/best_parameters.json": "53468e410013b18d073427823a464fbcfa68329a96a149b6d2a064aef3ad09e7"
+  },
+  "definitions": {
+    "candidateGeometry": "Local exact route or previously successful external geometry without known violated constraints.",
+    "endToEnd": "Route plus evidence of both endpoint attachments. Partial provider approaches remain separate.",
+    "unknownDistance": "Distance with any required unknown/conflicting passage check. Distinct from Phase8 contextual completeness."
+  },
+  "ae": {
+    "phase8": {
+      "ordinaryCandidate": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1
+      },
+      "wheelchairCandidate": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1
+      },
+      "fullEntranceLink": {
+        "count": 1,
+        "denominator": 5,
+        "rate": 0.2
+      },
+      "fieldVerifiedWheelchair": 0
+    },
+    "phase9": {
+      "ordinaryGeometry": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1
+      },
+      "wheelchairGeometry": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1
+      },
+      "ordinaryEndToEnd": {
+        "count": 1,
+        "denominator": 5,
+        "rate": 0.2
+      },
+      "wheelchairEndToEnd": {
+        "count": 1,
+        "denominator": 5,
+        "rate": 0.2
+      },
+      "meanEndToEndWheelchairUnknownDistanceRatio": 1,
+      "meanEndToEndWheelchairAttributeCoverage": 0.011904761904761904,
+      "accessConfirmed": {
+        "count": 0,
+        "denominator": 5,
+        "rate": 0
+      },
+      "fieldVerifiedWheelchair": 0
+    }
+  },
+  "service": {
+    "phase8": {
+      "ordinaryWalkFound": {
+        "count": 18,
+        "denominator": 34,
+        "rate": 0.5294117647058824
+      },
+      "requestedProfileCandidates": {
+        "count": 15,
+        "denominator": 34,
+        "rate": 0.4411764705882353
+      },
+      "completeConnection": {
+        "count": 15,
+        "denominator": 34,
+        "rate": 0.4411764705882353
+      },
+      "fieldVerifiedWheelchair": 0,
+      "allRowsWereNotPreviouslyTestedWithWheelchairProfile": true
+    },
+    "phase9": {
+      "ordinaryWalkFound": {
+        "count": 18,
+        "denominator": 34,
+        "rate": 0.5294117647058824
+      },
+      "wheelchairCandidates": {
+        "count": 5,
+        "denominator": 34,
+        "rate": 0.14705882352941177
+      },
+      "requestedProfileCandidates": {
+        "count": 15,
+        "denominator": 34,
+        "rate": 0.4411764705882353
+      },
+      "completeConnection": {
+        "count": 15,
+        "denominator": 34,
+        "rate": 0.4411764705882353
+      },
+      "accessConfirmed": {
+        "count": 0,
+        "denominator": 34,
+        "rate": 0
+      },
+      "meanWheelchairUnknownDistanceRatio": 1,
+      "meanWheelchairAttributeCoverage": 0.03658082772550471,
+      "fieldVerifiedWheelchair": 0
+    }
+  },
+  "matching": {
+    "seoulVsPhase8Official": {
+      "n": 1063,
+      "classifications": {
+        "unmatched": 1061,
+        "confirmed": 2
+      },
+      "confirmedRate": 0.0018814675446848542
+    },
+    "seoulVsOsm": {
+      "n": 1063,
+      "classifications": {
+        "unmatched": 1062,
+        "candidate": 1
+      },
+      "confirmedRate": 0
+    },
+    "seoulVsKakaoArchived": {
+      "n": 1063,
+      "classifications": {
+        "unmatched": 1063
+      },
+      "confirmedRate": 0
+    },
+    "cloudVsOsm": {
+      "n": 0,
+      "classifications": {},
+      "confirmedRate": null
+    },
+    "cloudVsKakaoArchived": {
+      "n": 0,
+      "classifications": {},
+      "confirmedRate": null
+    },
+    "cloudVsSeoulCsv": {
+      "n": 0,
+      "classifications": {},
+      "confirmedRate": null
+    }
+  },
+  "cloud": {
+    "status": "ok",
+    "httpStatus": 200,
+    "returnedCount": 25,
+    "accessibilityCount": 4,
+    "requestsAttempted": 1,
+    "successfulRequests": 1,
+    "successRate": 1,
+    "measuredInMemoryMatches": {
+      "status": "measured_in_memory",
+      "targetScope": "Four existing Phase 8 A–E landmark references (three OSM nodes and the Kakao Sogang gate POI). No new Kakao API call.",
+      "targetCount": 4,
+      "comparedPlaces": 25,
+      "excludedBySourceRights": 0,
+      "outcomes": {
+        "confirmed": 0,
+        "candidate": 0,
+        "conflicting": 0,
+        "unmatched": 25
+      },
+      "endpointConnectorsAdmitted": 0
+    },
+    "routeCallsThisRun": 0
+  },
+  "kakao": {
+    "status": "limited_live_probe",
+    "attempted": 3,
+    "recordedSuccessful": 3,
+    "successRate": 1,
+    "executedDuringThisRun": false
+  }
+}

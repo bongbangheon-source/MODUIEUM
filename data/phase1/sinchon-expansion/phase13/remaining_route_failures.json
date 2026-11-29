@@ -1,0 +1,292 @@
+[
+  {
+    "id": "P8-01",
+    "failures": [
+      "VERIFIED_ACCESSIBILITY_BLOCK",
+      "ENTRANCE_STATUS_UNKNOWN"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ]
+  },
+  {
+    "id": "P8-02",
+    "failures": [
+      "VERIFIED_ACCESSIBILITY_BLOCK",
+      "ENTRANCE_STATUS_UNKNOWN"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ]
+  },
+  {
+    "id": "P8-05",
+    "failures": [
+      "VERIFIED_ACCESSIBILITY_BLOCK",
+      "ENTRANCE_STATUS_UNKNOWN",
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ]
+  },
+  {
+    "id": "P8-06",
+    "failures": [
+      "VERIFIED_ACCESSIBILITY_BLOCK",
+      "ENTRANCE_STATUS_UNKNOWN",
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ]
+  },
+  {
+    "id": "P8-07",
+    "failures": [
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ]
+  },
+  {
+    "id": "P8-09",
+    "failures": [
+      "REQUEST_RESTRICTION",
+      "VERIFIED_ACCESSIBILITY_BLOCK"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ]
+  },
+  {
+    "id": "P8-10",
+    "failures": [
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ]
+  },
+  {
+    "id": "P8-11",
+    "failures": [
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ]
+  },
+  {
+    "id": "P8-12",
+    "failures": [
+      "REQUEST_RESTRICTION",
+      "VERIFIED_ACCESSIBILITY_BLOCK"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ]
+  },
+  {
+    "id": "P8-13",
+    "failures": [
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ]
+  },
+  {
+    "id": "P8-14",
+    "failures": [
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ]
+  },
+  {
+    "id": "P8-15",
+    "failures": [
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ]
+  },
+  {
+    "id": "P8-16",
+    "failures": [
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ]
+  },
+  {
+    "id": "P8-17",
+    "failures": [
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ]
+  },
+  {
+    "id": "P8-18",
+    "failures": [
+      "GRAPH_COMPONENT_DISCONNECTED",
+      "PROVIDER_NO_CANDIDATE"
+    ],
+    "reasons": [
+      "현재 보행망에서 두 접속점 사이의 연결이 확인되지 않았습니다."
+    ]
+  },
+  {
+    "id": "P8-19",
+    "failures": [
+      "VERIFIED_ACCESSIBILITY_BLOCK",
+      "PROVIDER_NO_CANDIDATE"
+    ],
+    "reasons": [
+      "보행망에서 계단 또는 통행 제한을 제외한 경로를 찾지 못했습니다."
+    ]
+  },
+  {
+    "id": "P8-20",
+    "failures": [
+      "REQUEST_RESTRICTION",
+      "VERIFIED_ACCESSIBILITY_BLOCK"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ]
+  },
+  {
+    "id": "P8-21",
+    "failures": [
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ]
+  },
+  {
+    "id": "P8-22",
+    "failures": [
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ]
+  },
+  {
+    "id": "P8-23",
+    "failures": [
+      "REQUEST_RESTRICTION",
+      "VERIFIED_ACCESSIBILITY_BLOCK"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ]
+  },
+  {
+    "id": "P8-24",
+    "failures": [
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ]
+  },
+  {
+    "id": "P8-25",
+    "failures": [
+      "VERIFIED_ACCESSIBILITY_BLOCK",
+      "PROVIDER_NO_CANDIDATE"
+    ],
+    "reasons": [
+      "보행망에서 계단 또는 통행 제한을 제외한 경로를 찾지 못했습니다."
+    ]
+  },
+  {
+    "id": "P8-26",
+    "failures": [
+      "VERIFIED_ACCESSIBILITY_BLOCK",
+      "PROVIDER_NO_CANDIDATE"
+    ],
+    "reasons": [
+      "보행망에서 계단 또는 통행 제한을 제외한 경로를 찾지 못했습니다."
+    ]
+  },
+  {
+    "id": "P8-27",
+    "failures": [
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ]
+  },
+  {
+    "id": "P8-28",
+    "failures": [
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다.",
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ]
+  },
+  {
+    "id": "P8-29",
+    "failures": [
+      "REQUEST_RESTRICTION",
+      "VERIFIED_ACCESSIBILITY_BLOCK"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다.",
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다.",
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다.",
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ]
+  },
+  {
+    "id": "P8-31",
+    "failures": [
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ]
+  },
+  {
+    "id": "P8-32",
+    "failures": [
+      "VERIFIED_ACCESSIBILITY_BLOCK",
+      "ENTRANCE_STATUS_UNKNOWN"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ]
+  },
+  {
+    "id": "P8-33",
+    "failures": [
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ]
+  },
+  {
+    "id": "P8-34",
+    "failures": [
+      "REQUEST_RESTRICTION"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ]
+  }
+]

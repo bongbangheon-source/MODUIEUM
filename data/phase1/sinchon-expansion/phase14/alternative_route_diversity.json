@@ -1,0 +1,362 @@
+[
+  {
+    "id": "A",
+    "distinct": 3,
+    "overlap": 0.10554766851857744
+  },
+  {
+    "id": "B",
+    "distinct": 2,
+    "overlap": 0.4183168209492911
+  },
+  {
+    "id": "C",
+    "distinct": 2,
+    "overlap": 0.3141149768493884
+  },
+  {
+    "id": "D",
+    "distinct": 1,
+    "overlap": null
+  },
+  {
+    "id": "E",
+    "distinct": 2,
+    "overlap": 0.5520074324994347
+  },
+  {
+    "id": "P8-01",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-02",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-03",
+    "distinct": 3,
+    "overlap": 0.8908318008768602
+  },
+  {
+    "id": "P8-04",
+    "distinct": 3,
+    "overlap": 0.7140175520924082
+  },
+  {
+    "id": "P8-05",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-06",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-07",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-08",
+    "distinct": 3,
+    "overlap": 0.6780523805901946
+  },
+  {
+    "id": "P8-09",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-10",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-11",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-12",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-13",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-14",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-15",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-16",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-17",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-18",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-19",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-20",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-21",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-22",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-23",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-24",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-25",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-26",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-27",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-28",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-29",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-30",
+    "distinct": 3,
+    "overlap": 0.8121657264078799
+  },
+  {
+    "id": "P8-31",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-32",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-33",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "P8-34",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "PLACE-1",
+    "distinct": 2,
+    "overlap": 0.5520074324994347
+  },
+  {
+    "id": "PLACE-2",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "PLACE-3",
+    "distinct": 3,
+    "overlap": 0.626244248795713
+  },
+  {
+    "id": "PLACE-4",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "PLACE-5",
+    "distinct": 3,
+    "overlap": 0.7758430952801495
+  },
+  {
+    "id": "PLACE-6",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "PLACE-7",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "PLACE-8",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "PLACE-9",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "PLACE-10",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "PLACE-11",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "PLACE-12",
+    "distinct": 3,
+    "overlap": 0.7109909479189073
+  },
+  {
+    "id": "PLACE-13",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "PLACE-14",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "PLACE-15",
+    "distinct": 3,
+    "overlap": 0.857073405812324
+  },
+  {
+    "id": "PLACE-16",
+    "distinct": 3,
+    "overlap": 0.6471010774125873
+  },
+  {
+    "id": "PLACE-17",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "PLACE-18",
+    "distinct": 3,
+    "overlap": 0.8720808959902037
+  },
+  {
+    "id": "PLACE-19",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "PLACE-20",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "PLACE-21",
+    "distinct": 3,
+    "overlap": 0.8847511283389039
+  },
+  {
+    "id": "outdoor_to_outdoor",
+    "distinct": 3,
+    "overlap": 0.6034042556244867
+  },
+  {
+    "id": "sidewalk_to_cafe",
+    "distinct": 3,
+    "overlap": 0.705842123175366
+  },
+  {
+    "id": "cafe_to_station",
+    "distinct": 3,
+    "overlap": 0.8614993904567759
+  },
+  {
+    "id": "closed_building_surroundings",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "closed_entrance_strict",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "closed_entrance_approach",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "indoor_specific_floor",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "wheelchair_blocked_entrance",
+    "distinct": 0,
+    "overlap": null
+  },
+  {
+    "id": "wheelchair_blocked_entrance_approach",
+    "distinct": 3,
+    "overlap": 0.11409730479024179
+  },
+  {
+    "id": "unverified_point",
+    "distinct": 3,
+    "overlap": 0.6220390190152277
+  },
+  {
+    "id": "coordinate_walking",
+    "distinct": 2,
+    "overlap": 0.6034042556244867
+  },
+  {
+    "id": "edge_midpoints",
+    "distinct": 2,
+    "overlap": 0
+  }
+]

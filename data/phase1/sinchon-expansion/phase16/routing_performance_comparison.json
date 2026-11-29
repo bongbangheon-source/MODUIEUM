@@ -1,0 +1,50 @@
+{
+  "legacyBefore": {
+    "n": 44,
+    "medianMs": 3.072900000000118,
+    "p95Ms": 434.8083000000006
+  },
+  "legacyAfter": {
+    "n": 44,
+    "medianMs": 7.258700000000317,
+    "p95Ms": 929.103799999999
+  },
+  "placesBefore": {
+    "n": 50,
+    "medianMs": 241.77289999999994,
+    "p95Ms": 1279.0195999999996
+  },
+  "placesAfter": {
+    "n": 50,
+    "medianMs": 339.0885999999955,
+    "p95Ms": 1963.9040000000023
+  },
+  "search": {
+    "n": 8,
+    "medianMs": 9.20600000000195,
+    "p95Ms": 37.78139999999985
+  },
+  "routingStages": {
+    "snap": {
+      "n": 115,
+      "medianMs": 0.03450000000157161,
+      "p95Ms": 3.394400000001042
+    },
+    "graph": {
+      "n": 82,
+      "medianMs": 11.160499999998137,
+      "p95Ms": 21.063200000000506
+    },
+    "searchAndEvidence": {
+      "n": 82,
+      "medianMs": 197.22630000000208,
+      "p95Ms": 1000.5705999999991
+    },
+    "ranking": {
+      "n": 80,
+      "medianMs": 2.0649999999950523,
+      "p95Ms": 632.9452999999994
+    }
+  },
+  "scope": "fixed time, local graph and stored providers, includes replay diagnostics; cached search UI is outside server benchmark"
+}

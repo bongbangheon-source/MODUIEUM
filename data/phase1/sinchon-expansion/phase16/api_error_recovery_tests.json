@@ -1,0 +1,69 @@
+{
+  "invalidQuery": {
+    "id": "invalid_center",
+    "params": {
+      "lng": "200",
+      "lat": "37.55"
+    },
+    "httpStatus": 400,
+    "elapsedMs": 4.598099999999249,
+    "error": "장소 검색 조건이 올바르지 않습니다."
+  },
+  "fallbackResults": {
+    "id": "fallback",
+    "params": {
+      "q": "Snow Mounteen"
+    },
+    "httpStatus": 200,
+    "elapsedMs": 8.354599999998754,
+    "places": [
+      {
+        "id": "osm:node:1891008555",
+        "name": "Snow Mounteen",
+        "position": [
+          126.9248139,
+          37.5572672
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:45:15Z",
+        "openingHours": null
+      }
+    ],
+    "status": "provider_unavailable"
+  },
+  "fallbackNoMatches": {
+    "id": "fallback_empty",
+    "params": {
+      "q": "missing-place-search-probe-160"
+    },
+    "httpStatus": 200,
+    "elapsedMs": 7.212499999997817,
+    "places": [],
+    "status": "provider_unavailable"
+  },
+  "forcedUpstreamTimeoutTested": false,
+  "browser": {
+    "origin": "Sinchon Exit 3",
+    "destination": "Snow Mounteen",
+    "placeSearch": "real /api/places local index",
+    "kakaoSdk": true,
+    "searchMarker": true,
+    "approachMarker": true,
+    "addressSearch": true,
+    "keyboardAutocomplete": true,
+    "placeFound": true,
+    "selectedFromMap": true,
+    "wheelchairCandidates": 3,
+    "selectedAlternative": true,
+    "groundedRankingChat": true,
+    "nearbyCafeChat": true,
+    "stairPreference": true,
+    "strategyChanged": true,
+    "profileComparison": true,
+    "keepsNoRoutePlaces": true,
+    "chatChangedDestination": true,
+    "noHorizontalOverflow": true,
+    "sessionRestored": true
+  }
+}

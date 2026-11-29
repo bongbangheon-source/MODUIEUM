@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-11-29T18:22:47.569Z",
+  "live": {
+    "mode": "api",
+    "canopy": {
+      "sinchon": 8,
+      "ewha": 6,
+      "sinchonCollectedAt": "2026-11-29T18:22:44.309Z",
+      "ewhaCollectedAt": "2026-11-29T18:22:44.310Z"
+    },
+    "mobility": {
+      "matchingCenter": "강남세움복지관",
+      "mode": "api",
+      "collectedAt": "2026-11-29T18:22:44.604Z"
+    },
+    "facility": {
+      "status": "api",
+      "items": 7,
+      "originalRegistryRetained": true
+    }
+  },
+  "fallback": {
+    "mode": "snapshot",
+    "canopy": {
+      "sinchon": 3,
+      "ewha": 3,
+      "sinchonCollectedAt": null,
+      "ewhaCollectedAt": null
+    },
+    "mobility": {
+      "matchingCenter": "강남세움복지관",
+      "mode": "snapshot",
+      "collectedAt": "2026-11-30T02:24:31.997196+09:00"
+    },
+    "facility": {
+      "status": "unavailable",
+      "items": 0,
+      "originalRegistryRetained": true
+    }
+  },
+  "standalone": {
+    "centers": 178,
+    "centerPages": 2,
+    "facilityId": "1144011100-1-00010001",
+    "exactReturnedIdMatched": true
+  },
+  "fallbackTest": "Provider key deliberately absent; timeout/invalid payload return the same fallback path."
+}

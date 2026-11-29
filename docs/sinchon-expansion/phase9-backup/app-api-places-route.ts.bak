@@ -1,0 +1,39 @@
+import { CENTER } from "../../network";
+import type { Place } from "../../places";
+
+type Document = { id?:string; place_name?:string; road_address_name?:string; address_name?:string; x:string; y:string };
+
+export async function GET(request:Request) {
+  const input=new URL(request.url).searchParams.get("q")?.trim()??"";
+  if (input.length>100) return Response.json({error:"장소 검색어가 너무 깁니다."},{status:400});
+  const key=process.env.KAKAO_REST_API_KEY?.trim();
+  if (!key) return Response.json({error:"카카오 장소 검색 키가 설정되지 않았습니다."},{status:503});
+  const query=input||"연세대학교";
+  const headers={Authorization:"KakaoAK "+key};
+  const signal=AbortSignal.any([request.signal,AbortSignal.timeout(6500)]);
+  const addressSearch=Boolean(input&&/\d/.test(input)&&/[가-힣]/.test(input));
+  async function search(kind:"keyword"|"address") {
+    const url=new URL("https://dapi.kakao.com/v2/local/search/"+kind+".json");
+    url.search=new URLSearchParams(kind==="keyword"?
+      {query,x:String(CENTER[0]),y:String(CENTER[1]),radius:"2000",size:"15"}:{query,size:"8"}).toString();
+    const res=await fetch(url,{headers,signal,redirect:"error",...(input?{cache:"no-store" as const}:{next:{revalidate:3600}})});
+    if (!res.ok) throw Error();
+    const payload:{documents:Document[]}=await res.json();
+    return payload.documents.flatMap((doc):Place[]=>{
+      const x=Number(doc.x),y=Number(doc.y);
+      const address=doc.road_address_name||doc.address_name;
+      const name=doc.place_name||address;
+      if (!name||!Number.isFinite(x)||!Number.isFinite(y)||Math.abs(x-CENTER[0])>.032||Math.abs(y-CENTER[1])>.026) return [];
+      return [{id:"kakao:"+kind+":"+(doc.id??name),name,address,position:[x,y],source:"카카오맵"}];
+    });
+  }
+  try {
+    const results=await Promise.allSettled([search("keyword"),...(addressSearch?[search("address")]:[])]);
+    if (!results.some(result=>result.status==="fulfilled")) throw Error();
+    const places=results.flatMap(result=>result.status==="fulfilled"?result.value:[]);
+    return Response.json({places},{headers:{"Cache-Control":"no-store"}});
+  } catch {
+    return Response.json({error:"카카오 장소 검색에 연결하지 못했습니다. 지도 데이터의 이름으로 검색할 수 있습니다."},
+      {status:502,headers:{"Cache-Control":"no-store"}});
+  }
+}

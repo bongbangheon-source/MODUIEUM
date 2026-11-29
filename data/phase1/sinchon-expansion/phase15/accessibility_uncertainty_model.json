@@ -1,0 +1,7 @@
+{
+  "estimatedRisk": "null in absence of calibrated evidence",
+  "knownRisk": "record-based relative index; failed checks excluded",
+  "coverage": "recorded proportions from condition and contextual evidence",
+  "unresolved": "distance of segments with any unresolved applicable property; independent from anyRecordedMeters",
+  "fieldVerified": false
+}

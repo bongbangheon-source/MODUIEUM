@@ -1,0 +1,75 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "OpenStreetMap contributors; Kakao location reference",
+  "note": "Diagnostic point markers only. No inferred connection.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ewha",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9456142,
+          37.5568458
+        ]
+      },
+      "properties": {
+        "kind": "exit",
+        "node": null,
+        "component": null,
+        "source": "https://www.openstreetmap.org/node/3404904818"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937925314256,
+          37.5516352233547
+        ]
+      },
+      "properties": {
+        "kind": "gate_location_only",
+        "node": null,
+        "component": null,
+        "source": "https://place.map.kakao.com/10043389"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewhaApproach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9434262,
+          37.5567861
+        ]
+      },
+      "properties": {
+        "kind": "diagnostic_only",
+        "node": "13663812073",
+        "component": 1,
+        "source": "https://www.openstreetmap.org/way/1490880058"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogangApproach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937961,
+          37.5514949
+        ]
+      },
+      "properties": {
+        "kind": "diagnostic_only",
+        "node": "9958202193",
+        "component": 1,
+        "source": "https://www.openstreetmap.org/node/3404904818"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+import type { Position } from "./network";
+import type { WheelchairMode } from "./wheelchair";
+import type { ExternalSearchInput, RouteEndpoint } from "./external-route-types";
+
+export function providerMapPoint([longitude,latitude]: Position): [number,number] {
+  return [latitude,longitude];
+}
+
+const record = (value:unknown): value is Record<string,unknown> => !!value && typeof value==="object" && !Array.isArray(value);
+function endpoint(value:unknown): RouteEndpoint|null {
+  if(!record(value)||!Array.isArray(value.position)||value.position.length!==2)return null;
+  const [longitude,latitude]=value.position;
+  if(typeof longitude!=="number"||typeof latitude!=="number"||
+      !Number.isFinite(longitude)||!Number.isFinite(latitude)||
+      longitude<126.89||longitude>126.99||latitude<37.52||latitude>37.61)return null;
+  const id=value.entranceId;
+  if(id!==undefined&&(typeof id!=="string"||!/^\d{1,16}$/.test(id)))return null;
+  return {position:[longitude,latitude],entranceId:id};
+}
+
+export function parseExternalSearch(value:unknown): ExternalSearchInput|null {
+  if(!record(value))return null;
+  const origin=endpoint(value.origin), destination=endpoint(value.destination);
+  if(!origin||!destination||(origin.position[0]===destination.position[0]&&origin.position[1]===destination.position[1]))return null;
+  for(const key of ["wheelchair","avoidSteps","verifiedOnly"])
+    if(value[key]!==undefined&&typeof value[key]!=="boolean")return null;
+  const mode=value.wheelchairMode;
+  if(mode!==undefined&&(typeof mode!=="string"||!["verified","balanced","uncertainty_minimized","distance_first"].includes(mode)))return null;
+  if((value.verifiedOnly||mode==="verified")&&!value.wheelchair)return null;
+  const limit = (key:string,maximum:number) => {
+    const v=value[key];
+    if(v===undefined)return undefined;
+    return typeof v==="number"&&Number.isFinite(v)&&v>=0&&v<=maximum?v:null;
+  };
+  const maxSlope=limit("maxSlope",100),maxDistance=limit("maxDistance",30000);
+  if(maxSlope===null||maxDistance===null)return null;
+  return {origin,destination,wheelchair:value.wheelchair===true,avoidSteps:value.avoidSteps===true,
+    verifiedOnly:value.verifiedOnly===true||mode==="verified",wheelchairMode:mode as WheelchairMode|undefined,maxSlope,maxDistance};
+}

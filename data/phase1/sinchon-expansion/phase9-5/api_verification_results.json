@@ -1,0 +1,29 @@
+{
+  "checkedOn": "2026-11-30",
+  "seoul": {
+    "configured": true,
+    "keyAuthentication": "HTTPS not verified; no key sent",
+    "successfulPublicSheets": [
+      "OA-22500",
+      "OA-22122",
+      "OA-21212",
+      "OA-21211",
+      "OA-21213",
+      "OA-22586"
+    ],
+    "oa22725": "no recognized public sheet",
+    "oa22741": "no recognized public sheet"
+  },
+  "dataGoKr": {
+    "configured": true,
+    "dataset": "15092317",
+    "http": 403,
+    "code": "30"
+  },
+  "accessibilityCloud": {
+    "configured": true,
+    "previousPhaseActualHttp": 200,
+    "previousPhasePlaces": 25,
+    "previousPhaseEntranceRecords": 0
+  }
+}

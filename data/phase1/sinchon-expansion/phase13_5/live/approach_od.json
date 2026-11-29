@@ -1,0 +1,5839 @@
+[
+  {
+    "id": "P8-01",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      4.17410000000018
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9364458,
+              37.5554764
+            ],
+            "entranceId": "3404915393"
+          },
+          "destination": {
+            "position": [
+              126.9381472,
+              37.5632945
+            ],
+            "entranceId": "13754452392"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9364458,
+            37.5554764
+          ],
+          "requestedEntranceId": "3404915393",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "3404915393",
+              "facilityId": "3404915393",
+              "coordinates": [
+                126.9364458,
+                37.5554764
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "documented_no",
+              "source": {
+                "sourceId": "osm:node:3404915393",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/3404915393",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "VERIFIED_ACCESSIBILITY_BLOCK",
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9381472,
+            37.5632945
+          ],
+          "requestedEntranceId": "13754452392",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13754452392",
+              "facilityId": "13754452392",
+              "coordinates": [
+                126.9381472,
+                37.5632945
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13754452392",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13754452392",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "13754452392"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "ENTRANCE_STATUS_UNKNOWN"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-02",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      2.663700000000972
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9372855,
+              37.5554545
+            ],
+            "entranceId": "3404915396"
+          },
+          "destination": {
+            "position": [
+              126.9381472,
+              37.5632945
+            ],
+            "entranceId": "13754452392"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9372855,
+            37.5554545
+          ],
+          "requestedEntranceId": "3404915396",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "3404915396",
+              "facilityId": "3404915396",
+              "coordinates": [
+                126.9372855,
+                37.5554545
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "documented_no",
+              "source": {
+                "sourceId": "osm:node:3404915396",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/3404915396",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "VERIFIED_ACCESSIBILITY_BLOCK",
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9381472,
+            37.5632945
+          ],
+          "requestedEntranceId": "13754452392",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13754452392",
+              "facilityId": "13754452392",
+              "coordinates": [
+                126.9381472,
+                37.5632945
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13754452392",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13754452392",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "13754452392"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "ENTRANCE_STATUS_UNKNOWN"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-05",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      3.2119999999995343
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9364458,
+              37.5554764
+            ],
+            "entranceId": "3404915393"
+          },
+          "destination": {
+            "position": [
+              126.9391302,
+              37.5747362
+            ],
+            "entranceId": "13318701305"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9364458,
+            37.5554764
+          ],
+          "requestedEntranceId": "3404915393",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "3404915393",
+              "facilityId": "3404915393",
+              "coordinates": [
+                126.9364458,
+                37.5554764
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "documented_no",
+              "source": {
+                "sourceId": "osm:node:3404915393",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/3404915393",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "VERIFIED_ACCESSIBILITY_BLOCK",
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9391302,
+            37.5747362
+          ],
+          "requestedEntranceId": "13318701305",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13318701305",
+              "facilityId": "13318701305",
+              "coordinates": [
+                126.9391302,
+                37.5747362
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 08:00-21:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13318701305",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13318701305",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "ENTRANCE_STATUS_UNKNOWN",
+        "REQUEST_RESTRICTION"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-06",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      2.667699999999968
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9372855,
+              37.5554545
+            ],
+            "entranceId": "3404915396"
+          },
+          "destination": {
+            "position": [
+              126.9391302,
+              37.5747362
+            ],
+            "entranceId": "13318701305"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9372855,
+            37.5554545
+          ],
+          "requestedEntranceId": "3404915396",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "3404915396",
+              "facilityId": "3404915396",
+              "coordinates": [
+                126.9372855,
+                37.5554545
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "documented_no",
+              "source": {
+                "sourceId": "osm:node:3404915396",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/3404915396",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "VERIFIED_ACCESSIBILITY_BLOCK",
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9391302,
+            37.5747362
+          ],
+          "requestedEntranceId": "13318701305",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13318701305",
+              "facilityId": "13318701305",
+              "coordinates": [
+                126.9391302,
+                37.5747362
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 08:00-21:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13318701305",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13318701305",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "ENTRANCE_STATUS_UNKNOWN",
+        "REQUEST_RESTRICTION"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-07",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      742.4685000000009
+    ],
+    "routes": [],
+    "summary": {
+      "generated": 0,
+      "distinct": 0,
+      "rankable": 0,
+      "approaches": 0,
+      "hardRejected": 0,
+      "excluded": [],
+      "duplicates": [],
+      "consideredIds": [],
+      "selectedRouteId": null,
+      "rankingScore": null,
+      "pairwiseResults": [],
+      "rankingStability": [],
+      "dominantFactors": [],
+      "decisiveUnknowns": [],
+      "evidenceCoverage": null,
+      "uncertaintyFlags": []
+    },
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      {
+        "localFailure": "disconnected",
+        "originMapped": true,
+        "destinationMapped": true
+      }
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9360506,
+              37.5552463
+            ],
+            "entranceId": "3404915400"
+          },
+          "destination": {
+            "position": [
+              126.9391302,
+              37.5747362
+            ],
+            "entranceId": "13318701305"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9360506,
+            37.5552463
+          ],
+          "requestedEntranceId": "3404915400",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "3404915400",
+              "facilityId": "3404915400",
+              "coordinates": [
+                126.9360506,
+                37.5552463
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:3404915400",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/3404915400",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "3404915400"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9391302,
+            37.5747362
+          ],
+          "requestedEntranceId": "13318701305",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13318701305",
+              "facilityId": "13318701305",
+              "coordinates": [
+                126.9391302,
+                37.5747362
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 08:00-21:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13318701305",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13318701305",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "pairs": [
+          {
+            "originId": "3404915400",
+            "destinationId": "12565573829",
+            "candidateCount": 0,
+            "failure": "disconnected"
+          },
+          {
+            "originId": "3404915400",
+            "destinationId": "12565573824",
+            "candidateCount": 0,
+            "failure": "disconnected"
+          }
+        ],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": [
+            {
+              "id": "12565573829",
+              "meters": 28.10527788517505,
+              "documented": false,
+              "edgeIds": [
+                "1357787281:0"
+              ]
+            },
+            {
+              "id": "12565573824",
+              "meters": 33.27726929476281,
+              "documented": false,
+              "edgeIds": [
+                "1357787281:0"
+              ]
+            }
+          ]
+        },
+        "savedCandidates": 0,
+        "rankingInput": 0,
+        "rankingOutput": 0,
+        "geometryRejected": 0,
+        "graph": {
+          "starts": [
+            {
+              "id": "3404915400",
+              "componentAnchor": "10682109803",
+              "componentSize": 13416
+            }
+          ],
+          "ends": [
+            {
+              "id": "12565573829",
+              "componentAnchor": "12565573824",
+              "componentSize": 7
+            },
+            {
+              "id": "12565573824",
+              "componentAnchor": "12565573824",
+              "componentSize": 7
+            }
+          ],
+          "stages": [
+            {
+              "stage": "topology",
+              "visitedNodes": 13416,
+              "reachableDestinations": [],
+              "directedArcs": 35460,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "direction",
+              "visitedNodes": 13416,
+              "reachableDestinations": [],
+              "directedArcs": 35460,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "access",
+              "visitedNodes": 13416,
+              "reachableDestinations": [],
+              "directedArcs": 35460,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "steps",
+              "visitedNodes": 10663,
+              "reachableDestinations": [],
+              "directedArcs": 32572,
+              "excludedFrontierEdges": 346,
+              "exampleExcludedEdgeIds": [
+                "196065152:0",
+                "196065152:20",
+                "338087910:0",
+                "338087910:13",
+                "338087911:3",
+                "338087913:2",
+                "338087914:4",
+                "379198786:0",
+                "444688337:0",
+                "444999099:0",
+                "445339748:0",
+                "445915029:0"
+              ]
+            },
+            {
+              "stage": "wheelchair",
+              "visitedNodes": 10658,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 5,
+              "exampleExcludedEdgeIds": [
+                "1180118234:0",
+                "1356764769:5",
+                "1436159559:0",
+                "1436163439:0",
+                "1436163451:0"
+              ]
+            },
+            {
+              "stage": "slope",
+              "visitedNodes": 10658,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "dimensions",
+              "visitedNodes": 10658,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            }
+          ],
+          "firstUnreachableStage": "topology"
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION",
+        "GRAPH_COMPONENT_DISCONNECTED",
+        "PROVIDER_NO_CANDIDATE"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "현재 보행망에서 두 접속점 사이의 연결이 확인되지 않았습니다."
+    ],
+    "localFailures": [
+      "disconnected"
+    ],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-09",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      3.177400000000489
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.934521,
+              37.5662268
+            ],
+            "entranceId": "13279077615"
+          },
+          "destination": {
+            "position": [
+              126.9381472,
+              37.5632945
+            ],
+            "entranceId": "13754452392"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.934521,
+            37.5662268
+          ],
+          "requestedEntranceId": "13279077615",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13279077615",
+              "facilityId": "13279077615",
+              "coordinates": [
+                126.934521,
+                37.5662268
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "05:00-24:00",
+              "level": null,
+              "pedestrianAccess": "open",
+              "wheelchairAccessibility": "documented_no",
+              "source": {
+                "sourceId": "osm:node:13279077615",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13279077615",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION",
+                "VERIFIED_ACCESSIBILITY_BLOCK"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9381472,
+            37.5632945
+          ],
+          "requestedEntranceId": "13754452392",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13754452392",
+              "facilityId": "13754452392",
+              "coordinates": [
+                126.9381472,
+                37.5632945
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13754452392",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13754452392",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "13754452392"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION",
+        "VERIFIED_ACCESSIBILITY_BLOCK"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-10",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      3.934799999999086
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9351978,
+              37.5621651
+            ],
+            "entranceId": "4631204190"
+          },
+          "destination": {
+            "position": [
+              126.9381472,
+              37.5632945
+            ],
+            "entranceId": "13754452392"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9351978,
+            37.5621651
+          ],
+          "requestedEntranceId": "4631204190",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "4631204190",
+              "facilityId": "4631204190",
+              "coordinates": [
+                126.9351978,
+                37.5621651
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:4631204190",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/4631204190",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9381472,
+            37.5632945
+          ],
+          "requestedEntranceId": "13754452392",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13754452392",
+              "facilityId": "13754452392",
+              "coordinates": [
+                126.9381472,
+                37.5632945
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13754452392",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13754452392",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "13754452392"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-11",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      856.2838999999985
+    ],
+    "routes": [],
+    "summary": {
+      "generated": 0,
+      "distinct": 0,
+      "rankable": 0,
+      "approaches": 0,
+      "hardRejected": 0,
+      "excluded": [],
+      "duplicates": [],
+      "consideredIds": [],
+      "selectedRouteId": null,
+      "rankingScore": null,
+      "pairwiseResults": [],
+      "rankingStability": [],
+      "dominantFactors": [],
+      "decisiveUnknowns": [],
+      "evidenceCoverage": null,
+      "uncertaintyFlags": []
+    },
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      {
+        "localFailure": "disconnected",
+        "originMapped": true,
+        "destinationMapped": true
+      }
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9368064,
+              37.5604517
+            ],
+            "entranceId": "5799952872"
+          },
+          "destination": {
+            "position": [
+              126.9391302,
+              37.5747362
+            ],
+            "entranceId": "13318701305"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9368064,
+            37.5604517
+          ],
+          "requestedEntranceId": "5799952872",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "5799952872",
+              "facilityId": "5799952872",
+              "coordinates": [
+                126.9368064,
+                37.5604517
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:5799952872",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/5799952872",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "5799952872"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9391302,
+            37.5747362
+          ],
+          "requestedEntranceId": "13318701305",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13318701305",
+              "facilityId": "13318701305",
+              "coordinates": [
+                126.9391302,
+                37.5747362
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 08:00-21:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13318701305",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13318701305",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "pairs": [
+          {
+            "originId": "5799952872",
+            "destinationId": "12565573829",
+            "candidateCount": 0,
+            "failure": "disconnected"
+          },
+          {
+            "originId": "5799952872",
+            "destinationId": "12565573824",
+            "candidateCount": 0,
+            "failure": "disconnected"
+          }
+        ],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": [
+            {
+              "id": "12565573829",
+              "meters": 28.10527788517505,
+              "documented": false,
+              "edgeIds": [
+                "1357787281:0"
+              ]
+            },
+            {
+              "id": "12565573824",
+              "meters": 33.27726929476281,
+              "documented": false,
+              "edgeIds": [
+                "1357787281:0"
+              ]
+            }
+          ]
+        },
+        "savedCandidates": 0,
+        "rankingInput": 0,
+        "rankingOutput": 0,
+        "geometryRejected": 0,
+        "graph": {
+          "starts": [
+            {
+              "id": "5799952872",
+              "componentAnchor": "10682109803",
+              "componentSize": 13416
+            }
+          ],
+          "ends": [
+            {
+              "id": "12565573829",
+              "componentAnchor": "12565573824",
+              "componentSize": 7
+            },
+            {
+              "id": "12565573824",
+              "componentAnchor": "12565573824",
+              "componentSize": 7
+            }
+          ],
+          "stages": [
+            {
+              "stage": "topology",
+              "visitedNodes": 13416,
+              "reachableDestinations": [],
+              "directedArcs": 35460,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "direction",
+              "visitedNodes": 13416,
+              "reachableDestinations": [],
+              "directedArcs": 35460,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "access",
+              "visitedNodes": 13416,
+              "reachableDestinations": [],
+              "directedArcs": 35460,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "steps",
+              "visitedNodes": 10663,
+              "reachableDestinations": [],
+              "directedArcs": 32572,
+              "excludedFrontierEdges": 346,
+              "exampleExcludedEdgeIds": [
+                "196065152:0",
+                "196065152:20",
+                "338087910:0",
+                "338087910:13",
+                "338087911:3",
+                "338087913:2",
+                "338087914:4",
+                "379198786:0",
+                "444688337:0",
+                "444999099:0",
+                "445339748:0",
+                "445915029:0"
+              ]
+            },
+            {
+              "stage": "wheelchair",
+              "visitedNodes": 10658,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 5,
+              "exampleExcludedEdgeIds": [
+                "1180118234:0",
+                "1356764769:5",
+                "1436159559:0",
+                "1436163439:0",
+                "1436163451:0"
+              ]
+            },
+            {
+              "stage": "slope",
+              "visitedNodes": 10658,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "dimensions",
+              "visitedNodes": 10658,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            }
+          ],
+          "firstUnreachableStage": "topology"
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION",
+        "GRAPH_COMPONENT_DISCONNECTED",
+        "PROVIDER_NO_CANDIDATE"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "현재 보행망에서 두 접속점 사이의 연결이 확인되지 않았습니다."
+    ],
+    "localFailures": [
+      "disconnected"
+    ],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-12",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      3.542300000000978
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.934521,
+              37.5662268
+            ],
+            "entranceId": "13279077615"
+          },
+          "destination": {
+            "position": [
+              126.9391302,
+              37.5747362
+            ],
+            "entranceId": "13318701305"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.934521,
+            37.5662268
+          ],
+          "requestedEntranceId": "13279077615",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13279077615",
+              "facilityId": "13279077615",
+              "coordinates": [
+                126.934521,
+                37.5662268
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "05:00-24:00",
+              "level": null,
+              "pedestrianAccess": "open",
+              "wheelchairAccessibility": "documented_no",
+              "source": {
+                "sourceId": "osm:node:13279077615",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13279077615",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION",
+                "VERIFIED_ACCESSIBILITY_BLOCK"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9391302,
+            37.5747362
+          ],
+          "requestedEntranceId": "13318701305",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13318701305",
+              "facilityId": "13318701305",
+              "coordinates": [
+                126.9391302,
+                37.5747362
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 08:00-21:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13318701305",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13318701305",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION",
+        "VERIFIED_ACCESSIBILITY_BLOCK"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-13",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      2.608700000000681
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9366855,
+              37.5617378
+            ],
+            "entranceId": "12537524481"
+          },
+          "destination": {
+            "position": [
+              126.9391302,
+              37.5747362
+            ],
+            "entranceId": "13318701305"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9366855,
+            37.5617378
+          ],
+          "requestedEntranceId": "12537524481",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12537524481",
+              "facilityId": "12537524481",
+              "coordinates": [
+                126.9366855,
+                37.5617378
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "documented_yes",
+              "source": {
+                "sourceId": "osm:node:12537524481",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12537524481",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9391302,
+            37.5747362
+          ],
+          "requestedEntranceId": "13318701305",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13318701305",
+              "facilityId": "13318701305",
+              "coordinates": [
+                126.9391302,
+                37.5747362
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 08:00-21:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13318701305",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13318701305",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-14",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      3.4614999999976135
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9366855,
+              37.5617378
+            ],
+            "entranceId": "12537524481"
+          },
+          "destination": {
+            "position": [
+              126.9351978,
+              37.5621651
+            ],
+            "entranceId": "4631204190"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9366855,
+            37.5617378
+          ],
+          "requestedEntranceId": "12537524481",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12537524481",
+              "facilityId": "12537524481",
+              "coordinates": [
+                126.9366855,
+                37.5617378
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "documented_yes",
+              "source": {
+                "sourceId": "osm:node:12537524481",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12537524481",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9351978,
+            37.5621651
+          ],
+          "requestedEntranceId": "4631204190",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "4631204190",
+              "facilityId": "4631204190",
+              "coordinates": [
+                126.9351978,
+                37.5621651
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:4631204190",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/4631204190",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-15",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      2.5262000000002445
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9360691,
+              37.5607625
+            ],
+            "entranceId": "12557505872"
+          },
+          "destination": {
+            "position": [
+              126.9350589,
+              37.5616546
+            ],
+            "entranceId": "12557505881"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9360691,
+            37.5607625
+          ],
+          "requestedEntranceId": "12557505872",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12557505872",
+              "facilityId": "12557505872",
+              "coordinates": [
+                126.9360691,
+                37.5607625
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "documented_yes",
+              "source": {
+                "sourceId": "osm:node:12557505872",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12557505872",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9350589,
+            37.5616546
+          ],
+          "requestedEntranceId": "12557505881",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12557505881",
+              "facilityId": "12557505881",
+              "coordinates": [
+                126.9350589,
+                37.5616546
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12557505881",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12557505881",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-16",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      3.9288000000015018
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9373081,
+              37.5650678
+            ],
+            "entranceId": "13073787267"
+          },
+          "destination": {
+            "position": [
+              126.9351978,
+              37.5621651
+            ],
+            "entranceId": "4631204190"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9373081,
+            37.5650678
+          ],
+          "requestedEntranceId": "13073787267",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13073787267",
+              "facilityId": "13073787267",
+              "coordinates": [
+                126.9373081,
+                37.5650678
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 08:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13073787267",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13073787267",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9351978,
+            37.5621651
+          ],
+          "requestedEntranceId": "4631204190",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "4631204190",
+              "facilityId": "4631204190",
+              "coordinates": [
+                126.9351978,
+                37.5621651
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:4631204190",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/4631204190",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-17",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      4.884600000001228
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9389666,
+              37.568389
+            ],
+            "entranceId": "12799895037"
+          },
+          "destination": {
+            "position": [
+              126.9395204,
+              37.5708582
+            ],
+            "entranceId": "13188295732"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9389666,
+            37.568389
+          ],
+          "requestedEntranceId": "12799895037",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12799895037",
+              "facilityId": "12799895037",
+              "coordinates": [
+                126.9389666,
+                37.568389
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12799895037",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12799895037",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9395204,
+            37.5708582
+          ],
+          "requestedEntranceId": "13188295732",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13188295732",
+              "facilityId": "13188295732",
+              "coordinates": [
+                126.9395204,
+                37.5708582
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13188295732",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13188295732",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "13188295732"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-18",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      650.3879000000015
+    ],
+    "routes": [],
+    "summary": {
+      "generated": 0,
+      "distinct": 0,
+      "rankable": 0,
+      "approaches": 0,
+      "hardRejected": 0,
+      "excluded": [],
+      "duplicates": [],
+      "consideredIds": [],
+      "selectedRouteId": null,
+      "rankingScore": null,
+      "pairwiseResults": [],
+      "rankingStability": [],
+      "dominantFactors": [],
+      "decisiveUnknowns": [],
+      "evidenceCoverage": null,
+      "uncertaintyFlags": []
+    },
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      {
+        "localFailure": "disconnected",
+        "originMapped": true,
+        "destinationMapped": true
+      }
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9349574,
+              37.5641159
+            ],
+            "entranceId": "12556885288"
+          },
+          "destination": {
+            "position": [
+              126.9366233,
+              37.5645865
+            ],
+            "entranceId": "12799886474"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9349574,
+            37.5641159
+          ],
+          "requestedEntranceId": "12556885288",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12556885288",
+              "facilityId": "12556885288",
+              "coordinates": [
+                126.9349574,
+                37.5641159
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12556885288",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12556885288",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "12556885288"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9366233,
+            37.5645865
+          ],
+          "requestedEntranceId": "12799886474",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12799886474",
+              "facilityId": "12799886474",
+              "coordinates": [
+                126.9366233,
+                37.5645865
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12799886474",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12799886474",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "12799886474"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [
+          {
+            "originId": "12556885288",
+            "destinationId": "12799886474",
+            "candidateCount": 0,
+            "failure": "disconnected"
+          }
+        ],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        },
+        "savedCandidates": 0,
+        "rankingInput": 0,
+        "rankingOutput": 0,
+        "geometryRejected": 0,
+        "graph": {
+          "starts": [
+            {
+              "id": "12556885288",
+              "componentAnchor": "10951396298",
+              "componentSize": 175
+            }
+          ],
+          "ends": [
+            {
+              "id": "12799886474",
+              "componentAnchor": "10682109803",
+              "componentSize": 13422
+            }
+          ],
+          "stages": [
+            {
+              "stage": "topology",
+              "visitedNodes": 175,
+              "reachableDestinations": [],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "direction",
+              "visitedNodes": 175,
+              "reachableDestinations": [],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "access",
+              "visitedNodes": 175,
+              "reachableDestinations": [],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "steps",
+              "visitedNodes": 10,
+              "reachableDestinations": [],
+              "directedArcs": 32572,
+              "excludedFrontierEdges": 3,
+              "exampleExcludedEdgeIds": [
+                "1356725512:0",
+                "1356725515:0",
+                "1368536828:0"
+              ]
+            },
+            {
+              "stage": "wheelchair",
+              "visitedNodes": 10,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "slope",
+              "visitedNodes": 10,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "dimensions",
+              "visitedNodes": 10,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            }
+          ],
+          "firstUnreachableStage": "topology"
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "GRAPH_COMPONENT_DISCONNECTED",
+        "PROVIDER_NO_CANDIDATE"
+      ]
+    ],
+    "movementStatuses": [
+      "no_route"
+    ],
+    "reasons": [
+      "현재 보행망에서 두 접속점 사이의 연결이 확인되지 않았습니다."
+    ],
+    "localFailures": [
+      "disconnected"
+    ],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-19",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      630.6081999999988
+    ],
+    "routes": [],
+    "summary": {
+      "generated": 0,
+      "distinct": 0,
+      "rankable": 0,
+      "approaches": 0,
+      "hardRejected": 0,
+      "excluded": [],
+      "duplicates": [],
+      "consideredIds": [],
+      "selectedRouteId": null,
+      "rankingScore": null,
+      "pairwiseResults": [],
+      "rankingStability": [],
+      "dominantFactors": [],
+      "decisiveUnknowns": [],
+      "evidenceCoverage": null,
+      "uncertaintyFlags": []
+    },
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      {
+        "localFailure": "steps",
+        "originMapped": true,
+        "destinationMapped": true
+      }
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9368064,
+              37.5604517
+            ],
+            "entranceId": "5799952872"
+          },
+          "destination": {
+            "position": [
+              126.9369724,
+              37.564422
+            ],
+            "entranceId": "12799886463"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9368064,
+            37.5604517
+          ],
+          "requestedEntranceId": "5799952872",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "5799952872",
+              "facilityId": "5799952872",
+              "coordinates": [
+                126.9368064,
+                37.5604517
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:5799952872",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/5799952872",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "5799952872"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9369724,
+            37.564422
+          ],
+          "requestedEntranceId": "12799886463",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12799886463",
+              "facilityId": "12799886463",
+              "coordinates": [
+                126.9369724,
+                37.564422
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12799886463",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12799886463",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "12799886463"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [
+          {
+            "originId": "5799952872",
+            "destinationId": "12799886463",
+            "candidateCount": 0,
+            "failure": "steps"
+          }
+        ],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        },
+        "savedCandidates": 0,
+        "rankingInput": 0,
+        "rankingOutput": 0,
+        "geometryRejected": 0,
+        "graph": {
+          "starts": [
+            {
+              "id": "5799952872",
+              "componentAnchor": "10682109803",
+              "componentSize": 13422
+            }
+          ],
+          "ends": [
+            {
+              "id": "12799886463",
+              "componentAnchor": "10682109803",
+              "componentSize": 13422
+            }
+          ],
+          "stages": [
+            {
+              "stage": "topology",
+              "visitedNodes": 13422,
+              "reachableDestinations": [
+                "12799886463"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "direction",
+              "visitedNodes": 13422,
+              "reachableDestinations": [
+                "12799886463"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "access",
+              "visitedNodes": 13422,
+              "reachableDestinations": [
+                "12799886463"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "steps",
+              "visitedNodes": 10663,
+              "reachableDestinations": [],
+              "directedArcs": 32572,
+              "excludedFrontierEdges": 347,
+              "exampleExcludedEdgeIds": [
+                "196065152:0",
+                "196065152:20",
+                "338087910:0",
+                "338087910:13",
+                "338087911:3",
+                "338087913:2",
+                "338087914:4",
+                "379198786:0",
+                "444688337:0",
+                "444999099:0",
+                "445339748:0",
+                "445915029:0"
+              ]
+            },
+            {
+              "stage": "wheelchair",
+              "visitedNodes": 10658,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 5,
+              "exampleExcludedEdgeIds": [
+                "1180118234:0",
+                "1356764769:5",
+                "1436159559:0",
+                "1436163439:0",
+                "1436163451:0"
+              ]
+            },
+            {
+              "stage": "slope",
+              "visitedNodes": 10658,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "dimensions",
+              "visitedNodes": 10658,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            }
+          ],
+          "firstUnreachableStage": "steps"
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "PROVIDER_NO_CANDIDATE"
+      ]
+    ],
+    "movementStatuses": [
+      "no_route"
+    ],
+    "reasons": [
+      "보행망에서 계단 또는 통행 제한을 제외한 경로를 찾지 못했습니다."
+    ],
+    "localFailures": [
+      "steps"
+    ],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-20",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      7.214100000001054
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.934521,
+              37.5662268
+            ],
+            "entranceId": "13279077615"
+          },
+          "destination": {
+            "position": [
+              126.9373081,
+              37.5650678
+            ],
+            "entranceId": "13073787267"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.934521,
+            37.5662268
+          ],
+          "requestedEntranceId": "13279077615",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13279077615",
+              "facilityId": "13279077615",
+              "coordinates": [
+                126.934521,
+                37.5662268
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "05:00-24:00",
+              "level": null,
+              "pedestrianAccess": "open",
+              "wheelchairAccessibility": "documented_no",
+              "source": {
+                "sourceId": "osm:node:13279077615",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13279077615",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION",
+                "VERIFIED_ACCESSIBILITY_BLOCK"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9373081,
+            37.5650678
+          ],
+          "requestedEntranceId": "13073787267",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13073787267",
+              "facilityId": "13073787267",
+              "coordinates": [
+                126.9373081,
+                37.5650678
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 08:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13073787267",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13073787267",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION",
+        "VERIFIED_ACCESSIBILITY_BLOCK"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-21",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      4.265599999998813
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9350589,
+              37.5616546
+            ],
+            "entranceId": "12557505881"
+          },
+          "destination": {
+            "position": [
+              126.9395204,
+              37.5708582
+            ],
+            "entranceId": "13188295732"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9350589,
+            37.5616546
+          ],
+          "requestedEntranceId": "12557505881",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12557505881",
+              "facilityId": "12557505881",
+              "coordinates": [
+                126.9350589,
+                37.5616546
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12557505881",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12557505881",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9395204,
+            37.5708582
+          ],
+          "requestedEntranceId": "13188295732",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13188295732",
+              "facilityId": "13188295732",
+              "coordinates": [
+                126.9395204,
+                37.5708582
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13188295732",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13188295732",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "13188295732"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-22",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      3.4004999999961
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9360691,
+              37.5607625
+            ],
+            "entranceId": "12557505872"
+          },
+          "destination": {
+            "position": [
+              126.9373081,
+              37.5650678
+            ],
+            "entranceId": "13073787267"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9360691,
+            37.5607625
+          ],
+          "requestedEntranceId": "12557505872",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12557505872",
+              "facilityId": "12557505872",
+              "coordinates": [
+                126.9360691,
+                37.5607625
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "documented_yes",
+              "source": {
+                "sourceId": "osm:node:12557505872",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12557505872",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9373081,
+            37.5650678
+          ],
+          "requestedEntranceId": "13073787267",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13073787267",
+              "facilityId": "13073787267",
+              "coordinates": [
+                126.9373081,
+                37.5650678
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 08:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13073787267",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13073787267",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-23",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      3.1807999999946333
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.934521,
+              37.5662268
+            ],
+            "entranceId": "13279077615"
+          },
+          "destination": {
+            "position": [
+              126.9349574,
+              37.5641159
+            ],
+            "entranceId": "12556885288"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.934521,
+            37.5662268
+          ],
+          "requestedEntranceId": "13279077615",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13279077615",
+              "facilityId": "13279077615",
+              "coordinates": [
+                126.934521,
+                37.5662268
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "05:00-24:00",
+              "level": null,
+              "pedestrianAccess": "open",
+              "wheelchairAccessibility": "documented_no",
+              "source": {
+                "sourceId": "osm:node:13279077615",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13279077615",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION",
+                "VERIFIED_ACCESSIBILITY_BLOCK"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9349574,
+            37.5641159
+          ],
+          "requestedEntranceId": "12556885288",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12556885288",
+              "facilityId": "12556885288",
+              "coordinates": [
+                126.9349574,
+                37.5641159
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12556885288",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12556885288",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "12556885288"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION",
+        "VERIFIED_ACCESSIBILITY_BLOCK"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-24",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      910.9499999999971
+    ],
+    "routes": [],
+    "summary": {
+      "generated": 0,
+      "distinct": 0,
+      "rankable": 0,
+      "approaches": 0,
+      "hardRejected": 0,
+      "excluded": [],
+      "duplicates": [],
+      "consideredIds": [],
+      "selectedRouteId": null,
+      "rankingScore": null,
+      "pairwiseResults": [],
+      "rankingStability": [],
+      "dominantFactors": [],
+      "decisiveUnknowns": [],
+      "evidenceCoverage": null,
+      "uncertaintyFlags": []
+    },
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      {
+        "localFailure": "steps",
+        "originMapped": true,
+        "destinationMapped": true
+      }
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9369724,
+              37.564422
+            ],
+            "entranceId": "12799886463"
+          },
+          "destination": {
+            "position": [
+              126.9350589,
+              37.5616546
+            ],
+            "entranceId": "12557505881"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9369724,
+            37.564422
+          ],
+          "requestedEntranceId": "12799886463",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12799886463",
+              "facilityId": "12799886463",
+              "coordinates": [
+                126.9369724,
+                37.564422
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12799886463",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12799886463",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "12799886463"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9350589,
+            37.5616546
+          ],
+          "requestedEntranceId": "12557505881",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12557505881",
+              "facilityId": "12557505881",
+              "coordinates": [
+                126.9350589,
+                37.5616546
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12557505881",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12557505881",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "pairs": [
+          {
+            "originId": "12799886463",
+            "destinationId": "13754458809",
+            "candidateCount": 0,
+            "failure": "steps"
+          },
+          {
+            "originId": "12799886463",
+            "destinationId": "13754458808",
+            "candidateCount": 0,
+            "failure": "steps"
+          },
+          {
+            "originId": "12799886463",
+            "destinationId": "12573658321",
+            "candidateCount": 0,
+            "failure": "steps"
+          }
+        ],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": [
+            {
+              "id": "13754458809",
+              "meters": 8.885435122762468,
+              "documented": false,
+              "edgeIds": [
+                "1502774583:0"
+              ]
+            },
+            {
+              "id": "13754458808",
+              "meters": 14.406814852316403,
+              "documented": false,
+              "edgeIds": [
+                "1502774583:0"
+              ]
+            },
+            {
+              "id": "12573658321",
+              "meters": 21.05415235568523,
+              "documented": false,
+              "edgeIds": [
+                "1464235522:0"
+              ]
+            }
+          ]
+        },
+        "savedCandidates": 0,
+        "rankingInput": 0,
+        "rankingOutput": 0,
+        "geometryRejected": 0,
+        "graph": {
+          "starts": [
+            {
+              "id": "12799886463",
+              "componentAnchor": "10682109803",
+              "componentSize": 13416
+            }
+          ],
+          "ends": [
+            {
+              "id": "13754458809",
+              "componentAnchor": "10682109803",
+              "componentSize": 13416
+            },
+            {
+              "id": "13754458808",
+              "componentAnchor": "10682109803",
+              "componentSize": 13416
+            },
+            {
+              "id": "12573658321",
+              "componentAnchor": "10682109803",
+              "componentSize": 13416
+            }
+          ],
+          "stages": [
+            {
+              "stage": "topology",
+              "visitedNodes": 13416,
+              "reachableDestinations": [
+                "13754458809",
+                "13754458808",
+                "12573658321"
+              ],
+              "directedArcs": 35460,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "direction",
+              "visitedNodes": 13416,
+              "reachableDestinations": [
+                "13754458809",
+                "13754458808",
+                "12573658321"
+              ],
+              "directedArcs": 35460,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "access",
+              "visitedNodes": 13416,
+              "reachableDestinations": [
+                "13754458809",
+                "13754458808",
+                "12573658321"
+              ],
+              "directedArcs": 35460,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "steps",
+              "visitedNodes": 17,
+              "reachableDestinations": [],
+              "directedArcs": 32572,
+              "excludedFrontierEdges": 2,
+              "exampleExcludedEdgeIds": [
+                "1359820711:0",
+                "1502772924:0"
+              ]
+            },
+            {
+              "stage": "wheelchair",
+              "visitedNodes": 17,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "slope",
+              "visitedNodes": 17,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "dimensions",
+              "visitedNodes": 17,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            }
+          ],
+          "firstUnreachableStage": "steps"
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION",
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "PROVIDER_NO_CANDIDATE"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "보행망에서 계단 또는 통행 제한을 제외한 경로를 찾지 못했습니다."
+    ],
+    "localFailures": [
+      "steps"
+    ],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-25",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      617.2910000000047
+    ],
+    "routes": [],
+    "summary": {
+      "generated": 0,
+      "distinct": 0,
+      "rankable": 0,
+      "approaches": 0,
+      "hardRejected": 0,
+      "excluded": [],
+      "duplicates": [],
+      "consideredIds": [],
+      "selectedRouteId": null,
+      "rankingScore": null,
+      "pairwiseResults": [],
+      "rankingStability": [],
+      "dominantFactors": [],
+      "decisiveUnknowns": [],
+      "evidenceCoverage": null,
+      "uncertaintyFlags": []
+    },
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      {
+        "localFailure": "steps",
+        "originMapped": true,
+        "destinationMapped": true
+      }
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9433182,
+              37.5502861
+            ],
+            "entranceId": "11662278287"
+          },
+          "destination": {
+            "position": [
+              126.943493,
+              37.5505783
+            ],
+            "entranceId": "11662278292"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9433182,
+            37.5502861
+          ],
+          "requestedEntranceId": "11662278287",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "11662278287",
+              "facilityId": "11662278287",
+              "coordinates": [
+                126.9433182,
+                37.5502861
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:11662278287",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/11662278287",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "11662278287"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "destination": {
+          "requestedPosition": [
+            126.943493,
+            37.5505783
+          ],
+          "requestedEntranceId": "11662278292",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "11662278292",
+              "facilityId": "11662278292",
+              "coordinates": [
+                126.943493,
+                37.5505783
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:11662278292",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/11662278292",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "11662278292"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [
+          {
+            "originId": "11662278287",
+            "destinationId": "11662278292",
+            "candidateCount": 0,
+            "failure": "steps"
+          }
+        ],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        },
+        "savedCandidates": 0,
+        "rankingInput": 0,
+        "rankingOutput": 0,
+        "geometryRejected": 0,
+        "graph": {
+          "starts": [
+            {
+              "id": "11662278287",
+              "componentAnchor": "11662278286",
+              "componentSize": 9
+            }
+          ],
+          "ends": [
+            {
+              "id": "11662278292",
+              "componentAnchor": "11662278286",
+              "componentSize": 9
+            }
+          ],
+          "stages": [
+            {
+              "stage": "topology",
+              "visitedNodes": 9,
+              "reachableDestinations": [
+                "11662278292"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "direction",
+              "visitedNodes": 9,
+              "reachableDestinations": [
+                "11662278292"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "access",
+              "visitedNodes": 9,
+              "reachableDestinations": [
+                "11662278292"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "steps",
+              "visitedNodes": 1,
+              "reachableDestinations": [],
+              "directedArcs": 32572,
+              "excludedFrontierEdges": 1,
+              "exampleExcludedEdgeIds": [
+                "1254537964:2"
+              ]
+            },
+            {
+              "stage": "wheelchair",
+              "visitedNodes": 1,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "slope",
+              "visitedNodes": 1,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "dimensions",
+              "visitedNodes": 1,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            }
+          ],
+          "firstUnreachableStage": "steps"
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "PROVIDER_NO_CANDIDATE"
+      ]
+    ],
+    "movementStatuses": [
+      "no_route"
+    ],
+    "reasons": [
+      "보행망에서 계단 또는 통행 제한을 제외한 경로를 찾지 못했습니다."
+    ],
+    "localFailures": [
+      "steps"
+    ],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-26",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      543.3783999999941
+    ],
+    "routes": [],
+    "summary": {
+      "generated": 0,
+      "distinct": 0,
+      "rankable": 0,
+      "approaches": 0,
+      "hardRejected": 0,
+      "excluded": [],
+      "duplicates": [],
+      "consideredIds": [],
+      "selectedRouteId": null,
+      "rankingScore": null,
+      "pairwiseResults": [],
+      "rankingStability": [],
+      "dominantFactors": [],
+      "decisiveUnknowns": [],
+      "evidenceCoverage": null,
+      "uncertaintyFlags": []
+    },
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      {
+        "localFailure": "steps",
+        "originMapped": true,
+        "destinationMapped": true
+      }
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9350226,
+              37.5629223
+            ],
+            "entranceId": "12674932114"
+          },
+          "destination": {
+            "position": [
+              126.9348662,
+              37.5637789
+            ],
+            "entranceId": "13227209317"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9350226,
+            37.5629223
+          ],
+          "requestedEntranceId": "12674932114",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12674932114",
+              "facilityId": "12674932114",
+              "coordinates": [
+                126.9350226,
+                37.5629223
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12674932114",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12674932114",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "12674932114"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9348662,
+            37.5637789
+          ],
+          "requestedEntranceId": "13227209317",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13227209317",
+              "facilityId": "13227209317",
+              "coordinates": [
+                126.9348662,
+                37.5637789
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13227209317",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13227209317",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "13227209317"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [
+          {
+            "originId": "12674932114",
+            "destinationId": "13227209317",
+            "candidateCount": 0,
+            "failure": "steps"
+          }
+        ],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        },
+        "savedCandidates": 0,
+        "rankingInput": 0,
+        "rankingOutput": 0,
+        "geometryRejected": 0,
+        "graph": {
+          "starts": [
+            {
+              "id": "12674932114",
+              "componentAnchor": "10951396298",
+              "componentSize": 175
+            }
+          ],
+          "ends": [
+            {
+              "id": "13227209317",
+              "componentAnchor": "10951396298",
+              "componentSize": 175
+            }
+          ],
+          "stages": [
+            {
+              "stage": "topology",
+              "visitedNodes": 175,
+              "reachableDestinations": [
+                "13227209317"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "direction",
+              "visitedNodes": 175,
+              "reachableDestinations": [
+                "13227209317"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "access",
+              "visitedNodes": 175,
+              "reachableDestinations": [
+                "13227209317"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "steps",
+              "visitedNodes": 150,
+              "reachableDestinations": [],
+              "directedArcs": 32572,
+              "excludedFrontierEdges": 18,
+              "exampleExcludedEdgeIds": [
+                "1356725512:0",
+                "1368536828:0",
+                "1441572692:0",
+                "1441572696:0",
+                "1441572698:0",
+                "1441572699:0",
+                "1441572701:0",
+                "1441572705:0",
+                "1441572706:0",
+                "1441572707:0",
+                "1441572708:0",
+                "1441572709:0"
+              ]
+            },
+            {
+              "stage": "wheelchair",
+              "visitedNodes": 150,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "slope",
+              "visitedNodes": 150,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "dimensions",
+              "visitedNodes": 150,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            }
+          ],
+          "firstUnreachableStage": "steps"
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "PROVIDER_NO_CANDIDATE"
+      ]
+    ],
+    "movementStatuses": [
+      "no_route"
+    ],
+    "reasons": [
+      "보행망에서 계단 또는 통행 제한을 제외한 경로를 찾지 못했습니다."
+    ],
+    "localFailures": [
+      "steps"
+    ],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-27",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      3.9230999999999767
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9389666,
+              37.568389
+            ],
+            "entranceId": "12799895037"
+          },
+          "destination": {
+            "position": [
+              126.939015,
+              37.5672379
+            ],
+            "entranceId": "12571289108"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9389666,
+            37.568389
+          ],
+          "requestedEntranceId": "12799895037",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12799895037",
+              "facilityId": "12799895037",
+              "coordinates": [
+                126.9389666,
+                37.568389
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12799895037",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12799895037",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.939015,
+            37.5672379
+          ],
+          "requestedEntranceId": "12571289108",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12571289108",
+              "facilityId": "12571289108",
+              "coordinates": [
+                126.939015,
+                37.5672379
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 08:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12571289108",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12571289108",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-28",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 2,
+    "statuses": [
+      200,
+      200
+    ],
+    "elapsedMs": [
+      3.484500000005937,
+      2.2251000000032946
+    ],
+    "routes": [],
+    "summary": {
+      "generated": 0,
+      "distinct": 0,
+      "rankable": 0,
+      "approaches": 0,
+      "hardRejected": 0,
+      "excluded": [],
+      "duplicates": [],
+      "consideredIds": [],
+      "selectedRouteId": null,
+      "rankingScore": null,
+      "pairwiseResults": [],
+      "rankingStability": [],
+      "dominantFactors": [],
+      "decisiveUnknowns": [],
+      "evidenceCoverage": null,
+      "uncertaintyFlags": []
+    },
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null,
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9366855,
+              37.5617378
+            ],
+            "entranceId": "12537524481"
+          },
+          "destination": {
+            "position": [
+              126.9369724,
+              37.564422
+            ],
+            "entranceId": "12799886463"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9366855,
+            37.5617378
+          ],
+          "requestedEntranceId": "12537524481",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12537524481",
+              "facilityId": "12537524481",
+              "coordinates": [
+                126.9366855,
+                37.5617378
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "documented_yes",
+              "source": {
+                "sourceId": "osm:node:12537524481",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12537524481",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9369724,
+            37.564422
+          ],
+          "requestedEntranceId": "12799886463",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12799886463",
+              "facilityId": "12799886463",
+              "coordinates": [
+                126.9369724,
+                37.564422
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12799886463",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12799886463",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "12799886463"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      },
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9366855,
+              37.5617378
+            ],
+            "entranceId": "12537524481"
+          },
+          "destination": {
+            "position": [
+              126.9366233,
+              37.5645865
+            ],
+            "entranceId": "12799886474"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9366855,
+            37.5617378
+          ],
+          "requestedEntranceId": "12537524481",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12537524481",
+              "facilityId": "12537524481",
+              "coordinates": [
+                126.9366855,
+                37.5617378
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "documented_yes",
+              "source": {
+                "sourceId": "osm:node:12537524481",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12537524481",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9366233,
+            37.5645865
+          ],
+          "requestedEntranceId": "12799886474",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12799886474",
+              "facilityId": "12799886474",
+              "coordinates": [
+                126.9366233,
+                37.5645865
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12799886474",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12799886474",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "12799886474"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION"
+      ],
+      [
+        "REQUEST_RESTRICTION"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked",
+      "blocked"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다.",
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-29",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 4,
+    "statuses": [
+      200,
+      200,
+      200,
+      200
+    ],
+    "elapsedMs": [
+      2.6969000000026426,
+      2.3615999999965425,
+      2.6498999999967054,
+      2.279099999999744
+    ],
+    "routes": [],
+    "summary": {
+      "generated": 0,
+      "distinct": 0,
+      "rankable": 0,
+      "approaches": 0,
+      "hardRejected": 0,
+      "excluded": [],
+      "duplicates": [],
+      "consideredIds": [],
+      "selectedRouteId": null,
+      "rankingScore": null,
+      "pairwiseResults": [],
+      "rankingStability": [],
+      "dominantFactors": [],
+      "decisiveUnknowns": [],
+      "evidenceCoverage": null,
+      "uncertaintyFlags": []
+    },
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.934521,
+              37.5662268
+            ],
+            "entranceId": "13279077615"
+          },
+          "destination": {
+            "position": [
+              126.9389666,
+              37.568389
+            ],
+            "entranceId": "12799895037"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.934521,
+            37.5662268
+          ],
+          "requestedEntranceId": "13279077615",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13279077615",
+              "facilityId": "13279077615",
+              "coordinates": [
+                126.934521,
+                37.5662268
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "05:00-24:00",
+              "level": null,
+              "pedestrianAccess": "open",
+              "wheelchairAccessibility": "documented_no",
+              "source": {
+                "sourceId": "osm:node:13279077615",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13279077615",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION",
+                "VERIFIED_ACCESSIBILITY_BLOCK"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9389666,
+            37.568389
+          ],
+          "requestedEntranceId": "12799895037",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12799895037",
+              "facilityId": "12799895037",
+              "coordinates": [
+                126.9389666,
+                37.568389
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12799895037",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12799895037",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      },
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.934521,
+              37.5662268
+            ],
+            "entranceId": "13279077615"
+          },
+          "destination": {
+            "position": [
+              126.939259,
+              37.5680385
+            ],
+            "entranceId": "12799895039"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.934521,
+            37.5662268
+          ],
+          "requestedEntranceId": "13279077615",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13279077615",
+              "facilityId": "13279077615",
+              "coordinates": [
+                126.934521,
+                37.5662268
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "05:00-24:00",
+              "level": null,
+              "pedestrianAccess": "open",
+              "wheelchairAccessibility": "documented_no",
+              "source": {
+                "sourceId": "osm:node:13279077615",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13279077615",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION",
+                "VERIFIED_ACCESSIBILITY_BLOCK"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.939259,
+            37.5680385
+          ],
+          "requestedEntranceId": "12799895039",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12799895039",
+              "facilityId": "12799895039",
+              "coordinates": [
+                126.939259,
+                37.5680385
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "documented_yes",
+              "source": {
+                "sourceId": "osm:node:12799895039",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12799895039",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [
+            "12799895039"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      },
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.934521,
+              37.5662268
+            ],
+            "entranceId": "13279077615"
+          },
+          "destination": {
+            "position": [
+              126.9393505,
+              37.5682403
+            ],
+            "entranceId": "12799895042"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.934521,
+            37.5662268
+          ],
+          "requestedEntranceId": "13279077615",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13279077615",
+              "facilityId": "13279077615",
+              "coordinates": [
+                126.934521,
+                37.5662268
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "05:00-24:00",
+              "level": null,
+              "pedestrianAccess": "open",
+              "wheelchairAccessibility": "documented_no",
+              "source": {
+                "sourceId": "osm:node:13279077615",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13279077615",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION",
+                "VERIFIED_ACCESSIBILITY_BLOCK"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9393505,
+            37.5682403
+          ],
+          "requestedEntranceId": "12799895042",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12799895042",
+              "facilityId": "12799895042",
+              "coordinates": [
+                126.9393505,
+                37.5682403
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12799895042",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12799895042",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      },
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.934521,
+              37.5662268
+            ],
+            "entranceId": "13279077615"
+          },
+          "destination": {
+            "position": [
+              126.9397145,
+              37.568255
+            ],
+            "entranceId": "13310876316"
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.934521,
+            37.5662268
+          ],
+          "requestedEntranceId": "13279077615",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13279077615",
+              "facilityId": "13279077615",
+              "coordinates": [
+                126.934521,
+                37.5662268
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "05:00-24:00",
+              "level": null,
+              "pedestrianAccess": "open",
+              "wheelchairAccessibility": "documented_no",
+              "source": {
+                "sourceId": "osm:node:13279077615",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13279077615",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION",
+                "VERIFIED_ACCESSIBILITY_BLOCK"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9397145,
+            37.568255
+          ],
+          "requestedEntranceId": "13310876316",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "13310876316",
+              "facilityId": "13310876316",
+              "coordinates": [
+                126.9397145,
+                37.568255
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 08:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:13310876316",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/13310876316",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION",
+        "VERIFIED_ACCESSIBILITY_BLOCK"
+      ],
+      [
+        "REQUEST_RESTRICTION",
+        "VERIFIED_ACCESSIBILITY_BLOCK"
+      ],
+      [
+        "REQUEST_RESTRICTION",
+        "VERIFIED_ACCESSIBILITY_BLOCK"
+      ],
+      [
+        "REQUEST_RESTRICTION",
+        "VERIFIED_ACCESSIBILITY_BLOCK"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked",
+      "blocked",
+      "blocked",
+      "blocked"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다.",
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다.",
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다.",
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-31",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      33.85150000000431
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9350589,
+              37.5616546
+            ],
+            "entranceId": "12557505881"
+          },
+          "destination": {
+            "position": [
+              126.937925314256,
+              37.5516352233547
+            ]
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9350589,
+            37.5616546
+          ],
+          "requestedEntranceId": "12557505881",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12557505881",
+              "facilityId": "12557505881",
+              "coordinates": [
+                126.9350589,
+                37.5616546
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "unknown",
+              "source": {
+                "sourceId": "osm:node:12557505881",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12557505881",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.937925314256,
+            37.5516352233547
+          ],
+          "requestedEntranceId": null,
+          "identityMismatch": false,
+          "entranceAudit": [],
+          "mappedNodeIds": [
+            "5235961707",
+            "5235961706",
+            "1846382807"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": [
+            {
+              "id": "5235961707",
+              "meters": 10.291984189571172,
+              "documented": false,
+              "edgeIds": [
+                "1497928837:0"
+              ]
+            },
+            {
+              "id": "5235961706",
+              "meters": 11.446862179885942,
+              "documented": false,
+              "edgeIds": [
+                "541475561:2",
+                "541475561:3"
+              ]
+            },
+            {
+              "id": "1846382807",
+              "meters": 13.21745590979542,
+              "documented": false,
+              "edgeIds": [
+                "533500678:2"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-32",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      24.65480000000389
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9367481,
+              37.5555877
+            ],
+            "entranceId": "3404915394"
+          },
+          "destination": {
+            "position": [
+              126.9456142,
+              37.5568458
+            ]
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9367481,
+            37.5555877
+          ],
+          "requestedEntranceId": "3404915394",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "3404915394",
+              "facilityId": "3404915394",
+              "coordinates": [
+                126.9367481,
+                37.5555877
+              ],
+              "status": "UNKNOWN",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": null,
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "documented_no",
+              "source": {
+                "sourceId": "osm:node:3404915394",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/3404915394",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "VERIFIED_ACCESSIBILITY_BLOCK",
+                "ENTRANCE_STATUS_UNKNOWN"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9456142,
+            37.5568458
+          ],
+          "requestedEntranceId": null,
+          "identityMismatch": false,
+          "entranceAudit": [],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": []
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "ENTRANCE_STATUS_UNKNOWN"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-33",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      23.58430000000226
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9360691,
+              37.5607625
+            ],
+            "entranceId": "12557505872"
+          },
+          "destination": {
+            "position": [
+              126.9361486,
+              37.5550611
+            ]
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9360691,
+            37.5607625
+          ],
+          "requestedEntranceId": "12557505872",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12557505872",
+              "facilityId": "12557505872",
+              "coordinates": [
+                126.9360691,
+                37.5607625
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "documented_yes",
+              "source": {
+                "sourceId": "osm:node:12557505872",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12557505872",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9361486,
+            37.5550611
+          ],
+          "requestedEntranceId": null,
+          "identityMismatch": false,
+          "entranceAudit": [],
+          "mappedNodeIds": [
+            "13200657117",
+            "13200657116",
+            "13200657227"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": [
+            {
+              "id": "13200657117",
+              "meters": 5.5100433014334635,
+              "documented": false,
+              "edgeIds": [
+                "1436170960:5",
+                "1436170960:6"
+              ]
+            },
+            {
+              "id": "13200657116",
+              "meters": 6.509328118699994,
+              "documented": false,
+              "edgeIds": [
+                "1436170960:4",
+                "1436170960:5"
+              ]
+            },
+            {
+              "id": "13200657227",
+              "meters": 8.753332446568015,
+              "documented": false,
+              "edgeIds": [
+                "1436170960:3",
+                "1436170960:4",
+                "1436170990:0",
+                "1441578380:0"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  },
+  {
+    "id": "P8-34",
+    "profile": "wheelchair",
+    "conditions": {
+      "allowApproach": true
+    },
+    "requests": 1,
+    "statuses": [
+      200
+    ],
+    "elapsedMs": [
+      20.9233000000022
+    ],
+    "routes": [],
+    "providersAttempted": 0,
+    "providerRejected": 0,
+    "diagnostics": [
+      null
+    ],
+    "traces": [
+      {
+        "checkedAt": "2026-11-29T19:10:55.453Z",
+        "profile": {
+          "origin": {
+            "position": [
+              126.9366855,
+              37.5617378
+            ],
+            "entranceId": "12537524481"
+          },
+          "destination": {
+            "position": [
+              126.9371423,
+              37.5636927
+            ]
+          },
+          "wheelchair": true,
+          "avoidSteps": true,
+          "verifiedOnly": false,
+          "localOnly": true,
+          "allowApproach": true
+        },
+        "origin": {
+          "requestedPosition": [
+            126.9366855,
+            37.5617378
+          ],
+          "requestedEntranceId": "12537524481",
+          "identityMismatch": false,
+          "entranceAudit": [
+            {
+              "entranceId": "12537524481",
+              "facilityId": "12537524481",
+              "coordinates": [
+                126.9366855,
+                37.5617378
+              ],
+              "status": "REPORTED_CLOSED",
+              "timezone": "Asia/Seoul",
+              "checkedAt": "2026-11-29T19:10:55.453Z",
+              "openingHours": "Mo-Fr 07:00-22:00",
+              "level": null,
+              "pedestrianAccess": "unknown",
+              "wheelchairAccessibility": "documented_yes",
+              "source": {
+                "sourceId": "osm:node:12537524481",
+                "sourceType": "osm",
+                "sourceUrl": "https://www.openstreetmap.org/node/12537524481",
+                "collectedAt": "2026-11-29T13:30:21Z",
+                "evidenceLevel": "documented",
+                "verificationMethod": "osm_node_and_admitted_incident_way"
+              },
+              "codes": [
+                "REQUEST_RESTRICTION"
+              ]
+            }
+          ],
+          "mappedNodeIds": [],
+          "alternatives": [],
+          "blocked": true
+        },
+        "destination": {
+          "requestedPosition": [
+            126.9371423,
+            37.5636927
+          ],
+          "requestedEntranceId": null,
+          "identityMismatch": false,
+          "entranceAudit": [],
+          "mappedNodeIds": [
+            "12573711330",
+            "4421563842",
+            "12573711417"
+          ],
+          "alternatives": [],
+          "blocked": false
+        },
+        "pairs": [],
+        "officialNotice": "offline_replay",
+        "outdoorSnaps": {
+          "origin": [],
+          "destination": [
+            {
+              "id": "12573711330",
+              "meters": 3.5706183705965318,
+              "documented": false,
+              "edgeIds": [
+                "1358533855:0",
+                "1358533856:3"
+              ]
+            },
+            {
+              "id": "4421563842",
+              "meters": 10.295839500033612,
+              "documented": false,
+              "edgeIds": [
+                "444688413:1",
+                "1358526640:5",
+                "1358526649:1"
+              ]
+            },
+            {
+              "id": "12573711417",
+              "meters": 10.978192302165573,
+              "documented": false,
+              "edgeIds": [
+                "1358533856:2",
+                "1358533856:3"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "failureCodes": [
+      [
+        "REQUEST_RESTRICTION"
+      ]
+    ],
+    "movementStatuses": [
+      "blocked"
+    ],
+    "reasons": [
+      "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+    ],
+    "localFailures": [],
+    "phase10ComparableConditionCoverage": null
+  }
+]

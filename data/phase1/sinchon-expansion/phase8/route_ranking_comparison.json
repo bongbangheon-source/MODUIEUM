@@ -1,0 +1,285 @@
+{
+  "params": {
+    "alpha": 1,
+    "beta": 0,
+    "gamma": 0,
+    "delta": null,
+    "snapRadiusMeters": 50,
+    "maxSnapCandidates": 1,
+    "entrancePreferenceWeight": 1
+  },
+  "rows": [
+    {
+      "id": "A",
+      "profile": "walk",
+      "originalRecordedRecommendation": "local:A",
+      "newRecommendation": "local:A",
+      "phase7Context": [
+        {
+          "id": "local:A",
+          "cost": 1086.7558699999997
+        },
+        {
+          "id": "valhalla-80ee4d379a0fa17aa64b35a4",
+          "cost": 1146
+        }
+      ],
+      "phase8Context": [
+        {
+          "id": "local:A",
+          "cost": 1098.2348890818182
+        },
+        {
+          "id": "valhalla-80ee4d379a0fa17aa64b35a4",
+          "cost": 1146
+        }
+      ],
+      "shortestAlternativeId": null,
+      "uncertaintyMinimumAlternativeId": null
+    },
+    {
+      "id": "A",
+      "profile": "wheelchair",
+      "originalRecordedRecommendation": "local:A",
+      "newRecommendation": "local:A",
+      "phase7Context": [
+        {
+          "id": "local:A",
+          "cost": 1086.7558699999997
+        },
+        {
+          "id": "valhalla-2a346d486df5abbde46bf560",
+          "cost": 1146
+        }
+      ],
+      "phase8Context": [
+        {
+          "id": "local:A",
+          "cost": 1098.2348890818182
+        },
+        {
+          "id": "valhalla-2a346d486df5abbde46bf560",
+          "cost": 1146
+        }
+      ],
+      "shortestAlternativeId": null,
+      "uncertaintyMinimumAlternativeId": null
+    },
+    {
+      "id": "B",
+      "profile": "walk",
+      "originalRecordedRecommendation": "valhalla-0cf0376ce15d54ac0fe2938d",
+      "newRecommendation": "valhalla-0cf0376ce15d54ac0fe2938d",
+      "phase7Context": [
+        {
+          "id": "valhalla-0cf0376ce15d54ac0fe2938d",
+          "cost": 1639.886
+        },
+        {
+          "id": "valhalla-5d5e98a39d48d5ef1e551b14",
+          "cost": 1839.886
+        }
+      ],
+      "phase8Context": [
+        {
+          "id": "valhalla-0cf0376ce15d54ac0fe2938d",
+          "cost": 1639.886
+        },
+        {
+          "id": "valhalla-5d5e98a39d48d5ef1e551b14",
+          "cost": 1839.886
+        }
+      ],
+      "shortestAlternativeId": null,
+      "uncertaintyMinimumAlternativeId": null
+    },
+    {
+      "id": "B",
+      "profile": "wheelchair",
+      "originalRecordedRecommendation": "valhalla-2aa08f33ad4617803d2a7ca4",
+      "newRecommendation": "valhalla-2aa08f33ad4617803d2a7ca4",
+      "phase7Context": [
+        {
+          "id": "valhalla-2aa08f33ad4617803d2a7ca4",
+          "cost": 1667.886
+        },
+        {
+          "id": "valhalla-00c9d09992c9f4083fbda60b",
+          "cost": 1839.886
+        }
+      ],
+      "phase8Context": [
+        {
+          "id": "valhalla-2aa08f33ad4617803d2a7ca4",
+          "cost": 1667.886
+        },
+        {
+          "id": "valhalla-00c9d09992c9f4083fbda60b",
+          "cost": 1839.886
+        }
+      ],
+      "shortestAlternativeId": null,
+      "uncertaintyMinimumAlternativeId": null
+    },
+    {
+      "id": "C",
+      "profile": "walk",
+      "originalRecordedRecommendation": "valhalla-fa5df2e5b706ee430587b9d3",
+      "newRecommendation": "valhalla-fa5df2e5b706ee430587b9d3",
+      "phase7Context": [
+        {
+          "id": "valhalla-fa5df2e5b706ee430587b9d3",
+          "cost": 1218
+        },
+        {
+          "id": "valhalla-c5346f8588a6e0f6bed38cd6",
+          "cost": 1230
+        }
+      ],
+      "phase8Context": [
+        {
+          "id": "valhalla-fa5df2e5b706ee430587b9d3",
+          "cost": 1215.847831501198
+        },
+        {
+          "id": "valhalla-c5346f8588a6e0f6bed38cd6",
+          "cost": 1230
+        }
+      ],
+      "shortestAlternativeId": null,
+      "uncertaintyMinimumAlternativeId": null
+    },
+    {
+      "id": "C",
+      "profile": "wheelchair",
+      "originalRecordedRecommendation": "valhalla-0ac636e1059df320a1ccc460",
+      "newRecommendation": "valhalla-0ac636e1059df320a1ccc460",
+      "phase7Context": [
+        {
+          "id": "valhalla-0ac636e1059df320a1ccc460",
+          "cost": 1230
+        },
+        {
+          "id": "valhalla-97fcdada6a21658aa5d43a50",
+          "cost": 1276
+        }
+      ],
+      "phase8Context": [
+        {
+          "id": "valhalla-0ac636e1059df320a1ccc460",
+          "cost": 1230
+        },
+        {
+          "id": "valhalla-97fcdada6a21658aa5d43a50",
+          "cost": 1276
+        }
+      ],
+      "shortestAlternativeId": null,
+      "uncertaintyMinimumAlternativeId": null
+    },
+    {
+      "id": "D",
+      "profile": "walk",
+      "originalRecordedRecommendation": "valhalla-8efc329f32800aba4bc70bf8",
+      "newRecommendation": "valhalla-8efc329f32800aba4bc70bf8",
+      "phase7Context": [
+        {
+          "id": "valhalla-8efc329f32800aba4bc70bf8",
+          "cost": 2226
+        },
+        {
+          "id": "valhalla-53f3ecf64ea988a8080e1476",
+          "cost": 2372
+        }
+      ],
+      "phase8Context": [
+        {
+          "id": "valhalla-8efc329f32800aba4bc70bf8",
+          "cost": 2226
+        },
+        {
+          "id": "valhalla-53f3ecf64ea988a8080e1476",
+          "cost": 2370.5864408962607
+        }
+      ],
+      "shortestAlternativeId": null,
+      "uncertaintyMinimumAlternativeId": "valhalla-53f3ecf64ea988a8080e1476"
+    },
+    {
+      "id": "D",
+      "profile": "wheelchair",
+      "originalRecordedRecommendation": "valhalla-59bc5a4d9d52463c08934dfa",
+      "newRecommendation": "valhalla-59bc5a4d9d52463c08934dfa",
+      "phase7Context": [
+        {
+          "id": "valhalla-59bc5a4d9d52463c08934dfa",
+          "cost": 2226
+        }
+      ],
+      "phase8Context": [
+        {
+          "id": "valhalla-59bc5a4d9d52463c08934dfa",
+          "cost": 2226
+        }
+      ],
+      "shortestAlternativeId": null,
+      "uncertaintyMinimumAlternativeId": null
+    },
+    {
+      "id": "E",
+      "profile": "walk",
+      "originalRecordedRecommendation": "valhalla-2e81faee90abf2e4f33f7cbb",
+      "newRecommendation": "valhalla-2e81faee90abf2e4f33f7cbb",
+      "phase7Context": [
+        {
+          "id": "valhalla-2e81faee90abf2e4f33f7cbb",
+          "cost": 2303.886
+        },
+        {
+          "id": "valhalla-81b2d3d3b3add44a0ac54d23",
+          "cost": 2369.886
+        }
+      ],
+      "phase8Context": [
+        {
+          "id": "valhalla-2e81faee90abf2e4f33f7cbb",
+          "cost": 2303.886
+        },
+        {
+          "id": "valhalla-81b2d3d3b3add44a0ac54d23",
+          "cost": 2369.886
+        }
+      ],
+      "shortestAlternativeId": null,
+      "uncertaintyMinimumAlternativeId": null
+    },
+    {
+      "id": "E",
+      "profile": "wheelchair",
+      "originalRecordedRecommendation": "valhalla-977e54bd914fbd5c04741108",
+      "newRecommendation": "valhalla-977e54bd914fbd5c04741108",
+      "phase7Context": [
+        {
+          "id": "valhalla-977e54bd914fbd5c04741108",
+          "cost": 2291.886
+        },
+        {
+          "id": "valhalla-2c51efb73d5f7891dc3e0c7f",
+          "cost": 2369.886
+        }
+      ],
+      "phase8Context": [
+        {
+          "id": "valhalla-977e54bd914fbd5c04741108",
+          "cost": 2291.886
+        },
+        {
+          "id": "valhalla-2c51efb73d5f7891dc3e0c7f",
+          "cost": 2369.886
+        }
+      ],
+      "shortestAlternativeId": null,
+      "uncertaintyMinimumAlternativeId": null
+    }
+  ]
+}

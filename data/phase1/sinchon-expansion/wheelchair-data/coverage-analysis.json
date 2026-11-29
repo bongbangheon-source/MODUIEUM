@@ -1,0 +1,733 @@
+{
+  "bboxWestSouthEastNorth": [
+    126.9167236,
+    37.5381475,
+    126.9599085,
+    37.5883603
+  ],
+  "entrances": {
+    "headerRows": 16786,
+    "parallelCoordinateExports": 2,
+    "declaredEncoding": "EUC-KR",
+    "encoding": "cp949",
+    "bboxRows": 621,
+    "bboxFieldCoverage": {
+      "ramp": 620,
+      "entrcdoorB": 305,
+      "entrcHeigh": 305,
+      "entrcGap": 620,
+      "wkOpertime": 340,
+      "satOpertim": 128,
+      "sumOpertim": 130,
+      "hlOpertime": 339,
+      "brllBlck": 620
+    },
+    "bboxRampCodes": {
+      "ER_N": 517,
+      "ER_Y": 103
+    },
+    "bboxDateRange": [
+      "20221123",
+      "20221123"
+    ],
+    "fields": [
+      "id",
+      "newadrId",
+      "sisulId",
+      "sisulNm",
+      "entrcId",
+      "latitude",
+      "longitude",
+      "entrcSe",
+      "cmgSe",
+      "bcyclCmg",
+      "ramp",
+      "escltr",
+      "dnsescltr",
+      "brllBlck",
+      "entrcHeigh",
+      "entrcdoorB",
+      "entrcSpce",
+      "entrcGap",
+      "entrcStle",
+      "wkOpertime",
+      "satOpertim",
+      "sumOpertim",
+      "hlOpertime",
+      "etc",
+      "nationIdxN",
+      "refDate",
+      "frontimage",
+      "leftimage",
+      "rightimage"
+    ]
+  },
+  "crossings": {
+    "rows": 40282,
+    "bboxRows": 1895,
+    "dateRange": [
+      "2026-03-20",
+      "2026-03-20"
+    ],
+    "bboxDistricts": {
+      "마포구": 1144,
+      "서대문구": 673,
+      "용산구": 21,
+      "은평구": 39,
+      "종로구": 18
+    },
+    "bboxUniqueDistrictCrossingIds": 1895,
+    "bboxValues": {
+      "고원식횡단보도유무": {
+        "-": 923,
+        "N": 873,
+        "Y": 99
+      },
+      "보행등유무": {
+        "Y": 631,
+        "N": 1264
+      },
+      "음향신호기설치여부": {
+        "Y": 562,
+        "N": 1333
+      },
+      "보행자작동신호기유무": {
+        "N": 1888,
+        "Y": 7
+      }
+    },
+    "fields": [
+      "연번",
+      "시도명",
+      "시군구명",
+      "소재지지번주소",
+      "횡단보도관리번호",
+      "횡단보도종류",
+      "경도",
+      "위도",
+      "고원식횡단보도유무",
+      "보행등유무",
+      "음향신호기설치여부",
+      "보행자작동신호기유무",
+      "데이터기준일자"
+    ]
+  },
+  "walking": {
+    "changcheon-dong": {
+      "file": "OA-21208-changcheon-dong.sheet.txt",
+      "rows": 887,
+      "targetRows": 887,
+      "targetTypes": {
+        "NODE": 385,
+        "LINK": 502
+      },
+      "targetGeometryEnvelopeInBbox": 887,
+      "localTypes": {
+        "NODE": 385,
+        "LINK": 502
+      },
+      "flagOneMatches": {
+        "CRSWK": 24,
+        "OVRP": 1,
+        "TNL": 1,
+        "BRG": 0,
+        "SBWY_NTW": 1
+      },
+      "uniformWorkTimeRange": [
+        "2026-11-29 14:36:02",
+        "2026-11-29 14:40:52"
+      ],
+      "fields": [
+        "BGNG_LNKG_ID",
+        "BLDG",
+        "BRG",
+        "CRSWK",
+        "EMD_CD",
+        "EMD_NM",
+        "END_LNKG_ID",
+        "EXPN_CAR_RD",
+        "LNKG_ID",
+        "LNKG_LEN",
+        "LNKG_TYPE_CD",
+        "LNKG_WKT",
+        "NODE_ID",
+        "NODE_TYPE",
+        "NODE_TYPE_CD",
+        "NODE_WKT",
+        "OVRP",
+        "PARK",
+        "RONUM",
+        "SBWY_NTW",
+        "SGG_CD",
+        "SGG_NM",
+        "TNL",
+        "WORK_DTTM"
+      ]
+    },
+    "daeheung-dong": {
+      "file": "OA-21208-daeheung-dong.sheet.txt",
+      "rows": 852,
+      "targetRows": 852,
+      "targetTypes": {
+        "NODE": 338,
+        "LINK": 514
+      },
+      "targetGeometryEnvelopeInBbox": 852,
+      "localTypes": {
+        "NODE": 338,
+        "LINK": 514
+      },
+      "flagOneMatches": {
+        "CRSWK": 63,
+        "OVRP": 0,
+        "TNL": 0,
+        "BRG": 0,
+        "SBWY_NTW": 0
+      },
+      "uniformWorkTimeRange": [
+        "2026-11-29 14:36:02",
+        "2026-11-29 14:40:52"
+      ],
+      "fields": [
+        "BGNG_LNKG_ID",
+        "BLDG",
+        "BRG",
+        "CRSWK",
+        "EMD_CD",
+        "EMD_NM",
+        "END_LNKG_ID",
+        "EXPN_CAR_RD",
+        "LNKG_ID",
+        "LNKG_LEN",
+        "LNKG_TYPE_CD",
+        "LNKG_WKT",
+        "NODE_ID",
+        "NODE_TYPE",
+        "NODE_TYPE_CD",
+        "NODE_WKT",
+        "OVRP",
+        "PARK",
+        "RONUM",
+        "SBWY_NTW",
+        "SGG_CD",
+        "SGG_NM",
+        "TNL",
+        "WORK_DTTM"
+      ]
+    },
+    "daehyeon-dong": {
+      "file": "OA-21208-daehyeon-dong.sheet.txt",
+      "rows": 456,
+      "targetRows": 456,
+      "targetTypes": {
+        "NODE": 204,
+        "LINK": 252
+      },
+      "targetGeometryEnvelopeInBbox": 456,
+      "localTypes": {
+        "NODE": 204,
+        "LINK": 252
+      },
+      "flagOneMatches": {
+        "CRSWK": 14,
+        "OVRP": 2,
+        "TNL": 0,
+        "BRG": 0,
+        "SBWY_NTW": 0
+      },
+      "uniformWorkTimeRange": [
+        "2026-11-29 14:36:02",
+        "2026-11-29 14:40:52"
+      ],
+      "fields": [
+        "BGNG_LNKG_ID",
+        "BLDG",
+        "BRG",
+        "CRSWK",
+        "EMD_CD",
+        "EMD_NM",
+        "END_LNKG_ID",
+        "EXPN_CAR_RD",
+        "LNKG_ID",
+        "LNKG_LEN",
+        "LNKG_TYPE_CD",
+        "LNKG_WKT",
+        "NODE_ID",
+        "NODE_TYPE",
+        "NODE_TYPE_CD",
+        "NODE_WKT",
+        "OVRP",
+        "PARK",
+        "RONUM",
+        "SBWY_NTW",
+        "SGG_CD",
+        "SGG_NM",
+        "TNL",
+        "WORK_DTTM"
+      ]
+    },
+    "daesin-dong": {
+      "file": "OA-21208-daesin-dong.sheet.txt",
+      "rows": 213,
+      "targetRows": 213,
+      "targetTypes": {
+        "NODE": 95,
+        "LINK": 118
+      },
+      "targetGeometryEnvelopeInBbox": 213,
+      "localTypes": {
+        "NODE": 95,
+        "LINK": 118
+      },
+      "flagOneMatches": {
+        "CRSWK": 7,
+        "OVRP": 2,
+        "TNL": 0,
+        "BRG": 0,
+        "SBWY_NTW": 0
+      },
+      "uniformWorkTimeRange": [
+        "2026-11-29 14:36:03",
+        "2026-11-29 14:40:33"
+      ],
+      "fields": [
+        "BGNG_LNKG_ID",
+        "BLDG",
+        "BRG",
+        "CRSWK",
+        "EMD_CD",
+        "EMD_NM",
+        "END_LNKG_ID",
+        "EXPN_CAR_RD",
+        "LNKG_ID",
+        "LNKG_LEN",
+        "LNKG_TYPE_CD",
+        "LNKG_WKT",
+        "NODE_ID",
+        "NODE_TYPE",
+        "NODE_TYPE_CD",
+        "NODE_WKT",
+        "OVRP",
+        "PARK",
+        "RONUM",
+        "SBWY_NTW",
+        "SGG_CD",
+        "SGG_NM",
+        "TNL",
+        "WORK_DTTM"
+      ]
+    },
+    "nogosan-dong": {
+      "file": "OA-21208-nogosan-dong.sheet.txt",
+      "rows": 494,
+      "targetRows": 494,
+      "targetTypes": {
+        "LINK": 298,
+        "NODE": 196
+      },
+      "targetGeometryEnvelopeInBbox": 494,
+      "localTypes": {
+        "LINK": 298,
+        "NODE": 196
+      },
+      "flagOneMatches": {
+        "CRSWK": 20,
+        "OVRP": 0,
+        "TNL": 0,
+        "BRG": 1,
+        "SBWY_NTW": 0
+      },
+      "uniformWorkTimeRange": [
+        "2026-11-29 14:36:02",
+        "2026-11-29 14:40:52"
+      ],
+      "fields": [
+        "BGNG_LNKG_ID",
+        "BLDG",
+        "BRG",
+        "CRSWK",
+        "EMD_CD",
+        "EMD_NM",
+        "END_LNKG_ID",
+        "EXPN_CAR_RD",
+        "LNKG_ID",
+        "LNKG_LEN",
+        "LNKG_TYPE_CD",
+        "LNKG_WKT",
+        "NODE_ID",
+        "NODE_TYPE",
+        "NODE_TYPE_CD",
+        "NODE_WKT",
+        "OVRP",
+        "PARK",
+        "RONUM",
+        "SBWY_NTW",
+        "SGG_CD",
+        "SGG_NM",
+        "TNL",
+        "WORK_DTTM"
+      ]
+    },
+    "sinchon-dong": {
+      "file": "OA-21208-sinchon-dong.sheet.txt",
+      "rows": 341,
+      "targetRows": 341,
+      "targetTypes": {
+        "LINK": 203,
+        "NODE": 138
+      },
+      "targetGeometryEnvelopeInBbox": 341,
+      "localTypes": {
+        "LINK": 203,
+        "NODE": 138
+      },
+      "flagOneMatches": {
+        "CRSWK": 8,
+        "OVRP": 0,
+        "TNL": 0,
+        "BRG": 0,
+        "SBWY_NTW": 0
+      },
+      "uniformWorkTimeRange": [
+        "2026-11-29 14:36:02",
+        "2026-11-29 14:40:52"
+      ],
+      "fields": [
+        "BGNG_LNKG_ID",
+        "BLDG",
+        "BRG",
+        "CRSWK",
+        "EMD_CD",
+        "EMD_NM",
+        "END_LNKG_ID",
+        "EXPN_CAR_RD",
+        "LNKG_ID",
+        "LNKG_LEN",
+        "LNKG_TYPE_CD",
+        "LNKG_WKT",
+        "NODE_ID",
+        "NODE_TYPE",
+        "NODE_TYPE_CD",
+        "NODE_WKT",
+        "OVRP",
+        "PARK",
+        "RONUM",
+        "SBWY_NTW",
+        "SGG_CD",
+        "SGG_NM",
+        "TNL",
+        "WORK_DTTM"
+      ]
+    },
+    "sinsu-dong": {
+      "file": "OA-21208-sinsu-dong.sheet.txt",
+      "rows": 789,
+      "targetRows": 789,
+      "targetTypes": {
+        "NODE": 350,
+        "LINK": 439
+      },
+      "targetGeometryEnvelopeInBbox": 789,
+      "localTypes": {
+        "NODE": 350,
+        "LINK": 439
+      },
+      "flagOneMatches": {
+        "CRSWK": 64,
+        "OVRP": 0,
+        "TNL": 0,
+        "BRG": 0,
+        "SBWY_NTW": 0
+      },
+      "uniformWorkTimeRange": [
+        "2026-11-29 14:36:02",
+        "2026-11-29 14:40:52"
+      ],
+      "fields": [
+        "BGNG_LNKG_ID",
+        "BLDG",
+        "BRG",
+        "CRSWK",
+        "EMD_CD",
+        "EMD_NM",
+        "END_LNKG_ID",
+        "EXPN_CAR_RD",
+        "LNKG_ID",
+        "LNKG_LEN",
+        "LNKG_TYPE_CD",
+        "LNKG_WKT",
+        "NODE_ID",
+        "NODE_TYPE",
+        "NODE_TYPE_CD",
+        "NODE_WKT",
+        "OVRP",
+        "PARK",
+        "RONUM",
+        "SBWY_NTW",
+        "SGG_CD",
+        "SGG_NM",
+        "TNL",
+        "WORK_DTTM"
+      ]
+    }
+  },
+  "underground": {
+    "ewha": {
+      "file": "OA-21213-ewha.sheet.txt",
+      "rows": 59,
+      "targetRows": 23,
+      "targetTypes": {
+        "NODE": 12,
+        "LINK": 11
+      },
+      "targetGeometryEnvelopeInBbox": 23,
+      "localTypes": {
+        "NODE": 12,
+        "LINK": 11
+      },
+      "flagOneMatches": {
+        "LIFT": 0,
+        "ELVT": 1
+      },
+      "uniformWorkTimeRange": [],
+      "fields": [
+        "BGNG_LNKG_ID",
+        "ELVT",
+        "EMD_CD",
+        "EMD_NM",
+        "END_LNKG_ID",
+        "LIFT",
+        "LNKG_ID",
+        "LNKG_LEN",
+        "LNKG_TYPE_CD",
+        "LNKG_WKT",
+        "NODE_ID",
+        "NODE_TYPE",
+        "NODE_TYPE_CD",
+        "NODE_WKT",
+        "RONUM",
+        "SBWY_STN_CD",
+        "SBWY_STN_NM",
+        "SGG_CD",
+        "SGG_NM"
+      ]
+    },
+    "sinchon": {
+      "file": "OA-21213-sinchon.sheet.txt",
+      "rows": 38,
+      "targetRows": 38,
+      "targetTypes": {
+        "LINK": 18,
+        "NODE": 20
+      },
+      "targetGeometryEnvelopeInBbox": 38,
+      "localTypes": {
+        "LINK": 18,
+        "NODE": 20
+      },
+      "flagOneMatches": {
+        "LIFT": 0,
+        "ELVT": 4
+      },
+      "uniformWorkTimeRange": [],
+      "fields": [
+        "BGNG_LNKG_ID",
+        "ELVT",
+        "EMD_CD",
+        "EMD_NM",
+        "END_LNKG_ID",
+        "LIFT",
+        "LNKG_ID",
+        "LNKG_LEN",
+        "LNKG_TYPE_CD",
+        "LNKG_WKT",
+        "NODE_ID",
+        "NODE_TYPE",
+        "NODE_TYPE_CD",
+        "NODE_WKT",
+        "RONUM",
+        "SBWY_STN_CD",
+        "SBWY_STN_NM",
+        "SGG_CD",
+        "SGG_NM"
+      ]
+    }
+  },
+  "osm": {
+    "fresh": true,
+    "base": "2026-11-29T17:52:49Z",
+    "generator": "Overpass API 0.7.62.4 2390de5a",
+    "elements": 3552,
+    "featureTypes": {
+      "node": 1664,
+      "way": 1882,
+      "relation": 6
+    },
+    "fieldsByObjectType": {
+      "node": {
+        "kerb": 8,
+        "kerb:height": 0,
+        "incline": 0,
+        "width": 0,
+        "surface": 0,
+        "smoothness": 0,
+        "wheelchair": 118,
+        "tactile_paving": 69,
+        "ramp:wheelchair": 0,
+        "crossing": 503,
+        "crossing:signals": 37,
+        "entrance": 616,
+        "barrier": 152,
+        "layer": 1,
+        "level": 95,
+        "access": 24,
+        "foot": 12
+      },
+      "way": {
+        "kerb": 2,
+        "kerb:height": 0,
+        "incline": 49,
+        "width": 66,
+        "surface": 907,
+        "smoothness": 6,
+        "wheelchair": 48,
+        "tactile_paving": 8,
+        "ramp:wheelchair": 0,
+        "crossing": 32,
+        "crossing:signals": 0,
+        "entrance": 0,
+        "barrier": 2,
+        "layer": 99,
+        "level": 0,
+        "access": 24,
+        "foot": 37
+      },
+      "relation": {
+        "kerb": 0,
+        "kerb:height": 0,
+        "incline": 0,
+        "width": 0,
+        "surface": 1,
+        "smoothness": 0,
+        "wheelchair": 5,
+        "tactile_paving": 0,
+        "ramp:wheelchair": 0,
+        "crossing": 0,
+        "crossing:signals": 0,
+        "entrance": 0,
+        "barrier": 0,
+        "layer": 0,
+        "level": 1,
+        "access": 0,
+        "foot": 0
+      }
+    },
+    "idsAbsentFromOldSnapshot": 1306,
+    "idsPresentInOldSnapshot": 2246,
+    "tagDifferencesForOldIds": 0,
+    "candidateGraphEdges": 17799,
+    "matchedCandidateEdgesByWayId": 2278,
+    "matchedCandidateWayIds": 745,
+    "matchedCandidateNodeIds": 899,
+    "matchedWaysFieldCoverage": {
+      "kerb": 0,
+      "kerb:height": 0,
+      "incline": 28,
+      "width": 3,
+      "surface": 136,
+      "smoothness": 0,
+      "wheelchair": 1,
+      "tactile_paving": 7,
+      "ramp:wheelchair": 0,
+      "crossing": 14,
+      "crossing:signals": 0,
+      "entrance": 0,
+      "barrier": 0,
+      "layer": 44,
+      "level": 0,
+      "access": 1,
+      "foot": 9
+    },
+    "matchedNodesFieldCoverage": {
+      "kerb": 2,
+      "kerb:height": 0,
+      "incline": 0,
+      "width": 0,
+      "surface": 0,
+      "smoothness": 0,
+      "wheelchair": 26,
+      "tactile_paving": 38,
+      "ramp:wheelchair": 0,
+      "crossing": 402,
+      "crossing:signals": 26,
+      "entrance": 310,
+      "barrier": 40,
+      "layer": 0,
+      "level": 47,
+      "access": 4,
+      "foot": 5
+    }
+  },
+  "rawFiles": [
+    {
+      "file": "OA-21208-changcheon-dong.sheet.txt",
+      "bytes": 390335,
+      "sha256": "b086bc04ff16a1535d46e5a5698ac16d851f4050d8692a65736b2ca1a2cdc06e"
+    },
+    {
+      "file": "OA-21208-daeheung-dong.sheet.txt",
+      "bytes": 375661,
+      "sha256": "eafb3258e1058559c923e537c407e4c5ee02a55df8653cc954ff4664cf8de6e9"
+    },
+    {
+      "file": "OA-21208-daehyeon-dong.sheet.txt",
+      "bytes": 201033,
+      "sha256": "6fc847c02ab2b6c326893269a540b935738561742fe1fedb238c647ac276d127"
+    },
+    {
+      "file": "OA-21208-daesin-dong.sheet.txt",
+      "bytes": 94098,
+      "sha256": "7ebbf68cd229cf639c98172707ff2271983b16394289095c141fd47b304f5d6b"
+    },
+    {
+      "file": "OA-21208-nogosan-dong.sheet.txt",
+      "bytes": 217136,
+      "sha256": "cf2a3b195cb2ac2c4d23690cc68cc4a1aeb4d81390786f3abde90bc0b60f4067"
+    },
+    {
+      "file": "OA-21208-sinchon-dong.sheet.txt",
+      "bytes": 156563,
+      "sha256": "e4081deb12ad4e5e8e4a5fdfcaad3fe8bda25be572e048a94260dffa17a6de32"
+    },
+    {
+      "file": "OA-21208-sinsu-dong.sheet.txt",
+      "bytes": 345182,
+      "sha256": "a81ca284a77481f54d3fe79e44a13a34af3984ec65c912185e03b8406b27f60c"
+    },
+    {
+      "file": "OA-21213-ewha.sheet.txt",
+      "bytes": 23208,
+      "sha256": "ad774d3cc4e8bf70228f13d581a6c42ede88849be2b548ce12449e806cf78373"
+    },
+    {
+      "file": "OA-21213-sinchon.sheet.txt",
+      "bytes": 15249,
+      "sha256": "5f09d99766b1419742319e9f83628b70450458c4f030e4747c62439a2ad671a1"
+    },
+    {
+      "file": "OA-21699-wgs84.zip",
+      "bytes": 2486018,
+      "sha256": "cfcce59f1d61f6fd2393130b86a97a6b785f27134f1059f38451ba84fb82d933"
+    },
+    {
+      "file": "OA-22906-crossings.csv",
+      "bytes": 4884124,
+      "sha256": "2ccd31ed15f9f9709f1fc838d30ee046c6a0029975805620728e876b91b7289f"
+    },
+    {
+      "file": "OSM-sinchon-accessibility.overpass.json",
+      "bytes": 2244644,
+      "sha256": "52799e7a5c20423fcf7be34743e765ca39ae146fa8046b91302317caae248867"
+    }
+  ]
+}

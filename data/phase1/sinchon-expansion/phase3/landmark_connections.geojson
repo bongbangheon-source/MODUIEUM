@@ -1,0 +1,134 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "OpenStreetMap contributors; Kakao location reference",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "yonsei",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9368064,
+          37.5604517
+        ]
+      },
+      "properties": {
+        "name": "Yonsei main gate",
+        "kind": "gate",
+        "node": "5799952872",
+        "component": 1,
+        "graph_node_confirmed": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sinchon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9370061,
+          37.5555878
+        ]
+      },
+      "properties": {
+        "name": "Sinchon Line 2 exit 3",
+        "kind": "exit",
+        "node": "3404915395",
+        "component": 1,
+        "graph_node_confirmed": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yonseiro",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9367833,
+          37.5565333
+        ]
+      },
+      "properties": {
+        "name": "Yonsei-ro Star Plaza stop",
+        "kind": "representative_stop",
+        "node": "357937479",
+        "component": 1,
+        "graph_node_confirmed": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewha",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9456142,
+          37.5568458
+        ]
+      },
+      "properties": {
+        "name": "Ewha Line 2 exit 1",
+        "kind": "exit",
+        "node": null,
+        "component": null,
+        "graph_node_confirmed": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937925314256,
+          37.5516352233547
+        ]
+      },
+      "properties": {
+        "name": "Sogang main gate",
+        "kind": "gate_location_only",
+        "node": null,
+        "component": null,
+        "graph_node_confirmed": false,
+        "source": "https://place.map.kakao.com/10043389"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogangApproach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937961,
+          37.5514949
+        ]
+      },
+      "properties": {
+        "name": "Sogang gate area approach",
+        "kind": "diagnostic_only",
+        "node": "9958202193",
+        "component": 1,
+        "graph_node_confirmed": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewhaApproach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9434262,
+          37.5567861
+        ]
+      },
+      "properties": {
+        "name": "Ewha area ground-level walking reference",
+        "kind": "diagnostic_only",
+        "node": "13663812073",
+        "component": 1,
+        "graph_node_confirmed": true,
+        "source": "https://www.openstreetmap.org/way/1490880058"
+      }
+    }
+  ]
+}

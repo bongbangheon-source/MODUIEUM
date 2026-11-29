@@ -1,0 +1,108 @@
+{
+  "candidate": "phase3",
+  "baseline": "phase2",
+  "inputs": {
+    "ewha-local": {
+      "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=126.9442,37.5558,126.9473,37.5582",
+      "objects": 1501,
+      "sha256": "e4f78167819aef9fc01a16ec03be5cf1bc51fcf4e4dde8d444436603dd3f708d"
+    },
+    "sogang-local": {
+      "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=126.9367,37.5509,126.9383,37.5521",
+      "objects": 1083,
+      "sha256": "55bc55f4cff3438e1c64f12aaf6bbb426a52053d0caf98bda910153ddf787e94"
+    },
+    "ewha-exit-ways": {
+      "url": "https://api.openstreetmap.org/api/0.6/node/3404904818/ways.json",
+      "objects": 0,
+      "sha256": "b1f65e86184914eff7beb4009cba7a2d36e864deb8f94a25366c0bc4bed033cf"
+    },
+    "sogang-approach-ways": {
+      "url": "https://api.openstreetmap.org/api/0.6/node/9958202193/ways.json",
+      "objects": 2,
+      "sha256": "1f57873dba2aaa0e5f6b325f1db6f6501855c367ca010dfea860f99bda9b3373"
+    }
+  },
+  "unique_supplemental_objects": 2580,
+  "unchanged_shared_objects": 115,
+  "additional_context_objects": 2465,
+  "changed_objects": 0,
+  "new_admitted_ways": 0,
+  "new_edges": 0,
+  "additional_highway_ways": [
+    {
+      "type": "way",
+      "id": 912620996,
+      "state": "additional_context",
+      "old_version": null,
+      "new_version": 5,
+      "osm_timestamp": "2026-10-07T01:24:08Z",
+      "changed_fields": "",
+      "highway": "secondary_link",
+      "foot": null,
+      "sources": "ewha-local",
+      "admitted_to_graph": false
+    },
+    {
+      "type": "way",
+      "id": 912620997,
+      "state": "additional_context",
+      "old_version": null,
+      "new_version": 5,
+      "osm_timestamp": "2026-10-07T01:24:08Z",
+      "changed_fields": "",
+      "highway": "tertiary_link",
+      "foot": null,
+      "sources": "ewha-local",
+      "admitted_to_graph": false
+    },
+    {
+      "type": "way",
+      "id": 1006153751,
+      "state": "additional_context",
+      "old_version": null,
+      "new_version": 1,
+      "osm_timestamp": "2021-11-25T12:38:09Z",
+      "changed_fields": "",
+      "highway": "primary_link",
+      "foot": null,
+      "sources": "ewha-local",
+      "admitted_to_graph": false
+    },
+    {
+      "type": "way",
+      "id": 1441657827,
+      "state": "additional_context",
+      "old_version": null,
+      "new_version": 1,
+      "osm_timestamp": "2025-10-12T15:59:57Z",
+      "changed_fields": "",
+      "highway": "busway",
+      "foot": null,
+      "sources": "ewha-local",
+      "admitted_to_graph": false
+    }
+  ],
+  "graph": {
+    "nodes": 21263,
+    "edges": 21782,
+    "components": 608,
+    "largest": 15957,
+    "isolates": 0,
+    "coincident_distinct_components": 0,
+    "parallel_node_pairs": 3,
+    "steps": 1518,
+    "wheelchair": {
+      "unknown": 21767,
+      "no": 14,
+      "yes": 1
+    },
+    "unknown_slope": 21754,
+    "unknown_step_height": 21782
+  },
+  "output_sha256": {
+    "map_nodes.csv": "cb0521057b44db7bde1eb093b73c1c51b87138f060ca9ca3d5260168b9d3d1ff",
+    "map_edges.csv": "90bdd168f62426ce8eebb76e2d58e5e05447caa60faeae8a0219316eb545a5ce",
+    "walk_network.geojson": "09aba64b5769975fe127a633dc582198c15c522f3a28f024fe9ac936faee002a"
+  }
+}

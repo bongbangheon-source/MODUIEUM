@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "provider": "accessibility.cloud",
+  "request": {
+    "endpoint": "https://accessibility-cloud-v2.freetls.fastly.net/place-infos.json",
+    "tokenEnvironmentVariable": "ACCESSIBILITY_CLOUD_APP_TOKEN",
+    "accept": "application/json",
+    "purpose": "One explicit local diagnostic search, no extraction or pagination.",
+    "center": [
+      126.9409,
+      37.5563
+    ],
+    "radiusMeters": 800,
+    "limit": 25,
+    "areaBasis": "Query center within the Phase 8 A–E landmark envelope. Radius covers the two campus gates and two metro entrances.",
+    "includePlacesWithoutAccessibility": true,
+    "related": [
+      "source",
+      "source.license"
+    ]
+  },
+  "response": {
+    "status": "ok",
+    "attempted": true,
+    "cacheHit": false,
+    "fetchedAt": "2026-11-29T16:53:31.007Z",
+    "elapsedMs": 625.469,
+    "httpStatus": 200,
+    "returnedCount": 25,
+    "totalCount": null,
+    "accessibilityCount": 4,
+    "wheelchairCount": 4,
+    "entrancePlaceCount": 0,
+    "rejectedFeatureCount": 0,
+    "missingFields": {
+      "position": 0,
+      "name": 0,
+      "category": 0,
+      "address": 22,
+      "wheelchair": 21,
+      "entrances": 25,
+      "source": 0,
+      "license": 0,
+      "sourceUpdatedAt": 25
+    },
+    "retryAfterSeconds": null,
+    "sources": [
+      {
+        "id": "LiBTS67TjmBcXdEmX",
+        "name": "Wheelmap OSM Mirror",
+        "licenseName": "ODbL v1.0",
+        "licenseUrl": "http://opendatacommons.org/licenses/odbl/",
+        "importId": "HNqTHZpjn7p8LWEm2",
+        "updatedAt": null,
+        "publicDisplayAllowed": true
+      }
+    ]
+  },
+  "status": "ok",
+  "attempted": true,
+  "httpStatus": 200,
+  "returnedCount": 25,
+  "accessibilityCount": 4,
+  "wheelchairCount": 4,
+  "entrancePlaceCount": 0,
+  "sourceLicenseSummary": [
+    {
+      "id": "LiBTS67TjmBcXdEmX",
+      "name": "Wheelmap OSM Mirror",
+      "licenseName": "ODbL v1.0",
+      "licenseUrl": "http://opendatacommons.org/licenses/odbl/",
+      "importId": "HNqTHZpjn7p8LWEm2",
+      "updatedAt": null,
+      "publicDisplayAllowed": true
+    }
+  ],
+  "missingFields": {
+    "position": 0,
+    "name": 0,
+    "category": 0,
+    "address": 22,
+    "wheelchair": 21,
+    "entrances": 25,
+    "source": 0,
+    "license": 0,
+    "sourceUpdatedAt": 25
+  },
+  "requestsAttempted": 1,
+  "successfulRequests": 1,
+  "matching": {
+    "status": "measured_in_memory",
+    "targetScope": "Four existing Phase 8 A–E landmark references (three OSM nodes and the Kakao Sogang gate POI). No new Kakao API call.",
+    "targetCount": 4,
+    "comparedPlaces": 25,
+    "excludedBySourceRights": 0,
+    "outcomes": {
+      "confirmed": 0,
+      "candidate": 0,
+      "conflicting": 0,
+      "unmatched": 25
+    },
+    "endpointConnectorsAdmitted": 0
+  },
+  "provenance": {
+    "sourceScope": "Source-level licenses are carried into in-memory records. Wheelmap OSM Mirror is an OSM derivative, so it does not independently corroborate OSM.",
+    "sourceTimestamps": "The server may provide an import ID without any observation or update timestamp. Such timestamps remain unknown.",
+    "apiDocumentation": "https://github.com/sozialhelden/accessibility-cloud/blob/main/app/docs/json-api.md",
+    "terms": "https://github.com/sozialhelden/accessibility-cloud/blob/main/app/docs/terms-for-signup.md",
+    "schema": "https://sozialhelden.github.io/a11yjson/describing-objects/0-model/",
+    "retention": "The official radius endpoint is for interactive search and not data export. Persisted output is diagnostics, source-license metadata, and aggregate matching; no returned place rows or raw body.",
+    "rawResponsePersisted": false,
+    "persistedPlaceCount": 0
+  },
+  "places": []
+}

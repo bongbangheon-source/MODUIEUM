@@ -1,0 +1,111 @@
+{
+    "sourceUrl":  "https://data.seoul.go.kr/dataList/OA-15994/S/1/datasetView.do",
+    "inputFile":  "서울교통공사_교통약자_이용시설_승강기_가동현황.csv",
+    "sizeBytes":  280624,
+    "sha256":  "1193685eafbf0bb54e28ecc3399aff297ca700d7a1eda82e7fd4b2080196d25c",
+    "encodingUsed":  "CP949",
+    "catalogUpdatedOn":  "2026-11-29",
+    "catalogRefreshFrequency":  "hourly",
+    "rowCount":  2808,
+    "elevatorRowCount":  864,
+    "elevatorStatusCounts":  {
+                                 "available":  850,
+                                 "underMaintenance":  14
+                             },
+    "scope":  "Line 2 station codes 0240 Sinchon and 0241 Ewha",
+    "observedAt":  null,
+    "qualification":  "Operation values are as recorded in the provided snapshot. No per-record timestamp, coordinates or footway topology is supplied.",
+    "records":  [
+                    {
+                        "stationCode":  "0240",
+                        "stationName":  "신촌",
+                        "deviceName":  "승강기)엘리베이터-신촌 4번 출구측 외부#1",
+                        "deviceType":  "EV",
+                        "levelsAsReported":  "B1-1F",
+                        "locationAsReported":  "4번 출입구",
+                        "exitNumber":  "4",
+                        "operationAsReported":  "사용가능",
+                        "observedAt":  null,
+                        "position":  null,
+                        "verifiedWalkwayConnection":  false
+                    },
+                    {
+                        "stationCode":  "0240",
+                        "stationName":  "신촌",
+                        "deviceName":  "승강기)엘리베이터-신촌 6번 출구측 외부#2",
+                        "deviceType":  "EV",
+                        "levelsAsReported":  "B1-1F",
+                        "locationAsReported":  "6번 출입구",
+                        "exitNumber":  "6",
+                        "operationAsReported":  "사용가능",
+                        "observedAt":  null,
+                        "position":  null,
+                        "verifiedWalkwayConnection":  false
+                    },
+                    {
+                        "stationCode":  "0240",
+                        "stationName":  "신촌",
+                        "deviceName":  "승강기)엘리베이터-신촌 내선 4-4 내부#2",
+                        "deviceType":  "EV",
+                        "levelsAsReported":  "B2-B1",
+                        "locationAsReported":  "이대 방면4-4",
+                        "exitNumber":  null,
+                        "operationAsReported":  "사용가능",
+                        "observedAt":  null,
+                        "position":  null,
+                        "verifiedWalkwayConnection":  false
+                    },
+                    {
+                        "stationCode":  "0240",
+                        "stationName":  "신촌",
+                        "deviceName":  "승강기)엘리베이터-신촌 외선 8-4 내부#1",
+                        "deviceType":  "EV",
+                        "levelsAsReported":  "B2-B1",
+                        "locationAsReported":  "홍대입구 방면6-4",
+                        "exitNumber":  null,
+                        "operationAsReported":  "사용가능",
+                        "observedAt":  null,
+                        "position":  null,
+                        "verifiedWalkwayConnection":  false
+                    },
+                    {
+                        "stationCode":  "0241",
+                        "stationName":  "이대",
+                        "deviceName":  "승강기)엘리베이터-이대 6번 출구측 외부#1",
+                        "deviceType":  "EV",
+                        "levelsAsReported":  "B1-1F",
+                        "locationAsReported":  "6번 출입구",
+                        "exitNumber":  "6",
+                        "operationAsReported":  "사용가능",
+                        "observedAt":  null,
+                        "position":  null,
+                        "verifiedWalkwayConnection":  false
+                    },
+                    {
+                        "stationCode":  "0241",
+                        "stationName":  "이대",
+                        "deviceName":  "승강기)엘리베이터-이대 섬식(외)2-2 내부#1",
+                        "deviceType":  "EV",
+                        "levelsAsReported":  "B2-B1",
+                        "locationAsReported":  "신촌 방면2-2, 아현 방면9-3",
+                        "exitNumber":  null,
+                        "operationAsReported":  "사용가능",
+                        "observedAt":  null,
+                        "position":  null,
+                        "verifiedWalkwayConnection":  false
+                    },
+                    {
+                        "stationCode":  "0241",
+                        "stationName":  "이대",
+                        "deviceName":  "승강기)엘리베이터-이대역 2번 출구측 외부#2",
+                        "deviceType":  "EV",
+                        "levelsAsReported":  "B1-1F",
+                        "locationAsReported":  "2번 출입구",
+                        "exitNumber":  "2",
+                        "operationAsReported":  "사용가능",
+                        "observedAt":  null,
+                        "position":  null,
+                        "verifiedWalkwayConnection":  false
+                    }
+                ]
+}

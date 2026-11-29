@@ -1,0 +1,244 @@
+{
+  "dataSources": {
+    "seoul": "phase9/phase9_accessibility_evidence.json",
+    "cloud": "phase9/phase9_accessibility_cloud_results.json",
+    "osm": "sinchon_osm_expanded.json + phase8 targeted OSM snapshots",
+    "kakaoArchive": "phase3/kakao-landmark-references.json"
+  },
+  "inventory": {
+    "seoulRecords": 1063,
+    "cloudLiveReturned": 25,
+    "cloudLicensedForComparison": 0,
+    "namedOsmReferences": 267,
+    "kakaoArchivedReferences": 4
+  },
+  "cloudLimitedLiveMatching": {
+    "status": "measured_in_memory",
+    "targetScope": "Four existing Phase 8 A–E landmark references (three OSM nodes and the Kakao Sogang gate POI). No new Kakao API call.",
+    "targetCount": 4,
+    "comparedPlaces": 25,
+    "excludedBySourceRights": 0,
+    "outcomes": {
+      "confirmed": 0,
+      "candidate": 0,
+      "conflicting": 0,
+      "unmatched": 25
+    },
+    "endpointConnectorsAdmitted": 0
+  },
+  "statusDefinitions": {
+    "confirmed": "Qualified source identifier agrees, no contradiction.",
+    "candidate": "Name and independent corroboration. Review required.",
+    "conflicting": "Identity or explicit access point details disagree.",
+    "unmatched": "Insufficient common identity evidence."
+  },
+  "noAutoCreatedConnections": true,
+  "contexts": {
+    "seoulVsPhase8Official": {
+      "summary": {
+        "n": 1063,
+        "classifications": {
+          "unmatched": 1061,
+          "confirmed": 2
+        },
+        "confirmedRate": 0.0018814675446848542
+      },
+      "rows": [
+        {
+          "recordId": "oa23030:20155811955",
+          "name": "서강대학교",
+          "status": "confirmed",
+          "confirmedTargetId": "20155811955",
+          "details": [
+            {
+              "targetId": "20155811955",
+              "targetName": "서강대학교",
+              "targetSource": "phase8-oa23030",
+              "sourceUrl": "https://data.seoul.go.kr/dataList/OA-23030/S/1/datasetView.do",
+              "status": "confirmed",
+              "distanceMeters": 0,
+              "signals": {
+                "name": true,
+                "address": true,
+                "category": true,
+                "near": true
+              },
+              "sharedIdentifiers": [
+                {
+                  "namespace": "seoul-oa23030-management-serial",
+                  "value": "20155811955"
+                }
+              ],
+              "conflicts": [],
+              "reason": "shared_qualified_identifier"
+            }
+          ]
+        },
+        {
+          "recordId": "oa23030:20155815287",
+          "name": "서강대학교 기숙사",
+          "status": "confirmed",
+          "confirmedTargetId": "20155815287",
+          "details": [
+            {
+              "targetId": "20155815287",
+              "targetName": "서강대학교 기숙사",
+              "targetSource": "phase8-oa23030",
+              "sourceUrl": "https://data.seoul.go.kr/dataList/OA-23030/S/1/datasetView.do",
+              "status": "confirmed",
+              "distanceMeters": 0,
+              "signals": {
+                "name": true,
+                "address": true,
+                "category": false,
+                "near": true
+              },
+              "sharedIdentifiers": [
+                {
+                  "namespace": "seoul-oa23030-management-serial",
+                  "value": "20155815287"
+                }
+              ],
+              "conflicts": [],
+              "reason": "shared_qualified_identifier"
+            }
+          ]
+        }
+      ]
+    },
+    "seoulVsOsm": {
+      "summary": {
+        "n": 1063,
+        "classifications": {
+          "unmatched": 1062,
+          "candidate": 1
+        },
+        "confirmedRate": 0
+      },
+      "rows": [
+        {
+          "recordId": "oa23030:20155811955",
+          "name": "서강대학교",
+          "status": "candidate",
+          "confirmedTargetId": null,
+          "details": [
+            {
+              "targetId": "way:224132976",
+              "targetName": "서강대학교",
+              "targetSource": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/way/224132976",
+              "status": "candidate",
+              "distanceMeters": null,
+              "signals": {
+                "name": true,
+                "address": true,
+                "category": true,
+                "near": false
+              },
+              "sharedIdentifiers": [],
+              "conflicts": [],
+              "reason": "name_with_independent_corroboration"
+            }
+          ]
+        }
+      ]
+    },
+    "seoulVsKakaoArchived": {
+      "summary": {
+        "n": 1063,
+        "classifications": {
+          "unmatched": 1063
+        },
+        "confirmedRate": 0
+      },
+      "rows": []
+    },
+    "cloudVsOsm": {
+      "summary": {
+        "n": 0,
+        "classifications": {},
+        "confirmedRate": null
+      },
+      "rows": []
+    },
+    "cloudVsKakaoArchived": {
+      "summary": {
+        "n": 0,
+        "classifications": {},
+        "confirmedRate": null
+      },
+      "rows": []
+    },
+    "cloudVsSeoulCsv": {
+      "summary": {
+        "n": 0,
+        "classifications": {},
+        "confirmedRate": null
+      },
+      "rows": []
+    }
+  },
+  "probes": [
+    {
+      "id": "10043389",
+      "source": "phase3/kakao-landmark-references.json",
+      "matchStatus": "unmatched",
+      "comparedOsmId": "node:9958202193",
+      "distanceMeters": 15.91724547451623,
+      "mayChangeTopology": false
+    },
+    {
+      "id": "17492172",
+      "source": "phase3/kakao-landmark-references.json",
+      "matchStatus": "unmatched",
+      "comparedOsmId": "node:3404904818",
+      "distanceMeters": 11.993939918766365,
+      "mayChangeTopology": false
+    }
+  ],
+  "kakaoLive": {
+    "status": "limited_live_probe",
+    "attempted": 3,
+    "success": 3,
+    "sourceUrl": "https://developers.kakao.com/docs/ko/kakaomap/rest-api",
+    "queries": [
+      {
+        "keyword": "이대역 2호선 1번출구",
+        "httpStatus": 200,
+        "status": "success",
+        "returned": 1,
+        "appliedComparisons": 1,
+        "classifications": {
+          "unmatched": 1
+        },
+        "targetScope": "cross_provider"
+      },
+      {
+        "keyword": "서강대학교 정문",
+        "httpStatus": 200,
+        "status": "success",
+        "returned": 3,
+        "appliedComparisons": 3,
+        "classifications": {
+          "confirmed": 1,
+          "unmatched": 2
+        },
+        "targetScope": "same_provider_reference"
+      },
+      {
+        "keyword": "연세대학교 정문",
+        "httpStatus": 200,
+        "status": "success",
+        "returned": 3,
+        "appliedComparisons": 3,
+        "classifications": {
+          "unmatched": 3
+        },
+        "targetScope": "cross_provider"
+      }
+    ],
+    "scope": "3 bounded place searches maximum. Only aggregate matching counts retained.",
+    "executedDuringThisRun": false,
+    "recordedArtifactTimestamp": "2026-11-29T16:27:29.569Z"
+  }
+}

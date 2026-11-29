@@ -1,0 +1,571 @@
+{
+  "snapshotAt": "2026-11-29T17:52:49Z",
+  "places": [
+    {
+      "id": "osm:node:368602462",
+      "name": "연남치안센터",
+      "position": [
+        126.923646,
+        37.56033
+      ],
+      "category": "공공시설",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-11-25T11:43:26Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:368875791",
+      "name": "서울연세대학교우체국",
+      "position": [
+        126.9384341,
+        37.5639216
+      ],
+      "category": "우체국",
+      "address": "연세로 50",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-03-15T15:21:18Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:1585369995",
+      "name": "Cafe Grand",
+      "position": [
+        126.9232384,
+        37.5603958
+      ],
+      "category": "카페",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2012-09-07T01:46:16Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:1891008553",
+      "name": "Popeyes",
+      "position": [
+        126.9210391,
+        37.5552177
+      ],
+      "category": "식당",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2024-04-08T18:27:07Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:1891008554",
+      "name": "Beluca's Table",
+      "position": [
+        126.9249266,
+        37.5573501
+      ],
+      "category": "식당",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2012-09-07T01:44:14Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:1891008555",
+      "name": "Snow Mounteen",
+      "position": [
+        126.9248139,
+        37.5572672
+      ],
+      "category": "카페",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2012-09-07T01:45:15Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:2637912677",
+      "name": "교동집",
+      "position": [
+        126.9236259,
+        37.5585615
+      ],
+      "category": "식당",
+      "address": "동교로 208",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-03-15T15:21:18Z",
+      "openingHours": "10:00-01:00"
+    },
+    {
+      "id": "osm:node:2639771132",
+      "name": "GS25",
+      "position": [
+        126.9262904,
+        37.5453282
+      ],
+      "category": "상점",
+      "address": "토정로",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-01-11T17:58:56Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:4181423902",
+      "name": "Deux Copains",
+      "position": [
+        126.9218295,
+        37.5593683
+      ],
+      "category": "카페",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2019-05-18T07:51:08Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:4427891398",
+      "name": "부를샘 학식당",
+      "position": [
+        126.9383502,
+        37.5630111
+      ],
+      "category": "식당",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-04-23T08:32:56Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:4642118672",
+      "name": "GS25",
+      "position": [
+        126.9337536,
+        37.5637329
+      ],
+      "category": "상점",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-10-12T05:53:21Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:4684976215",
+      "name": "공차",
+      "position": [
+        126.9374235,
+        37.5604343
+      ],
+      "category": "카페",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-10-30T05:08:57Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:5106733851",
+      "name": "홍콩딤섬만두",
+      "position": [
+        126.9244329,
+        37.5535159
+      ],
+      "category": "식당",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-03-24T16:37:38Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:5582345422",
+      "name": "다이소",
+      "position": [
+        126.9355604,
+        37.5553233
+      ],
+      "category": "상점",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-10-07T12:16:34Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:5743148451",
+      "name": "술퍼마켓",
+      "position": [
+        126.9250146,
+        37.5589052
+      ],
+      "category": "상점",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-04-10T13:00:10Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:5782673271",
+      "name": "알라딘",
+      "position": [
+        126.9169041,
+        37.5514345
+      ],
+      "category": "상점",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-07-02T14:01:49Z",
+      "openingHours": "Mo-Su 09:30-22:00"
+    },
+    {
+      "id": "osm:node:7130976531",
+      "name": "스타벅스",
+      "position": [
+        126.941087,
+        37.561471
+      ],
+      "category": "카페",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-02-11T00:44:55Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:11046367777",
+      "name": "더스테이크쥬벤쿠바",
+      "position": [
+        126.9256735,
+        37.5617899
+      ],
+      "category": "식당",
+      "address": "동교로38길 27-5",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-03-15T15:21:18Z",
+      "openingHours": "11:00-22:00"
+    },
+    {
+      "id": "osm:node:11070784732",
+      "name": "아올",
+      "position": [
+        126.9259608,
+        37.5551863
+      ],
+      "category": "카페",
+      "address": "와우산로29마길 26-1",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-03-15T15:21:18Z",
+      "openingHours": "12:00-22:00"
+    },
+    {
+      "id": "osm:node:11521643281",
+      "name": "느린마을",
+      "position": [
+        126.9219456,
+        37.5537738
+      ],
+      "category": "식당",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-01-11T17:58:56Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:11626628069",
+      "name": "Dogtown Pizza",
+      "position": [
+        126.9168207,
+        37.5487427
+      ],
+      "category": "식당",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-01-11T17:58:56Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:11747581884",
+      "name": "POP MART",
+      "position": [
+        126.9237376,
+        37.5552955
+      ],
+      "category": "상점",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-09-04T06:10:12Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:11891665471",
+      "name": "브런치가",
+      "position": [
+        126.9214779,
+        37.5580695
+      ],
+      "category": "식당",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2024-10-01T09:24:56Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:11927833206",
+      "name": "파이 리퍼블릭",
+      "position": [
+        126.9257081,
+        37.5592856
+      ],
+      "category": "식당",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-01-11T17:59:26Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:12025420685",
+      "name": "브루클린 베이글 팜",
+      "position": [
+        126.928474,
+        37.5570547
+      ],
+      "category": "식당",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-01-11T17:59:26Z",
+      "openingHours": "Mo-Sa 09:00-19:00; Su 09:00-17:00"
+    },
+    {
+      "id": "osm:node:12025420687",
+      "name": "그로브 177",
+      "position": [
+        126.9292723,
+        37.5567728
+      ],
+      "category": "카페",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-01-11T17:59:26Z",
+      "openingHours": "12:00-22:00"
+    },
+    {
+      "id": "osm:node:12042944955",
+      "name": "커피덕",
+      "position": [
+        126.922644,
+        37.5568968
+      ],
+      "category": "카페",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-06-12T05:44:02Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:12043042977",
+      "name": "원신 카페 인 서울",
+      "position": [
+        126.9304735,
+        37.5549626
+      ],
+      "category": "카페",
+      "address": "와우산로 158",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-03-15T15:21:18Z",
+      "openingHours": "Mo-Su 10:00-22:00"
+    },
+    {
+      "id": "osm:node:12118218093",
+      "name": "베어 브레드",
+      "position": [
+        126.9296797,
+        37.5678478
+      ],
+      "category": "상점",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-01-11T18:01:39Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:12121499329",
+      "name": "더리얼치즈버거",
+      "position": [
+        126.9277424,
+        37.5562365
+      ],
+      "category": "식당",
+      "address": "와우산로29길 48-29",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-03-15T15:21:31Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:12192197617",
+      "name": "어반플랜트",
+      "position": [
+        126.917158,
+        37.547901
+      ],
+      "category": "카페",
+      "address": "독막로4길 3",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-03-15T15:21:31Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:12192211799",
+      "name": "고미정",
+      "position": [
+        126.9370704,
+        37.5726908
+      ],
+      "category": "식당",
+      "address": "연희로26길 28",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-03-15T15:21:31Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:12192444696",
+      "name": "로덴드론",
+      "position": [
+        126.9323364,
+        37.5700997
+      ],
+      "category": "카페",
+      "address": "연희로25길 82",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-03-15T15:21:31Z",
+      "openingHours": "08:00-22:00"
+    },
+    {
+      "id": "osm:node:12213698642",
+      "name": "Super Duper Burger",
+      "position": [
+        126.9237378,
+        37.5572419
+      ],
+      "category": "식당",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-01-11T18:03:51Z",
+      "openingHours": "10:30-22:30"
+    },
+    {
+      "id": "osm:node:12218197797",
+      "name": "담산",
+      "position": [
+        126.935112,
+        37.5562553
+      ],
+      "category": "식당",
+      "address": "연세로5다길 5",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-03-15T15:21:31Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:12362113561",
+      "name": "Tap And Shop And Bar",
+      "position": [
+        126.9167544,
+        37.5520313
+      ],
+      "category": "상점",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-01-11T18:03:51Z",
+      "openingHours": "Mo-We,Su 11:00-24:00; Th-Sa 11:00-02:00"
+    },
+    {
+      "id": "osm:node:12511788435",
+      "name": "모닝글로리 연희점",
+      "position": [
+        126.9303965,
+        37.5672472
+      ],
+      "category": "상점",
+      "address": "연희맛로 28",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-04-13T15:28:03Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:12511788436",
+      "name": "오아시스마켓 연희점",
+      "position": [
+        126.9305826,
+        37.56747
+      ],
+      "category": "상점",
+      "address": "연희맛로 28",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-04-13T15:28:03Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:12511788674",
+      "name": "삼성약국",
+      "position": [
+        126.9305078,
+        37.5673749
+      ],
+      "category": "약국",
+      "address": "연희맛로 28",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-04-13T15:28:03Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:12570603182",
+      "name": "한국희귀·난치성질환연합회",
+      "position": [
+        126.9306323,
+        37.5638854
+      ],
+      "category": "공공시설",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-02-10T07:47:59Z",
+      "openingHours": "Mo-Fr 09:30-18:30"
+    },
+    {
+      "id": "osm:node:13236303989",
+      "name": "카페나무",
+      "position": [
+        126.925999,
+        37.5491171
+      ],
+      "category": "카페",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2025-10-18T14:44:24Z",
+      "openingHours": "Mo-Fr 08:30-19:00; PH off"
+    },
+    {
+      "id": "osm:node:13380459016",
+      "name": "더쿠 홍대입구점",
+      "position": [
+        126.9238263,
+        37.5559169
+      ],
+      "category": "상점",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-04-26T16:05:27Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:14216433695",
+      "name": "My Jam - Self Service",
+      "position": [
+        126.9270007,
+        37.5543963
+      ],
+      "category": "상점",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-09-26T02:13:32Z",
+      "openingHours": "24/7"
+    },
+    {
+      "id": "osm:node:14216454560",
+      "name": "I Love Toyz",
+      "position": [
+        126.9267848,
+        37.5545779
+      ],
+      "category": "상점",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-09-26T02:13:11Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:14216482158",
+      "name": "Phoera",
+      "position": [
+        126.9265879,
+        37.5547104
+      ],
+      "category": "상점",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-09-26T02:11:52Z",
+      "openingHours": null
+    },
+    {
+      "id": "osm:node:14216489622",
+      "name": "Forest of 12 Months",
+      "position": [
+        126.9269811,
+        37.5544138
+      ],
+      "category": "상점",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2026-09-26T02:13:23Z",
+      "openingHours": "Mo-Fr 13:00-22:00"
+    }
+  ]
+}

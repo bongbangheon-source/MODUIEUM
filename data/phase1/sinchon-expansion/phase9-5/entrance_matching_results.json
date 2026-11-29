@@ -1,0 +1,13 @@
+{
+  "newConfirmedPhysicalConnectors": [],
+  "publishedEntranceMarkers": [
+    "대현문화공원",
+    "엘리트빌딩"
+  ],
+  "existingCanopyExitMetadataMatches": 6,
+  "keyUnresolved": [
+    "이대역 2호선 1번 출구",
+    "서강대학교 정문"
+  ],
+  "reason": "No shared graph identity or traversable connection verified"
+}

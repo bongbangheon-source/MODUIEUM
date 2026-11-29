@@ -1,0 +1,38 @@
+{
+  "fetchedAt": "2026-11-29T17:05:15.921Z",
+  "records": [
+    {
+      "stationCode": "0240",
+      "restroom": {
+        "id": "59",
+        "location": "지하1층대합실 또는 5번출입구 옆",
+        "gate": "외부",
+        "hours": "05:00~24:00",
+        "observedOn": "2024-06-28"
+      },
+      "elevatorsInPhase9": 4,
+      "canopyExits": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "stationCode": "0241",
+      "restroom": {
+        "id": "60",
+        "location": "지하1층 대합실 5번출입구 옆",
+        "gate": "외부",
+        "hours": "05:00~24:00",
+        "observedOn": "2024-06-28"
+      },
+      "elevatorsInPhase9": 3,
+      "canopyExits": [
+        1,
+        2,
+        6
+      ]
+    }
+  ],
+  "physicalRestroomConnectorsConfirmed": 0
+}

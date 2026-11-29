@@ -1,0 +1,36 @@
+{
+  "baselineGraph": "phase5_5",
+  "baselineParameters": {"alpha": 1, "beta": 0, "gamma": 0, "delta": null},
+  "providerPriority": ["ors", "valhalla"],
+  "runtimePolicy": {
+    "clientAction": "Explicit route candidate request",
+    "perProviderTimeoutMs": 4500,
+    "serverDefaultRetries": 0,
+    "runtimeCacheTtlMs": 30000,
+    "defaultPerProviderConcurrentRequests": 2,
+    "demoConcurrentRequests": 1,
+    "demoMinimumIntervalMs": 1100,
+    "noProviderForVerifiedOnly": true
+  },
+  "liveAuditPolicy": {
+    "id": "A-E",
+    "profiles": ["walk", "wheelchair"],
+    "callsPerPairPerProfile": 1,
+    "maxAlternativesRequestedPerCall": 1,
+    "timeoutMs": 8000,
+    "retries": 0,
+    "gapMs": 1250,
+    "otherLiveBenchmarkCalls": 0
+  },
+  "geometryPolicy": {
+    "coordinateOrder": "WGS84 longitude, latitude",
+    "providerEndpointThresholdMeters": 150,
+    "explicitEntranceCoincidentThresholdMeters": 0.25,
+    "nearbyAlignmentMeters": 8,
+    "sameGeometryToleranceMeters": 0.75,
+    "dedupCorridorMeters": 1.25,
+    "dedupMinimumMutualOverlap": 0.9,
+    "allowGeneratedLastMeterLinks": false
+  },
+  "sourceGroups": ["live", "mock", "local", "field verification unavailable"]
+}

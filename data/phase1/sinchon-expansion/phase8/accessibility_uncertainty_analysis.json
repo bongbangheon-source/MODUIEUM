@@ -1,0 +1,100 @@
+{
+  "scope": "distance-weighted information deficiency varies by segment context",
+  "status": "heuristic_not_field_calibrated",
+  "fieldLabels": 0,
+  "allDistinctCandidates": 19,
+  "aeSelectedCount": 10,
+  "aeSelected": {
+    "phase7MeanHeuristicU": 0.9900152151048978,
+    "phase8MeanHeuristicU": 0.993781414466665,
+    "phase7MeanUnknownAccessibilityDistanceRatio": 0.9982330307891608,
+    "phase8MeanContextualMissingInformationDistanceRatio": 1
+  },
+  "separateDefinitions": "Phase 7 unknown tracks wheelchair evidence state. Phase 8 missing tracks at least one applicable information item.",
+  "serviceSummary": {
+    "cases": 34,
+    "profiles": {
+      "walk": 27,
+      "wheelchair": 7,
+      "verified": 0
+    },
+    "integratedCandidates": 15,
+    "integratedCandidateRate": 0.4411764705882353,
+    "candidatesMeasure": "local_only_no_external_probe",
+    "fullEntranceConnections": 15,
+    "fullEntranceConnectionRate": 0.4411764705882353,
+    "verifiedOsmWheelchair": 0,
+    "fieldVerifiedWheelchair": 0,
+    "meanContextualUnknownRatio": 1,
+    "meanPriorUnknownRatio": 0.9706192366626424,
+    "externalCalls": 0,
+    "externalReliance": null,
+    "apiFailureRate": null,
+    "testedLocalLatency": {
+      "count": 34,
+      "meanMs": 4.551426470588253,
+      "p95Ms": 23.114700000000084
+    },
+    "networkEndToEndLatency": null,
+    "knownConstraintViolations": 0,
+    "withMultipleEntrances": 3,
+    "comparedAgainst": {
+      "phase7ServicePairs": 9,
+      "phase6Holdout": 18,
+      "overlap": 0
+    }
+  },
+  "byKind": {
+    "ordinary": {
+      "n": 2088,
+      "missingByAttribute": {
+        "slope": 2088,
+        "width": 2088,
+        "surface": 2086,
+        "smoothness": 2088,
+        "steps": 2088,
+        "wheelchair": 2088,
+        "barrier": 2086,
+        "admission": 2086
+      }
+    },
+    "crossing": {
+      "n": 22,
+      "missingByAttribute": {
+        "slope": 22,
+        "width": 22,
+        "surface": 22,
+        "smoothness": 22,
+        "steps": 22,
+        "barrier": 22,
+        "wheelchair": 22,
+        "admission": 22,
+        "kerb": 22
+      }
+    },
+    "entrance": {
+      "n": 2,
+      "missingByAttribute": {
+        "slope": 2,
+        "width": 2,
+        "surface": 2,
+        "smoothness": 2,
+        "steps": 2,
+        "barrier": 2,
+        "wheelchair": 2,
+        "admission": 2,
+        "kerb": 2,
+        "ramp": 2
+      }
+    },
+    "steps": {
+      "n": 3,
+      "missingByAttribute": {
+        "width": 3,
+        "surface": 3,
+        "barrier": 3,
+        "admission": 3
+      }
+    }
+  }
+}

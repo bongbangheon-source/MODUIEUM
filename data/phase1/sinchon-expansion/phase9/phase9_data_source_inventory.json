@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "sourceId": "seoul-OA-23030",
+      "datasetName": "서울시 장애인편의시설 목록정보(한국사회보장정보원)",
+      "provider": "한국사회보장정보원",
+      "portal": "서울 열린데이터광장",
+      "sourceUrl": "https://data.seoul.go.kr/dataList/OA-23030/S/1/datasetView.do",
+      "upstreamUrl": "https://www.data.go.kr/data/15092317/openapi.do",
+      "license": "이용허락범위 제한 없음",
+      "portalPublishedDate": "2026-07-03",
+      "portalDataUpdatedAt": "2026-11-29",
+      "portalMetadataUpdatedAt": "2026-11-23",
+      "portalDeclaredUpdateFrequency": "daily",
+      "observedAt": null,
+      "recordUpdatedAt": null,
+      "sourceScope": "facility listing",
+      "collectedAt": "2026-11-30"
+    }
+  ],
+  "csvAudit": {
+    "fileName": "서울시 장애인편의시설 목록정보(한국사회보장정보원) .csv",
+    "sizeBytes": 4689829,
+    "sha256": "6331a7d2d399f43835aabcce8a2c6525b633fa288bd1136cf06c80b196221364",
+    "decoderUsed": "cp949",
+    "alsoStrictlyDecodableWith": [
+      "euc-kr"
+    ],
+    "sourceRowsCopiedOutsideRegion": false,
+    "rows": 29153,
+    "columns": 12,
+    "fieldQuality": [
+      {
+        "name": "설립일자",
+        "valueType": "date YYYYMMDD",
+        "missingRows": 0,
+        "missingRatio": 0.0
+      },
+      {
+        "name": "순번",
+        "valueType": "management serial (string identifier)",
+        "missingRows": 0,
+        "missingRatio": 0.0
+      },
+      {
+        "name": "시설위도",
+        "valueType": "decimal latitude degrees",
+        "missingRows": 0,
+        "missingRatio": 0.0
+      },
+      {
+        "name": "시설경도",
+        "valueType": "decimal longitude degrees",
+        "missingRows": 0,
+        "missingRatio": 0.0
+      },
+      {
+        "name": "시설명",
+        "valueType": "text",
+        "missingRows": 0,
+        "missingRatio": 0.0
+      },
+      {
+        "name": "시설대표자성명",
+        "valueType": "text (excluded from output)",
+        "missingRows": 29153,
+        "missingRatio": 1.0
+      },
+      {
+        "name": "시설유형",
+        "valueType": "text category",
+        "missingRows": 0,
+        "missingRatio": 0.0
+      },
+      {
+        "name": "시설기본주소",
+        "valueType": "address text",
+        "missingRows": 0,
+        "missingRatio": 0.0
+      },
+      {
+        "name": "영업상태구분코드",
+        "valueType": "code (string)",
+        "missingRows": 0,
+        "missingRatio": 0.0
+      },
+      {
+        "name": "영업상태구분명",
+        "valueType": "text label",
+        "missingRows": 0,
+        "missingRatio": 0.0
+      },
+      {
+        "name": "복지로관리시설구분코드",
+        "valueType": "code (string, leading zero retained)",
+        "missingRows": 0,
+        "missingRatio": 0.0
+      },
+      {
+        "name": "시설ID",
+        "valueType": "facility ID (string)",
+        "missingRows": 0,
+        "missingRatio": 0.0
+      }
+    ],
+    "unmappedColumns": [],
+    "coordinates": {
+      "sourceAxisLabels": [
+        "시설위도",
+        "시설경도"
+      ],
+      "datumDeclared": null,
+      "handling": "Read numeric longitude and latitude as decimal degrees in [lon,lat] order; no reprojection or geocoding.",
+      "usablePairs": 24075,
+      "zeroZeroPlaceholders": 5078,
+      "missingPairs": 0,
+      "invalidPairs": 0,
+      "usableExtent": [
+        126.766488,
+        37.43442007,
+        127.1799929,
+        37.6946133
+      ]
+    },
+    "duplicates": {
+      "exactRowExcess": 0,
+      "managementSerialGroups": 0,
+      "uniqueNonemptyManagementSerials": 29153,
+      "repeatedFacilityIdGroups": 415,
+      "repeatedFacilityIdRows": 884,
+      "repeatedFacilityIdExcessRows": 469,
+      "facilityIdConflictGroups": 412,
+      "facilityIdNameAddressPositionConflictGroups": 248,
+      "conflictFields": [
+        "facility name",
+        "address",
+        "position",
+        "facility type"
+      ],
+      "treatment": "Store unique management serials and original facility IDs; repeated facility IDs do not serve as cross-source identity keys."
+    },
+    "registration": {
+      "businessStatusCounts": {
+        "Y": 29153
+      },
+      "dateFieldMeaning": "establishment date, not a survey, publication, or opening-hours date",
+      "validEstablishmentDateRows": 29111,
+      "invalidNonemptyEstablishmentDateRows": 42,
+      "validEstablishmentDateExtent": [
+        "1998-04-11",
+        "2023-08-28"
+      ]
+    },
+    "missingAccessibilityAttributes": [
+      "wheelchairAccess",
+      "entrancePosition",
+      "entranceNumber",
+      "entranceWidth",
+      "clearWidth",
+      "rampInstalled",
+      "stairs",
+      "stepHeight",
+      "slope",
+      "elevatorInstalled",
+      "elevatorLayers",
+      "elevatorOperation",
+      "openingHours",
+      "pedestrianRestriction",
+      "otherAccessibilityFacilities",
+      "surveyDate",
+      "recordUpdatedAt"
+    ],
+    "rowsWithDirectAccessibilityAssessment": 0
+  },
+  "summary": {
+    "regionalRecords": 1063,
+    "rowsWithDirectAccessibilityAssessment": 0,
+    "admittedConnectors": 0,
+    "coordinates": {
+      "bboxWestSouthEastNorth": [
+        126.9167236,
+        37.5454901,
+        126.9599085,
+        37.5883603
+      ],
+      "exportAxisOrder": "[longitude, latitude] decimal degrees",
+      "selectionBasis": "envelope of the phase5_5 baseline node graph reused by Phase 8",
+      "outsideEnvelopeExcluded": 23012
+    },
+    "phase8ComparisonCounts": {
+      "unmatched": 21,
+      "confirmed_repeat_same_listing_record": 2
+    }
+  },
+  "phase8Comparison": [
+    {
+      "phase8ObservationId": "metro-canopy-row-321",
+      "phase8SourceId": "seoul-metro-15082999",
+      "phase8Scope": "external_entrance_inventory",
+      "phase8RecordUpdatedAt": "2026-10-29",
+      "phase8ObservedAt": "2026-08-31",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "metro-canopy-row-322",
+      "phase8SourceId": "seoul-metro-15082999",
+      "phase8Scope": "external_entrance_inventory",
+      "phase8RecordUpdatedAt": "2026-10-29",
+      "phase8ObservedAt": "2026-08-31",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "metro-canopy-row-324",
+      "phase8SourceId": "seoul-metro-15082999",
+      "phase8Scope": "external_entrance_inventory",
+      "phase8RecordUpdatedAt": "2026-10-29",
+      "phase8ObservedAt": "2026-08-31",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "metro-canopy-row-327",
+      "phase8SourceId": "seoul-metro-15082999",
+      "phase8Scope": "external_entrance_inventory",
+      "phase8RecordUpdatedAt": "2026-10-29",
+      "phase8ObservedAt": "2026-08-31",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "metro-canopy-row-328",
+      "phase8SourceId": "seoul-metro-15082999",
+      "phase8Scope": "external_entrance_inventory",
+      "phase8RecordUpdatedAt": "2026-10-29",
+      "phase8ObservedAt": "2026-08-31",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "metro-canopy-row-332",
+      "phase8SourceId": "seoul-metro-15082999",
+      "phase8Scope": "external_entrance_inventory",
+      "phase8RecordUpdatedAt": "2026-10-29",
+      "phase8ObservedAt": "2026-08-31",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "metro-elevator-row-180",
+      "phase8SourceId": "seoul-metro-15044261",
+      "phase8Scope": "internal_station_elevator",
+      "phase8RecordUpdatedAt": "2026-09-04",
+      "phase8ObservedAt": "2026-09-01",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "metro-elevator-row-181",
+      "phase8SourceId": "seoul-metro-15044261",
+      "phase8Scope": "internal_station_elevator",
+      "phase8RecordUpdatedAt": "2026-09-04",
+      "phase8ObservedAt": "2026-09-01",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "metro-elevator-row-182",
+      "phase8SourceId": "seoul-metro-15044261",
+      "phase8Scope": "street_elevator_near_exit",
+      "phase8RecordUpdatedAt": "2026-09-04",
+      "phase8ObservedAt": "2026-09-01",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "metro-elevator-row-183",
+      "phase8SourceId": "seoul-metro-15044261",
+      "phase8Scope": "street_elevator_near_exit",
+      "phase8RecordUpdatedAt": "2026-09-04",
+      "phase8ObservedAt": "2026-09-01",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "metro-elevator-row-184",
+      "phase8SourceId": "seoul-metro-15044261",
+      "phase8Scope": "internal_station_elevator",
+      "phase8RecordUpdatedAt": "2026-09-04",
+      "phase8ObservedAt": "2026-09-01",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "metro-elevator-row-185",
+      "phase8SourceId": "seoul-metro-15044261",
+      "phase8Scope": "street_elevator_near_exit",
+      "phase8RecordUpdatedAt": "2026-09-04",
+      "phase8ObservedAt": "2026-09-01",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "metro-elevator-row-186",
+      "phase8SourceId": "seoul-metro-15044261",
+      "phase8Scope": "street_elevator_near_exit",
+      "phase8RecordUpdatedAt": "2026-09-04",
+      "phase8ObservedAt": "2026-09-01",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "oa21699-P0344_002",
+      "phase8SourceId": "seoul-OA-21699",
+      "phase8Scope": "separate_nearby_facility_entrance",
+      "phase8RecordUpdatedAt": "2023-04-21",
+      "phase8ObservedAt": "2022-11-23",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "oa21699-B1516_001",
+      "phase8SourceId": "seoul-OA-21699",
+      "phase8Scope": "separate_nearby_facility_entrance",
+      "phase8RecordUpdatedAt": "2023-04-21",
+      "phase8ObservedAt": "2022-11-23",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "oa23030-20155811955",
+      "phase8SourceId": "seoul-OA-23030",
+      "phase8Scope": "facility_point",
+      "phase8RecordUpdatedAt": "2026-11-29",
+      "phase8ObservedAt": null,
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "confirmed_repeat_same_listing_record",
+      "matches": [
+        {
+          "currentManagementSerial": "20155811955",
+          "currentFacilityId": "1144011100-1-00010001",
+          "sameDataset": true,
+          "sameOfficialManagementSerial": true,
+          "nameEqual": true,
+          "addressEqual": true,
+          "facilityTypeEqual": true,
+          "coordinateDistanceMeters": 0.0,
+          "currentPosition": [
+            126.943025,
+            37.55146931
+          ]
+        }
+      ],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "oa23030-20155815287",
+      "phase8SourceId": "seoul-OA-23030",
+      "phase8Scope": "facility_point",
+      "phase8RecordUpdatedAt": "2026-11-29",
+      "phase8ObservedAt": null,
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "confirmed_repeat_same_listing_record",
+      "matches": [
+        {
+          "currentManagementSerial": "20155815287",
+          "currentFacilityId": "1144011100-1-00220002",
+          "sameDataset": true,
+          "sameOfficialManagementSerial": true,
+          "nameEqual": true,
+          "addressEqual": true,
+          "facilityTypeEqual": true,
+          "coordinateDistanceMeters": 0.0,
+          "currentPosition": [
+            126.9401306,
+            37.54914258
+          ]
+        }
+      ],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "sogang-map-main-gate",
+      "phase8SourceId": "sogang-campus-map",
+      "phase8Scope": "schematic_entrance_identity",
+      "phase8RecordUpdatedAt": null,
+      "phase8ObservedAt": null,
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "sogang-visit-parking-gate",
+      "phase8SourceId": "sogang-visit-map",
+      "phase8Scope": "nearby_vehicle_parking_gate",
+      "phase8RecordUpdatedAt": null,
+      "phase8ObservedAt": null,
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "sogang-time-limited-exam-access",
+      "phase8SourceId": "sogang-admission-access-notice",
+      "phase8Scope": "historical_event_access",
+      "phase8RecordUpdatedAt": null,
+      "phase8ObservedAt": null,
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "seoul-elevator-ewha-105709",
+      "phase8SourceId": "seoul-OA-21212",
+      "phase8Scope": "station_elevator_location",
+      "phase8RecordUpdatedAt": "2026-11-29",
+      "phase8ObservedAt": "2020",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "seoul-underground-ewha-link-103021",
+      "phase8SourceId": "seoul-OA-21213",
+      "phase8Scope": "municipal_underground_network",
+      "phase8RecordUpdatedAt": "2026-11-29",
+      "phase8ObservedAt": "2020",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    },
+    {
+      "phase8ObservationId": "seoul-underground-sinchon-link-233342",
+      "phase8SourceId": "seoul-OA-21213",
+      "phase8Scope": "municipal_underground_network",
+      "phase8RecordUpdatedAt": "2026-11-29",
+      "phase8ObservedAt": "2020",
+      "csvObservedAt": null,
+      "currentPortalDataUpdatedAt": "2026-11-29",
+      "status": "unmatched",
+      "matches": [],
+      "autoMerged": false,
+      "admittedAsConnector": false
+    }
+  ],
+  "targetNameReview": [
+    {
+      "searchText": "이대역",
+      "listingNameMatches": 4,
+      "facilityRecords": [
+        {
+          "managementSerial": "20155811472",
+          "name": "이대역스타힐스",
+          "category": "아파트",
+          "position": null
+        },
+        {
+          "managementSerial": "20155811474",
+          "name": "이대역 푸르지오 시티",
+          "category": "금융업소 등 일반업무시설",
+          "position": null
+        },
+        {
+          "managementSerial": "20155825545",
+          "name": "이대역 STARGATE",
+          "category": "금융업소 등 일반업무시설",
+          "position": null
+        },
+        {
+          "managementSerial": "20155821497",
+          "name": "이대역 마에스트로",
+          "category": "연립주택",
+          "position": [
+            126.9464716,
+            37.55792684
+          ]
+        }
+      ],
+      "entranceConnectorRecords": 0
+    },
+    {
+      "searchText": "신촌역",
+      "listingNameMatches": 0,
+      "facilityRecords": [],
+      "entranceConnectorRecords": 0
+    },
+    {
+      "searchText": "서강대학교",
+      "listingNameMatches": 2,
+      "facilityRecords": [
+        {
+          "managementSerial": "20155811955",
+          "name": "서강대학교",
+          "category": "대학교",
+          "position": [
+            126.943025,
+            37.55146931
+          ]
+        },
+        {
+          "managementSerial": "20155815287",
+          "name": "서강대학교 기숙사",
+          "category": "기숙사",
+          "position": [
+            126.9401306,
+            37.54914258
+          ]
+        }
+      ],
+      "entranceConnectorRecords": 0
+    }
+  ],
+  "notes": [
+    "The Seoul portal description references installation flags, but neither this CSV nor the upstream listing response schema exposes them.",
+    "The registry business status is distinct from hours of operation, entry permission, and elevator operation.",
+    "Same-listing repeats and geographically near records do not establish an entrance or route connector."
+  ]
+}

@@ -1,0 +1,818 @@
+{
+  "historicalOrdered": 37,
+  "frozenOrdered": 39,
+  "withEvidenceOrdered": 39,
+  "totalRequests": 39,
+  "p8_08": {
+    "suite": "service",
+    "id": "P8-08",
+    "phase11_5": [
+      {
+        "id": "phase55:123432894:27-123432894:26-123432894:25-123432894:24-123432894:23-123432894:22-123432894:21-123432894:20-123432894:19-123432894:18-123432894:17-123432894:16-123432894:15-123432894:14-123432894:13-123432894:12-123432894:11-1422604406:0-1422604407:0-1359826170:1-1368560379:1-1444557739:0-1444557739:1-1502774573:0",
+        "ranking": {
+          "grade": "A",
+          "rank": 1,
+          "score": 38.4,
+          "coverage": 0.1059612530318137,
+          "unknownRatio": 1,
+          "criticalCount": 1,
+          "comparisonUncertain": true,
+          "knownRisk": 0.36556094507047715,
+          "criticalUnknownRatio": 1,
+          "observedObstacles": 1,
+          "closestOverlap": null,
+          "stability": 1,
+          "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 16m 깁니다.",
+          "dominantFactors": [
+            "연결 근거",
+            "거리·시간"
+          ],
+          "decisiveUnknowns": [
+            "entrance",
+            "slope",
+            "steps",
+            "width",
+            "kerb"
+          ]
+        },
+        "meters": 387.041738
+      },
+      {
+        "id": "phase55:123432894:27-123432894:26-123432894:25-123432894:24-123432894:23-123432894:22-123432894:21-123432894:20-123432894:19-123432894:18-123432894:17-123432894:16-123432894:15-123432894:14-123432894:13-1432749012:0-1432749009:0-1382174601:6-1356624341:0-1446200734:0-1444557739:2-1502774573:0",
+        "ranking": {
+          "grade": "A",
+          "rank": 2,
+          "score": 38.8,
+          "coverage": 0.093555897073756,
+          "unknownRatio": 1,
+          "criticalCount": 1,
+          "comparisonUncertain": true,
+          "knownRisk": 0.3659194720507468,
+          "criticalUnknownRatio": 1,
+          "observedObstacles": 1,
+          "closestOverlap": 0.6780523805901946,
+          "stability": 0,
+          "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 15m 짧습니다.",
+          "dominantFactors": [
+            "연결 근거",
+            "거리·시간"
+          ],
+          "decisiveUnknowns": [
+            "entrance",
+            "slope",
+            "steps",
+            "width",
+            "kerb"
+          ]
+        },
+        "meters": 370.560312
+      },
+      {
+        "id": "phase55:123432894:27-1436636965:0-1432487591:0-1443390481:0-1356777128:0-1356777128:1-1356777128:2-1356777128:3-1356777128:4-1356777128:5-1356777128:6-1356624346:1-1452267095:0-1432482834:0-1382174601:0-1382174601:1-1382174601:2-1382174601:3-1382174601:4-1382174601:5-1382174601:6-1359826170:2-1359826170:1-1368560379:1-1444557739:0-1444557739:1-1502774573:0",
+        "ranking": {
+          "grade": "A",
+          "rank": 3,
+          "score": 37.2,
+          "coverage": 0.04265973299070014,
+          "unknownRatio": 1,
+          "criticalCount": 1,
+          "comparisonUncertain": true,
+          "knownRisk": 0.365596551243523,
+          "criticalUnknownRatio": 1,
+          "observedObstacles": 1,
+          "closestOverlap": 0.19904881671095503,
+          "stability": 0,
+          "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 16m 깁니다.",
+          "dominantFactors": [
+            "연결 근거",
+            "거리·시간"
+          ],
+          "decisiveUnknowns": [
+            "entrance",
+            "slope",
+            "steps",
+            "width",
+            "kerb"
+          ]
+        },
+        "meters": 385.33964599999996
+      }
+    ],
+    "frozenPhase12": [
+      {
+        "id": "phase55:123432894:27-123432894:26-123432894:25-123432894:24-123432894:23-123432894:22-123432894:21-123432894:20-123432894:19-123432894:18-123432894:17-123432894:16-123432894:15-123432894:14-123432894:13-1432749012:0-1432749009:0-1382174601:6-1356624341:0-1446200734:0-1444557739:2-1502774573:0",
+        "ranking": {
+          "grade": "A",
+          "rank": 1,
+          "score": 38.8,
+          "coverage": 0.093555897073756,
+          "unknownRatio": 1,
+          "criticalCount": 1,
+          "comparisonUncertain": true,
+          "knownRisk": 0.3659194720507468,
+          "criticalUnknownRatio": 1,
+          "observedObstacles": 1,
+          "closestOverlap": null,
+          "stability": 0.7142857142857143,
+          "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 16m 짧습니다.",
+          "dominantFactors": [
+            "연결 근거",
+            "거리·시간"
+          ],
+          "decisiveUnknowns": [
+            "entrance",
+            "slope",
+            "steps",
+            "width",
+            "kerb"
+          ]
+        },
+        "meters": 370.560312
+      },
+      {
+        "id": "phase55:123432894:27-123432894:26-123432894:25-123432894:24-123432894:23-123432894:22-123432894:21-123432894:20-123432894:19-123432894:18-123432894:17-123432894:16-123432894:15-123432894:14-123432894:13-123432894:12-123432894:11-1422604406:0-1422604407:0-1359826170:1-1368560379:1-1444557739:0-1444557739:1-1502774573:0",
+        "ranking": {
+          "grade": "A",
+          "rank": 2,
+          "score": 38.4,
+          "coverage": 0.1059612530318137,
+          "unknownRatio": 1,
+          "criticalCount": 1,
+          "comparisonUncertain": true,
+          "knownRisk": 0.36556094507047715,
+          "criticalUnknownRatio": 1,
+          "observedObstacles": 1,
+          "closestOverlap": 0.6780523805901946,
+          "stability": 0.2857142857142857,
+          "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 2m 깁니다.",
+          "dominantFactors": [
+            "연결 근거",
+            "거리·시간"
+          ],
+          "decisiveUnknowns": [
+            "entrance",
+            "slope",
+            "steps",
+            "width",
+            "kerb"
+          ]
+        },
+        "meters": 387.041738
+      },
+      {
+        "id": "phase55:123432894:27-1436636965:0-1432487591:0-1443390481:0-1356777128:0-1356777128:1-1356777128:2-1356777128:3-1356777128:4-1356777128:5-1356777128:6-1356624346:1-1452267095:0-1432482834:0-1382174601:0-1382174601:1-1382174601:2-1382174601:3-1382174601:4-1382174601:5-1382174601:6-1359826170:2-1359826170:1-1368560379:1-1444557739:0-1444557739:1-1502774573:0",
+        "ranking": {
+          "grade": "A",
+          "rank": 3,
+          "score": 37.3,
+          "coverage": 0.04265973299070014,
+          "unknownRatio": 1,
+          "criticalCount": 1,
+          "comparisonUncertain": true,
+          "knownRisk": 0.365596551243523,
+          "criticalUnknownRatio": 1,
+          "observedObstacles": 1,
+          "closestOverlap": 0.19904881671095503,
+          "stability": 0,
+          "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 15m 깁니다.",
+          "dominantFactors": [
+            "연결 근거",
+            "거리·시간"
+          ],
+          "decisiveUnknowns": [
+            "entrance",
+            "slope",
+            "steps",
+            "width",
+            "kerb"
+          ]
+        },
+        "meters": 385.33964599999996
+      }
+    ],
+    "beforeEvidence": [
+      {
+        "id": "phase55:123432894:27-123432894:26-123432894:25-123432894:24-123432894:23-123432894:22-123432894:21-123432894:20-123432894:19-123432894:18-123432894:17-123432894:16-123432894:15-123432894:14-123432894:13-1432749012:0-1432749009:0-1382174601:6-1356624341:0-1446200734:0-1444557739:2-1502774573:0",
+        "meters": 370.560312,
+        "seconds": 464,
+        "ranking": {
+          "grade": "A",
+          "rank": 1,
+          "score": 38.8,
+          "coverage": 0.093555897073756,
+          "unknownRatio": 1,
+          "criticalCount": 1,
+          "comparisonUncertain": true,
+          "knownRisk": 0.3659194720507468,
+          "criticalUnknownRatio": 1,
+          "observedObstacles": 1,
+          "closestOverlap": null,
+          "stability": 0.7142857142857143,
+          "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 16m 짧습니다.",
+          "dominantFactors": [
+            "연결 근거",
+            "거리·시간"
+          ],
+          "decisiveUnknowns": [
+            "entrance",
+            "slope",
+            "steps",
+            "width",
+            "kerb"
+          ]
+        },
+        "endpointEvidence": {
+          "origin": {
+            "status": "verified_osm_topology",
+            "representativePoint": [
+              126.9368064,
+              37.5604517
+            ],
+            "entrancePoint": [
+              126.9368064,
+              37.5604517
+            ],
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "5799952872",
+            "entranceToSnapMeters": null,
+            "documentedOuterWidth": null
+          },
+          "destination": {
+            "status": "verified_osm_topology",
+            "representativePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "entrancePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "13754452392",
+            "entranceToSnapMeters": null,
+            "documentedOuterWidth": null
+          }
+        },
+        "coverage": {
+          "totalEvaluatedMeters": 370.560312,
+          "meters": {
+            "slope": 0,
+            "kerb": 0,
+            "width": 0,
+            "surface": 0,
+            "smoothness": 0,
+            "steps": 0,
+            "crossing": 0,
+            "entrance": 4.494874,
+            "elevator": 0
+          },
+          "metersWithAnEvaluableAttribute": 4.494874,
+          "attributeCoverage": {
+            "slope": 0,
+            "kerb": 0,
+            "width": 0,
+            "surface": 0,
+            "smoothness": 0,
+            "steps": 0,
+            "crossing": 0,
+            "entrance": 0.012129939052944235,
+            "elevator": 0
+          },
+          "criticalDocumentedSegments": 0,
+          "criticalSegments": 1,
+          "unknownDistanceRatio": 1,
+          "aggregateInformationCoverage": 0.093555897073756
+        }
+      },
+      {
+        "id": "phase55:123432894:27-123432894:26-123432894:25-123432894:24-123432894:23-123432894:22-123432894:21-123432894:20-123432894:19-123432894:18-123432894:17-123432894:16-123432894:15-123432894:14-123432894:13-123432894:12-123432894:11-1422604406:0-1422604407:0-1359826170:1-1368560379:1-1444557739:0-1444557739:1-1502774573:0",
+        "meters": 387.041738,
+        "seconds": 484,
+        "ranking": {
+          "grade": "A",
+          "rank": 2,
+          "score": 38.4,
+          "coverage": 0.1059612530318137,
+          "unknownRatio": 1,
+          "criticalCount": 1,
+          "comparisonUncertain": true,
+          "knownRisk": 0.36556094507047715,
+          "criticalUnknownRatio": 1,
+          "observedObstacles": 1,
+          "closestOverlap": 0.6780523805901946,
+          "stability": 0.2857142857142857,
+          "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 18m 깁니다.",
+          "dominantFactors": [
+            "연결 근거",
+            "거리·시간"
+          ],
+          "decisiveUnknowns": [
+            "entrance",
+            "slope",
+            "steps",
+            "width",
+            "kerb"
+          ]
+        },
+        "endpointEvidence": {
+          "origin": {
+            "status": "verified_osm_topology",
+            "representativePoint": [
+              126.9368064,
+              37.5604517
+            ],
+            "entrancePoint": [
+              126.9368064,
+              37.5604517
+            ],
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "5799952872",
+            "entranceToSnapMeters": null,
+            "documentedOuterWidth": null
+          },
+          "destination": {
+            "status": "verified_osm_topology",
+            "representativePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "entrancePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "13754452392",
+            "entranceToSnapMeters": null,
+            "documentedOuterWidth": null
+          }
+        },
+        "coverage": {
+          "totalEvaluatedMeters": 387.041738,
+          "meters": {
+            "slope": 0,
+            "kerb": 0,
+            "width": 0,
+            "surface": 0,
+            "smoothness": 0,
+            "steps": 0,
+            "crossing": 0,
+            "entrance": 4.494874,
+            "elevator": 0
+          },
+          "metersWithAnEvaluableAttribute": 4.494874,
+          "attributeCoverage": {
+            "slope": 0,
+            "kerb": 0,
+            "width": 0,
+            "surface": 0,
+            "smoothness": 0,
+            "steps": 0,
+            "crossing": 0,
+            "entrance": 0.011613408991047887,
+            "elevator": 0
+          },
+          "criticalDocumentedSegments": 0,
+          "criticalSegments": 1,
+          "unknownDistanceRatio": 1,
+          "aggregateInformationCoverage": 0.1059612530318137
+        }
+      },
+      {
+        "id": "phase55:123432894:27-1436636965:0-1432487591:0-1443390481:0-1356777128:0-1356777128:1-1356777128:2-1356777128:3-1356777128:4-1356777128:5-1356777128:6-1356624346:1-1452267095:0-1432482834:0-1382174601:0-1382174601:1-1382174601:2-1382174601:3-1382174601:4-1382174601:5-1382174601:6-1356624341:0-1446200734:0-1444557739:2-1502774573:0",
+        "meters": 369.172597,
+        "seconds": 462,
+        "ranking": {
+          "grade": "A",
+          "rank": 3,
+          "score": 37.9,
+          "coverage": 0.04452791605518569,
+          "unknownRatio": 1,
+          "criticalCount": 1,
+          "comparisonUncertain": true,
+          "knownRisk": 0.36595112073689484,
+          "criticalUnknownRatio": 1,
+          "observedObstacles": 1,
+          "closestOverlap": 0.3012181061045079,
+          "stability": 0,
+          "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 16m 짧습니다.",
+          "dominantFactors": [
+            "연결 근거",
+            "거리·시간"
+          ],
+          "decisiveUnknowns": [
+            "entrance",
+            "slope",
+            "steps",
+            "width",
+            "kerb"
+          ]
+        },
+        "endpointEvidence": {
+          "origin": {
+            "status": "verified_osm_topology",
+            "representativePoint": [
+              126.9368064,
+              37.5604517
+            ],
+            "entrancePoint": [
+              126.9368064,
+              37.5604517
+            ],
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "5799952872",
+            "entranceToSnapMeters": null,
+            "documentedOuterWidth": null
+          },
+          "destination": {
+            "status": "verified_osm_topology",
+            "representativePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "entrancePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "13754452392",
+            "entranceToSnapMeters": null,
+            "documentedOuterWidth": null
+          }
+        },
+        "coverage": {
+          "totalEvaluatedMeters": 369.172597,
+          "meters": {
+            "slope": 0,
+            "kerb": 0,
+            "width": 0,
+            "surface": 95.824116,
+            "smoothness": 0,
+            "steps": 0,
+            "crossing": 0,
+            "entrance": 4.494874,
+            "elevator": 0
+          },
+          "metersWithAnEvaluableAttribute": 100.31899,
+          "attributeCoverage": {
+            "slope": 0,
+            "kerb": 0,
+            "width": 0,
+            "surface": 0.2595645418394909,
+            "smoothness": 0,
+            "steps": 0,
+            "crossing": 0,
+            "entrance": 0.012175535336389012,
+            "elevator": 0
+          },
+          "criticalDocumentedSegments": 0,
+          "criticalSegments": 1,
+          "unknownDistanceRatio": 1,
+          "aggregateInformationCoverage": 0.04452791605518569
+        }
+      }
+    ],
+    "afterEvidence": [
+      {
+        "id": "phase55:123432894:27-123432894:26-123432894:25-123432894:24-123432894:23-123432894:22-123432894:21-123432894:20-123432894:19-123432894:18-123432894:17-123432894:16-123432894:15-123432894:14-123432894:13-1432749012:0-1432749009:0-1382174601:6-1356624341:0-1446200734:0-1444557739:2-1502774573:0",
+        "meters": 370.560312,
+        "seconds": 464,
+        "ranking": {
+          "grade": "A",
+          "rank": 1,
+          "score": 38.8,
+          "coverage": 0.093555897073756,
+          "unknownRatio": 1,
+          "criticalCount": 1,
+          "comparisonUncertain": true,
+          "knownRisk": 0.3659194720507468,
+          "criticalUnknownRatio": 1,
+          "observedObstacles": 1,
+          "closestOverlap": null,
+          "stability": 0.7142857142857143,
+          "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 16m 짧습니다.",
+          "dominantFactors": [
+            "연결 근거",
+            "거리·시간"
+          ],
+          "decisiveUnknowns": [
+            "entrance",
+            "slope",
+            "steps",
+            "width",
+            "kerb"
+          ]
+        },
+        "endpointEvidence": {
+          "origin": {
+            "status": "verified_osm_topology",
+            "representativePoint": [
+              126.9368064,
+              37.5604517
+            ],
+            "entrancePoint": [
+              126.9368064,
+              37.5604517
+            ],
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "5799952872",
+            "entranceToSnapMeters": null,
+            "documentedOuterWidth": null
+          },
+          "destination": {
+            "status": "verified_osm_topology",
+            "representativePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "entrancePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "13754452392",
+            "entranceToSnapMeters": null,
+            "documentedOuterWidth": null
+          }
+        },
+        "coverage": {
+          "totalEvaluatedMeters": 370.560312,
+          "meters": {
+            "slope": 0,
+            "kerb": 0,
+            "width": 0,
+            "surface": 0,
+            "smoothness": 0,
+            "steps": 0,
+            "crossing": 0,
+            "entrance": 4.494874,
+            "elevator": 0
+          },
+          "metersWithAnEvaluableAttribute": 4.494874,
+          "attributeCoverage": {
+            "slope": 0,
+            "kerb": 0,
+            "width": 0,
+            "surface": 0,
+            "smoothness": 0,
+            "steps": 0,
+            "crossing": 0,
+            "entrance": 0.012129939052944235,
+            "elevator": 0
+          },
+          "criticalDocumentedSegments": 0,
+          "criticalSegments": 1,
+          "unknownDistanceRatio": 1,
+          "aggregateInformationCoverage": 0.093555897073756
+        }
+      },
+      {
+        "id": "phase55:123432894:27-123432894:26-123432894:25-123432894:24-123432894:23-123432894:22-123432894:21-123432894:20-123432894:19-123432894:18-123432894:17-123432894:16-123432894:15-123432894:14-123432894:13-123432894:12-123432894:11-1422604406:0-1422604407:0-1359826170:1-1368560379:1-1444557739:0-1444557739:1-1502774573:0",
+        "meters": 387.041738,
+        "seconds": 484,
+        "ranking": {
+          "grade": "A",
+          "rank": 2,
+          "score": 38.4,
+          "coverage": 0.1059612530318137,
+          "unknownRatio": 1,
+          "criticalCount": 1,
+          "comparisonUncertain": true,
+          "knownRisk": 0.36556094507047715,
+          "criticalUnknownRatio": 1,
+          "observedObstacles": 1,
+          "closestOverlap": 0.6780523805901946,
+          "stability": 0.2857142857142857,
+          "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 18m 깁니다.",
+          "dominantFactors": [
+            "연결 근거",
+            "거리·시간"
+          ],
+          "decisiveUnknowns": [
+            "entrance",
+            "slope",
+            "steps",
+            "width",
+            "kerb"
+          ]
+        },
+        "endpointEvidence": {
+          "origin": {
+            "status": "verified_osm_topology",
+            "representativePoint": [
+              126.9368064,
+              37.5604517
+            ],
+            "entrancePoint": [
+              126.9368064,
+              37.5604517
+            ],
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "5799952872",
+            "entranceToSnapMeters": null,
+            "documentedOuterWidth": null
+          },
+          "destination": {
+            "status": "verified_osm_topology",
+            "representativePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "entrancePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "13754452392",
+            "entranceToSnapMeters": null,
+            "documentedOuterWidth": null
+          }
+        },
+        "coverage": {
+          "totalEvaluatedMeters": 387.041738,
+          "meters": {
+            "slope": 0,
+            "kerb": 0,
+            "width": 0,
+            "surface": 0,
+            "smoothness": 0,
+            "steps": 0,
+            "crossing": 0,
+            "entrance": 4.494874,
+            "elevator": 0
+          },
+          "metersWithAnEvaluableAttribute": 4.494874,
+          "attributeCoverage": {
+            "slope": 0,
+            "kerb": 0,
+            "width": 0,
+            "surface": 0,
+            "smoothness": 0,
+            "steps": 0,
+            "crossing": 0,
+            "entrance": 0.011613408991047887,
+            "elevator": 0
+          },
+          "criticalDocumentedSegments": 0,
+          "criticalSegments": 1,
+          "unknownDistanceRatio": 1,
+          "aggregateInformationCoverage": 0.1059612530318137
+        }
+      },
+      {
+        "id": "phase55:123432894:27-1436636965:0-1432487591:0-1443390481:0-1356777128:0-1356777128:1-1356777128:2-1356777128:3-1356777128:4-1356777128:5-1356777128:6-1356624346:1-1452267095:0-1432482834:0-1382174601:0-1382174601:1-1382174601:2-1382174601:3-1382174601:4-1382174601:5-1382174601:6-1356624341:0-1446200734:0-1444557739:2-1502774573:0",
+        "meters": 369.172597,
+        "seconds": 462,
+        "ranking": {
+          "grade": "A",
+          "rank": 3,
+          "score": 37.9,
+          "coverage": 0.04452791605518569,
+          "unknownRatio": 1,
+          "criticalCount": 1,
+          "comparisonUncertain": true,
+          "knownRisk": 0.36595112073689484,
+          "criticalUnknownRatio": 1,
+          "observedObstacles": 1,
+          "closestOverlap": 0.3012181061045079,
+          "stability": 0,
+          "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 16m 짧습니다.",
+          "dominantFactors": [
+            "연결 근거",
+            "거리·시간"
+          ],
+          "decisiveUnknowns": [
+            "entrance",
+            "slope",
+            "steps",
+            "width",
+            "kerb"
+          ]
+        },
+        "endpointEvidence": {
+          "origin": {
+            "status": "verified_osm_topology",
+            "representativePoint": [
+              126.9368064,
+              37.5604517
+            ],
+            "entrancePoint": [
+              126.9368064,
+              37.5604517
+            ],
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "5799952872",
+            "entranceToSnapMeters": null,
+            "documentedOuterWidth": null
+          },
+          "destination": {
+            "status": "verified_osm_topology",
+            "representativePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "entrancePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "13754452392",
+            "entranceToSnapMeters": null,
+            "documentedOuterWidth": null
+          }
+        },
+        "coverage": {
+          "totalEvaluatedMeters": 369.172597,
+          "meters": {
+            "slope": 0,
+            "kerb": 0,
+            "width": 0,
+            "surface": 95.824116,
+            "smoothness": 0,
+            "steps": 0,
+            "crossing": 0,
+            "entrance": 4.494874,
+            "elevator": 0
+          },
+          "metersWithAnEvaluableAttribute": 100.31899,
+          "attributeCoverage": {
+            "slope": 0,
+            "kerb": 0,
+            "width": 0,
+            "surface": 0.2595645418394909,
+            "smoothness": 0,
+            "steps": 0,
+            "crossing": 0,
+            "entrance": 0.012175535336389012,
+            "elevator": 0
+          },
+          "criticalDocumentedSegments": 0,
+          "criticalSegments": 1,
+          "unknownDistanceRatio": 1,
+          "aggregateInformationCoverage": 0.04452791605518569
+        }
+      }
+    ],
+    "matchedComparisons": [
+      {
+        "routeId": "phase55:123432894:27-123432894:26-123432894:25-123432894:24-123432894:23-123432894:22-123432894:21-123432894:20-123432894:19-123432894:18-123432894:17-123432894:16-123432894:15-123432894:14-123432894:13-1432749012:0-1432749009:0-1382174601:6-1356624341:0-1446200734:0-1444557739:2-1502774573:0",
+        "deltaEvidenceMeters": 0,
+        "deltaByAttribute": {
+          "slope": 0,
+          "kerb": 0,
+          "width": 0,
+          "surface": 0,
+          "smoothness": 0,
+          "steps": 0,
+          "crossing": 0,
+          "entrance": 0,
+          "elevator": 0
+        },
+        "deltaUnknownRatio": 0
+      },
+      {
+        "routeId": "phase55:123432894:27-123432894:26-123432894:25-123432894:24-123432894:23-123432894:22-123432894:21-123432894:20-123432894:19-123432894:18-123432894:17-123432894:16-123432894:15-123432894:14-123432894:13-123432894:12-123432894:11-1422604406:0-1422604407:0-1359826170:1-1368560379:1-1444557739:0-1444557739:1-1502774573:0",
+        "deltaEvidenceMeters": 0,
+        "deltaByAttribute": {
+          "slope": 0,
+          "kerb": 0,
+          "width": 0,
+          "surface": 0,
+          "smoothness": 0,
+          "steps": 0,
+          "crossing": 0,
+          "entrance": 0,
+          "elevator": 0
+        },
+        "deltaUnknownRatio": 0
+      },
+      {
+        "routeId": "phase55:123432894:27-1436636965:0-1432487591:0-1443390481:0-1356777128:0-1356777128:1-1356777128:2-1356777128:3-1356777128:4-1356777128:5-1356777128:6-1356624346:1-1452267095:0-1432482834:0-1382174601:0-1382174601:1-1382174601:2-1382174601:3-1382174601:4-1382174601:5-1382174601:6-1356624341:0-1446200734:0-1444557739:2-1502774573:0",
+        "deltaEvidenceMeters": 0,
+        "deltaByAttribute": {
+          "slope": 0,
+          "kerb": 0,
+          "width": 0,
+          "surface": 0,
+          "smoothness": 0,
+          "steps": 0,
+          "crossing": 0,
+          "entrance": 0,
+          "elevator": 0
+        },
+        "deltaUnknownRatio": 0
+      }
+    ],
+    "candidatesBefore": 3,
+    "candidatesAfter": 3,
+    "addedVerifiedConnection": false,
+    "failures": [],
+    "rawReasons": [],
+    "localFailures": [],
+    "providersAttempted": 0,
+    "rawRankingRejections": [],
+    "httpElapsedMs": [
+      157.8238999999994
+    ],
+    "routeCountAtRanking": 5
+  }
+}

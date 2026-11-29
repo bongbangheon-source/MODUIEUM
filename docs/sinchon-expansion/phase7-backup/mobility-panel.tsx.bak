@@ -1,0 +1,129 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { ArrowUp, MapPin, MessageCircle, Sparkles } from "lucide-react";
+import { explainRoute, routeFailures, validateConditions, type Conditions } from "./mobility-chat";
+import type { planRoute } from "./routing";
+import type { Point } from "./network";
+
+type Turn = {id:number; kind:"user"|"assistant"; text:string; conditions?:Conditions};
+type Comparison = {conditions:Conditions; result?:ReturnType<typeof planRoute>};
+const bool = (value:boolean|null) => value===null ? "미지정" : value ? "예" : "아니요";
+
+export function MobilityPanel({selected,conditions,comparison,current,question,onApply,onClear,onShow,onMap}: {
+  selected:{start?:Point; end?:Point};conditions:Conditions;
+  comparison:{solo:Comparison;accompanied:Comparison};current?:ReturnType<typeof planRoute>;question?:string;
+  onApply(previous:Conditions,next:Conditions):void;onClear():void;onShow(index:number):void;onMap():void;
+}) {
+  const [message,setMessage]=useState("");
+  const [turns,setTurns]=useState<Turn[]>([]);
+  const [busy,setBusy]=useState(false);
+  const [error,setError]=useState("");
+  const [retryAt,setRetryAt]=useState(0);
+  const active = useRef<AbortController|null>(null);
+  const sequence = useRef(0);
+  const log = useRef<HTMLDivElement>(null);
+  useEffect(()=>()=>active.current?.abort(),[]);
+  useEffect(()=>{if(log.current) log.current.scrollTop=log.current.scrollHeight;},[turns,busy]);
+  const add = (turn:Omit<Turn,"id">) => {
+    const id=++sequence.current;
+    setTurns(existing=>[...existing.slice(-19),{...turn,id}]);
+  };
+
+  const send = async () => {
+    const text=message.trim();
+    if (!text || active.current) return;
+    if (Date.now()<retryAt) {setError("요청 제한 시간 이후에 다시 시도해 주세요.");return;}
+    const controller=new AbortController();
+    active.current=controller;
+    setBusy(true);setError("");setMessage("");
+    add({kind:"user",text});
+    try {
+      const response=await fetch("/api/mobility",{
+        method:"POST",cache:"no-store",signal:controller.signal,
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({message:text,previous:conditions,
+          pendingSlope:conditions.avoidSteep===true&&conditions.maxSlope===null}),
+      });
+      const body=await response.json();
+      if (!response.ok) {
+        const wait=Number(response.headers.get("retry-after"));
+        if (response.status===429&&wait>0) setRetryAt(Date.now()+wait*1000);
+        throw new Error(typeof body.error==="string"?body.error:"이동 조건을 분석하지 못했어요.");
+      }
+      const next=validateConditions(body.conditions);
+      if (!next) throw new Error("조건 형식이 올바르지 않아 적용하지 않았어요.");
+      if (controller.signal.aborted) return;
+      onApply(conditions,next);
+      add({kind:"assistant",text:"추출한 조건을 경로 탐색에 반영했어요. 아래에서 현재 지도 지점과 계산 결과를 확인하세요.",conditions:next});
+    } catch (failure) {
+      if (!controller.signal.aborted) {
+        setMessage(existing=>existing||text);
+        setError(failure instanceof Error&&failure.message ? failure.message : "이동 조건을 분석하지 못했어요.");
+      }
+    } finally {
+      if (active.current===controller) {active.current=null;setBusy(false);}
+    }
+  };
+  const clear=()=>{
+    active.current?.abort();active.current=null;setBusy(false);
+    setTurns([]);setMessage("");setError("");onClear();
+  };
+  const scenario={solo:comparison.solo.conditions,accompanied:comparison.accompanied.conditions};
+  const outcome=(value:Comparison)=>{
+    const result=value.result;
+    return result?.primary ? result.primary.distance.toFixed(1)+"m · "+(result.primary.level==="candidate"?"미확인 후보":"조건 충족")
+      : result?.reason ? routeFailures[result.reason] : "지점 또는 조건 확인 필요";
+  };
+
+  return <section id="chat-pane" className="chat mobility-chat" aria-labelledby="chat-title" aria-busy={busy}>
+    <div className="section-top"><div className="section-icon lavender"><Sparkles size={18}/></div>
+      <h2 id="chat-title" tabIndex={-1}>AI 이동 조건</h2>
+      {turns.length>0&&<button className="chat-clear" onClick={clear}>대화 지우기</button>}
+    </div>
+    <div className="chat-context" aria-label="채팅이 사용하는 지도 지점">
+      <span><b>출발지</b> {selected.start?.name??"미선택"}</span>
+      <span><b>목적지</b> {selected.end?.name??"미선택"}</span>
+    </div>
+    <div className="chat-log" ref={log} role="log" aria-label="이동 대화" aria-live="polite">
+      {!turns.length && <div className="chat-empty">
+        <div className="chat-symbol"><MessageCircle size={28} strokeWidth={1.5}/></div>
+        <h3>어떻게 이동할까요?</h3>
+        <p>출발지와 목적지, 계단 회피처럼 필요한 이동 조건을 알려주세요.</p>
+        <button className="chat-example" onClick={()=>setMessage("계단 없는 길로 가고 싶어")}>계단 없는 길로 가고 싶어</button>
+      </div>}
+      {turns.map(turn=><article key={turn.id} className={"chat-turn "+turn.kind}>
+        <p>{turn.text}</p>
+        {turn.conditions&&<details><summary>추출한 이동 조건</summary><pre>{JSON.stringify(turn.conditions,null,2)}</pre></details>}
+      </article>)}
+      {busy&&<p className="chat-working">이동 조건을 분석하고 있어요.</p>}
+    </div>
+    {error&&<p className="route-message" role="alert">{error}</p>}
+    {turns.some(turn=>turn.conditions)&&<div className="chat-current" aria-label="현재 경로 결과">
+      <p role="status">{current?.primary ? explainRoute(current.primary) : current?.reason ? routeFailures[current.reason] : question}</p>
+      {[current?.primary,current?.alternative].map((route,i)=>route&&<button type="button" className="chat-route" key={i} onClick={()=>onShow(i)}>
+        <MapPin size={14}/>{i?"대안":"계산 경로"} · {route.distance.toFixed(1)}m 지도에 표시
+      </button>)}
+    </div>}
+    <details className="travel-comparison">
+      <summary>혼자 이동 · 동행 비교</summary>
+      <table><thead><tr><th scope="col">이동 조건</th><th scope="col">혼자</th><th scope="col">동행</th></tr></thead>
+        <tbody>{([
+          ["휠체어",bool(scenario.solo.wheelchair),bool(scenario.accompanied.wheelchair)],
+          ["계단 회피",bool(scenario.solo.avoidSteps),bool(scenario.accompanied.avoidSteps)],
+          ["가파른 길 회피",bool(scenario.solo.avoidSteep),bool(scenario.accompanied.avoidSteep)],
+          ["최대 경사",scenario.solo.maxSlope===null?"미지정":scenario.solo.maxSlope+"%",scenario.accompanied.maxSlope===null?"미지정":scenario.accompanied.maxSlope+"%"],
+          ["최대 거리",scenario.solo.maxDistance===null?"미지정":scenario.solo.maxDistance+"m",scenario.accompanied.maxDistance===null?"미지정":scenario.accompanied.maxDistance+"m"],
+          ["경로 결과",outcome(comparison.solo),outcome(comparison.accompanied)],
+        ]).map(([label,solo,companion])=><tr key={label}><th scope="row">{label}</th><td>{solo}</td><td>{companion}</td></tr>)}</tbody>
+      </table>
+      <p>각 이동 방식의 조건은 이동 조건 패널에서 따로 설정할 수 있어요. 동행 여부 자체는 통행 제한을 변경하지 않아요.</p>
+    </details>
+    <form className="compose" onSubmit={e=>{e.preventDefault();void send();}}>
+      <input aria-label="이동 요청" placeholder="이동 요청을 입력하세요" maxLength={1600} value={message} onChange={e=>setMessage(e.target.value)}/>
+      <button type="submit" disabled={busy||!message.trim()} aria-label="이동 요청 보내기"><ArrowUp size={18}/></button>
+    </form>
+    <button className="back-map" onClick={onMap}>지도로 돌아가기</button>
+    <p className="chat-privacy">분석에는 현재 메시지와 이전 이동 조건을 전송합니다. 이 앱은 대화를 저장하지 않습니다.</p>
+  </section>;
+}

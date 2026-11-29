@@ -1,0 +1,29 @@
+{
+  "phase11_5PriorityRows": 39,
+  "targeted": [
+    {
+      "position": [
+        126.93695,
+        37.559963
+      ],
+      "nearbyOsmEdgeIdsForReview": [
+        "1182081723:4",
+        "1182081723:5"
+      ],
+      "exactIdentityMatchedSlope": {},
+      "physicalSlopeFieldVerified": false
+    },
+    {
+      "position": [
+        126.936972,
+        37.557714
+      ],
+      "nearbyOsmEdgeIdsForReview": [
+        "1471868180:5",
+        "1471868182:1"
+      ],
+      "exactIdentityMatchedSlope": {},
+      "physicalSlopeFieldVerified": false
+    }
+  ]
+}

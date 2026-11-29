@@ -1,0 +1,296 @@
+"use client";
+
+import { useEffect, useMemo, useRef, useState } from "react";
+import { LocateFixed, Minus, Plus } from "lucide-react";
+import { CENTER, lane, lanes, nearest, type Edge, type Network, type Point, type Position } from "./network";
+
+import type { Simulation } from "./simulation";
+import type { Route } from "./routing";
+
+const laneOrder = {unknown:0,walk:1,steps:2};
+const accessColor=(state:string)=>state==="verified_accessible"?"#087557":"#a35c09";
+const routeColor = (route: Route) => route.level === "candidate" ? "#a35c09" : "#5143b3";
+type Coord = { getLat(): number; getLng(): number };
+type Overlay = { setMap(map: KakaoMap | null): void };
+type KakaoMap = { setCenter(point: Coord): void; getLevel(): number; setLevel(level: number): void; relayout(): void };
+type SDK = {
+  load(callback: () => void): void;
+  LatLng: new (lat: number, lng: number) => Coord;
+  Map: new (element: HTMLElement, options: { center: Coord; level: number }) => KakaoMap;
+  Polyline: new (options: Record<string, unknown>) => Overlay;
+  CustomOverlay: new (options: Record<string, unknown>) => Overlay;
+  event: {
+    addListener(target: KakaoMap | Overlay, name: string, callback: (event: {latLng: Coord}) => void): void;
+    removeListener(target: KakaoMap | Overlay, name: string, callback: (event: {latLng: Coord}) => void): void;
+    preventMap(): void;
+  };
+};
+type KakaoWindow = Window & { kakao?: { maps: SDK } };
+let sdkPromise: Promise<SDK> | undefined;
+
+function loadSDK(key: string) {
+  if (!sdkPromise) {
+    sdkPromise = new Promise<SDK>((resolve, reject) => {
+      const script = document.createElement("script");
+      const sdkUrl = new URL("https://dapi.kakao.com/v2/maps/sdk.js");
+      sdkUrl.search = new URLSearchParams({ appkey: key, autoload: "false" }).toString();
+      script.src = sdkUrl.href;
+      script.async = true;
+      const fail = () => {
+        window.clearTimeout(timer);
+        script.remove();
+        reject(new Error("카카오 지도 로딩에 실패했습니다. JavaScript 키, 등록된 웹 도메인 및 네트워크를 확인해 주세요."));
+      };
+      const timer = window.setTimeout(fail, 8500);
+      script.onerror = fail;
+      script.onload = () => {
+        const maps = (window as KakaoWindow).kakao?.maps;
+        if (!maps?.load) { fail(); return; }
+        maps.load(() => {
+          window.clearTimeout(timer);
+          resolve(maps);
+        });
+      };
+      document.head.append(script);
+    }).catch(error => { sdkPromise = undefined; throw error; });
+  }
+  return sdkPromise;
+}
+
+const project = ([x,y]: Position) => [500 + (x - CENTER[0]) * 55_000, 390 - (y - CENTER[1]) * 69_000];
+const unproject = (x: number, y: number): Position => [CENTER[0] + (x-500)/55_000, CENTER[1] - (y-390)/69_000];
+
+export default function CampusMap({kakaoKey, data, filters, endpoints, route, simulation, onPoint, onEdge}: {
+  kakaoKey: string; data?: Network; filters: Record<keyof typeof lanes, boolean>;
+  endpoints: [Point | undefined, Point | undefined]; route?: Route; simulation?: Simulation;
+  onPoint(point: Point): void; onEdge(edge: Edge): void;
+}) {
+  const container = useRef<HTMLDivElement>(null);
+  const [instance, setInstance] = useState<{sdk: SDK; map: KakaoMap}>();
+  const [error, setError] = useState("");
+  const [attempt, setAttempt] = useState(0);
+  const [zoom, setZoom] = useState(1);
+  const [center, setCenter] = useState<Position>(CENTER);
+  const points = useMemo(() => new Map(data?.points.map(point => [point.id, point])), [data]);
+  const paths = useMemo(() => data?.edges.flatMap(edge => {
+    const a = points.get(edge.from), b = points.get(edge.to);
+    return a && b && filters[lane(edge)] ? [{edge, a, b}] : [];
+  }) ?? [], [data, points, filters]);
+
+  useEffect(() => {
+    if (!kakaoKey) return;
+    let alive = true;
+    let observer: ResizeObserver | undefined;
+    let cancelTiles: (() => void) | undefined;
+    loadSDK(kakaoKey).then(sdk => {
+      if (!alive || !container.current) return;
+      const element = container.current;
+      const map = new sdk.Map(element, {center: new sdk.LatLng(CENTER[1], CENTER[0]), level: 4});
+      observer = new ResizeObserver(() => {
+        if (element.clientWidth && element.clientHeight) map.relayout();
+      });
+      observer.observe(element);
+      const ready = () => {
+        cancelTiles?.();
+        if (alive) setInstance({sdk, map});
+      };
+      const timer = window.setTimeout(() => {
+        cancelTiles?.();
+        observer?.disconnect();
+        element.replaceChildren();
+        if (alive) setError("카카오 지도 타일을 불러오지 못했습니다. 네트워크를 확인해 주세요.");
+      }, 8500);
+      cancelTiles = () => {
+        window.clearTimeout(timer);
+        sdk.event.removeListener(map, "tilesloaded", ready);
+      };
+      sdk.event.addListener(map, "tilesloaded", ready);
+    }).catch(() => {
+      if (alive) setError("카카오 지도 로딩에 실패했습니다. JavaScript 키, 등록된 웹 도메인 및 네트워크를 확인해 주세요.");
+    });
+    return () => { alive = false; cancelTiles?.(); observer?.disconnect(); };
+  }, [kakaoKey, attempt]);
+
+  useEffect(() => {
+    if (!instance || !data) return;
+    const {sdk, map} = instance;
+    const latlng = (p: Position) => new sdk.LatLng(p[1],p[0]);
+    const shapes = paths.map(({edge,a,b}) => {
+      const type = lane(edge);
+      const shape = new sdk.Polyline({map, path: [latlng(a.position), latlng(b.position)],
+        strokeWeight: type === "steps" ? 5 : 3, strokeColor: lanes[type].color,
+        strokeOpacity: .91, strokeStyle: type === "unknown" ? "shortdash" : "solid",
+        zIndex: type === "steps" ? 3 : type === "walk" ? 2 : 1 });
+      const click = (event: {latLng: Coord}) => {
+        sdk.event.preventMap();
+        const p = nearest([a,b], [event.latLng.getLng(), event.latLng.getLat()], 8);
+        if (p) onPoint(p); else onEdge(edge);
+      };
+      sdk.event.addListener(shape,"click",click);
+      return {shape,click};
+    });
+    const click = ({latLng}: {latLng: Coord}) => {
+      const target = nearest(data.points,[latLng.getLng(),latLng.getLat()]);
+      if (target) onPoint(target);
+    };
+    sdk.event.addListener(map,"click",click);
+    const buildings = data.points.filter(p => p.kind === "building").map(point => {
+      const content = document.createElement("button");
+      content.className = "building-pin";
+      content.textContent = point.name;
+      content.type = "button";
+      content.onclick = event => { event.stopPropagation(); sdk.event.preventMap(); onPoint(point); };
+      return new sdk.CustomOverlay({map, position: latlng(point.position), content, yAnchor: 1});
+    });
+    return () => {
+      sdk.event.removeListener(map,"click",click);
+      for (const {shape,click: handler} of shapes) {
+        sdk.event.removeListener(shape,"click",handler);
+        shape.setMap(null);
+      }
+      buildings.forEach(marker => marker.setMap(null));
+    };
+  }, [instance, paths, data, onPoint, onEdge]);
+
+  useEffect(() => {
+    if (!instance) return;
+    const {sdk,map} = instance;
+    const markers = endpoints.flatMap((point,index) => {
+      if (!point) return [];
+      const content = document.createElement("span");
+      content.className = "endpoint-pin " + (index ? "end" : "start");
+      content.textContent = index ? "도" : "출";
+      return [new sdk.CustomOverlay({map, position: new sdk.LatLng(point.position[1],point.position[0]), content, zIndex: 5})];
+    });
+    return () => markers.forEach(marker => marker.setMap(null));
+  }, [endpoints, instance]);
+
+  const routeLegs=useMemo(()=>{
+    if(!route?.uncertainty)return;
+    const byId=new Map(data?.edges.map(edge=>[edge.id,edge]));
+    return route.segments.flatMap((segment,index)=>{
+      const edge=byId.get(segment.id);
+      return edge&&segment.evidence?[{edge,state:segment.evidence.state,positions:[route.positions[index],route.positions[index+1]]}]:[];
+    });
+  },[route,data]);
+  useEffect(() => {
+    if (!instance || !route) return;
+    const {sdk,map} = instance;
+    if(routeLegs){
+      const layers=routeLegs.map(leg=>{
+        const shape=new sdk.Polyline({map,path:leg.positions.map(([x,y])=>new sdk.LatLng(y,x)),strokeWeight:7,
+          strokeColor:accessColor(leg.state),strokeStyle:leg.state==="unknown"?"shortdash":"solid",strokeOpacity:.98,zIndex:10});
+        const activate=()=>{sdk.event.preventMap();onEdge(leg.edge);};
+        sdk.event.addListener(shape,"click",activate);
+        return {shape,activate};
+      });
+      return ()=>layers.forEach(({shape,activate})=>{sdk.event.removeListener(shape,"click",activate);shape.setMap(null);});
+    }
+    const path = route.positions.map(([x,y])=>new sdk.LatLng(y,x));
+    const shape = new sdk.Polyline({
+      map, path, strokeWeight: 7, strokeColor: routeColor(route), strokeOpacity: .98,
+      strokeStyle: route.level === "candidate" ? "shortdash" : "solid", zIndex: 10,
+    });
+    return () => shape.setMap(null);
+  }, [instance, route, routeLegs, onEdge]);
+
+  useEffect(() => {
+    if (!instance || !simulation) return;
+    const {sdk,map} = instance;
+    const lines: {points:Position[];color:string;weight:number;style:string;zIndex:number}[] =
+      [{points:simulation.geometry,color:"#9c2c83",weight:5,style:"shortdash",zIndex:13}];
+    if (simulation.usesRamp && simulation.after.primary) lines.push({
+      points:simulation.after.primary.positions,color:"#05717c",weight:8,
+      style:simulation.after.primary.level==="candidate"?"shortdash":"solid",zIndex:12,
+    });
+    const shapes=lines.map(line=>new sdk.Polyline({map,path:line.points.map(([x,y])=>new sdk.LatLng(y,x)),
+      strokeWeight:line.weight,strokeStyle:line.style,strokeColor:line.color,strokeOpacity:.96,zIndex:line.zIndex}));
+    return ()=>shapes.forEach(shape=>shape.setMap(null));
+  },[instance,simulation]);
+
+  const [cx,cy] = project(center);
+  const view = [cx-500/zoom,cy-390/zoom,1000/zoom,780/zoom].join(" ");
+  const mapError = kakaoKey ? error : "카카오 지도 JavaScript 키가 설정되지 않았습니다.";
+  const sorted = useMemo(() => [...paths].sort((a,b) => laneOrder[lane(a.edge)] - laneOrder[lane(b.edge)]), [paths]);
+  const changeZoom = (increment: number) => {
+    if (instance) instance.map.setLevel(Math.max(1,Math.min(10,instance.map.getLevel()-increment)));
+    else setZoom(value => Math.max(.65, Math.min(4, value * (increment > 0 ? 1.32 : 1/1.32))));
+  };
+  const reset = () => {
+    if (instance) {
+      instance.map.setCenter(new instance.sdk.LatLng(CENTER[1],CENTER[0]));
+      instance.map.setLevel(4);
+    } else { setCenter(CENTER);setZoom(1); }
+  };
+
+  return <>
+    {!instance && <svg className="fallback-map" viewBox={view} preserveAspectRatio="xMidYMid slice" aria-label="로컬 보행 네트워크 지도"
+      onClick={event => {
+        if (!data) return;
+        const svg = event.currentTarget, matrix = svg.getScreenCTM();
+        if (!matrix) return;
+        const p = new DOMPoint(event.clientX,event.clientY).matrixTransform(matrix.inverse());
+        const target = nearest(data.points,unproject(p.x,p.y),16);
+        if (target) onPoint(target);
+      }}>
+      {sorted.map(({edge,a,b}) => {
+        const [x1,y1] = project(a.position), [x2,y2] = project(b.position), type=lane(edge);
+        return <line key={edge.id} data-edge-id={edge.id} x1={x1} y1={y1} x2={x2} y2={y2} stroke={lanes[type].color}
+          strokeWidth={type==="steps"?3:2} strokeDasharray={type==="unknown"?"4 3":undefined}
+          strokeOpacity={type==="unknown"?.76:.95} strokeLinecap="round" vectorEffect="non-scaling-stroke"
+          onClick={event => {
+            event.stopPropagation();
+            const matrix = event.currentTarget.ownerSVGElement?.getScreenCTM();
+            const p = matrix && new DOMPoint(event.clientX,event.clientY).matrixTransform(matrix.inverse());
+            const node = p && nearest([a,b],unproject(p.x,p.y),6);
+            if (node) onPoint(node); else onEdge(edge);
+          }} />;
+      })}
+      {simulation?.usesRamp&&simulation.after.primary&&<polyline aria-label="개선 후 가상 경로"
+        points={simulation.after.primary.positions.map(p=>project(p).join(",")).join(" ")}
+        fill="none" stroke="#05717c" strokeWidth={8} pointerEvents="none" vectorEffect="non-scaling-stroke"
+        strokeDasharray={simulation.after.primary.level==="candidate"?"8 4":undefined}/>}
+      {simulation&&<polyline aria-label="가상 경사로"
+        points={simulation.geometry.map(p=>project(p).join(",")).join(" ")}
+        fill="none" stroke="#9c2c83" strokeWidth={5} pointerEvents="none" vectorEffect="non-scaling-stroke" strokeDasharray="5 3"/>}
+      {routeLegs?.map(({edge,state,positions},index)=><polyline key={edge.id+":"+index}
+        aria-label={state==="unknown"?"접근성 미확인 경로 구간":"명시 가능 경로 구간"}
+        points={positions.map(p=>project(p).join(",")).join(" ")} fill="none" stroke={accessColor(state)} strokeWidth={7}
+        strokeDasharray={state==="unknown"?"7 4":undefined} vectorEffect="non-scaling-stroke" pointerEvents="stroke"
+        onClick={event=>{event.stopPropagation();onEdge(edge);}}/>)}
+      {route && !routeLegs && <polyline aria-label="계산한 경로" points={route.positions.map(p=>project(p).join(",")).join(" ")}
+        fill="none" stroke={routeColor(route)} strokeWidth={6}
+        strokeDasharray={route.level==="candidate"?"8 4":undefined}
+        strokeLinejoin="round" vectorEffect="non-scaling-stroke" pointerEvents="none"/>}
+      <g pointerEvents="none" className="campus-label">
+        <circle cx="500" cy="390" r="5" />
+        <text x="512" y="386">연세대학교</text><text x="512" y="404" className="campus-label-sub">신촌캠퍼스</text>
+      </g>
+      {data?.points.filter(p=>p.kind==="building").map(point => {
+        const [x,y] = project(point.position);
+        return <g key={point.id} role="button" tabIndex={0} aria-label={point.name} className="svg-building"
+          onKeyDown={event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();onPoint(point);}}}
+          onClick={event=>{event.stopPropagation();onPoint(point);}}>
+          <circle cx={x} cy={y} r={6}/><text x={x+9} y={y-6}>{point.name}</text>
+        </g>;
+      })}
+      {endpoints.map((point,index) => {
+        if (!point) return null;
+        const [x,y] = project(point.position);
+        return <g key={index} pointerEvents="none" className={index?"svg-end":"svg-start"}>
+          <circle cx={x} cy={y} r={10}/><text x={x} y={y+4} textAnchor="middle">{index?"도":"출"}</text>
+        </g>;
+      })}
+    </svg>}
+    <div ref={container} className={"kakao-map " + (instance ? "map-ready" : "")} aria-label="카카오 캠퍼스 지도" />
+    {!instance && <div className="basemap-status" role={mapError ? "status" : undefined}>
+      <strong>{mapError ? "로컬 보행 지도" : "카카오 지도 연결 중"}</strong>
+      {mapError && <><span>{mapError}</span>{kakaoKey && <button onClick={()=>{setError("");setAttempt(i=>i+1);}}>다시 시도</button>}</>}
+    </div>}
+    <div className="map-tools" aria-label="지도 조작">
+      <button type="button" aria-label="캠퍼스 중심으로 이동" title="캠퍼스 중심" onClick={reset}><LocateFixed size={19}/></button>
+      <button type="button" aria-label="지도 확대" title="확대" onClick={()=>changeZoom(1)}><Plus size={19}/></button>
+      <button type="button" aria-label="지도 축소" title="축소" onClick={()=>changeZoom(-1)}><Minus size={19}/></button>
+    </div>
+  </>;
+}

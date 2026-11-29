@@ -1,0 +1,1915 @@
+{
+  "noRoute": [
+    {
+      "id": "PLACE-2",
+      "origin": {
+        "id": "phase7:sogang",
+        "name": "서강대학교 정문",
+        "position": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "source": "기존 장소 근거"
+      },
+      "destination": {
+        "id": "osm:node:1585369995",
+        "name": "Cafe Grand",
+        "position": [
+          126.9232384,
+          37.5603958
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:46:16Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        354.55669999999736
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "ENTRANCE_SNAP_FAILED",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택한 위치와 이어지는 보행 접속점을 확인하지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.937925314256,
+            37.5516352233547
+          ],
+          "placeId": "phase7:sogang"
+        },
+        "destination": {
+          "position": [
+            126.9232384,
+            37.5603958
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-4",
+      "origin": {
+        "id": "phase7:ewha",
+        "name": "이대역 2호선 1번 출구",
+        "position": [
+          126.9456142,
+          37.5568458
+        ],
+        "source": "OpenStreetMap"
+      },
+      "destination": {
+        "id": "osm:node:4181423902",
+        "name": "Deux Copains",
+        "position": [
+          126.9218295,
+          37.5593683
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2019-05-18T07:51:08Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        420.9910999999993
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9456142,
+            37.5568458
+          ],
+          "placeId": "phase7:ewha"
+        },
+        "destination": {
+          "position": [
+            126.9218295,
+            37.5593683
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-6",
+      "origin": {
+        "id": "osm:node:1891008555",
+        "name": "Snow Mounteen",
+        "position": [
+          126.9248139,
+          37.5572672
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:45:15Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:1891008553",
+        "name": "Popeyes",
+        "position": [
+          126.9210391,
+          37.5552177
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2024-04-08T18:27:07Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        354.795900000001
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9248139,
+            37.5572672
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9210391,
+            37.5552177
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-7",
+      "origin": {
+        "id": "osm:node:4181423902",
+        "name": "Deux Copains",
+        "position": [
+          126.9218295,
+          37.5593683
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2019-05-18T07:51:08Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:1891008554",
+        "name": "Beluca's Table",
+        "position": [
+          126.9249266,
+          37.5573501
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:44:14Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        437.84150000000227
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9218295,
+            37.5593683
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9249266,
+            37.5573501
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-8",
+      "origin": {
+        "id": "osm:node:4684976215",
+        "name": "공차",
+        "position": [
+          126.9374235,
+          37.5604343
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-30T05:08:57Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:2637912677",
+        "name": "교동집",
+        "position": [
+          126.9236259,
+          37.5585615
+        ],
+        "category": "식당",
+        "address": "동교로 208",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-03-15T15:21:18Z",
+        "openingHours": "10:00-01:00"
+      },
+      "elapsedMs": [
+        360.3909999999996
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9374235,
+            37.5604343
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9236259,
+            37.5585615
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-9",
+      "origin": {
+        "id": "osm:node:1891008553",
+        "name": "Popeyes",
+        "position": [
+          126.9210391,
+          37.5552177
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2024-04-08T18:27:07Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:4427891398",
+        "name": "부를샘 학식당",
+        "position": [
+          126.9383502,
+          37.5630111
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-04-23T08:32:56Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        405.8864999999969
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9210391,
+            37.5552177
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9383502,
+            37.5630111
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-10",
+      "origin": {
+        "id": "osm:node:1891008554",
+        "name": "Beluca's Table",
+        "position": [
+          126.9249266,
+          37.5573501
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:44:14Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:2639771132",
+        "name": "GS25",
+        "position": [
+          126.9262904,
+          37.5453282
+        ],
+        "category": "상점",
+        "address": "토정로",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-01-11T17:58:56Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        363.71909999999843
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9249266,
+            37.5573501
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9262904,
+            37.5453282
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-11",
+      "origin": {
+        "id": "osm:node:2637912677",
+        "name": "교동집",
+        "position": [
+          126.9236259,
+          37.5585615
+        ],
+        "category": "식당",
+        "address": "동교로 208",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-03-15T15:21:18Z",
+        "openingHours": "10:00-01:00"
+      },
+      "destination": {
+        "id": "osm:node:4642118672",
+        "name": "GS25",
+        "position": [
+          126.9337536,
+          37.5637329
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-12T05:53:21Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        369.5092999999979
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9236259,
+            37.5585615
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9337536,
+            37.5637329
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-13",
+      "origin": {
+        "id": "osm:node:2639771132",
+        "name": "GS25",
+        "position": [
+          126.9262904,
+          37.5453282
+        ],
+        "category": "상점",
+        "address": "토정로",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-01-11T17:58:56Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:5743148451",
+        "name": "술퍼마켓",
+        "position": [
+          126.9250146,
+          37.5589052
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-04-10T13:00:10Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        350.9853000000003
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9262904,
+            37.5453282
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9250146,
+            37.5589052
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-14",
+      "origin": {
+        "id": "osm:node:4642118672",
+        "name": "GS25",
+        "position": [
+          126.9337536,
+          37.5637329
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-12T05:53:21Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:368602462",
+        "name": "연남치안센터",
+        "position": [
+          126.923646,
+          37.56033
+        ],
+        "category": "공공시설",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-11-25T11:43:26Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        1963.9040000000023
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "GRAPH_COMPONENT_DISCONNECTED",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "현재 보행망에서 두 접속점 사이의 연결이 확인되지 않았습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9337536,
+            37.5637329
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.923646,
+            37.56033
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-17",
+      "origin": {
+        "id": "osm:node:368602462",
+        "name": "연남치안센터",
+        "position": [
+          126.923646,
+          37.56033
+        ],
+        "category": "공공시설",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-11-25T11:43:26Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "oa23030:20155840439",
+        "name": "별정우체국연금관리단빌딩",
+        "position": [
+          126.9529893,
+          37.54597292
+        ],
+        "source": "서울시 시설 목록",
+        "category": "금융업소 등 일반업무시설",
+        "address": "서울특별시 마포구 마포대로130(공덕동)",
+        "dataUpdatedAt": "2026-11-29"
+      },
+      "elapsedMs": [
+        183.30879999999888
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.923646,
+            37.56033
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9529893,
+            37.54597292
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-19",
+      "origin": {
+        "id": "osm:node:368875791",
+        "name": "서울연세대학교우체국",
+        "position": [
+          126.9384341,
+          37.5639216
+        ],
+        "category": "우체국",
+        "address": "연세로 50",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-03-15T15:21:18Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "phase7:sogang",
+        "name": "서강대학교 정문",
+        "position": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "source": "기존 장소 근거"
+      },
+      "elapsedMs": [
+        206.75049999999464
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "ENTRANCE_SNAP_FAILED",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택한 위치와 이어지는 보행 접속점을 확인하지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9384341,
+            37.5639216
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.937925314256,
+            37.5516352233547
+          ],
+          "placeId": "phase7:sogang"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-20",
+      "origin": {
+        "id": "oa23030:20155840439",
+        "name": "별정우체국연금관리단빌딩",
+        "position": [
+          126.9529893,
+          37.54597292
+        ],
+        "source": "서울시 시설 목록",
+        "category": "금융업소 등 일반업무시설",
+        "address": "서울특별시 마포구 마포대로130(공덕동)",
+        "dataUpdatedAt": "2026-11-29"
+      },
+      "destination": {
+        "id": "phase7:sinchon",
+        "name": "신촌역 2호선 3번 출구",
+        "position": [
+          126.9370061,
+          37.5555878
+        ],
+        "source": "OpenStreetMap",
+        "entranceId": "3404915395"
+      },
+      "elapsedMs": [
+        170.18959999999788
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9529893,
+            37.54597292
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9370061,
+            37.5555878
+          ],
+          "entranceId": "3404915395",
+          "placeId": "phase7:sinchon"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-23",
+      "origin": {
+        "id": "phase7:sogang",
+        "name": "서강대학교 정문",
+        "position": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "source": "기존 장소 근거"
+      },
+      "destination": {
+        "id": "phase7:sinchon",
+        "name": "신촌역 2호선 3번 출구",
+        "position": [
+          126.9370061,
+          37.5555878
+        ],
+        "source": "OpenStreetMap",
+        "entranceId": "3404915395"
+      },
+      "elapsedMs": [
+        172.023199999996
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "ENTRANCE_SNAP_FAILED",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택한 위치와 이어지는 보행 접속점을 확인하지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.937925314256,
+            37.5516352233547
+          ],
+          "placeId": "phase7:sogang"
+        },
+        "destination": {
+          "position": [
+            126.9370061,
+            37.5555878
+          ],
+          "entranceId": "3404915395",
+          "placeId": "phase7:sinchon"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-25",
+      "origin": {
+        "id": "phase7:ewha",
+        "name": "이대역 2호선 1번 출구",
+        "position": [
+          126.9456142,
+          37.5568458
+        ],
+        "source": "OpenStreetMap"
+      },
+      "destination": {
+        "id": "osm:node:1585369995",
+        "name": "Cafe Grand",
+        "position": [
+          126.9232384,
+          37.5603958
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:46:16Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        225.1718999999939
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "ENTRANCE_SNAP_FAILED",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택한 위치와 이어지는 보행 접속점을 확인하지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9456142,
+            37.5568458
+          ],
+          "placeId": "phase7:ewha"
+        },
+        "destination": {
+          "position": [
+            126.9232384,
+            37.5603958
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-27",
+      "origin": {
+        "id": "osm:node:1891008555",
+        "name": "Snow Mounteen",
+        "position": [
+          126.9248139,
+          37.5572672
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:45:15Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:4181423902",
+        "name": "Deux Copains",
+        "position": [
+          126.9218295,
+          37.5593683
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2019-05-18T07:51:08Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        195.9643999999971
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9248139,
+            37.5572672
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9218295,
+            37.5593683
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-28",
+      "origin": {
+        "id": "osm:node:4181423902",
+        "name": "Deux Copains",
+        "position": [
+          126.9218295,
+          37.5593683
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2019-05-18T07:51:08Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:4684976215",
+        "name": "공차",
+        "position": [
+          126.9374235,
+          37.5604343
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-30T05:08:57Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        187.0581999999995
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9218295,
+            37.5593683
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9374235,
+            37.5604343
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-29",
+      "origin": {
+        "id": "osm:node:4684976215",
+        "name": "공차",
+        "position": [
+          126.9374235,
+          37.5604343
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-30T05:08:57Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:1891008553",
+        "name": "Popeyes",
+        "position": [
+          126.9210391,
+          37.5552177
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2024-04-08T18:27:07Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        217.3396999999968
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9374235,
+            37.5604343
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9210391,
+            37.5552177
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-30",
+      "origin": {
+        "id": "osm:node:1891008553",
+        "name": "Popeyes",
+        "position": [
+          126.9210391,
+          37.5552177
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2024-04-08T18:27:07Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:1891008554",
+        "name": "Beluca's Table",
+        "position": [
+          126.9249266,
+          37.5573501
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:44:14Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        185.77369999999792
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9210391,
+            37.5552177
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9249266,
+            37.5573501
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-31",
+      "origin": {
+        "id": "osm:node:1891008554",
+        "name": "Beluca's Table",
+        "position": [
+          126.9249266,
+          37.5573501
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:44:14Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:2637912677",
+        "name": "교동집",
+        "position": [
+          126.9236259,
+          37.5585615
+        ],
+        "category": "식당",
+        "address": "동교로 208",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-03-15T15:21:18Z",
+        "openingHours": "10:00-01:00"
+      },
+      "elapsedMs": [
+        176.62129999999888
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9249266,
+            37.5573501
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9236259,
+            37.5585615
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-32",
+      "origin": {
+        "id": "osm:node:2637912677",
+        "name": "교동집",
+        "position": [
+          126.9236259,
+          37.5585615
+        ],
+        "category": "식당",
+        "address": "동교로 208",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-03-15T15:21:18Z",
+        "openingHours": "10:00-01:00"
+      },
+      "destination": {
+        "id": "osm:node:4427891398",
+        "name": "부를샘 학식당",
+        "position": [
+          126.9383502,
+          37.5630111
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-04-23T08:32:56Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        180.7335000000021
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9236259,
+            37.5585615
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9383502,
+            37.5630111
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-33",
+      "origin": {
+        "id": "osm:node:4427891398",
+        "name": "부를샘 학식당",
+        "position": [
+          126.9383502,
+          37.5630111
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-04-23T08:32:56Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:2639771132",
+        "name": "GS25",
+        "position": [
+          126.9262904,
+          37.5453282
+        ],
+        "category": "상점",
+        "address": "토정로",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-01-11T17:58:56Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        185.39140000000043
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9383502,
+            37.5630111
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9262904,
+            37.5453282
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-34",
+      "origin": {
+        "id": "osm:node:2639771132",
+        "name": "GS25",
+        "position": [
+          126.9262904,
+          37.5453282
+        ],
+        "category": "상점",
+        "address": "토정로",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-01-11T17:58:56Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:4642118672",
+        "name": "GS25",
+        "position": [
+          126.9337536,
+          37.5637329
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-12T05:53:21Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        201.3257999999987
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9262904,
+            37.5453282
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9337536,
+            37.5637329
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-35",
+      "origin": {
+        "id": "osm:node:4642118672",
+        "name": "GS25",
+        "position": [
+          126.9337536,
+          37.5637329
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-12T05:53:21Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:5582345422",
+        "name": "다이소",
+        "position": [
+          126.9355604,
+          37.5553233
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-07T12:16:34Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        1786.7137999999977
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "GRAPH_COMPONENT_DISCONNECTED",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "현재 보행망에서 두 접속점 사이의 연결이 확인되지 않았습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9337536,
+            37.5637329
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9355604,
+            37.5553233
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-40",
+      "origin": {
+        "id": "osm:node:368875791",
+        "name": "서울연세대학교우체국",
+        "position": [
+          126.9384341,
+          37.5639216
+        ],
+        "category": "우체국",
+        "address": "연세로 50",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-03-15T15:21:18Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "oa23030:20155840439",
+        "name": "별정우체국연금관리단빌딩",
+        "position": [
+          126.9529893,
+          37.54597292
+        ],
+        "source": "서울시 시설 목록",
+        "category": "금융업소 등 일반업무시설",
+        "address": "서울특별시 마포구 마포대로130(공덕동)",
+        "dataUpdatedAt": "2026-11-29"
+      },
+      "elapsedMs": [
+        307.54009999999835
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9384341,
+            37.5639216
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9529893,
+            37.54597292
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-41",
+      "origin": {
+        "id": "oa23030:20155840439",
+        "name": "별정우체국연금관리단빌딩",
+        "position": [
+          126.9529893,
+          37.54597292
+        ],
+        "source": "서울시 시설 목록",
+        "category": "금융업소 등 일반업무시설",
+        "address": "서울특별시 마포구 마포대로130(공덕동)",
+        "dataUpdatedAt": "2026-11-29"
+      },
+      "destination": {
+        "id": "phase7:yonsei",
+        "name": "연세대학교 정문",
+        "position": [
+          126.9368064,
+          37.5604517
+        ],
+        "source": "OpenStreetMap",
+        "entranceId": "5799952872"
+      },
+      "elapsedMs": [
+        313.42000000000553
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9529893,
+            37.54597292
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9368064,
+            37.5604517
+          ],
+          "entranceId": "5799952872",
+          "placeId": "phase7:yonsei"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-43",
+      "origin": {
+        "id": "phase7:sogang",
+        "name": "서강대학교 정문",
+        "position": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "source": "기존 장소 근거"
+      },
+      "destination": {
+        "id": "phase7:ewha",
+        "name": "이대역 2호선 1번 출구",
+        "position": [
+          126.9456142,
+          37.5568458
+        ],
+        "source": "OpenStreetMap"
+      },
+      "elapsedMs": [
+        302.1744999999937
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "ENTRANCE_SNAP_FAILED",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택한 위치와 이어지는 보행 접속점을 확인하지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.937925314256,
+            37.5516352233547
+          ],
+          "placeId": "phase7:sogang"
+        },
+        "destination": {
+          "position": [
+            126.9456142,
+            37.5568458
+          ],
+          "placeId": "phase7:ewha"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-45",
+      "origin": {
+        "id": "phase7:ewha",
+        "name": "이대역 2호선 1번 출구",
+        "position": [
+          126.9456142,
+          37.5568458
+        ],
+        "source": "OpenStreetMap"
+      },
+      "destination": {
+        "id": "osm:node:1891008555",
+        "name": "Snow Mounteen",
+        "position": [
+          126.9248139,
+          37.5572672
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:45:15Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        339.0885999999955
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "ENTRANCE_SNAP_FAILED",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택한 위치와 이어지는 보행 접속점을 확인하지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9456142,
+            37.5568458
+          ],
+          "placeId": "phase7:ewha"
+        },
+        "destination": {
+          "position": [
+            126.9248139,
+            37.5572672
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-46",
+      "origin": {
+        "id": "osm:node:1585369995",
+        "name": "Cafe Grand",
+        "position": [
+          126.9232384,
+          37.5603958
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:46:16Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:4181423902",
+        "name": "Deux Copains",
+        "position": [
+          126.9218295,
+          37.5593683
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2019-05-18T07:51:08Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        318.4976000000024
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9232384,
+            37.5603958
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9218295,
+            37.5593683
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-48",
+      "origin": {
+        "id": "osm:node:4181423902",
+        "name": "Deux Copains",
+        "position": [
+          126.9218295,
+          37.5593683
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2019-05-18T07:51:08Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:1891008553",
+        "name": "Popeyes",
+        "position": [
+          126.9210391,
+          37.5552177
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2024-04-08T18:27:07Z",
+        "openingHours": null
+      },
+      "elapsedMs": [
+        317.49989999999525
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9218295,
+            37.5593683
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9210391,
+            37.5552177
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    },
+    {
+      "id": "PLACE-50",
+      "origin": {
+        "id": "osm:node:1891008553",
+        "name": "Popeyes",
+        "position": [
+          126.9210391,
+          37.5552177
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2024-04-08T18:27:07Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:2637912677",
+        "name": "교동집",
+        "position": [
+          126.9236259,
+          37.5585615
+        ],
+        "category": "식당",
+        "address": "동교로 208",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-03-15T15:21:18Z",
+        "openingHours": "10:00-01:00"
+      },
+      "elapsedMs": [
+        323.85609999999724
+      ],
+      "status": "no_route",
+      "failures": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "conditions": {
+        "origin": {
+          "position": [
+            126.9210391,
+            37.5552177
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "destination": {
+          "position": [
+            126.9236259,
+            37.5585615
+          ],
+          "type": "PLACE_APPROACH"
+        },
+        "wheelchair": true,
+        "avoidSteps": true,
+        "verifiedOnly": false,
+        "localOnly": true,
+        "allowApproach": false
+      },
+      "candidates": []
+    }
+  ],
+  "fieldVerified": 0,
+  "liveOpenAi": false,
+  "liveKakaoPlaceApi": false,
+  "simulationsInRuntimeRouting": false,
+  "hasExistingRampEvidenceDisplay": true
+}

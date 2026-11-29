@@ -1,0 +1,31 @@
+{
+  "environment": "Local production Next.js build, Chrome headless, Kakao requests allowed",
+  "desktop": {
+    "kakaoSdkLoaded": false,
+    "kakaoMapReady": false,
+    "loadedKakaoTiles": 0,
+    "recommendedRouteCards": 3,
+    "defaultRouteSelected": true,
+    "alternativeChangedFallbackPolyline": true
+  },
+  "mobile": {
+    "viewportWidth": 390,
+    "kakaoRenderingVerified": false,
+    "chatRouteExplanationVisible": true,
+    "horizontalOverflow": false
+  },
+  "kakaoRequest": {
+    "resourceTimingResponseStatus": 0,
+    "browserError": "net::ERR_BLOCKED_BY_ORB",
+    "exactResponseCauseVerified": false
+  },
+  "notVerified": [
+    "Kakao tile display",
+    "Kakao map center and zoom",
+    "Kakao route polylines",
+    "Kakao accessibility layer",
+    "Kakao markers",
+    "Kakao map gestures with chat"
+  ],
+  "noPaidRouteOrOpenAiRequests": true
+}

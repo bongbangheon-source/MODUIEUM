@@ -1,0 +1,3055 @@
+{
+  "dataVersion": "2026-11-29T13:30:21Z",
+  "baseline": {
+    "phase7/ae_route_results.json": "8d1b8343f6f8ec5e0cc1b1e9f0150ee052f49452ff0f1706ab533ae1cc1c7c9b",
+    "phase7/provider_connection_diagnostics.json": "00dfc3ac7680143d0078791ee7a4b7f801fb90c80ce0db73ae776d2b29f6e6fb",
+    "phase7/route_candidate_validation.json": "1ed5ecc04d6b57224f7e222cc03c41d74ce0793a5387d48cd3705bd896464a35",
+    "phase7/missing_network_segments.geojson": "ce51ddb3894e641153c9153e95061df0c118ea1060fbf08dc4a87efb70fead5c",
+    "phase7/route_coverage_comparison.json": "45156a886970a72bc880b8f562f8fc77f48fb25b4e3e63e0dd38b1395d22d5fe",
+    "phase6/best_parameters.json": "53468e410013b18d073427823a464fbcfa68329a96a149b6d2a064aef3ad09e7"
+  },
+  "rows": [
+    {
+      "id": "P8-01",
+      "category": "subway_to_cafe",
+      "profile": "walk",
+      "origin": {
+        "placeId": "3404915393",
+        "placeName": "신촌역 1번출구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "3404915393",
+            "name": "신촌역 1번출구",
+            "entrancePoint": [
+              126.9364458,
+              37.5554764
+            ],
+            "entranceType": "subway_exit",
+            "connectedGraphNodeId": "3404915393",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "no",
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/3404915393",
+            "sourceTimestamp": "2025-12-13T15:58:16Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13754452392",
+        "placeName": "맛나샘 카페 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13754452392",
+            "name": "맛나샘 카페 입구",
+            "entrancePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13754452392",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13754452392",
+            "sourceTimestamp": "2026-04-23T08:32:56Z"
+          }
+        ]
+      },
+      "coreFound": true,
+      "eligibleCandidate": true,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": [
+        "3404915393",
+        "13754452392"
+      ],
+      "fullEntranceConnection": true,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": {
+        "u": 0.9450956408200039,
+        "unknownRatio": 0.9967889479174956,
+        "distanceMeters": 945.9603650000004
+      },
+      "contextual": {
+        "u": 0.9790138507258995,
+        "unknownRatio": 1,
+        "distanceMeters": 945.9603650000004,
+        "unknownDistanceMeters": 945.9603650000004,
+        "missing": [
+          "admission",
+          "barrier",
+          "slope",
+          "smoothness",
+          "steps",
+          "width",
+          "wheelchair",
+          "surface",
+          "kerb",
+          "ramp"
+        ],
+        "cost": 1872.0686645727283
+      },
+      "distanceMeters": 945.9603650000004,
+      "estimatedSeconds": 728,
+      "knownConstraintViolations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "latencyMs": 33.01040000000012,
+      "failure": null,
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-02",
+      "category": "subway_to_cafe",
+      "profile": "walk",
+      "origin": {
+        "placeId": "3404915396",
+        "placeName": "신촌역 4번출구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "3404915396",
+            "name": "신촌역 4번출구",
+            "entrancePoint": [
+              126.9372855,
+              37.5554545
+            ],
+            "entranceType": "subway_exit",
+            "connectedGraphNodeId": "3404915396",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "no",
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/3404915396",
+            "sourceTimestamp": "2025-12-13T15:58:16Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13754452392",
+        "placeName": "맛나샘 카페 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13754452392",
+            "name": "맛나샘 카페 입구",
+            "entrancePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13754452392",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13754452392",
+            "sourceTimestamp": "2026-04-23T08:32:56Z"
+          }
+        ]
+      },
+      "coreFound": true,
+      "eligibleCandidate": true,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": [
+        "3404915396",
+        "13754452392"
+      ],
+      "fullEntranceConnection": true,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": {
+        "u": 0.9439456800208624,
+        "unknownRatio": 0.9981484876682848,
+        "distanceMeters": 946.6628820000005
+      },
+      "contextual": {
+        "u": 0.9759780569575366,
+        "unknownRatio": 1,
+        "distanceMeters": 946.6628820000005,
+        "unknownDistanceMeters": 946.6628820000005,
+        "missing": [
+          "admission",
+          "barrier",
+          "slope",
+          "smoothness",
+          "steps",
+          "width",
+          "wheelchair",
+          "surface",
+          "kerb",
+          "ramp"
+        ],
+        "cost": 1870.5850821681827
+      },
+      "distanceMeters": 946.6628820000005,
+      "estimatedSeconds": 729,
+      "knownConstraintViolations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "latencyMs": 14.09310000000005,
+      "failure": null,
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-03",
+      "category": "subway_to_cafe",
+      "profile": "walk",
+      "origin": {
+        "placeId": "3404915398",
+        "placeName": "신촌역 5번출구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "3404915398",
+            "name": "신촌역 5번출구",
+            "entrancePoint": [
+              126.9376773,
+              37.5551724
+            ],
+            "entranceType": "subway_exit",
+            "connectedGraphNodeId": "3404915398",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/3404915398",
+            "sourceTimestamp": "2025-12-13T15:58:16Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13754452392",
+        "placeName": "맛나샘 카페 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13754452392",
+            "name": "맛나샘 카페 입구",
+            "entrancePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13754452392",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13754452392",
+            "sourceTimestamp": "2026-04-23T08:32:56Z"
+          }
+        ]
+      },
+      "coreFound": true,
+      "eligibleCandidate": true,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": [
+        "3404915398",
+        "13754452392"
+      ],
+      "fullEntranceConnection": true,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": {
+        "u": 0.9449662108825075,
+        "unknownRatio": 1,
+        "distanceMeters": 1155.9955660000003
+      },
+      "contextual": {
+        "u": 0.9760271910978467,
+        "unknownRatio": 1,
+        "distanceMeters": 1155.9955660000003,
+        "unknownDistanceMeters": 1155.9955660000003,
+        "missing": [
+          "admission",
+          "barrier",
+          "slope",
+          "smoothness",
+          "steps",
+          "wheelchair",
+          "width",
+          "surface",
+          "kerb",
+          "ramp"
+        ],
+        "cost": 2284.278671204546
+      },
+      "distanceMeters": 1155.9955660000003,
+      "estimatedSeconds": 890,
+      "knownConstraintViolations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "latencyMs": 10.747699999999895,
+      "failure": null,
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-04",
+      "category": "subway_to_cafe",
+      "profile": "wheelchair",
+      "origin": {
+        "placeId": "3404915397",
+        "placeName": "신촌역 6번출구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "3404915397",
+            "name": "신촌역 6번출구",
+            "entrancePoint": [
+              126.9373677,
+              37.5548571
+            ],
+            "entranceType": "subway_exit",
+            "connectedGraphNodeId": "3404915397",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/3404915397",
+            "sourceTimestamp": "2025-12-13T15:58:16Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13754452392",
+        "placeName": "맛나샘 카페 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13754452392",
+            "name": "맛나샘 카페 입구",
+            "entrancePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13754452392",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13754452392",
+            "sourceTimestamp": "2026-04-23T08:32:56Z"
+          }
+        ]
+      },
+      "coreFound": true,
+      "eligibleCandidate": true,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": [
+        "3404915397",
+        "13754452392"
+      ],
+      "fullEntranceConnection": true,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": {
+        "u": 0.9457614202153655,
+        "unknownRatio": 1,
+        "distanceMeters": 1130.3799960000006
+      },
+      "contextual": {
+        "u": 0.9747726424412383,
+        "unknownRatio": 1,
+        "distanceMeters": 1130.3799960000006,
+        "unknownDistanceMeters": 1130.3799960000006,
+        "missing": [
+          "admission",
+          "barrier",
+          "slope",
+          "smoothness",
+          "steps",
+          "wheelchair",
+          "width",
+          "surface",
+          "kerb",
+          "ramp"
+        ],
+        "cost": 2232.2434916636375
+      },
+      "distanceMeters": 1130.3799960000006,
+      "estimatedSeconds": 1131,
+      "knownConstraintViolations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "latencyMs": 18.34010000000012,
+      "failure": null,
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-05",
+      "category": "subway_to_restaurant",
+      "profile": "walk",
+      "origin": {
+        "placeId": "3404915393",
+        "placeName": "신촌역 1번출구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "3404915393",
+            "name": "신촌역 1번출구",
+            "entrancePoint": [
+              126.9364458,
+              37.5554764
+            ],
+            "entranceType": "subway_exit",
+            "connectedGraphNodeId": "3404915393",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "no",
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/3404915393",
+            "sourceTimestamp": "2025-12-13T15:58:16Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13318701305",
+        "placeName": "무악 2학사 식당 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13318701305",
+            "name": "무악 2학사 식당 입구",
+            "entrancePoint": [
+              126.9391302,
+              37.5747362
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13318701305",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 08:00-21:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13318701305",
+            "sourceTimestamp": "2025-11-20T11:12:06Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": false,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.09580000000005384,
+      "failure": "disconnected",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-06",
+      "category": "subway_to_restaurant",
+      "profile": "walk",
+      "origin": {
+        "placeId": "3404915396",
+        "placeName": "신촌역 4번출구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "3404915396",
+            "name": "신촌역 4번출구",
+            "entrancePoint": [
+              126.9372855,
+              37.5554545
+            ],
+            "entranceType": "subway_exit",
+            "connectedGraphNodeId": "3404915396",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "no",
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/3404915396",
+            "sourceTimestamp": "2025-12-13T15:58:16Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13318701305",
+        "placeName": "무악 2학사 식당 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13318701305",
+            "name": "무악 2학사 식당 입구",
+            "entrancePoint": [
+              126.9391302,
+              37.5747362
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13318701305",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 08:00-21:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13318701305",
+            "sourceTimestamp": "2025-11-20T11:12:06Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": false,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.2742000000000644,
+      "failure": "disconnected",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-07",
+      "category": "subway_to_restaurant",
+      "profile": "walk",
+      "origin": {
+        "placeId": "3404915400",
+        "placeName": "신촌역 8번출구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "3404915400",
+            "name": "신촌역 8번출구",
+            "entrancePoint": [
+              126.9360506,
+              37.5552463
+            ],
+            "entranceType": "subway_exit",
+            "connectedGraphNodeId": "3404915400",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "limited",
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/3404915400",
+            "sourceTimestamp": "2025-12-13T15:58:16Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13318701305",
+        "placeName": "무악 2학사 식당 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13318701305",
+            "name": "무악 2학사 식당 입구",
+            "entrancePoint": [
+              126.9391302,
+              37.5747362
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13318701305",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 08:00-21:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13318701305",
+            "sourceTimestamp": "2025-11-20T11:12:06Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": false,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.029899999999997817,
+      "failure": "disconnected",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-08",
+      "category": "university_to_cafe",
+      "profile": "walk",
+      "origin": {
+        "placeId": "5799952872",
+        "placeName": "연세대 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "5799952872",
+            "name": "연세대 정문",
+            "entrancePoint": [
+              126.9368064,
+              37.5604517
+            ],
+            "entranceType": "gate",
+            "connectedGraphNodeId": "5799952872",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/5799952872",
+            "sourceTimestamp": "2025-10-28T07:16:23Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13754452392",
+        "placeName": "맛나샘 카페 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13754452392",
+            "name": "맛나샘 카페 입구",
+            "entrancePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13754452392",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13754452392",
+            "sourceTimestamp": "2026-04-23T08:32:56Z"
+          }
+        ]
+      },
+      "coreFound": true,
+      "eligibleCandidate": true,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": [
+        "5799952872",
+        "13754452392"
+      ],
+      "fullEntranceConnection": true,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": {
+        "u": 0.9392168692033228,
+        "unknownRatio": 1,
+        "distanceMeters": 369.172597
+      },
+      "contextual": {
+        "u": 0.9554720839448143,
+        "unknownRatio": 1,
+        "distanceMeters": 369.172597,
+        "unknownDistanceMeters": 369.172597,
+        "missing": [
+          "slope",
+          "smoothness",
+          "steps",
+          "wheelchair",
+          "width",
+          "admission",
+          "barrier",
+          "surface",
+          "kerb",
+          "ramp"
+        ],
+        "cost": 721.9067075909091
+      },
+      "distanceMeters": 369.172597,
+      "estimatedSeconds": 284,
+      "knownConstraintViolations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "latencyMs": 2.5960000000000036,
+      "failure": null,
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-09",
+      "category": "university_to_cafe",
+      "profile": "walk",
+      "origin": {
+        "placeId": "13279077615",
+        "placeName": "연세대 쪽문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13279077615",
+            "name": "연세대 쪽문",
+            "entrancePoint": [
+              126.934521,
+              37.5662268
+            ],
+            "entranceType": "gate",
+            "connectedGraphNodeId": "13279077615",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "no",
+            "width": null,
+            "ramp": null,
+            "openingHours": "05:00-24:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13279077615",
+            "sourceTimestamp": "2026-04-15T07:42:46Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13754452392",
+        "placeName": "맛나샘 카페 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13754452392",
+            "name": "맛나샘 카페 입구",
+            "entrancePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13754452392",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13754452392",
+            "sourceTimestamp": "2026-04-23T08:32:56Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": false,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.028199999999969805,
+      "failure": "disconnected",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-10",
+      "category": "university_to_cafe",
+      "profile": "walk",
+      "origin": {
+        "placeId": "4631204190",
+        "placeName": "제2공학관 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "4631204190",
+            "name": "제2공학관 정문",
+            "entrancePoint": [
+              126.9351978,
+              37.5621651
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "4631204190",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/4631204190",
+            "sourceTimestamp": "2025-11-30T06:54:48Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13754452392",
+        "placeName": "맛나샘 카페 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13754452392",
+            "name": "맛나샘 카페 입구",
+            "entrancePoint": [
+              126.9381472,
+              37.5632945
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13754452392",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13754452392",
+            "sourceTimestamp": "2026-04-23T08:32:56Z"
+          }
+        ]
+      },
+      "coreFound": true,
+      "eligibleCandidate": true,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": [
+        "4631204190",
+        "13754452392"
+      ],
+      "fullEntranceConnection": true,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": {
+        "u": 0.9508966707975509,
+        "unknownRatio": 0.9820665840489868,
+        "distanceMeters": 559.6663249999999
+      },
+      "contextual": {
+        "u": 0.9843751183231967,
+        "unknownRatio": 1,
+        "distanceMeters": 559.405313,
+        "unknownDistanceMeters": 559.405313,
+        "missing": [
+          "barrier",
+          "surface",
+          "width",
+          "admission",
+          "slope",
+          "smoothness",
+          "steps",
+          "wheelchair",
+          "kerb",
+          "ramp"
+        ],
+        "cost": 1110.0699841749997
+      },
+      "distanceMeters": 559.405313,
+      "estimatedSeconds": 431,
+      "knownConstraintViolations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "latencyMs": 3.842200000000048,
+      "failure": null,
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-11",
+      "category": "university_to_restaurant",
+      "profile": "walk",
+      "origin": {
+        "placeId": "5799952872",
+        "placeName": "연세대 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "5799952872",
+            "name": "연세대 정문",
+            "entrancePoint": [
+              126.9368064,
+              37.5604517
+            ],
+            "entranceType": "gate",
+            "connectedGraphNodeId": "5799952872",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/5799952872",
+            "sourceTimestamp": "2025-10-28T07:16:23Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13318701305",
+        "placeName": "무악 2학사 식당 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13318701305",
+            "name": "무악 2학사 식당 입구",
+            "entrancePoint": [
+              126.9391302,
+              37.5747362
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13318701305",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 08:00-21:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13318701305",
+            "sourceTimestamp": "2025-11-20T11:12:06Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": false,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.03999999999996362,
+      "failure": "disconnected",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-12",
+      "category": "university_to_restaurant",
+      "profile": "walk",
+      "origin": {
+        "placeId": "13279077615",
+        "placeName": "연세대 쪽문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13279077615",
+            "name": "연세대 쪽문",
+            "entrancePoint": [
+              126.934521,
+              37.5662268
+            ],
+            "entranceType": "gate",
+            "connectedGraphNodeId": "13279077615",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "no",
+            "width": null,
+            "ramp": null,
+            "openingHours": "05:00-24:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13279077615",
+            "sourceTimestamp": "2026-04-15T07:42:46Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13318701305",
+        "placeName": "무악 2학사 식당 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13318701305",
+            "name": "무악 2학사 식당 입구",
+            "entrancePoint": [
+              126.9391302,
+              37.5747362
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13318701305",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 08:00-21:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13318701305",
+            "sourceTimestamp": "2025-11-20T11:12:06Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": false,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.016100000000051296,
+      "failure": "disconnected",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-13",
+      "category": "university_to_restaurant",
+      "profile": "walk",
+      "origin": {
+        "placeId": "12537524481",
+        "placeName": "제1공학관 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12537524481",
+            "name": "제1공학관 정문",
+            "entrancePoint": [
+              126.9366855,
+              37.5617378
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12537524481",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "yes",
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12537524481",
+            "sourceTimestamp": "2026-04-06T03:50:13Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13318701305",
+        "placeName": "무악 2학사 식당 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13318701305",
+            "name": "무악 2학사 식당 입구",
+            "entrancePoint": [
+              126.9391302,
+              37.5747362
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13318701305",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 08:00-21:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13318701305",
+            "sourceTimestamp": "2025-11-20T11:12:06Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": false,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.017699999999877036,
+      "failure": "disconnected",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-14",
+      "category": "building_to_building",
+      "profile": "walk",
+      "origin": {
+        "placeId": "12537524481",
+        "placeName": "제1공학관 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12537524481",
+            "name": "제1공학관 정문",
+            "entrancePoint": [
+              126.9366855,
+              37.5617378
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12537524481",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "yes",
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12537524481",
+            "sourceTimestamp": "2026-04-06T03:50:13Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "4631204190",
+        "placeName": "제2공학관 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "4631204190",
+            "name": "제2공학관 정문",
+            "entrancePoint": [
+              126.9351978,
+              37.5621651
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "4631204190",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/4631204190",
+            "sourceTimestamp": "2025-11-30T06:54:48Z"
+          }
+        ]
+      },
+      "coreFound": true,
+      "eligibleCandidate": true,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": [
+        "12537524481",
+        "4631204190"
+      ],
+      "fullEntranceConnection": true,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": {
+        "u": 0.9517169568237247,
+        "unknownRatio": 0.9656608635254978,
+        "distanceMeters": 292.2825100000001
+      },
+      "contextual": {
+        "u": 0.9886916140576705,
+        "unknownRatio": 1,
+        "distanceMeters": 292.2825100000001,
+        "unknownDistanceMeters": 292.2825100000001,
+        "missing": [
+          "admission",
+          "barrier",
+          "surface",
+          "width",
+          "slope",
+          "smoothness",
+          "steps",
+          "wheelchair",
+          "kerb",
+          "ramp"
+        ],
+        "cost": 581.2597765727274
+      },
+      "distanceMeters": 292.2825100000001,
+      "estimatedSeconds": 225,
+      "knownConstraintViolations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "latencyMs": 2.5843999999999596,
+      "failure": null,
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-15",
+      "category": "building_to_building",
+      "profile": "walk",
+      "origin": {
+        "placeId": "12557505872",
+        "placeName": "공학원 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12557505872",
+            "name": "공학원 정문",
+            "entrancePoint": [
+              126.9360691,
+              37.5607625
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12557505872",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "yes",
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12557505872",
+            "sourceTimestamp": "2025-11-18T11:01:12Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "12557505881",
+        "placeName": "제3공학관 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12557505881",
+            "name": "제3공학관 정문",
+            "entrancePoint": [
+              126.9350589,
+              37.5616546
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12557505881",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12557505881",
+            "sourceTimestamp": "2026-04-15T05:44:38Z"
+          }
+        ]
+      },
+      "coreFound": true,
+      "eligibleCandidate": true,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": [
+        "12557505872",
+        "12557505881"
+      ],
+      "fullEntranceConnection": true,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": {
+        "u": 0.9539073751701631,
+        "unknownRatio": 0.9218524965967351,
+        "distanceMeters": 247.111234
+      },
+      "contextual": {
+        "u": 0.980248744211649,
+        "unknownRatio": 1,
+        "distanceMeters": 247.111234,
+        "unknownDistanceMeters": 247.111234,
+        "missing": [
+          "admission",
+          "barrier",
+          "surface",
+          "width",
+          "slope",
+          "smoothness",
+          "steps",
+          "wheelchair",
+          "kerb",
+          "ramp"
+        ],
+        "cost": 489.34171080909096
+      },
+      "distanceMeters": 247.111234,
+      "estimatedSeconds": 191,
+      "knownConstraintViolations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "latencyMs": 1.4389000000001033,
+      "failure": null,
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-16",
+      "category": "building_to_building",
+      "profile": "walk",
+      "origin": {
+        "placeId": "13073787267",
+        "placeName": "백양관 5층 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13073787267",
+            "name": "백양관 5층 입구",
+            "entrancePoint": [
+              126.9373081,
+              37.5650678
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13073787267",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 08:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13073787267",
+            "sourceTimestamp": "2026-04-23T08:20:33Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "4631204190",
+        "placeName": "제2공학관 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "4631204190",
+            "name": "제2공학관 정문",
+            "entrancePoint": [
+              126.9351978,
+              37.5621651
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "4631204190",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/4631204190",
+            "sourceTimestamp": "2025-11-30T06:54:48Z"
+          }
+        ]
+      },
+      "coreFound": true,
+      "eligibleCandidate": true,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": [
+        "13073787267",
+        "4631204190"
+      ],
+      "fullEntranceConnection": true,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": {
+        "u": 0.9544963660940239,
+        "unknownRatio": 0.9100726781195164,
+        "distanceMeters": 657.6120889999999
+      },
+      "contextual": {
+        "u": 0.9802738318356166,
+        "unknownRatio": 1,
+        "distanceMeters": 657.6120889999999,
+        "unknownDistanceMeters": 657.6120889999999,
+        "missing": [
+          "admission",
+          "barrier",
+          "surface",
+          "width",
+          "slope",
+          "smoothness",
+          "steps",
+          "wheelchair",
+          "kerb",
+          "ramp"
+        ],
+        "cost": 1302.2520113454543
+      },
+      "distanceMeters": 657.6120889999999,
+      "estimatedSeconds": 506,
+      "knownConstraintViolations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "latencyMs": 6.271200000000135,
+      "failure": null,
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-17",
+      "category": "building_to_building",
+      "profile": "walk",
+      "origin": {
+        "placeId": "12799895037",
+        "placeName": "대우관 서문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12799895037",
+            "name": "대우관 서문",
+            "entrancePoint": [
+              126.9389666,
+              37.568389
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12799895037",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12799895037",
+            "sourceTimestamp": "2025-11-18T11:01:12Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13188295732",
+        "placeName": "우정원 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13188295732",
+            "name": "우정원 정문",
+            "entrancePoint": [
+              126.9395204,
+              37.5708582
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13188295732",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13188295732",
+            "sourceTimestamp": "2026-04-05T04:30:03Z"
+          }
+        ]
+      },
+      "coreFound": true,
+      "eligibleCandidate": true,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": [
+        "12799895037",
+        "13188295732"
+      ],
+      "fullEntranceConnection": true,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": {
+        "u": 0.9500000000000003,
+        "unknownRatio": 1,
+        "distanceMeters": 669.1736669999998
+      },
+      "contextual": {
+        "u": 0.997372696159225,
+        "unknownRatio": 1,
+        "distanceMeters": 669.1736669999998,
+        "unknownDistanceMeters": 669.1736669999998,
+        "missing": [
+          "admission",
+          "barrier",
+          "slope",
+          "smoothness",
+          "steps",
+          "surface",
+          "wheelchair",
+          "width",
+          "kerb",
+          "ramp"
+        ],
+        "cost": 1336.589211454545
+      },
+      "distanceMeters": 669.1736669999998,
+      "estimatedSeconds": 515,
+      "knownConstraintViolations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "latencyMs": 0.9371999999998479,
+      "failure": null,
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-18",
+      "category": "building_to_building",
+      "profile": "walk",
+      "origin": {
+        "placeId": "12556885288",
+        "placeName": "과학관 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12556885288",
+            "name": "과학관 정문",
+            "entrancePoint": [
+              126.9349574,
+              37.5641159
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12556885288",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12556885288",
+            "sourceTimestamp": "2026-04-15T04:48:43Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "12799886474",
+        "placeName": "광복관 1층 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12799886474",
+            "name": "광복관 1층 입구",
+            "entrancePoint": [
+              126.9366233,
+              37.5645865
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12799886474",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12799886474",
+            "sourceTimestamp": "2025-11-19T09:42:33Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": false,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.016900000000077853,
+      "failure": "disconnected",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-19",
+      "category": "campus_internal",
+      "profile": "walk",
+      "origin": {
+        "placeId": "5799952872",
+        "placeName": "연세대 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "5799952872",
+            "name": "연세대 정문",
+            "entrancePoint": [
+              126.9368064,
+              37.5604517
+            ],
+            "entranceType": "gate",
+            "connectedGraphNodeId": "5799952872",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/5799952872",
+            "sourceTimestamp": "2025-10-28T07:16:23Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "12799886463",
+        "placeName": "광복관 지하 1층 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12799886463",
+            "name": "광복관 지하 1층 입구",
+            "entrancePoint": [
+              126.9369724,
+              37.564422
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12799886463",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12799886463",
+            "sourceTimestamp": "2026-04-23T08:20:33Z"
+          }
+        ]
+      },
+      "coreFound": true,
+      "eligibleCandidate": true,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": [
+        "5799952872",
+        "12799886463"
+      ],
+      "fullEntranceConnection": true,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": {
+        "u": 0.9534809477638586,
+        "unknownRatio": 0.9611935193527394,
+        "distanceMeters": 526.000855
+      },
+      "contextual": {
+        "u": 0.8890760203664065,
+        "unknownRatio": 1,
+        "distanceMeters": 526.000855,
+        "unknownDistanceMeters": 526.000855,
+        "missing": [
+          "surface",
+          "width",
+          "barrier",
+          "slope",
+          "smoothness",
+          "steps",
+          "wheelchair",
+          "admission",
+          "kerb",
+          "ramp"
+        ],
+        "cost": 993.6556018727273
+      },
+      "distanceMeters": 526.000855,
+      "estimatedSeconds": 405,
+      "knownConstraintViolations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "latencyMs": 4.370799999999917,
+      "failure": null,
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-20",
+      "category": "campus_internal",
+      "profile": "walk",
+      "origin": {
+        "placeId": "13279077615",
+        "placeName": "연세대 쪽문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13279077615",
+            "name": "연세대 쪽문",
+            "entrancePoint": [
+              126.934521,
+              37.5662268
+            ],
+            "entranceType": "gate",
+            "connectedGraphNodeId": "13279077615",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "no",
+            "width": null,
+            "ramp": null,
+            "openingHours": "05:00-24:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13279077615",
+            "sourceTimestamp": "2026-04-15T07:42:46Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13073787267",
+        "placeName": "백양관 5층 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13073787267",
+            "name": "백양관 5층 입구",
+            "entrancePoint": [
+              126.9373081,
+              37.5650678
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13073787267",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 08:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13073787267",
+            "sourceTimestamp": "2026-04-23T08:20:33Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": false,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.01979999999980464,
+      "failure": "disconnected",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-21",
+      "category": "campus_internal",
+      "profile": "walk",
+      "origin": {
+        "placeId": "12557505881",
+        "placeName": "제3공학관 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12557505881",
+            "name": "제3공학관 정문",
+            "entrancePoint": [
+              126.9350589,
+              37.5616546
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12557505881",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12557505881",
+            "sourceTimestamp": "2026-04-15T05:44:38Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13188295732",
+        "placeName": "우정원 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13188295732",
+            "name": "우정원 정문",
+            "entrancePoint": [
+              126.9395204,
+              37.5708582
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13188295732",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13188295732",
+            "sourceTimestamp": "2026-04-05T04:30:03Z"
+          }
+        ]
+      },
+      "coreFound": true,
+      "eligibleCandidate": true,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": [
+        "12557505881",
+        "13188295732"
+      ],
+      "fullEntranceConnection": true,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": {
+        "u": 0.9512445112169521,
+        "unknownRatio": 0.9720239108549428,
+        "distanceMeters": 1703.2265930000003
+      },
+      "contextual": {
+        "u": 0.9864909891405685,
+        "unknownRatio": 1,
+        "distanceMeters": 1703.2265930000003,
+        "unknownDistanceMeters": 1703.2265930000003,
+        "missing": [
+          "width",
+          "admission",
+          "barrier",
+          "surface",
+          "slope",
+          "smoothness",
+          "steps",
+          "wheelchair",
+          "kerb",
+          "ramp"
+        ],
+        "cost": 3383.444279459091
+      },
+      "distanceMeters": 1703.2265930000003,
+      "estimatedSeconds": 1311,
+      "knownConstraintViolations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "latencyMs": 22.674900000000207,
+      "failure": null,
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-22",
+      "category": "campus_internal",
+      "profile": "walk",
+      "origin": {
+        "placeId": "12557505872",
+        "placeName": "공학원 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12557505872",
+            "name": "공학원 정문",
+            "entrancePoint": [
+              126.9360691,
+              37.5607625
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12557505872",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "yes",
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12557505872",
+            "sourceTimestamp": "2025-11-18T11:01:12Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13073787267",
+        "placeName": "백양관 5층 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13073787267",
+            "name": "백양관 5층 입구",
+            "entrancePoint": [
+              126.9373081,
+              37.5650678
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13073787267",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 08:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13073787267",
+            "sourceTimestamp": "2026-04-23T08:20:33Z"
+          }
+        ]
+      },
+      "coreFound": true,
+      "eligibleCandidate": true,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": [
+        "12557505872",
+        "13073787267"
+      ],
+      "fullEntranceConnection": true,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": {
+        "u": 0.9520957041198964,
+        "unknownRatio": 0.9123104029957178,
+        "distanceMeters": 666.6187210000002
+      },
+      "contextual": {
+        "u": 0.974834216006609,
+        "unknownRatio": 1,
+        "distanceMeters": 666.6187210000002,
+        "unknownDistanceMeters": 666.6187210000002,
+        "missing": [
+          "admission",
+          "barrier",
+          "width",
+          "surface",
+          "slope",
+          "smoothness",
+          "steps",
+          "wheelchair",
+          "kerb",
+          "ramp"
+        ],
+        "cost": 1316.4614592613639
+      },
+      "distanceMeters": 666.6187210000002,
+      "estimatedSeconds": 513,
+      "knownConstraintViolations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "latencyMs": 6.198799999999892,
+      "failure": null,
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-23",
+      "category": "wheelchair_constrained",
+      "profile": "wheelchair",
+      "origin": {
+        "placeId": "13279077615",
+        "placeName": "연세대 쪽문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13279077615",
+            "name": "연세대 쪽문",
+            "entrancePoint": [
+              126.934521,
+              37.5662268
+            ],
+            "entranceType": "gate",
+            "connectedGraphNodeId": "13279077615",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "no",
+            "width": null,
+            "ramp": null,
+            "openingHours": "05:00-24:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13279077615",
+            "sourceTimestamp": "2026-04-15T07:42:46Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "12556885288",
+        "placeName": "과학관 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12556885288",
+            "name": "과학관 정문",
+            "entrancePoint": [
+              126.9349574,
+              37.5641159
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12556885288",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12556885288",
+            "sourceTimestamp": "2026-04-15T04:48:43Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": false,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.03660000000013497,
+      "failure": "disconnected",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-24",
+      "category": "wheelchair_constrained",
+      "profile": "wheelchair",
+      "origin": {
+        "placeId": "12799886463",
+        "placeName": "광복관 지하 1층 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12799886463",
+            "name": "광복관 지하 1층 입구",
+            "entrancePoint": [
+              126.9369724,
+              37.564422
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12799886463",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12799886463",
+            "sourceTimestamp": "2026-04-23T08:20:33Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "12557505881",
+        "placeName": "제3공학관 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12557505881",
+            "name": "제3공학관 정문",
+            "entrancePoint": [
+              126.9350589,
+              37.5616546
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12557505881",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12557505881",
+            "sourceTimestamp": "2026-04-15T05:44:38Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 1.057700000000068,
+      "failure": "constraints_or_direction",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-25",
+      "category": "wheelchair_constrained",
+      "profile": "wheelchair",
+      "origin": {
+        "placeId": "11662278287",
+        "placeName": "J관 1층 출입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "11662278287",
+            "name": "J관 1층 출입구",
+            "entrancePoint": [
+              126.9433182,
+              37.5502861
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "11662278287",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/11662278287",
+            "sourceTimestamp": "2025-01-12T12:05:30Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "11662278292",
+        "placeName": "TH관 3층 출입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "11662278292",
+            "name": "TH관 3층 출입구",
+            "entrancePoint": [
+              126.943493,
+              37.5505783
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "11662278292",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/11662278292",
+            "sourceTimestamp": "2024-02-25T09:02:42Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.06349999999997635,
+      "failure": "constraints_or_direction",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-26",
+      "category": "wheelchair_constrained",
+      "profile": "wheelchair",
+      "origin": {
+        "placeId": "12674932114",
+        "placeName": "스과관 2층 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12674932114",
+            "name": "스과관 2층 입구",
+            "entrancePoint": [
+              126.9350226,
+              37.5629223
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12674932114",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12674932114",
+            "sourceTimestamp": "2026-04-15T05:16:00Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13227209317",
+        "placeName": "과학관 지하 1층 입구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13227209317",
+            "name": "과학관 지하 1층 입구",
+            "entrancePoint": [
+              126.9348662,
+              37.5637789
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13227209317",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13227209317",
+            "sourceTimestamp": "2026-03-25T04:39:06Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.3871000000001459,
+      "failure": "constraints_or_direction",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-27",
+      "category": "wheelchair_constrained",
+      "profile": "wheelchair",
+      "origin": {
+        "placeId": "12799895037",
+        "placeName": "대우관 서문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12799895037",
+            "name": "대우관 서문",
+            "entrancePoint": [
+              126.9389666,
+              37.568389
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12799895037",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12799895037",
+            "sourceTimestamp": "2025-11-18T11:01:12Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "12571289108",
+        "placeName": "연희관 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12571289108",
+            "name": "연희관 정문",
+            "entrancePoint": [
+              126.939015,
+              37.5672379
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12571289108",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 08:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12571289108",
+            "sourceTimestamp": "2025-11-18T11:01:12Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": false,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.017099999999800275,
+      "failure": "disconnected",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-28",
+      "category": "multiple_entrances",
+      "profile": "walk",
+      "origin": {
+        "placeId": "12537524481",
+        "placeName": "제1공학관 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12537524481",
+            "name": "제1공학관 정문",
+            "entrancePoint": [
+              126.9366855,
+              37.5617378
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12537524481",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "yes",
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12537524481",
+            "sourceTimestamp": "2026-04-06T03:50:13Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "gwangbok",
+        "placeName": "광복관",
+        "representativePoint": null,
+        "representativeSource": null,
+        "groupingBasis": "Each OSM entrance explicitly names the same building. Floor-specific and indoor destinations are separate.",
+        "entrances": [
+          {
+            "entranceId": "12799886463",
+            "name": "광복관 지하 1층 입구",
+            "entrancePoint": [
+              126.9369724,
+              37.564422
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12799886463",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12799886463",
+            "sourceTimestamp": "2026-04-23T08:20:33Z"
+          },
+          {
+            "entranceId": "12799886474",
+            "name": "광복관 1층 입구",
+            "entrancePoint": [
+              126.9366233,
+              37.5645865
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12799886474",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12799886474",
+            "sourceTimestamp": "2025-11-19T09:42:33Z"
+          }
+        ]
+      },
+      "coreFound": true,
+      "eligibleCandidate": true,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": [
+        "12537524481",
+        "12799886463"
+      ],
+      "fullEntranceConnection": true,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": {
+        "u": 0.948788256400123,
+        "unknownRatio": 0.9510334573130289,
+        "distanceMeters": 416.86100100000004
+      },
+      "contextual": {
+        "u": 0.9766690942177236,
+        "unknownRatio": 1,
+        "distanceMeters": 416.86100100000004,
+        "unknownDistanceMeters": 416.86100100000004,
+        "missing": [
+          "admission",
+          "barrier",
+          "width",
+          "slope",
+          "smoothness",
+          "steps",
+          "wheelchair",
+          "surface",
+          "kerb",
+          "ramp"
+        ],
+        "cost": 823.9962572613637
+      },
+      "distanceMeters": 416.86100100000004,
+      "estimatedSeconds": 321,
+      "knownConstraintViolations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "latencyMs": 2.307800000000043,
+      "failure": null,
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-29",
+      "category": "multiple_entrances",
+      "profile": "wheelchair",
+      "origin": {
+        "placeId": "13279077615",
+        "placeName": "연세대 쪽문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13279077615",
+            "name": "연세대 쪽문",
+            "entrancePoint": [
+              126.934521,
+              37.5662268
+            ],
+            "entranceType": "gate",
+            "connectedGraphNodeId": "13279077615",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "no",
+            "width": null,
+            "ramp": null,
+            "openingHours": "05:00-24:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13279077615",
+            "sourceTimestamp": "2026-04-15T07:42:46Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "daewoo",
+        "placeName": "대우관",
+        "representativePoint": null,
+        "representativeSource": null,
+        "groupingBasis": "Each OSM entrance explicitly names the same building. Floor-specific and indoor destinations are separate.",
+        "entrances": [
+          {
+            "entranceId": "12799895037",
+            "name": "대우관 서문",
+            "entrancePoint": [
+              126.9389666,
+              37.568389
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12799895037",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12799895037",
+            "sourceTimestamp": "2025-11-18T11:01:12Z"
+          },
+          {
+            "entranceId": "12799895039",
+            "name": "대우관 B1 입구",
+            "entrancePoint": [
+              126.939259,
+              37.5680385
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12799895039",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "yes",
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12799895039",
+            "sourceTimestamp": "2025-11-18T10:43:57Z"
+          },
+          {
+            "entranceId": "12799895042",
+            "name": "대우관 1층 입구",
+            "entrancePoint": [
+              126.9393505,
+              37.5682403
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12799895042",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12799895042",
+            "sourceTimestamp": "2025-11-19T07:38:37Z"
+          },
+          {
+            "entranceId": "13310876316",
+            "name": "대우관 동문",
+            "entrancePoint": [
+              126.9397145,
+              37.568255
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13310876316",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 08:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13310876316",
+            "sourceTimestamp": "2025-11-18T11:01:12Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": false,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.05279999999993379,
+      "failure": "disconnected",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-30",
+      "category": "multiple_entrances",
+      "profile": "walk",
+      "origin": {
+        "placeId": "3404915398",
+        "placeName": "신촌역 5번출구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "3404915398",
+            "name": "신촌역 5번출구",
+            "entrancePoint": [
+              126.9376773,
+              37.5551724
+            ],
+            "entranceType": "subway_exit",
+            "connectedGraphNodeId": "3404915398",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/3404915398",
+            "sourceTimestamp": "2025-12-13T15:58:16Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "ujeong",
+        "placeName": "우정원",
+        "representativePoint": null,
+        "representativeSource": null,
+        "groupingBasis": "Each OSM entrance explicitly names the same building. Floor-specific and indoor destinations are separate.",
+        "entrances": [
+          {
+            "entranceId": "13188295726",
+            "name": "우정원 후문",
+            "entrancePoint": [
+              126.9396183,
+              37.5707054
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13188295726",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "06:00-23:59",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13188295726",
+            "sourceTimestamp": "2026-04-05T04:30:03Z"
+          },
+          {
+            "entranceId": "13188295732",
+            "name": "우정원 정문",
+            "entrancePoint": [
+              126.9395204,
+              37.5708582
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "13188295732",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13188295732",
+            "sourceTimestamp": "2026-04-05T04:30:03Z"
+          }
+        ]
+      },
+      "coreFound": true,
+      "eligibleCandidate": true,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": true,
+      "selectedGraphEntrances": [
+        "3404915398",
+        "13188295732"
+      ],
+      "fullEntranceConnection": true,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": {
+        "u": 0.9483015964908279,
+        "unknownRatio": 0.9881372015466888,
+        "distanceMeters": 2387.14306
+      },
+      "contextual": {
+        "u": 0.9836539136299758,
+        "unknownRatio": 1,
+        "distanceMeters": 2387.14306,
+        "unknownDistanceMeters": 2387.14306,
+        "missing": [
+          "admission",
+          "width",
+          "barrier",
+          "slope",
+          "smoothness",
+          "steps",
+          "wheelchair",
+          "surface",
+          "kerb",
+          "ramp"
+        ],
+        "cost": 4735.265673363636
+      },
+      "distanceMeters": 2387.14306,
+      "estimatedSeconds": 1837,
+      "knownConstraintViolations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "latencyMs": 23.114700000000084,
+      "failure": null,
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-31",
+      "category": "insufficient_entrance_data",
+      "profile": "walk",
+      "origin": {
+        "placeId": "12557505881",
+        "placeName": "제3공학관 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12557505881",
+            "name": "제3공학관 정문",
+            "entrancePoint": [
+              126.9350589,
+              37.5616546
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12557505881",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12557505881",
+            "sourceTimestamp": "2026-04-15T05:44:38Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "sogang",
+        "placeName": "서강대학교 정문",
+        "representativePoint": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "representativeSource": "https://place.map.kakao.com/10043389",
+        "entrances": []
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": false,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.027100000000018554,
+      "failure": "endpoint",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-32",
+      "category": "insufficient_entrance_data",
+      "profile": "walk",
+      "origin": {
+        "placeId": "3404915394",
+        "placeName": "신촌역 2번출구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "3404915394",
+            "name": "신촌역 2번출구",
+            "entrancePoint": [
+              126.9367481,
+              37.5555877
+            ],
+            "entranceType": "subway_exit",
+            "connectedGraphNodeId": "3404915394",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "no",
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/3404915394",
+            "sourceTimestamp": "2025-12-13T15:58:16Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "3404904818",
+        "placeName": "이대역 1번출구",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "3404904818",
+            "name": "이대역 1번출구",
+            "entrancePoint": [
+              126.9456142,
+              37.5568458
+            ],
+            "entranceType": "subway_exit",
+            "connectedGraphNodeId": null,
+            "connectionStatus": "disconnected",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/3404904818",
+            "sourceTimestamp": "2025-12-13T16:40:04Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": false,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.01410000000009859,
+      "failure": "endpoint",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-33",
+      "category": "insufficient_entrance_data",
+      "profile": "walk",
+      "origin": {
+        "placeId": "12557505872",
+        "placeName": "공학원 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12557505872",
+            "name": "공학원 정문",
+            "entrancePoint": [
+              126.9360691,
+              37.5607625
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12557505872",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "yes",
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12557505872",
+            "sourceTimestamp": "2025-11-18T11:01:12Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "13200657190",
+        "placeName": "이마트 신촌역 지하통로",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "13200657190",
+            "name": "이마트 신촌역 지하통로",
+            "entrancePoint": [
+              126.9361486,
+              37.5550611
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": null,
+            "connectionStatus": "disconnected",
+            "wheelchairAccessibility": null,
+            "width": null,
+            "ramp": null,
+            "openingHours": null,
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/13200657190",
+            "sourceTimestamp": "2025-10-07T12:16:34Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": false,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.014300000000048385,
+      "failure": "endpoint",
+      "externalAttempted": false
+    },
+    {
+      "id": "P8-34",
+      "category": "insufficient_entrance_data",
+      "profile": "walk",
+      "origin": {
+        "placeId": "12537524481",
+        "placeName": "제1공학관 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12537524481",
+            "name": "제1공학관 정문",
+            "entrancePoint": [
+              126.9366855,
+              37.5617378
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": "12537524481",
+            "connectionStatus": "verified_osm_topology",
+            "wheelchairAccessibility": "yes",
+            "width": null,
+            "ramp": null,
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12537524481",
+            "sourceTimestamp": "2026-04-06T03:50:13Z"
+          }
+        ]
+      },
+      "destination": {
+        "placeId": "12557471870",
+        "placeName": "도서관 정문",
+        "representativePoint": null,
+        "representativeSource": null,
+        "entrances": [
+          {
+            "entranceId": "12557471870",
+            "name": "도서관 정문",
+            "entrancePoint": [
+              126.9371423,
+              37.5636927
+            ],
+            "entranceType": "yes",
+            "connectedGraphNodeId": null,
+            "connectionStatus": "disconnected",
+            "wheelchairAccessibility": "yes",
+            "width": null,
+            "ramp": null,
+            "openingHours": "24/7",
+            "level": null,
+            "source": "https://www.openstreetmap.org/node/12557471870",
+            "sourceTimestamp": "2026-04-16T09:33:14Z"
+          }
+        ]
+      },
+      "coreFound": false,
+      "eligibleCandidate": false,
+      "integratedCandidateBasis": "local_observation_only_no_external_call",
+      "ordinaryWalkFound": false,
+      "selectedGraphEntrances": null,
+      "fullEntranceConnection": false,
+      "fieldVerified": false,
+      "verifiedOsmWheelchair": false,
+      "phase6": null,
+      "contextual": null,
+      "distanceMeters": null,
+      "estimatedSeconds": null,
+      "knownConstraintViolations": null,
+      "latencyMs": 0.011400000000094224,
+      "failure": "endpoint",
+      "externalAttempted": false
+    }
+  ],
+  "summary": {
+    "cases": 34,
+    "profiles": {
+      "walk": 27,
+      "wheelchair": 7,
+      "verified": 0
+    },
+    "integratedCandidates": 15,
+    "integratedCandidateRate": 0.4411764705882353,
+    "candidatesMeasure": "local_only_no_external_probe",
+    "fullEntranceConnections": 15,
+    "fullEntranceConnectionRate": 0.4411764705882353,
+    "verifiedOsmWheelchair": 0,
+    "fieldVerifiedWheelchair": 0,
+    "meanContextualUnknownRatio": 1,
+    "meanPriorUnknownRatio": 0.9706192366626424,
+    "externalCalls": 0,
+    "externalReliance": null,
+    "apiFailureRate": null,
+    "testedLocalLatency": {
+      "count": 34,
+      "meanMs": 4.551426470588253,
+      "p95Ms": 23.114700000000084
+    },
+    "networkEndToEndLatency": null,
+    "knownConstraintViolations": 0,
+    "withMultipleEntrances": 3,
+    "comparedAgainst": {
+      "phase7ServicePairs": 9,
+      "phase6Holdout": 18,
+      "overlap": 0
+    }
+  }
+}

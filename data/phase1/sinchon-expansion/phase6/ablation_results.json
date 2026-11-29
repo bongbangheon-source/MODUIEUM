@@ -1,0 +1,122 @@
+{
+  "U": {
+    "n": 18,
+    "found": 15,
+    "coverage": 0.8333333333333334,
+    "unknownRatio": 1,
+    "u": 0.9415983431949372,
+    "m": 0,
+    "xMissingRatio": 1,
+    "detour": 1,
+    "meanMs": 0.01683333333342792,
+    "p95Ms": 0.06420000000071013,
+    "rssBytes": 626745344,
+    "violations": {
+      "access": 0,
+      "stairs": 0,
+      "wheelchair": 0,
+      "unsupported": 0
+    },
+    "failures": {
+      "disconnected": 3
+    },
+    "fingerprint": "30d463886cbe5d0ef7e828dc4e1092750b3b9fb9882824e0629b49b0394d1d27"
+  },
+  "M": {
+    "n": 18,
+    "found": 15,
+    "coverage": 0.8333333333333334,
+    "unknownRatio": 1,
+    "u": 0.9415983431949372,
+    "m": 0,
+    "xMissingRatio": 1,
+    "detour": 1,
+    "meanMs": 0.17290000000007744,
+    "p95Ms": 1.8500000000003638,
+    "rssBytes": 626810880,
+    "violations": {
+      "access": 0,
+      "stairs": 0,
+      "wheelchair": 0,
+      "unsupported": 0
+    },
+    "failures": {
+      "disconnected": 3
+    },
+    "fingerprint": "30d463886cbe5d0ef7e828dc4e1092750b3b9fb9882824e0629b49b0394d1d27"
+  },
+  "X": {
+    "n": 18,
+    "found": 15,
+    "coverage": 0.8333333333333334,
+    "unknownRatio": 1,
+    "u": 0.9415983431949372,
+    "m": 0,
+    "xMissingRatio": 1,
+    "detour": 1,
+    "meanMs": 0.09874444444439076,
+    "p95Ms": 1.1279999999987922,
+    "rssBytes": 626810880,
+    "violations": {
+      "access": 0,
+      "stairs": 0,
+      "wheelchair": 0,
+      "unsupported": 0
+    },
+    "failures": {
+      "disconnected": 3
+    },
+    "fingerprint": "30d463886cbe5d0ef7e828dc4e1092750b3b9fb9882824e0629b49b0394d1d27"
+  },
+  "multiEntrance": {
+    "n": 18,
+    "found": 15,
+    "coverage": 0.8333333333333334,
+    "unknownRatio": 1,
+    "u": 0.9415983431949372,
+    "m": 0,
+    "xMissingRatio": 1,
+    "detour": 1,
+    "meanMs": 0.06978888888887821,
+    "p95Ms": 0.8163999999997031,
+    "rssBytes": 626810880,
+    "violations": {
+      "access": 0,
+      "stairs": 0,
+      "wheelchair": 0,
+      "unsupported": 0
+    },
+    "failures": {
+      "disconnected": 3
+    },
+    "fingerprint": "30d463886cbe5d0ef7e828dc4e1092750b3b9fb9882824e0629b49b0394d1d27"
+  },
+  "detourLimit": {
+    "n": 18,
+    "found": 15,
+    "coverage": 0.8333333333333334,
+    "unknownRatio": 1,
+    "u": 0.9415983431949372,
+    "m": 0,
+    "xMissingRatio": 1,
+    "detour": 1,
+    "meanMs": 0.05867777777752457,
+    "p95Ms": 0.6507999999994354,
+    "rssBytes": 626810880,
+    "violations": {
+      "access": 0,
+      "stairs": 0,
+      "wheelchair": 0,
+      "unsupported": 0
+    },
+    "failures": {
+      "disconnected": 3
+    },
+    "fingerprint": "30d463886cbe5d0ef7e828dc4e1092750b3b9fb9882824e0629b49b0394d1d27"
+  },
+  "expansion": {
+    "without": 0.8333333333333334,
+    "with": 0.8333333333333334,
+    "addedEdges": 0
+  }
+}

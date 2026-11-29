@@ -1,0 +1,1046 @@
+{
+  "originalParams": {
+    "alpha": 1,
+    "beta": 0,
+    "gamma": 0,
+    "delta": null,
+    "snapRadiusMeters": 50,
+    "maxSnapCandidates": 1,
+    "entrancePreferenceWeight": 1
+  },
+  "retainedParams": {
+    "alpha": 1,
+    "beta": 0,
+    "gamma": 0,
+    "delta": null,
+    "snapRadiusMeters": 50,
+    "maxSnapCandidates": 1,
+    "entrancePreferenceWeight": 1
+  },
+  "source": "phase6/best_parameters.json",
+  "appliedPolicySearch": false,
+  "reason": "Insufficient new linked ground-truth observations. The recorded cases are a fixed comparison pool.",
+  "newlyAdmittedConnections": 0,
+  "heldOutDataUsedForTuning": false,
+  "independentFieldLabels": 0,
+  "sensitivityBasis": "descriptive fixed-pool rank replay only",
+  "rankingPatterns": 2,
+  "trials": [
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 0,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 0.25,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 0.5,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 2,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 4,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 8,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 16,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0.5,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-c5346f8588a6e0f6bed38cd6",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.9941348083088328,
+      "meanDistance": 852.2349922
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 1,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-c5346f8588a6e0f6bed38cd6",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.9941348083088328,
+      "meanDistance": 852.2349922
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 2,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-c5346f8588a6e0f6bed38cd6",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.9941348083088328,
+      "meanDistance": 852.2349922
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 4,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-c5346f8588a6e0f6bed38cd6",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.9941348083088328,
+      "meanDistance": 852.2349922
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 8,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-c5346f8588a6e0f6bed38cd6",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.9941348083088328,
+      "meanDistance": 852.2349922
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 16,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-c5346f8588a6e0f6bed38cd6",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.9941348083088328,
+      "meanDistance": 852.2349922
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 0.5,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 1,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 2,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-c5346f8588a6e0f6bed38cd6",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.9941348083088328,
+      "meanDistance": 852.2349922
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 4,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-c5346f8588a6e0f6bed38cd6",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.9941348083088328,
+      "meanDistance": 852.2349922
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 8,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-c5346f8588a6e0f6bed38cd6",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.9941348083088328,
+      "meanDistance": 852.2349922
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 0,
+        "delta": 0,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 0,
+        "delta": 0.1,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 0,
+        "delta": 0.2,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 0,
+        "delta": 0.3,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 0,
+        "delta": 0.5,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    }
+  ],
+  "frontier": [
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 0,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 0.25,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 0.5,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 2,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 4,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 8,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 16,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 0.5,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 1,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 0,
+        "delta": 0,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 0,
+        "delta": 0.1,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 0,
+        "delta": 0.2,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 0,
+        "delta": 0.3,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    },
+    {
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 0,
+        "delta": 0.5,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "covered": 10,
+      "chosen": [
+        "local:A",
+        "local:A",
+        "valhalla-0cf0376ce15d54ac0fe2938d",
+        "valhalla-2aa08f33ad4617803d2a7ca4",
+        "valhalla-fa5df2e5b706ee430587b9d3",
+        "valhalla-0ac636e1059df320a1ccc460",
+        "valhalla-8efc329f32800aba4bc70bf8",
+        "valhalla-59bc5a4d9d52463c08934dfa",
+        "valhalla-2e81faee90abf2e4f33f7cbb",
+        "valhalla-977e54bd914fbd5c04741108"
+      ],
+      "meanUncertainty": 0.993781414466665,
+      "meanDistance": 851.6349921999999
+    }
+  ]
+}

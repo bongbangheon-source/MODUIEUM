@@ -1,0 +1,215 @@
+{
+  "seed": 42,
+  "partitionSeed": 6011,
+  "tileSizeMeters": 600,
+  "endpointBufferMeters": 25,
+  "origin": [
+    126.93,
+    37.55
+  ],
+  "projection": [
+    88200,
+    111000
+  ],
+  "blocks": [
+    {
+      "block": "-2:-1",
+      "grid": [
+        -2,
+        -1
+      ],
+      "split": "test"
+    },
+    {
+      "block": "-2:2",
+      "grid": [
+        -2,
+        2
+      ],
+      "split": "test"
+    },
+    {
+      "block": "-2:3",
+      "grid": [
+        -2,
+        3
+      ],
+      "split": "test"
+    },
+    {
+      "block": "-2:5",
+      "grid": [
+        -2,
+        5
+      ],
+      "split": "train"
+    },
+    {
+      "block": "-1:0",
+      "grid": [
+        -1,
+        0
+      ],
+      "split": "train"
+    },
+    {
+      "block": "-1:1",
+      "grid": [
+        -1,
+        1
+      ],
+      "split": "train"
+    },
+    {
+      "block": "-1:4",
+      "grid": [
+        -1,
+        4
+      ],
+      "split": "train"
+    },
+    {
+      "block": "-1:5",
+      "grid": [
+        -1,
+        5
+      ],
+      "split": "train"
+    },
+    {
+      "block": "0:0",
+      "grid": [
+        0,
+        0
+      ],
+      "split": "train"
+    },
+    {
+      "block": "0:3",
+      "grid": [
+        0,
+        3
+      ],
+      "split": "train"
+    },
+    {
+      "block": "0:6",
+      "grid": [
+        0,
+        6
+      ],
+      "split": "train"
+    },
+    {
+      "block": "1:-1",
+      "grid": [
+        1,
+        -1
+      ],
+      "split": "train"
+    },
+    {
+      "block": "1:2",
+      "grid": [
+        1,
+        2
+      ],
+      "split": "train"
+    },
+    {
+      "block": "1:4",
+      "grid": [
+        1,
+        4
+      ],
+      "split": "train"
+    },
+    {
+      "block": "2:0",
+      "grid": [
+        2,
+        0
+      ],
+      "split": "train"
+    },
+    {
+      "block": "2:3",
+      "grid": [
+        2,
+        3
+      ],
+      "split": "train"
+    },
+    {
+      "block": "3:-1",
+      "grid": [
+        3,
+        -1
+      ],
+      "split": "train"
+    },
+    {
+      "block": "3:2",
+      "grid": [
+        3,
+        2
+      ],
+      "split": "validation"
+    },
+    {
+      "block": "3:5",
+      "grid": [
+        3,
+        5
+      ],
+      "split": "validation"
+    },
+    {
+      "block": "4:4",
+      "grid": [
+        4,
+        4
+      ],
+      "split": "validation"
+    }
+  ],
+  "splitCounts": {
+    "train": 84,
+    "validation": 18,
+    "test": 18
+  },
+  "categoryCounts": {
+    "accessibility_unknown": 20,
+    "short": 20,
+    "medium": 19,
+    "disconnected": 11,
+    "same_component_other": 14,
+    "long": 12,
+    "gate": 3,
+    "crossing": 9,
+    "steps": 11,
+    "subway": 1
+  },
+  "endpointOverlap": {
+    "train:validation": 0,
+    "train:test": 0,
+    "validation:test": 0
+  },
+  "incidentWayOverlap": {
+    "train:validation": 0,
+    "train:test": 0,
+    "validation:test": 0
+  },
+  "excludedBoundaryEndpoints": 69,
+  "reservedBenchmarkNodes": [
+    "5799952872",
+    "3404915395",
+    "3404904818",
+    "4421562840",
+    "4421552537"
+  ],
+  "multiEntranceRows": 0,
+  "multiEntranceLimitation": "The supplied endpoints have no explicit proof that different entrance nodes serve exactly the same requested place.",
+  "distanceBinNote": "Distance strata use projected endpoint separation. Routed distance can differ.",
+  "routeLeakageNote": "Incident way overlap only. Routes may leave their endpoint blocks and share intermediate ways."
+}

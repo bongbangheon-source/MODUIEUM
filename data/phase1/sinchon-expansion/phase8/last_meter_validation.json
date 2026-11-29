@@ -1,0 +1,1969 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026-11-29T13:30:21Z",
+  "crs": "WGS84",
+  "coordinateOrder": "longitude,latitude",
+  "coordinateUnit": "degree",
+  "distanceUnit": "m",
+  "landmarks": {
+    "yonsei": {
+      "place": {
+        "placeId": "phase7:yonsei",
+        "placeName": "연세대학교 정문",
+        "placeCategory": "university_gate",
+        "representativePoint": [
+          126.9368064,
+          37.5604517
+        ],
+        "source": "https://www.openstreetmap.org/node/5799952872",
+        "sourceTimestamp": "2025-10-28T07:16:23Z"
+      },
+      "entrances": [
+        {
+          "entranceId": "5799952872",
+          "placeId": "phase7:yonsei",
+          "entranceName": "연세대학교 정문",
+          "entrancePoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "entranceType": "campus_gate",
+          "pedestrianAccess": "unknown",
+          "wheelchairAccessibility": "unknown",
+          "width": null,
+          "ramp": null,
+          "level": null,
+          "openingHours": null,
+          "source": {
+            "sourceId": "osm-node:5799952872",
+            "sourceType": "osm",
+            "sourceUrl": "https://www.openstreetmap.org/node/5799952872",
+            "license": "https://www.openstreetmap.org/copyright",
+            "observedAt": null,
+            "collectedAt": "2026-11-29T13:30:21Z",
+            "lastUpdatedAt": "2025-10-28T07:16:23Z",
+            "evidenceLevel": "recorded_osm_tag",
+            "verificationMethod": "OSM tag or explicitly shared OSM node in saved snapshot",
+            "osmVersion": 5,
+            "sourceResponse": "sinchon_osm_expanded.json"
+          },
+          "verificationStatus": "osm_entrance_position"
+        }
+      ],
+      "connections": [
+        {
+          "entranceId": "5799952872",
+          "connectedGraphNodeId": "5799952872",
+          "connectorGeometry": null,
+          "connectorDistance": 0,
+          "connectionStatus": "verified_osm_topology",
+          "accessibilityStatus": "unknown",
+          "connectionEvidence": {
+            "method": "Exact entrance node ID on admitted existing OSM way",
+            "osmNodeId": "5799952872",
+            "incidentOsmWayIds": [
+              "123432894"
+            ],
+            "admittedIncidentEdgeIds": [
+              "123432894:27",
+              "123432894:28"
+            ],
+            "latestParentWayCount": null,
+            "level": null,
+            "fieldSurvey": false,
+            "source": {
+              "sourceId": "osm-node:5799952872",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/5799952872",
+              "license": "https://www.openstreetmap.org/copyright",
+              "observedAt": null,
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "lastUpdatedAt": "2025-10-28T07:16:23Z",
+              "evidenceLevel": "recorded_osm_tag",
+              "verificationMethod": "OSM tag or explicitly shared OSM node in saved snapshot",
+              "osmVersion": 5,
+              "sourceResponse": "sinchon_osm_expanded.json"
+            }
+          },
+          "newGraphEdge": false
+        }
+      ],
+      "nearbyReferencePoints": [
+        {
+          "id": "5799952872",
+          "position": [
+            126.9368064,
+            37.5604517
+          ],
+          "distanceMeters": 0,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        },
+        {
+          "id": "13204461810",
+          "position": [
+            126.9367178,
+            37.560505
+          ],
+          "distanceMeters": 9.803928192729035,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        },
+        {
+          "id": "13204461808",
+          "position": [
+            126.9369109,
+            37.5604013
+          ],
+          "distanceMeters": 10.78210575847722,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        },
+        {
+          "id": "13204461807",
+          "position": [
+            126.9369302,
+            37.560477
+          ],
+          "distanceMeters": 11.269208560185161,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        },
+        {
+          "id": "13204461811",
+          "position": [
+            126.9366845,
+            37.5603775
+          ],
+          "distanceMeters": 13.547230802414472,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        }
+      ],
+      "providerSnaps": [
+        {
+          "odId": "A",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-80ee4d379a0fa17aa64b35a4",
+          "sourceTimestamp": "2026-11-29T15:32:12.012Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "providerSnappedPoint": [
+            126.936806,
+            37.560452
+          ],
+          "verifiedEntrancePoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.04853794652534969,
+          "entranceToSnapMeters": 0.04853794652534969,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "A",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-b9d57e3f8680974c50639235",
+          "sourceTimestamp": "2026-11-29T15:32:12.012Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "providerSnappedPoint": [
+            126.936806,
+            37.560452
+          ],
+          "verifiedEntrancePoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.04853794652534969,
+          "entranceToSnapMeters": 0.04853794652534969,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "A",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-2a346d486df5abbde46bf560",
+          "sourceTimestamp": "2026-11-29T15:32:14.822Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "providerSnappedPoint": [
+            126.936806,
+            37.560452
+          ],
+          "verifiedEntrancePoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.04853794652534969,
+          "entranceToSnapMeters": 0.04853794652534969,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "A",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-5dc71eea06defe4fe614dbd8",
+          "sourceTimestamp": "2026-11-29T15:32:14.822Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "providerSnappedPoint": [
+            126.936806,
+            37.560452
+          ],
+          "verifiedEntrancePoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.04853794652534969,
+          "entranceToSnapMeters": 0.04853794652534969,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "D",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-8efc329f32800aba4bc70bf8",
+          "sourceTimestamp": "2026-11-29T15:32:23.860Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "providerSnappedPoint": [
+            126.936806,
+            37.560452
+          ],
+          "verifiedEntrancePoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.04853794652534969,
+          "entranceToSnapMeters": 0.04853794652534969,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "D",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-53f3ecf64ea988a8080e1476",
+          "sourceTimestamp": "2026-11-29T15:32:23.860Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "providerSnappedPoint": [
+            126.936806,
+            37.560452
+          ],
+          "verifiedEntrancePoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.04853794652534969,
+          "entranceToSnapMeters": 0.04853794652534969,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "D",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-59bc5a4d9d52463c08934dfa",
+          "sourceTimestamp": "2026-11-29T15:32:25.910Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "providerSnappedPoint": [
+            126.936806,
+            37.560452
+          ],
+          "verifiedEntrancePoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.04853794652534969,
+          "entranceToSnapMeters": 0.04853794652534969,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "D",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-3aff79731df3674ecce359ae",
+          "sourceTimestamp": "2026-11-29T15:32:25.910Z",
+          "eligibleInPhase7": false,
+          "userRequestedPoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "providerSnappedPoint": [
+            126.936806,
+            37.560452
+          ],
+          "verifiedEntrancePoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.04853794652534969,
+          "entranceToSnapMeters": 0.04853794652534969,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "E",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-2e81faee90abf2e4f33f7cbb",
+          "sourceTimestamp": "2026-11-29T15:32:27.939Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "providerSnappedPoint": [
+            126.936806,
+            37.560452
+          ],
+          "verifiedEntrancePoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.04853794652534969,
+          "entranceToSnapMeters": 0.04853794652534969,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "E",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-81b2d3d3b3add44a0ac54d23",
+          "sourceTimestamp": "2026-11-29T15:32:27.939Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "providerSnappedPoint": [
+            126.936806,
+            37.560452
+          ],
+          "verifiedEntrancePoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.04853794652534969,
+          "entranceToSnapMeters": 0.04853794652534969,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "E",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-977e54bd914fbd5c04741108",
+          "sourceTimestamp": "2026-11-29T15:32:29.720Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "providerSnappedPoint": [
+            126.936806,
+            37.560452
+          ],
+          "verifiedEntrancePoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.04853794652534969,
+          "entranceToSnapMeters": 0.04853794652534969,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "E",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-2c51efb73d5f7891dc3e0c7f",
+          "sourceTimestamp": "2026-11-29T15:32:29.720Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "providerSnappedPoint": [
+            126.936806,
+            37.560452
+          ],
+          "verifiedEntrancePoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.04853794652534969,
+          "entranceToSnapMeters": 0.04853794652534969,
+          "phase7LastMeterStatus": "verified"
+        }
+      ],
+      "publicEvidenceRefs": []
+    },
+    "sinchon": {
+      "place": {
+        "placeId": "phase7:sinchon",
+        "placeName": "신촌역 2호선 3번 출구",
+        "placeCategory": "station_exit",
+        "representativePoint": [
+          126.9370061,
+          37.5555878
+        ],
+        "source": "https://www.openstreetmap.org/node/3404915395",
+        "sourceTimestamp": "2025-12-13T15:58:16Z"
+      },
+      "entrances": [
+        {
+          "entranceId": "3404915395",
+          "placeId": "phase7:sinchon",
+          "entranceName": "신촌역 2호선 3번 출구",
+          "entrancePoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "entranceType": "subway_entrance",
+          "pedestrianAccess": "unknown",
+          "wheelchairAccessibility": "unknown",
+          "width": null,
+          "ramp": null,
+          "level": null,
+          "openingHours": null,
+          "source": {
+            "sourceId": "osm-node:3404915395",
+            "sourceType": "osm",
+            "sourceUrl": "https://www.openstreetmap.org/node/3404915395",
+            "license": "https://www.openstreetmap.org/copyright",
+            "observedAt": null,
+            "collectedAt": "2026-11-29T13:30:21Z",
+            "lastUpdatedAt": "2025-12-13T15:58:16Z",
+            "evidenceLevel": "recorded_osm_tag",
+            "verificationMethod": "OSM tag or explicitly shared OSM node in saved snapshot",
+            "osmVersion": 9,
+            "sourceResponse": "sinchon_osm_expanded.json"
+          },
+          "verificationStatus": "osm_entrance_position"
+        }
+      ],
+      "connections": [
+        {
+          "entranceId": "3404915395",
+          "connectedGraphNodeId": "3404915395",
+          "connectorGeometry": null,
+          "connectorDistance": 0,
+          "connectionStatus": "verified_osm_topology",
+          "accessibilityStatus": "unknown",
+          "connectionEvidence": {
+            "method": "Exact entrance node ID on admitted existing OSM way",
+            "osmNodeId": "3404915395",
+            "incidentOsmWayIds": [
+              "1436159555",
+              "1436159562"
+            ],
+            "admittedIncidentEdgeIds": [
+              "1436159555:0",
+              "1436159562:0"
+            ],
+            "latestParentWayCount": null,
+            "level": null,
+            "fieldSurvey": false,
+            "source": {
+              "sourceId": "osm-node:3404915395",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404915395",
+              "license": "https://www.openstreetmap.org/copyright",
+              "observedAt": null,
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "lastUpdatedAt": "2025-12-13T15:58:16Z",
+              "evidenceLevel": "recorded_osm_tag",
+              "verificationMethod": "OSM tag or explicitly shared OSM node in saved snapshot",
+              "osmVersion": 9,
+              "sourceResponse": "sinchon_osm_expanded.json"
+            }
+          },
+          "newGraphEdge": false
+        }
+      ],
+      "nearbyReferencePoints": [
+        {
+          "id": "3404915395",
+          "position": [
+            126.9370061,
+            37.5555878
+          ],
+          "distanceMeters": 0,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        },
+        {
+          "id": "12796743377",
+          "position": [
+            126.9370202,
+            37.5556348
+          ],
+          "distanceMeters": 5.371938326340421,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        },
+        {
+          "id": "13200478478",
+          "position": [
+            126.9369273,
+            37.5555915
+          ],
+          "distanceMeters": 6.958493504064949,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        },
+        {
+          "id": "13200478479",
+          "position": [
+            126.9369321,
+            37.5555565
+          ],
+          "distanceMeters": 7.393599046842136,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        },
+        {
+          "id": "13202552352",
+          "position": [
+            126.9369434,
+            37.5555322
+          ],
+          "distanceMeters": 8.292848358177705,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        }
+      ],
+      "providerSnaps": [
+        {
+          "odId": "A",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-80ee4d379a0fa17aa64b35a4",
+          "sourceTimestamp": "2026-11-29T15:32:12.012Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "providerSnappedPoint": [
+            126.937006,
+            37.555588
+          ],
+          "verifiedEntrancePoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.02392238133999246,
+          "entranceToSnapMeters": 0.02392238133999246,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "A",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-b9d57e3f8680974c50639235",
+          "sourceTimestamp": "2026-11-29T15:32:12.012Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "providerSnappedPoint": [
+            126.937006,
+            37.555588
+          ],
+          "verifiedEntrancePoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.02392238133999246,
+          "entranceToSnapMeters": 0.02392238133999246,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "A",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-2a346d486df5abbde46bf560",
+          "sourceTimestamp": "2026-11-29T15:32:14.822Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "providerSnappedPoint": [
+            126.937006,
+            37.555588
+          ],
+          "verifiedEntrancePoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.02392238133999246,
+          "entranceToSnapMeters": 0.02392238133999246,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "A",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-5dc71eea06defe4fe614dbd8",
+          "sourceTimestamp": "2026-11-29T15:32:14.822Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "providerSnappedPoint": [
+            126.937006,
+            37.555588
+          ],
+          "verifiedEntrancePoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.02392238133999246,
+          "entranceToSnapMeters": 0.02392238133999246,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "B",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-0cf0376ce15d54ac0fe2938d",
+          "sourceTimestamp": "2026-11-29T15:32:16.628Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "providerSnappedPoint": [
+            126.937006,
+            37.555588
+          ],
+          "verifiedEntrancePoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.02392238133999246,
+          "entranceToSnapMeters": 0.02392238133999246,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "B",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-5d5e98a39d48d5ef1e551b14",
+          "sourceTimestamp": "2026-11-29T15:32:16.628Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "providerSnappedPoint": [
+            126.937006,
+            37.555588
+          ],
+          "verifiedEntrancePoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.02392238133999246,
+          "entranceToSnapMeters": 0.02392238133999246,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "B",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-2aa08f33ad4617803d2a7ca4",
+          "sourceTimestamp": "2026-11-29T15:32:18.423Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "providerSnappedPoint": [
+            126.937006,
+            37.555588
+          ],
+          "verifiedEntrancePoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.02392238133999246,
+          "entranceToSnapMeters": 0.02392238133999246,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "B",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-00c9d09992c9f4083fbda60b",
+          "sourceTimestamp": "2026-11-29T15:32:18.423Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "providerSnappedPoint": [
+            126.937006,
+            37.555588
+          ],
+          "verifiedEntrancePoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.02392238133999246,
+          "entranceToSnapMeters": 0.02392238133999246,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "C",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-c5346f8588a6e0f6bed38cd6",
+          "sourceTimestamp": "2026-11-29T15:32:20.283Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "providerSnappedPoint": [
+            126.937006,
+            37.555588
+          ],
+          "verifiedEntrancePoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.02392238133999246,
+          "entranceToSnapMeters": 0.02392238133999246,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "C",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-fa5df2e5b706ee430587b9d3",
+          "sourceTimestamp": "2026-11-29T15:32:20.283Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "providerSnappedPoint": [
+            126.937006,
+            37.555588
+          ],
+          "verifiedEntrancePoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.02392238133999246,
+          "entranceToSnapMeters": 0.02392238133999246,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "C",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-0ac636e1059df320a1ccc460",
+          "sourceTimestamp": "2026-11-29T15:32:22.074Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "providerSnappedPoint": [
+            126.937006,
+            37.555588
+          ],
+          "verifiedEntrancePoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.02392238133999246,
+          "entranceToSnapMeters": 0.02392238133999246,
+          "phase7LastMeterStatus": "verified"
+        },
+        {
+          "odId": "C",
+          "role": "origin",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-97fcdada6a21658aa5d43a50",
+          "sourceTimestamp": "2026-11-29T15:32:22.074Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "providerSnappedPoint": [
+            126.937006,
+            37.555588
+          ],
+          "verifiedEntrancePoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "lastMeterConnectionStatus": "verified_osm_topology",
+          "representativeToSnapMeters": 0.02392238133999246,
+          "entranceToSnapMeters": 0.02392238133999246,
+          "phase7LastMeterStatus": "verified"
+        }
+      ],
+      "publicEvidenceRefs": [
+        {
+          "id": "metro-canopy-row-321",
+          "placeName": "신촌역 2호선 3번 출구",
+          "sourceId": "seoul-metro-15082999",
+          "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+          "facilityScope": "external_entrance_inventory",
+          "property": "recorded_external_entrance_width",
+          "value": 4.1,
+          "unit": "m",
+          "connectionEvidence": false
+        },
+        {
+          "id": "metro-canopy-row-322",
+          "placeName": "신촌역 2호선 4번 출구",
+          "sourceId": "seoul-metro-15082999",
+          "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+          "facilityScope": "external_entrance_inventory",
+          "property": "recorded_external_entrance_width",
+          "value": 4.1,
+          "unit": "m",
+          "connectionEvidence": false
+        },
+        {
+          "id": "metro-canopy-row-324",
+          "placeName": "신촌역 2호선 6번 출구",
+          "sourceId": "seoul-metro-15082999",
+          "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+          "facilityScope": "external_entrance_inventory",
+          "property": "recorded_external_entrance_width",
+          "value": 5.1,
+          "unit": "m",
+          "connectionEvidence": false
+        },
+        {
+          "id": "metro-elevator-row-180",
+          "placeName": "신촌역 2호선",
+          "sourceId": "seoul-metro-15044261",
+          "sourceUrl": "https://www.data.go.kr/data/15044261/fileData.do",
+          "facilityScope": "internal_station_elevator",
+          "property": "elevator_installation",
+          "value": {
+            "present": true,
+            "nearestExitNumber": null,
+            "fromLayer": "B2",
+            "toLayer": "B1"
+          },
+          "unit": null,
+          "connectionEvidence": false
+        },
+        {
+          "id": "metro-elevator-row-181",
+          "placeName": "신촌역 2호선",
+          "sourceId": "seoul-metro-15044261",
+          "sourceUrl": "https://www.data.go.kr/data/15044261/fileData.do",
+          "facilityScope": "internal_station_elevator",
+          "property": "elevator_installation",
+          "value": {
+            "present": true,
+            "nearestExitNumber": null,
+            "fromLayer": "B2",
+            "toLayer": "B1"
+          },
+          "unit": null,
+          "connectionEvidence": false
+        },
+        {
+          "id": "metro-elevator-row-182",
+          "placeName": "신촌역 2호선",
+          "sourceId": "seoul-metro-15044261",
+          "sourceUrl": "https://www.data.go.kr/data/15044261/fileData.do",
+          "facilityScope": "street_elevator_near_exit",
+          "property": "elevator_installation",
+          "value": {
+            "present": true,
+            "nearestExitNumber": 4,
+            "fromLayer": "B1",
+            "toLayer": "ground"
+          },
+          "unit": null,
+          "connectionEvidence": false
+        },
+        {
+          "id": "metro-elevator-row-183",
+          "placeName": "신촌역 2호선",
+          "sourceId": "seoul-metro-15044261",
+          "sourceUrl": "https://www.data.go.kr/data/15044261/fileData.do",
+          "facilityScope": "street_elevator_near_exit",
+          "property": "elevator_installation",
+          "value": {
+            "present": true,
+            "nearestExitNumber": 6,
+            "fromLayer": "B1",
+            "toLayer": "ground"
+          },
+          "unit": null,
+          "connectionEvidence": false
+        },
+        {
+          "id": "seoul-underground-sinchon-link-233342",
+          "placeName": "신촌역 (경의중앙, 2호선)",
+          "sourceId": "seoul-OA-21213",
+          "sourceUrl": "https://data.seoul.go.kr/dataList/OA-21213/S/1/datasetView.do",
+          "facilityScope": "municipal_underground_network",
+          "property": "published_underground_link",
+          "value": {
+            "municipalLinkId": "233342",
+            "fromMunicipalNodeId": "2138",
+            "toMunicipalNodeId": "140091",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  126.9371988817563,
+                  37.55547797035249
+                ],
+                [
+                  126.93696392219529,
+                  37.555574806189426
+                ]
+              ]
+            },
+            "nearbyOsmExitNodeId": "3404915395",
+            "destinationNodeApproximateDistanceToOsmExitM": 3.99
+          },
+          "unit": null,
+          "connectionEvidence": false
+        }
+      ]
+    },
+    "ewha": {
+      "place": {
+        "placeId": "phase7:ewha",
+        "placeName": "이대역 2호선 1번 출구",
+        "placeCategory": "station_exit",
+        "representativePoint": [
+          126.9456142,
+          37.5568458
+        ],
+        "source": "https://www.openstreetmap.org/node/3404904818",
+        "sourceTimestamp": "2025-12-13T16:40:04Z"
+      },
+      "entrances": [
+        {
+          "entranceId": "3404904818",
+          "placeId": "phase7:ewha",
+          "entranceName": "이대역 2호선 1번 출구",
+          "entrancePoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "entranceType": "subway_entrance",
+          "pedestrianAccess": "unknown",
+          "wheelchairAccessibility": "unknown",
+          "width": null,
+          "ramp": null,
+          "level": null,
+          "openingHours": null,
+          "source": {
+            "sourceId": "osm-node:3404904818",
+            "sourceType": "osm",
+            "sourceUrl": "https://www.openstreetmap.org/node/3404904818",
+            "license": "https://www.openstreetmap.org/copyright",
+            "observedAt": null,
+            "collectedAt": "2026-11-29T15:52:58.4195647+00:00",
+            "lastUpdatedAt": "2025-12-13T16:40:04Z",
+            "evidenceLevel": "recorded_osm_tag",
+            "verificationMethod": "OSM tag or explicitly shared OSM node in saved snapshot",
+            "osmVersion": 6,
+            "sourceResponse": "ewha_area.json"
+          },
+          "verificationStatus": "osm_entrance_position"
+        }
+      ],
+      "connections": [
+        {
+          "entranceId": "3404904818",
+          "connectedGraphNodeId": null,
+          "connectorGeometry": null,
+          "connectorDistance": null,
+          "connectionStatus": "disconnected",
+          "accessibilityStatus": "unknown",
+          "connectionEvidence": {
+            "method": "No verified entry into the admitted graph",
+            "osmNodeId": "3404904818",
+            "incidentOsmWayIds": [],
+            "admittedIncidentEdgeIds": [],
+            "latestParentWayCount": 0,
+            "level": null,
+            "fieldSurvey": false,
+            "source": {
+              "sourceId": "osm-node:3404904818",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404904818",
+              "license": "https://www.openstreetmap.org/copyright",
+              "observedAt": null,
+              "collectedAt": "2026-11-29T15:52:58.4195647+00:00",
+              "lastUpdatedAt": "2025-12-13T16:40:04Z",
+              "evidenceLevel": "recorded_osm_tag",
+              "verificationMethod": "OSM tag or explicitly shared OSM node in saved snapshot",
+              "osmVersion": 6,
+              "sourceResponse": "ewha_area.json"
+            }
+          },
+          "newGraphEdge": false
+        }
+      ],
+      "nearbyReferencePoints": [
+        {
+          "id": "13891755868",
+          "position": [
+            126.9462559,
+            37.5571735
+          ],
+          "distanceMeters": 67.2862533289332,
+          "pointRole": "previous_diagnostic_candidate_not_exit",
+          "routingEligibleAsEntrance": false
+        },
+        {
+          "id": "13891755869",
+          "position": [
+            126.9462426,
+            37.5573655
+          ],
+          "distanceMeters": 80.04912005037184,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        },
+        {
+          "id": "13949724054",
+          "position": [
+            126.9462645,
+            37.5562987
+          ],
+          "distanceMeters": 83.58779296447672,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        },
+        {
+          "id": "13891755867",
+          "position": [
+            126.9465055,
+            37.5571833
+          ],
+          "distanceMeters": 87.07045302668939,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        },
+        {
+          "id": "8385741234",
+          "position": [
+            126.9451376,
+            37.5560828
+          ],
+          "distanceMeters": 94.67407699121453,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        }
+      ],
+      "providerSnaps": [
+        {
+          "odId": "B",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-0cf0376ce15d54ac0fe2938d",
+          "sourceTimestamp": "2026-11-29T15:32:16.628Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "providerSnappedPoint": [
+            126.945615,
+            37.556837
+          ],
+          "verifiedEntrancePoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "lastMeterConnectionStatus": "disconnected",
+          "representativeToSnapMeters": 0.9810545296204864,
+          "entranceToSnapMeters": 0.9810545296204864,
+          "phase7LastMeterStatus": "unknown"
+        },
+        {
+          "odId": "B",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-5d5e98a39d48d5ef1e551b14",
+          "sourceTimestamp": "2026-11-29T15:32:16.628Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "providerSnappedPoint": [
+            126.945615,
+            37.556837
+          ],
+          "verifiedEntrancePoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "lastMeterConnectionStatus": "disconnected",
+          "representativeToSnapMeters": 0.9810545296204864,
+          "entranceToSnapMeters": 0.9810545296204864,
+          "phase7LastMeterStatus": "unknown"
+        },
+        {
+          "odId": "B",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-2aa08f33ad4617803d2a7ca4",
+          "sourceTimestamp": "2026-11-29T15:32:18.423Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "providerSnappedPoint": [
+            126.945615,
+            37.556837
+          ],
+          "verifiedEntrancePoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "lastMeterConnectionStatus": "disconnected",
+          "representativeToSnapMeters": 0.9810545296204864,
+          "entranceToSnapMeters": 0.9810545296204864,
+          "phase7LastMeterStatus": "unknown"
+        },
+        {
+          "odId": "B",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-00c9d09992c9f4083fbda60b",
+          "sourceTimestamp": "2026-11-29T15:32:18.423Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "providerSnappedPoint": [
+            126.945615,
+            37.556837
+          ],
+          "verifiedEntrancePoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "lastMeterConnectionStatus": "disconnected",
+          "representativeToSnapMeters": 0.9810545296204864,
+          "entranceToSnapMeters": 0.9810545296204864,
+          "phase7LastMeterStatus": "unknown"
+        },
+        {
+          "odId": "E",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-2e81faee90abf2e4f33f7cbb",
+          "sourceTimestamp": "2026-11-29T15:32:27.939Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "providerSnappedPoint": [
+            126.945615,
+            37.556837
+          ],
+          "verifiedEntrancePoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "lastMeterConnectionStatus": "disconnected",
+          "representativeToSnapMeters": 0.9810545296204864,
+          "entranceToSnapMeters": 0.9810545296204864,
+          "phase7LastMeterStatus": "unknown"
+        },
+        {
+          "odId": "E",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-81b2d3d3b3add44a0ac54d23",
+          "sourceTimestamp": "2026-11-29T15:32:27.939Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "providerSnappedPoint": [
+            126.945615,
+            37.556837
+          ],
+          "verifiedEntrancePoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "lastMeterConnectionStatus": "disconnected",
+          "representativeToSnapMeters": 0.9810545296204864,
+          "entranceToSnapMeters": 0.9810545296204864,
+          "phase7LastMeterStatus": "unknown"
+        },
+        {
+          "odId": "E",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-977e54bd914fbd5c04741108",
+          "sourceTimestamp": "2026-11-29T15:32:29.720Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "providerSnappedPoint": [
+            126.945615,
+            37.556837
+          ],
+          "verifiedEntrancePoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "lastMeterConnectionStatus": "disconnected",
+          "representativeToSnapMeters": 0.9810545296204864,
+          "entranceToSnapMeters": 0.9810545296204864,
+          "phase7LastMeterStatus": "unknown"
+        },
+        {
+          "odId": "E",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-2c51efb73d5f7891dc3e0c7f",
+          "sourceTimestamp": "2026-11-29T15:32:29.720Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "providerSnappedPoint": [
+            126.945615,
+            37.556837
+          ],
+          "verifiedEntrancePoint": [
+            126.9456142,
+            37.5568458
+          ],
+          "lastMeterConnectionStatus": "disconnected",
+          "representativeToSnapMeters": 0.9810545296204864,
+          "entranceToSnapMeters": 0.9810545296204864,
+          "phase7LastMeterStatus": "unknown"
+        }
+      ],
+      "publicEvidenceRefs": [
+        {
+          "id": "metro-canopy-row-327",
+          "placeName": "이대역 2호선 1번 출구",
+          "sourceId": "seoul-metro-15082999",
+          "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+          "facilityScope": "external_entrance_inventory",
+          "property": "recorded_external_entrance_width",
+          "value": 2.47,
+          "unit": "m",
+          "connectionEvidence": false
+        },
+        {
+          "id": "metro-canopy-row-328",
+          "placeName": "이대역 2호선 2번 출구",
+          "sourceId": "seoul-metro-15082999",
+          "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+          "facilityScope": "external_entrance_inventory",
+          "property": "recorded_external_entrance_width",
+          "value": 2.63,
+          "unit": "m",
+          "connectionEvidence": false
+        },
+        {
+          "id": "metro-canopy-row-332",
+          "placeName": "이대역 2호선 6번 출구",
+          "sourceId": "seoul-metro-15082999",
+          "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+          "facilityScope": "external_entrance_inventory",
+          "property": "recorded_external_entrance_width",
+          "value": 2.6,
+          "unit": "m",
+          "connectionEvidence": false
+        },
+        {
+          "id": "metro-elevator-row-184",
+          "placeName": "이대역 2호선",
+          "sourceId": "seoul-metro-15044261",
+          "sourceUrl": "https://www.data.go.kr/data/15044261/fileData.do",
+          "facilityScope": "internal_station_elevator",
+          "property": "elevator_installation",
+          "value": {
+            "present": true,
+            "nearestExitNumber": null,
+            "fromLayer": "B2",
+            "toLayer": "B1"
+          },
+          "unit": null,
+          "connectionEvidence": false
+        },
+        {
+          "id": "metro-elevator-row-185",
+          "placeName": "이대역 2호선",
+          "sourceId": "seoul-metro-15044261",
+          "sourceUrl": "https://www.data.go.kr/data/15044261/fileData.do",
+          "facilityScope": "street_elevator_near_exit",
+          "property": "elevator_installation",
+          "value": {
+            "present": true,
+            "nearestExitNumber": 6,
+            "fromLayer": "B1",
+            "toLayer": "ground"
+          },
+          "unit": null,
+          "connectionEvidence": false
+        },
+        {
+          "id": "metro-elevator-row-186",
+          "placeName": "이대역 2호선",
+          "sourceId": "seoul-metro-15044261",
+          "sourceUrl": "https://www.data.go.kr/data/15044261/fileData.do",
+          "facilityScope": "street_elevator_near_exit",
+          "property": "elevator_installation",
+          "value": {
+            "present": true,
+            "nearestExitNumber": 2,
+            "fromLayer": "B1",
+            "toLayer": "ground"
+          },
+          "unit": null,
+          "connectionEvidence": false
+        },
+        {
+          "id": "seoul-elevator-ewha-105709",
+          "placeName": "이대역 2호선",
+          "sourceId": "seoul-OA-21212",
+          "sourceUrl": "https://data.seoul.go.kr/dataList/OA-21212/S/1/datasetView.do",
+          "facilityScope": "station_elevator_location",
+          "property": "published_elevator_location",
+          "value": {
+            "municipalNodeId": "105709",
+            "nearbyExitNumber": null
+          },
+          "unit": null,
+          "connectionEvidence": false
+        },
+        {
+          "id": "seoul-underground-ewha-link-103021",
+          "placeName": "이대역 2호선",
+          "sourceId": "seoul-OA-21213",
+          "sourceUrl": "https://data.seoul.go.kr/dataList/OA-21213/S/1/datasetView.do",
+          "facilityScope": "municipal_underground_network",
+          "property": "published_underground_link",
+          "value": {
+            "municipalLinkId": "103021",
+            "fromMunicipalNodeId": "212533",
+            "toMunicipalNodeId": "56267",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  126.94566446636323,
+                  37.55703160607843
+                ],
+                [
+                  126.94555509763326,
+                  37.55691058331124
+                ]
+              ]
+            },
+            "nearbyOsmExitNodeId": "3404904818",
+            "destinationNodeApproximateDistanceToOsmExitM": 8.89
+          },
+          "unit": null,
+          "connectionEvidence": false
+        }
+      ]
+    },
+    "sogang": {
+      "place": {
+        "placeId": "phase7:sogang",
+        "placeName": "서강대학교 정문",
+        "placeCategory": "university_gate",
+        "representativePoint": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "source": "https://place.map.kakao.com/10043389",
+        "sourceTimestamp": null
+      },
+      "entrances": [
+        {
+          "entranceId": "official:sogang-map-marker-1",
+          "placeId": "phase7:sogang",
+          "entranceName": "서강대학교 정문",
+          "entrancePoint": null,
+          "entranceType": "official_gate_unmapped",
+          "pedestrianAccess": "unknown",
+          "wheelchairAccessibility": "unknown",
+          "width": null,
+          "ramp": null,
+          "level": null,
+          "openingHours": null,
+          "source": {
+            "sourceId": "sogang-official-campus-map-1",
+            "sourceType": "official_campus_map",
+            "sourceUrl": "https://new-cms.sogang.ac.kr/bbs/history/2474/109470/download.do",
+            "license": null,
+            "observedAt": null,
+            "collectedAt": null,
+            "lastUpdatedAt": null,
+            "evidenceLevel": "identity_only",
+            "verificationMethod": "Official label 1 identifies the main gate; no surveyed coordinates or accessible connector"
+          },
+          "verificationStatus": "official_identity_only"
+        }
+      ],
+      "connections": [
+        {
+          "entranceId": "official:sogang-map-marker-1",
+          "connectedGraphNodeId": null,
+          "connectorGeometry": null,
+          "connectorDistance": null,
+          "connectionStatus": "unknown",
+          "accessibilityStatus": "unknown",
+          "connectionEvidence": {
+            "method": "No verified entry into the admitted graph",
+            "osmNodeId": null,
+            "incidentOsmWayIds": [],
+            "admittedIncidentEdgeIds": [],
+            "latestParentWayCount": null,
+            "level": null,
+            "fieldSurvey": false,
+            "source": {
+              "sourceId": "sogang-official-campus-map-1",
+              "sourceType": "official_campus_map",
+              "sourceUrl": "https://new-cms.sogang.ac.kr/bbs/history/2474/109470/download.do",
+              "license": null,
+              "observedAt": null,
+              "collectedAt": null,
+              "lastUpdatedAt": null,
+              "evidenceLevel": "identity_only",
+              "verificationMethod": "Official label 1 identifies the main gate; no surveyed coordinates or accessible connector"
+            }
+          },
+          "newGraphEdge": false
+        }
+      ],
+      "nearbyReferencePoints": [
+        {
+          "id": "9958202193",
+          "position": [
+            126.937961,
+            37.5514949
+          ],
+          "distanceMeters": 15.91724547451623,
+          "pointRole": "diagnostic_approach_not_main_gate",
+          "routingEligibleAsEntrance": false
+        },
+        {
+          "id": "5235961707",
+          "position": [
+            126.9379359,
+            37.5517274
+          ],
+          "distanceMeters": 10.291984189571172,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        },
+        {
+          "id": "5235961706",
+          "position": [
+            126.9378795,
+            37.5515389
+          ],
+          "distanceMeters": 11.446862179885942,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        },
+        {
+          "id": "1846382807",
+          "position": [
+            126.9379921,
+            37.5515288
+          ],
+          "distanceMeters": 13.21745590979542,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        },
+        {
+          "id": "5235961705",
+          "position": [
+            126.9378253,
+            37.5515394
+          ],
+          "distanceMeters": 13.829961030849788,
+          "pointRole": "diagnostic_nearest_graph_node",
+          "routingEligibleAsEntrance": false
+        }
+      ],
+      "providerSnaps": [
+        {
+          "odId": "C",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-c5346f8588a6e0f6bed38cd6",
+          "sourceTimestamp": "2026-11-29T15:32:20.283Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.937925314256,
+            37.5516352233547
+          ],
+          "providerSnappedPoint": [
+            126.937931,
+            37.551676
+          ],
+          "verifiedEntrancePoint": null,
+          "lastMeterConnectionStatus": "unknown",
+          "representativeToSnapMeters": 4.561782734329136,
+          "entranceToSnapMeters": null,
+          "phase7LastMeterStatus": "unknown"
+        },
+        {
+          "odId": "C",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-fa5df2e5b706ee430587b9d3",
+          "sourceTimestamp": "2026-11-29T15:32:20.283Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.937925314256,
+            37.5516352233547
+          ],
+          "providerSnappedPoint": [
+            126.937931,
+            37.551676
+          ],
+          "verifiedEntrancePoint": null,
+          "lastMeterConnectionStatus": "unknown",
+          "representativeToSnapMeters": 4.561782734329136,
+          "entranceToSnapMeters": null,
+          "phase7LastMeterStatus": "unknown"
+        },
+        {
+          "odId": "C",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-0ac636e1059df320a1ccc460",
+          "sourceTimestamp": "2026-11-29T15:32:22.074Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.937925314256,
+            37.5516352233547
+          ],
+          "providerSnappedPoint": [
+            126.937931,
+            37.551676
+          ],
+          "verifiedEntrancePoint": null,
+          "lastMeterConnectionStatus": "unknown",
+          "representativeToSnapMeters": 4.561782734329136,
+          "entranceToSnapMeters": null,
+          "phase7LastMeterStatus": "unknown"
+        },
+        {
+          "odId": "C",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-97fcdada6a21658aa5d43a50",
+          "sourceTimestamp": "2026-11-29T15:32:22.074Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.937925314256,
+            37.5516352233547
+          ],
+          "providerSnappedPoint": [
+            126.937931,
+            37.551676
+          ],
+          "verifiedEntrancePoint": null,
+          "lastMeterConnectionStatus": "unknown",
+          "representativeToSnapMeters": 4.561782734329136,
+          "entranceToSnapMeters": null,
+          "phase7LastMeterStatus": "unknown"
+        },
+        {
+          "odId": "D",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-8efc329f32800aba4bc70bf8",
+          "sourceTimestamp": "2026-11-29T15:32:23.860Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.937925314256,
+            37.5516352233547
+          ],
+          "providerSnappedPoint": [
+            126.937931,
+            37.551676
+          ],
+          "verifiedEntrancePoint": null,
+          "lastMeterConnectionStatus": "unknown",
+          "representativeToSnapMeters": 4.561782734329136,
+          "entranceToSnapMeters": null,
+          "phase7LastMeterStatus": "unknown"
+        },
+        {
+          "odId": "D",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "walk",
+          "routeId": "valhalla-53f3ecf64ea988a8080e1476",
+          "sourceTimestamp": "2026-11-29T15:32:23.860Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.937925314256,
+            37.5516352233547
+          ],
+          "providerSnappedPoint": [
+            126.937931,
+            37.551676
+          ],
+          "verifiedEntrancePoint": null,
+          "lastMeterConnectionStatus": "unknown",
+          "representativeToSnapMeters": 4.561782734329136,
+          "entranceToSnapMeters": null,
+          "phase7LastMeterStatus": "unknown"
+        },
+        {
+          "odId": "D",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-59bc5a4d9d52463c08934dfa",
+          "sourceTimestamp": "2026-11-29T15:32:25.910Z",
+          "eligibleInPhase7": true,
+          "userRequestedPoint": [
+            126.937925314256,
+            37.5516352233547
+          ],
+          "providerSnappedPoint": [
+            126.937931,
+            37.551676
+          ],
+          "verifiedEntrancePoint": null,
+          "lastMeterConnectionStatus": "unknown",
+          "representativeToSnapMeters": 4.561782734329136,
+          "entranceToSnapMeters": null,
+          "phase7LastMeterStatus": "unknown"
+        },
+        {
+          "odId": "D",
+          "role": "destination",
+          "provider": "valhalla",
+          "profile": "wheelchair",
+          "routeId": "valhalla-3aff79731df3674ecce359ae",
+          "sourceTimestamp": "2026-11-29T15:32:25.910Z",
+          "eligibleInPhase7": false,
+          "userRequestedPoint": [
+            126.937925314256,
+            37.5516352233547
+          ],
+          "providerSnappedPoint": [
+            126.937931,
+            37.551676
+          ],
+          "verifiedEntrancePoint": null,
+          "lastMeterConnectionStatus": "unknown",
+          "representativeToSnapMeters": 4.561782734329136,
+          "entranceToSnapMeters": null,
+          "phase7LastMeterStatus": "unknown"
+        }
+      ],
+      "publicEvidenceRefs": [
+        {
+          "id": "oa23030-20155811955",
+          "placeName": "서강대학교",
+          "sourceId": "seoul-OA-23030",
+          "sourceUrl": "https://data.seoul.go.kr/dataList/OA-23030/S/1/datasetView.do",
+          "facilityScope": "facility_point",
+          "property": "published_facility_location",
+          "value": {
+            "name": "서강대학교",
+            "type": "대학교",
+            "address": "서울특별시 마포구 백범로 35"
+          },
+          "unit": null,
+          "connectionEvidence": false
+        },
+        {
+          "id": "oa23030-20155815287",
+          "placeName": "서강대학교 기숙사",
+          "sourceId": "seoul-OA-23030",
+          "sourceUrl": "https://data.seoul.go.kr/dataList/OA-23030/S/1/datasetView.do",
+          "facilityScope": "facility_point",
+          "property": "published_facility_location",
+          "value": {
+            "name": "서강대학교 기숙사",
+            "type": "기숙사",
+            "address": "서울특별시 마포구 서강대길 18"
+          },
+          "unit": null,
+          "connectionEvidence": false
+        },
+        {
+          "id": "sogang-map-main-gate",
+          "placeName": "서강대학교 정문",
+          "sourceId": "sogang-campus-map",
+          "sourceUrl": "https://new-cms.sogang.ac.kr/bbs/history/2474/109470/download.do",
+          "facilityScope": "schematic_entrance_identity",
+          "property": "mapped_entrance_identity",
+          "value": {
+            "campusMapIndex": 1,
+            "name": "정문",
+            "role": "main_gate"
+          },
+          "unit": null,
+          "connectionEvidence": false
+        },
+        {
+          "id": "sogang-visit-parking-gate",
+          "placeName": "서강대학교 정문",
+          "sourceId": "sogang-visit-map",
+          "sourceUrl": "https://sbs.sogang.ac.kr/bbs/sbs/655/56374/download.do",
+          "facilityScope": "nearby_vehicle_parking_gate",
+          "property": "vehicle_parking_gate_relative_location",
+          "value": {
+            "name": "주차 게이트",
+            "relationToMainGate": "right"
+          },
+          "unit": null,
+          "connectionEvidence": false
+        },
+        {
+          "id": "sogang-time-limited-exam-access",
+          "placeName": "서강대학교 정문",
+          "sourceId": "sogang-admission-access-notice",
+          "sourceUrl": "https://new-cms.sogang.ac.kr/bbs/gsot/908/420698/artclView.do",
+          "facilityScope": "historical_event_access",
+          "property": "time_limited_admission_access_rule",
+          "value": {
+            "fromDate": "2026-11-21",
+            "toDate": "2026-11-22",
+            "listedAccessGates": [
+              "정문",
+              "남문",
+              "후문"
+            ],
+            "appliesNow": false
+          },
+          "unit": null,
+          "connectionEvidence": false
+        }
+      ]
+    }
+  },
+  "stationEntranceGroups": [
+    {
+      "place": {
+        "placeId": "osm:station:ewha",
+        "placeName": "이대역 2호선",
+        "placeCategory": "subway_station",
+        "representativePoint": [
+          126.9458346,
+          37.5567733
+        ],
+        "source": "https://www.openstreetmap.org/node/5937884696",
+        "sourceTimestamp": "2026-11-15T23:12:52Z"
+      },
+      "entranceIds": [
+        "3404904818",
+        "3404904819",
+        "3404904820",
+        "3404904821",
+        "3404904822",
+        "3404904823"
+      ],
+      "substitutionPolicy": "An exact requested exit never inherits a different exit's evidence."
+    }
+  ],
+  "summary": {
+    "landmarks": 4,
+    "existingOsmConnections": 2,
+    "newGraphConnections": 0,
+    "fieldVerified": 0,
+    "reviewedExternalSpans": 34,
+    "classificationCounts": {
+      "road_centerline_representation": 22,
+      "entrance_connection_gap": 8,
+      "grade_separation_review": 4
+    },
+    "priorityCounts": {
+      "P1": 16,
+      "P3": 7,
+      "P2": 11
+    },
+    "publicFacilityObservations": 23,
+    "sourceCoverage": {
+      "officialReadOnlyOsmResponses": 4,
+      "latestEwhaParentWayUrl": "https://api.openstreetmap.org/api/0.6/node/3404904818/ways.json",
+      "latestEwhaParentWays": 0
+    },
+    "osmSnapshotComparison": {
+      "newIds": {
+        "node": 2314,
+        "way": 200,
+        "relation": 109
+      },
+      "changedVersions": {
+        "node": 0,
+        "way": 0,
+        "relation": 0
+      },
+      "newPedestrianWayIds": [],
+      "changedPedestrianWayIds": []
+    }
+  },
+  "osmSources": [
+    {
+      "name": "ewha_exit",
+      "url": "https://api.openstreetmap.org/api/0.6/node/3404904818.json",
+      "collectedAt": "2026-11-29T15:52:56.5066015+00:00",
+      "httpStatus": "200",
+      "file": "ewha_exit.json",
+      "sha256": "0a6d5f41d09ed8d91cf892cff0076a054444d6384feab446ad1d8239a688bc31",
+      "stats": {
+        "node": 1
+      },
+      "license": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "name": "ewha_exit_ways",
+      "url": "https://api.openstreetmap.org/api/0.6/node/3404904818/ways.json",
+      "collectedAt": "2026-11-29T15:52:57.5316709+00:00",
+      "httpStatus": "200",
+      "file": "ewha_exit_ways.json",
+      "sha256": "3c0131c804e0d6dc063008c798f999ec4475a4bb5d67ffcf07d850788206e851",
+      "stats": {},
+      "license": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "name": "ewha_area",
+      "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=126.9442,37.5558,126.9470,37.5579",
+      "collectedAt": "2026-11-29T15:52:58.4195647+00:00",
+      "httpStatus": "200",
+      "file": "ewha_area.json",
+      "sha256": "09c0a43cd8b6f70c09cb334ef3a31da00854774cfd7c4c5c4452cdb7c45fa8c7",
+      "stats": {
+        "node": 986,
+        "way": 157,
+        "relation": 69
+      },
+      "license": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "name": "sogang_area",
+      "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=126.9365,37.5504,126.9394,37.5528",
+      "collectedAt": "2026-11-29T15:53:00.3976834+00:00",
+      "httpStatus": "200",
+      "file": "sogang_area.json",
+      "sha256": "e91f64dfd071038324476cd162e7296d3a2217cffcf8615b54bbec36adce2c86",
+      "stats": {
+        "node": 1369,
+        "way": 163,
+        "relation": 49
+      },
+      "license": "https://www.openstreetmap.org/copyright"
+    }
+  ]
+}

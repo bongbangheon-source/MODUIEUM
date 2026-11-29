@@ -1,0 +1,77 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+import { ArrowRight, MapPin, X } from "lucide-react";
+import { matchPhase7Landmarks } from "./phase7-landmarks";
+import { CENTER, type Network, type Point } from "./network";
+import { groupPlaces, namedNetworkPlaces, placeTerm, type Place, type PlaceGroup } from "./places";
+
+export function PlacePicker({title,network,onSelect,onUnlinked,onClose,onMap}:{
+  title:string;network?:Network;onSelect(place:PlaceGroup):void;onUnlinked(place:Place):void;onClose():void;onMap():void;
+}) {
+  const [query,setQuery]=useState("");
+  const [remote,setRemote]=useState<{query:string;places:Place[];error?:string}>();
+  const term=query.trim();
+  const exactId=/^(?:OSM\s*노드\s*)?\d+$/i.test(term)?term.match(/\d+$/)?.[0]:undefined;
+  const request=network&&!exactId&&(term.length!==1)?term:undefined;
+  useEffect(()=>{
+    if (request===undefined) return;
+    const controller=new AbortController();
+    const timer=window.setTimeout(async()=>{
+      try {
+        const response=await fetch("/api/places?"+new URLSearchParams({q:request}),{signal:controller.signal});
+        const body=await response.json();
+        if (!response.ok) throw Error(body.error||"카카오 장소 검색에 실패했습니다.");
+        if (!controller.signal.aborted) setRemote({query:request,places:body.places});
+      } catch (failure) {
+        if (!controller.signal.aborted) setRemote({query:request,places:[],error:failure instanceof Error?failure.message:"장소 검색에 실패했습니다."});
+      }
+    },request?350:0);
+    return ()=>{window.clearTimeout(timer);controller.abort();};
+  },[request]);
+  const local=useMemo(()=>network?namedNetworkPlaces(network.points,network.edges):[],[network]);
+  const current=remote?.query===request?remote:undefined;
+  const {groups,unlinked}=useMemo(()=>{
+    if (!network) return {groups:[],unlinked:[]};
+    const needle=placeTerm(term);
+    const score=(p:Place)=>placeTerm(p.name)===needle||placeTerm(p.address??"")===needle?0
+      :placeTerm(p.name).startsWith(needle)?1:2;
+    const near=(p:Place)=>(p.position[0]-CENTER[0])**2+(p.position[1]-CENTER[1])**2;
+    const matched=local.filter(p=>!needle||placeTerm(p.name+" "+(p.address??"")).includes(needle))
+      .sort((a,b)=>score(a)-score(b)||near(a)-near(b));
+    const landmarks=matchPhase7Landmarks(term);
+    const candidates=[...(current?.places??[]),...matched].sort((a,b)=>score(a)-score(b));
+    const ranked=groupPlaces(candidates,network.points,network.edges).slice(0,8);
+    const shown=new Set(ranked.flatMap(group=>[group.place.id,...group.alternatives.map(place=>place.id)]));
+    const unlinked=[...landmarks,...(current?.places??[]).filter(place=>!shown.has(place.id))].slice(0,6);
+    return {groups:ranked,unlinked};
+  },[network,local,term,current]);
+  const node=exactId&&network?.points.find(point=>point.kind==="node"&&point.id===exactId);
+  const selectNode=(point:Point)=>onSelect({place:{id:point.id,name:point.name,position:point.position,source:point.source},node:point,meters:0,alternatives:[]});
+  const pending=request!==undefined&&!current;
+  const help=!network?"보행 데이터를 불러오는 중입니다.":pending?"장소를 검색하고 있습니다.":current?.error??(!groups.length&&!unlinked.length&&!node?"가까운 보행 지점이 있는 장소를 찾지 못했습니다. 지도에서 지점을 선택할 수 있어요.":"");
+  return <div className="picker place-picker" id="endpoint-picker" onKeyDown={event=>{if(event.key==="Escape"){event.stopPropagation();onClose();}}}>
+    <label htmlFor="point-search">{title} 검색</label>
+    <div className="search-row"><input id="point-search" autoFocus placeholder="예: 중앙도서관, 연세로 50" value={query} maxLength={100} onChange={e=>setQuery(e.target.value)}/>
+      <button type="button" onClick={onClose} aria-label="지점 선택 닫기"><X size={16}/></button>
+    </div>
+    {help&&<p role="status">{help}</p>}
+    {node&&<button type="button" className="use-map" onClick={()=>selectNode(node)}>{node.name}</button>}
+    {groups.length>0&&<ul aria-label="보행 지점별 장소 검색 결과">{groups.map(group=>
+      <li key={group.node.id}><button type="button" className="place-result" onClick={()=>onSelect(group)}>
+        <MapPin size={15} aria-hidden="true"/>
+        <span><strong>{group.place.name}</strong>
+          {group.place.address&&group.place.address!==group.place.name&&<small>{group.place.address}</small>}
+          <small>{group.place.source} · 인근 보행 지점{group.meters>=1?" 약 "+Math.round(group.meters)+"m":""}</small>
+          {group.alternatives.length>0&&<small>같은 지점 · {group.alternatives.slice(0,2).map(p=>p.name).join(", ")}
+            {group.alternatives.length>2?" 외 "+(group.alternatives.length-2)+"곳":""}</small>}
+        </span>
+      </button></li>)}</ul>}
+    {unlinked.length>0&&<ul aria-label="장소 좌표 검색 결과">{unlinked.map(place=>
+      <li key={place.id}><button type="button" className="place-result" onClick={()=>onUnlinked(place)}>
+        <MapPin size={15} aria-hidden="true"/>
+        <span><strong>{place.name}</strong><small>{place.entranceId?"확인된 OSM 출입구":"장소 표점 · 보행 접속 미확인"}</small></span>
+      </button></li>)}</ul>}
+    <button type="button" className="use-map" onClick={onMap}>지도에서 보행 지점 선택 <ArrowRight size={14}/></button>
+  </div>;
+}

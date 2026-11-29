@@ -1,0 +1,2562 @@
+[
+  {
+    "id": "A",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "5799952872",
+            "facilityId": "phase7:yonsei",
+            "coordinates": [
+              126.9368064,
+              37.5604517
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:5799952872",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/5799952872",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "3404915395",
+            "facilityId": "phase7:sinchon",
+            "coordinates": [
+              126.9370061,
+              37.5555878
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:3404915395",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404915395",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "B",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "3404915395",
+            "facilityId": "phase7:sinchon",
+            "coordinates": [
+              126.9370061,
+              37.5555878
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:3404915395",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404915395",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "3404904818",
+            "facilityId": "phase7:ewha",
+            "coordinates": [
+              126.9456142,
+              37.5568458
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:3404904818",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404904818",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "C",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "3404915395",
+            "facilityId": "phase7:sinchon",
+            "coordinates": [
+              126.9370061,
+              37.5555878
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:3404915395",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404915395",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "D",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "5799952872",
+            "facilityId": "phase7:yonsei",
+            "coordinates": [
+              126.9368064,
+              37.5604517
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:5799952872",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/5799952872",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "E",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "5799952872",
+            "facilityId": "phase7:yonsei",
+            "coordinates": [
+              126.9368064,
+              37.5604517
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:5799952872",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/5799952872",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "3404904818",
+            "facilityId": "phase7:ewha",
+            "coordinates": [
+              126.9456142,
+              37.5568458
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:3404904818",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404904818",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-01",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "3404915393",
+            "facilityId": "3404915393",
+            "coordinates": [
+              126.9364458,
+              37.5554764
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "documented_no",
+            "source": {
+              "sourceId": "osm:node:3404915393",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404915393",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "VERIFIED_ACCESSIBILITY_BLOCK",
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "13754452392",
+            "facilityId": "13754452392",
+            "coordinates": [
+              126.9381472,
+              37.5632945
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13754452392",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13754452392",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-02",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "3404915396",
+            "facilityId": "3404915396",
+            "coordinates": [
+              126.9372855,
+              37.5554545
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "documented_no",
+            "source": {
+              "sourceId": "osm:node:3404915396",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404915396",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "VERIFIED_ACCESSIBILITY_BLOCK",
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "13754452392",
+            "facilityId": "13754452392",
+            "coordinates": [
+              126.9381472,
+              37.5632945
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13754452392",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13754452392",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-03",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "3404915398",
+            "facilityId": "3404915398",
+            "coordinates": [
+              126.9376773,
+              37.5551724
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:3404915398",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404915398",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "13754452392",
+            "facilityId": "13754452392",
+            "coordinates": [
+              126.9381472,
+              37.5632945
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13754452392",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13754452392",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-04",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "3404915397",
+            "facilityId": "3404915397",
+            "coordinates": [
+              126.9373677,
+              37.5548571
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:3404915397",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404915397",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "13754452392",
+            "facilityId": "13754452392",
+            "coordinates": [
+              126.9381472,
+              37.5632945
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13754452392",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13754452392",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-05",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "3404915393",
+            "facilityId": "3404915393",
+            "coordinates": [
+              126.9364458,
+              37.5554764
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "documented_no",
+            "source": {
+              "sourceId": "osm:node:3404915393",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404915393",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "VERIFIED_ACCESSIBILITY_BLOCK",
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "13318701305",
+            "facilityId": "13318701305",
+            "coordinates": [
+              126.9391302,
+              37.5747362
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 08:00-21:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13318701305",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13318701305",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-06",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "3404915396",
+            "facilityId": "3404915396",
+            "coordinates": [
+              126.9372855,
+              37.5554545
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "documented_no",
+            "source": {
+              "sourceId": "osm:node:3404915396",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404915396",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "VERIFIED_ACCESSIBILITY_BLOCK",
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "13318701305",
+            "facilityId": "13318701305",
+            "coordinates": [
+              126.9391302,
+              37.5747362
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 08:00-21:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13318701305",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13318701305",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-07",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "3404915400",
+            "facilityId": "3404915400",
+            "coordinates": [
+              126.9360506,
+              37.5552463
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:3404915400",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404915400",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "13318701305",
+            "facilityId": "13318701305",
+            "coordinates": [
+              126.9391302,
+              37.5747362
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 08:00-21:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13318701305",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13318701305",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-08",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "5799952872",
+            "facilityId": "5799952872",
+            "coordinates": [
+              126.9368064,
+              37.5604517
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:5799952872",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/5799952872",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "13754452392",
+            "facilityId": "13754452392",
+            "coordinates": [
+              126.9381472,
+              37.5632945
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13754452392",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13754452392",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-09",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "13279077615",
+            "facilityId": "13279077615",
+            "coordinates": [
+              126.934521,
+              37.5662268
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "05:00-24:00",
+            "level": null,
+            "pedestrianAccess": "open",
+            "wheelchairAccessibility": "documented_no",
+            "source": {
+              "sourceId": "osm:node:13279077615",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13279077615",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION",
+              "VERIFIED_ACCESSIBILITY_BLOCK"
+            ]
+          },
+          {
+            "entranceId": "13754452392",
+            "facilityId": "13754452392",
+            "coordinates": [
+              126.9381472,
+              37.5632945
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13754452392",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13754452392",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-10",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "4631204190",
+            "facilityId": "4631204190",
+            "coordinates": [
+              126.9351978,
+              37.5621651
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:4631204190",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/4631204190",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          },
+          {
+            "entranceId": "13754452392",
+            "facilityId": "13754452392",
+            "coordinates": [
+              126.9381472,
+              37.5632945
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13754452392",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13754452392",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-11",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "5799952872",
+            "facilityId": "5799952872",
+            "coordinates": [
+              126.9368064,
+              37.5604517
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:5799952872",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/5799952872",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "13318701305",
+            "facilityId": "13318701305",
+            "coordinates": [
+              126.9391302,
+              37.5747362
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 08:00-21:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13318701305",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13318701305",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-12",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "13279077615",
+            "facilityId": "13279077615",
+            "coordinates": [
+              126.934521,
+              37.5662268
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "05:00-24:00",
+            "level": null,
+            "pedestrianAccess": "open",
+            "wheelchairAccessibility": "documented_no",
+            "source": {
+              "sourceId": "osm:node:13279077615",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13279077615",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION",
+              "VERIFIED_ACCESSIBILITY_BLOCK"
+            ]
+          },
+          {
+            "entranceId": "13318701305",
+            "facilityId": "13318701305",
+            "coordinates": [
+              126.9391302,
+              37.5747362
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 08:00-21:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13318701305",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13318701305",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-13",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "12537524481",
+            "facilityId": "12537524481",
+            "coordinates": [
+              126.9366855,
+              37.5617378
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "documented_yes",
+            "source": {
+              "sourceId": "osm:node:12537524481",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12537524481",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          },
+          {
+            "entranceId": "13318701305",
+            "facilityId": "13318701305",
+            "coordinates": [
+              126.9391302,
+              37.5747362
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 08:00-21:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13318701305",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13318701305",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-14",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "12537524481",
+            "facilityId": "12537524481",
+            "coordinates": [
+              126.9366855,
+              37.5617378
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "documented_yes",
+            "source": {
+              "sourceId": "osm:node:12537524481",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12537524481",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          },
+          {
+            "entranceId": "4631204190",
+            "facilityId": "4631204190",
+            "coordinates": [
+              126.9351978,
+              37.5621651
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:4631204190",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/4631204190",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-15",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "12557505872",
+            "facilityId": "12557505872",
+            "coordinates": [
+              126.9360691,
+              37.5607625
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "documented_yes",
+            "source": {
+              "sourceId": "osm:node:12557505872",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12557505872",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          },
+          {
+            "entranceId": "12557505881",
+            "facilityId": "12557505881",
+            "coordinates": [
+              126.9350589,
+              37.5616546
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12557505881",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12557505881",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-16",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "13073787267",
+            "facilityId": "13073787267",
+            "coordinates": [
+              126.9373081,
+              37.5650678
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 08:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13073787267",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13073787267",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          },
+          {
+            "entranceId": "4631204190",
+            "facilityId": "4631204190",
+            "coordinates": [
+              126.9351978,
+              37.5621651
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:4631204190",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/4631204190",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-17",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "12799895037",
+            "facilityId": "12799895037",
+            "coordinates": [
+              126.9389666,
+              37.568389
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12799895037",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12799895037",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          },
+          {
+            "entranceId": "13188295732",
+            "facilityId": "13188295732",
+            "coordinates": [
+              126.9395204,
+              37.5708582
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13188295732",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13188295732",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-18",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "12556885288",
+            "facilityId": "12556885288",
+            "coordinates": [
+              126.9349574,
+              37.5641159
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12556885288",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12556885288",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "12799886474",
+            "facilityId": "12799886474",
+            "coordinates": [
+              126.9366233,
+              37.5645865
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12799886474",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12799886474",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-19",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "5799952872",
+            "facilityId": "5799952872",
+            "coordinates": [
+              126.9368064,
+              37.5604517
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:5799952872",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/5799952872",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "12799886463",
+            "facilityId": "12799886463",
+            "coordinates": [
+              126.9369724,
+              37.564422
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12799886463",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12799886463",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-20",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "13279077615",
+            "facilityId": "13279077615",
+            "coordinates": [
+              126.934521,
+              37.5662268
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "05:00-24:00",
+            "level": null,
+            "pedestrianAccess": "open",
+            "wheelchairAccessibility": "documented_no",
+            "source": {
+              "sourceId": "osm:node:13279077615",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13279077615",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION",
+              "VERIFIED_ACCESSIBILITY_BLOCK"
+            ]
+          },
+          {
+            "entranceId": "13073787267",
+            "facilityId": "13073787267",
+            "coordinates": [
+              126.9373081,
+              37.5650678
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 08:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13073787267",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13073787267",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-21",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "12557505881",
+            "facilityId": "12557505881",
+            "coordinates": [
+              126.9350589,
+              37.5616546
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12557505881",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12557505881",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          },
+          {
+            "entranceId": "13188295732",
+            "facilityId": "13188295732",
+            "coordinates": [
+              126.9395204,
+              37.5708582
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13188295732",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13188295732",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-22",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "12557505872",
+            "facilityId": "12557505872",
+            "coordinates": [
+              126.9360691,
+              37.5607625
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "documented_yes",
+            "source": {
+              "sourceId": "osm:node:12557505872",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12557505872",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          },
+          {
+            "entranceId": "13073787267",
+            "facilityId": "13073787267",
+            "coordinates": [
+              126.9373081,
+              37.5650678
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 08:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13073787267",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13073787267",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-23",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "13279077615",
+            "facilityId": "13279077615",
+            "coordinates": [
+              126.934521,
+              37.5662268
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "05:00-24:00",
+            "level": null,
+            "pedestrianAccess": "open",
+            "wheelchairAccessibility": "documented_no",
+            "source": {
+              "sourceId": "osm:node:13279077615",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13279077615",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION",
+              "VERIFIED_ACCESSIBILITY_BLOCK"
+            ]
+          },
+          {
+            "entranceId": "12556885288",
+            "facilityId": "12556885288",
+            "coordinates": [
+              126.9349574,
+              37.5641159
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12556885288",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12556885288",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-24",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "12799886463",
+            "facilityId": "12799886463",
+            "coordinates": [
+              126.9369724,
+              37.564422
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12799886463",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12799886463",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "12557505881",
+            "facilityId": "12557505881",
+            "coordinates": [
+              126.9350589,
+              37.5616546
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12557505881",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12557505881",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-25",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "11662278287",
+            "facilityId": "11662278287",
+            "coordinates": [
+              126.9433182,
+              37.5502861
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:11662278287",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/11662278287",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "11662278292",
+            "facilityId": "11662278292",
+            "coordinates": [
+              126.943493,
+              37.5505783
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:11662278292",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/11662278292",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-26",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "12674932114",
+            "facilityId": "12674932114",
+            "coordinates": [
+              126.9350226,
+              37.5629223
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12674932114",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12674932114",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "13227209317",
+            "facilityId": "13227209317",
+            "coordinates": [
+              126.9348662,
+              37.5637789
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13227209317",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13227209317",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-27",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "12799895037",
+            "facilityId": "12799895037",
+            "coordinates": [
+              126.9389666,
+              37.568389
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12799895037",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12799895037",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          },
+          {
+            "entranceId": "12571289108",
+            "facilityId": "12571289108",
+            "coordinates": [
+              126.939015,
+              37.5672379
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 08:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12571289108",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12571289108",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-28",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "12537524481",
+            "facilityId": "12537524481",
+            "coordinates": [
+              126.9366855,
+              37.5617378
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "documented_yes",
+            "source": {
+              "sourceId": "osm:node:12537524481",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12537524481",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          },
+          {
+            "entranceId": "12799886463",
+            "facilityId": "12799886463",
+            "coordinates": [
+              126.9369724,
+              37.564422
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12799886463",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12799886463",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      },
+      {
+        "endpoints": [
+          {
+            "entranceId": "12537524481",
+            "facilityId": "12537524481",
+            "coordinates": [
+              126.9366855,
+              37.5617378
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "documented_yes",
+            "source": {
+              "sourceId": "osm:node:12537524481",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12537524481",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          },
+          {
+            "entranceId": "12799886474",
+            "facilityId": "12799886474",
+            "coordinates": [
+              126.9366233,
+              37.5645865
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12799886474",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12799886474",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-29",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "13279077615",
+            "facilityId": "13279077615",
+            "coordinates": [
+              126.934521,
+              37.5662268
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "05:00-24:00",
+            "level": null,
+            "pedestrianAccess": "open",
+            "wheelchairAccessibility": "documented_no",
+            "source": {
+              "sourceId": "osm:node:13279077615",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13279077615",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION",
+              "VERIFIED_ACCESSIBILITY_BLOCK"
+            ]
+          },
+          {
+            "entranceId": "12799895037",
+            "facilityId": "12799895037",
+            "coordinates": [
+              126.9389666,
+              37.568389
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12799895037",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12799895037",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      },
+      {
+        "endpoints": [
+          {
+            "entranceId": "13279077615",
+            "facilityId": "13279077615",
+            "coordinates": [
+              126.934521,
+              37.5662268
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "05:00-24:00",
+            "level": null,
+            "pedestrianAccess": "open",
+            "wheelchairAccessibility": "documented_no",
+            "source": {
+              "sourceId": "osm:node:13279077615",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13279077615",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION",
+              "VERIFIED_ACCESSIBILITY_BLOCK"
+            ]
+          },
+          {
+            "entranceId": "12799895039",
+            "facilityId": "12799895039",
+            "coordinates": [
+              126.939259,
+              37.5680385
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "documented_yes",
+            "source": {
+              "sourceId": "osm:node:12799895039",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12799895039",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      },
+      {
+        "endpoints": [
+          {
+            "entranceId": "13279077615",
+            "facilityId": "13279077615",
+            "coordinates": [
+              126.934521,
+              37.5662268
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "05:00-24:00",
+            "level": null,
+            "pedestrianAccess": "open",
+            "wheelchairAccessibility": "documented_no",
+            "source": {
+              "sourceId": "osm:node:13279077615",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13279077615",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION",
+              "VERIFIED_ACCESSIBILITY_BLOCK"
+            ]
+          },
+          {
+            "entranceId": "12799895042",
+            "facilityId": "12799895042",
+            "coordinates": [
+              126.9393505,
+              37.5682403
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12799895042",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12799895042",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      },
+      {
+        "endpoints": [
+          {
+            "entranceId": "13279077615",
+            "facilityId": "13279077615",
+            "coordinates": [
+              126.934521,
+              37.5662268
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "05:00-24:00",
+            "level": null,
+            "pedestrianAccess": "open",
+            "wheelchairAccessibility": "documented_no",
+            "source": {
+              "sourceId": "osm:node:13279077615",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13279077615",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION",
+              "VERIFIED_ACCESSIBILITY_BLOCK"
+            ]
+          },
+          {
+            "entranceId": "13310876316",
+            "facilityId": "13310876316",
+            "coordinates": [
+              126.9397145,
+              37.568255
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 08:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13310876316",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13310876316",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-30",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "3404915398",
+            "facilityId": "3404915398",
+            "coordinates": [
+              126.9376773,
+              37.5551724
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:3404915398",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404915398",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "13188295726",
+            "facilityId": "13188295726",
+            "coordinates": [
+              126.9396183,
+              37.5707054
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "06:00-23:59",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13188295726",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13188295726",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      },
+      {
+        "endpoints": [
+          {
+            "entranceId": "3404915398",
+            "facilityId": "3404915398",
+            "coordinates": [
+              126.9376773,
+              37.5551724
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:3404915398",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404915398",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          },
+          {
+            "entranceId": "13188295732",
+            "facilityId": "13188295732",
+            "coordinates": [
+              126.9395204,
+              37.5708582
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:13188295732",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/13188295732",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-31",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "12557505881",
+            "facilityId": "12557505881",
+            "coordinates": [
+              126.9350589,
+              37.5616546
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "unknown",
+            "source": {
+              "sourceId": "osm:node:12557505881",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12557505881",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-32",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "3404915394",
+            "facilityId": "3404915394",
+            "coordinates": [
+              126.9367481,
+              37.5555877
+            ],
+            "status": "UNKNOWN",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": null,
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "documented_no",
+            "source": {
+              "sourceId": "osm:node:3404915394",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/3404915394",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "VERIFIED_ACCESSIBILITY_BLOCK",
+              "ENTRANCE_STATUS_UNKNOWN"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-33",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "12557505872",
+            "facilityId": "12557505872",
+            "coordinates": [
+              126.9360691,
+              37.5607625
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "documented_yes",
+            "source": {
+              "sourceId": "osm:node:12557505872",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12557505872",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  },
+  {
+    "id": "P8-34",
+    "requests": [
+      {
+        "endpoints": [
+          {
+            "entranceId": "12537524481",
+            "facilityId": "12537524481",
+            "coordinates": [
+              126.9366855,
+              37.5617378
+            ],
+            "status": "REPORTED_CLOSED",
+            "timezone": "Asia/Seoul",
+            "checkedAt": "2026-11-29T19:10:55.453Z",
+            "openingHours": "Mo-Fr 07:00-22:00",
+            "level": null,
+            "pedestrianAccess": "unknown",
+            "wheelchairAccessibility": "documented_yes",
+            "source": {
+              "sourceId": "osm:node:12537524481",
+              "sourceType": "osm",
+              "sourceUrl": "https://www.openstreetmap.org/node/12537524481",
+              "collectedAt": "2026-11-29T13:30:21Z",
+              "evidenceLevel": "documented",
+              "verificationMethod": "osm_node_and_admitted_incident_way"
+            },
+            "codes": [
+              "REQUEST_RESTRICTION"
+            ]
+          }
+        ],
+        "officialNotice": "offline_replay"
+      }
+    ]
+  }
+]

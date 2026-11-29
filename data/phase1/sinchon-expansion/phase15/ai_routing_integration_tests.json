@@ -1,0 +1,56 @@
+{
+  "deterministicGroundedAnswers": [
+    {
+      "question": "왜 이 경로가 1순위야?",
+      "intent": "explain",
+      "answer": {
+        "text": "A등급 1순위 양 끝 접속 근거 있음 · 561.0m · 약 9분(추정). 근거 기반 추천 점수 40.0점, 정보 확보율 0.0%, 미확인 거리 100%. 근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 12m 짧습니다. 구간에서 추가로 확인할 항목은 계단, 유효 통행 폭, 경사예요. 가중치 변경 시 같은 등급 1위 유지 비율 86%. 후보 간 차이를 확정하기에 근거가 부족해요. 출처 Valhalla | © OpenStreetMap contributors. 점수는 통행 성공 확률이 아니에요.",
+        "routeId": "valhalla-5dc71eea06defe4fe614dbd8"
+      },
+      "matchedApiRoute": "valhalla-5dc71eea06defe4fe614dbd8",
+      "matchedDistanceMeters": 561
+    },
+    {
+      "question": "다른 길은 없어?",
+      "intent": "alternative",
+      "answer": {
+        "text": "A등급 2순위 양 끝 접속 근거 있음 · 573.0m · 약 9분(추정). 근거 기반 추천 점수 40.0점, 정보 확보율 0.0%, 미확인 거리 100%. 근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 23m 짧습니다. 접근성 정보 확보율은 1.0%p 낮습니다. 구간에서 추가로 확인할 항목은 계단, 유효 통행 폭, 경사예요. 가중치 변경 시 같은 등급 1위 유지 비율 0%. 후보 간 차이를 확정하기에 근거가 부족해요. 출처 Valhalla | © OpenStreetMap contributors. 점수는 통행 성공 확률이 아니에요.",
+        "routeId": "valhalla-2a346d486df5abbde46bf560"
+      },
+      "matchedApiRoute": "valhalla-2a346d486df5abbde46bf560",
+      "matchedDistanceMeters": 573
+    },
+    {
+      "question": "이 경로에서 확인되지 않은 구간은 어디야?",
+      "intent": "explain",
+      "answer": {
+        "text": "A등급 1순위 양 끝 접속 근거 있음 · 561.0m · 약 9분(추정). 근거 기반 추천 점수 40.0점, 정보 확보율 0.0%, 미확인 거리 100%. 근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 12m 짧습니다. 구간에서 추가로 확인할 항목은 계단, 유효 통행 폭, 경사예요. 가중치 변경 시 같은 등급 1위 유지 비율 86%. 후보 간 차이를 확정하기에 근거가 부족해요. 출처 Valhalla | © OpenStreetMap contributors. 점수는 통행 성공 확률이 아니에요.",
+        "routeId": "valhalla-5dc71eea06defe4fe614dbd8"
+      },
+      "matchedApiRoute": "valhalla-5dc71eea06defe4fe614dbd8",
+      "matchedDistanceMeters": 561
+    }
+  ],
+  "matchRate": 1,
+  "browser": {
+    "origin": "Sinchon Exit 3",
+    "destination": "Snow Mounteen",
+    "placeSearch": "real /api/places local index",
+    "kakaoSdk": true,
+    "searchMarker": true,
+    "approachMarker": true,
+    "placeFound": true,
+    "wheelchairCandidates": 3,
+    "selectedAlternative": true,
+    "groundedRankingChat": true,
+    "nearbyCafeChat": true,
+    "strategyControl": true,
+    "soloCompanionComparison": true,
+    "routeAwareCafe": {
+      "candidateListed": true,
+      "answer": "공차 561m · 실외 접근 후보공차 목적지로 선택"
+    },
+    "noHorizontalOverflow": true
+  },
+  "openAiLiveTest": false
+}

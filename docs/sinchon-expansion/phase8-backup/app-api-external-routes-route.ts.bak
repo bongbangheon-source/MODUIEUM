@@ -1,0 +1,97 @@
+import { parseExternalSearch } from "../../external-input";
+import { requestExternal } from "../../external-providers";
+import type { DisplayRoute, ExternalSearchResponse, RouteEndpoint } from "../../external-route-types";
+import { externalDistance, selectExternalRoutes, validateExternalRoute } from "../../external-validation";
+import { phase7Graph } from "../../phase7-graph";
+import { planRoute, prepareRouting } from "../../routing";
+import type { Point } from "../../network";
+import { wheelchairModes } from "../../wheelchair";
+
+export const runtime="nodejs";
+const headers={"Cache-Control":"no-store"};
+const respond=(body:ExternalSearchResponse,status=200)=>Response.json(body,{headers,status});
+const phase6Policy={alpha:1,beta:0,gamma:0,delta:null};
+const isEntrance=(node:Point|undefined,official:Set<string>)=>!!node&&(
+  official.has(node.id)||node.tags?.railway==="subway_entrance"||
+    !!node.tags?.entrance&&node.tags.entrance!=="no"
+);
+
+export async function POST(request:Request) {
+  let input;
+  try{
+    if(request.headers.get("sec-fetch-site")==="cross-site")return respond({routes:[],providers:[]},403);
+    const raw=await request.text();
+    input=raw.length<=4096?parseExternalSearch(JSON.parse(raw)):null;
+  }catch{input=null;}
+  if(!input)return respond({routes:[],providers:[],reason:"신촌 생활권의 유효한 출발지와 목적지를 선택해 주세요."},400);
+  try{
+    const candidate=await phase7Graph();
+    const localPoint=(endpoint:RouteEndpoint)=>{
+      const node=endpoint.entranceId?candidate.byNode.get(endpoint.entranceId):undefined;
+      return node&&externalDistance(node.position,endpoint.position)<=2?node:undefined;
+    };
+    const a=localPoint(input.origin),b=localPoint(input.destination);
+    const profile=input.wheelchair?"wheelchair":"walk";
+    const options={wheelchair:input.wheelchair,
+      wheelchairMode:input.wheelchair?(input.verifiedOnly?"verified" as const:input.wheelchairMode??"balanced"):undefined,
+      allowSteps:!input.avoidSteps,maxSlope:input.maxSlope,maxDistance:input.maxDistance};
+    const baseline=a&&b?planRoute(candidate.graph,a.id,b.id,options):undefined;
+    const expansion=!baseline?.primary&&a&&b&&candidate.expanded?planRoute(candidate.expanded,a.id,b.id,options):undefined;
+    const local=baseline?.primary??expansion?.primary;
+    const routes:DisplayRoute[]=local?[{id:"phase55:"+local.nodes.join("-"),source:"phase55",profile,
+      geometry:local.positions,distance:local.distance,seconds:local.seconds,
+      unknownRatio:local.uncertainty?.unknownRatio??local.segments.reduce((n,x)=>n+(x.wheelchair===null?x.distance:0),0)/local.distance,
+      originConnected:isEntrance(a,candidate.entrances),destinationConnected:isEntrance(b,candidate.entrances),
+      warnings:[expansion?.primary?"근거 확장 그래프":"OSM 후보 스냅샷"],attribution:"© OpenStreetMap contributors"}]:[];
+    function diagnose():ExternalSearchResponse["diagnostics"] {
+      const partial=prepareRouting(candidate.expanded??candidate.graph,options);
+      return {localFailure:expansion?.reason??baseline?.reason??"endpoint",
+        originMapped:!!a,destinationMapped:!!b,
+        originPartial:a?partial.partial([a.id],input!.destination.position)?.positions??[]:[],
+        destinationPartial:b?partial.partial([b.id],input!.origin.position,true)?.positions??[]:[]};
+    }
+    if(input.verifiedOnly)return respond({routes,providers:[],diagnostics:routes.length?undefined:diagnose(),reason:routes.length?undefined:
+      "확인 전용 조건을 충족하는 로컬 경로가 없습니다. 외부 보행 후보는 확인 전용으로 표시할 수 없습니다."});
+
+    const validation={wheelchair:input.wheelchair,avoidSteps:input.avoidSteps,maxSlope:input.maxSlope,maxDistance:input.maxDistance,
+      verifiedOrigin:isEntrance(a,candidate.entrances)?a?.position:undefined,
+      verifiedDestination:isEntrance(b,candidate.entrances)?b?.position:undefined};
+    const providers:ExternalSearchResponse["providers"]=[];
+    for(const name of ["ors","valhalla"] as const){
+      if(request.signal.aborted)break;
+      const answer=await requestExternal(name,profile,input.origin.position,input.destination.position);
+      const diagnostic={provider:name,status:answer.status,attempted:answer.attempted,elapsedMs:answer.elapsedMs};
+      providers.push(diagnostic);
+      if(answer.attempted)console.info("external-route",{
+        provider:name,profile,status:answer.status,httpStatus:answer.httpStatus,elapsedMs:Math.round(answer.elapsedMs),
+      });
+      const validated=answer.routes.map(route=>validateExternalRoute(route,candidate.index,validation));
+      const policy=input.wheelchairMode?{...phase6Policy,alpha:wheelchairModes[input.wheelchairMode].weight}:phase6Policy;
+      const result=selectExternalRoutes(validated,local?[local.positions]:[],policy);
+      const picked=new Map<string,{validation:NonNullable<typeof result.recommended>;role:string}>();
+      const named=[["추천 후보",result.recommended],["최단거리 대안",result.shortest],
+        ["불확실성 최소 대안",result.leastUncertain],...result.alternatives.map(item=>["대안",item] as const)] as const;
+      for(const [role,item] of named)if(item&&!picked.has(item.route.routeId))picked.set(item.route.routeId,{validation:item,role});
+      for(const {validation:item,role} of [...picked.values()].slice(0,3)){
+        const route=item.route;
+        const warnings: string[]=[];
+        if(item.warnings.includes("local_external_evidence_conflict"))warnings.push("로컬 OSM과 공급자 근거 충돌");
+        if(item.unknownRatio>0)warnings.push("휠체어 접근성 미확인 구간 포함");
+        if(item.warnings.includes("stairs_unverified"))warnings.push("계단 유무 일부 미확인");
+        if(item.warnings.includes("slope_unverified"))warnings.push("요청한 경사 한도 일부 미확인");
+        routes.push({id:route.routeId,source:name,profile,geometry:route.geometry,
+          distance:route.distanceMeters,seconds:route.durationSeconds,unknownRatio:item.unknownRatio,
+          originConnected:item.lastMeter.origin.lastMeterConnectionStatus==="verified",
+          destinationConnected:item.lastMeter.destination.lastMeterConnectionStatus==="verified",
+          warnings,attribution:route.attribution,role});
+      }
+      if(picked.size)break;
+    }
+    const unavailable=providers.every(p=>p.status==="unconfigured");
+    return respond({routes,providers,diagnostics:routes.length?undefined:diagnose(),reason:routes.length?undefined:unavailable?
+      "외부 경로 제공자가 설정되지 않았습니다. 선택한 장소의 자체 보행 접속을 확인하지 못했습니다.":
+      "현재 조건을 충족하는 경로 후보를 확보하지 못했습니다. 출입구 접속 또는 공급자 상태를 확인해 주세요."});
+  }catch{
+    return respond({routes:[],providers:[],reason:"신촌 후보 데이터를 조회하지 못했습니다."},503);
+  }
+}

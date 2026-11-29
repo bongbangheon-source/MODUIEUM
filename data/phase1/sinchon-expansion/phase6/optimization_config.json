@@ -1,0 +1,90 @@
+{
+  "seed": 42,
+  "repeatSeeds": [
+    123,
+    321,
+    7102
+  ],
+  "pairsPerBlock": 6,
+  "perStage": 60,
+  "plateauPatience": 50,
+  "minUnknownRatioImprovement": 0.01,
+  "qMinReciprocalRankImprovement": 0.01,
+  "minDetourImprovement": 0.01,
+  "initialPolicy": {
+    "alpha": 1,
+    "beta": 0,
+    "gamma": 0,
+    "delta": null,
+    "snapRadiusMeters": 50,
+    "maxSnapCandidates": 1,
+    "entrancePreferenceWeight": 1
+  },
+  "space": {
+    "alpha": [
+      0,
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "beta": [
+      0,
+      0.5,
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "gamma": [
+      0,
+      0.5,
+      1,
+      2,
+      4,
+      8
+    ],
+    "delta": [
+      0,
+      0.1,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "snapRadiusMeters": [
+      20,
+      50,
+      100,
+      150
+    ],
+    "maxSnapCandidates": [
+      1,
+      3,
+      5,
+      8
+    ],
+    "entrancePreferenceWeight": [
+      0,
+      0.5,
+      1,
+      2,
+      4
+    ]
+  },
+  "snapshot": "2026-11-29T13:30:21Z",
+  "inputHashes": {
+    "phase5_5/pedestrian_nodes.geojson": "e0fac85a11787145f30c09b391b6b93ebfd8a6754eedfdce5cbecb2a7a1b6dd1",
+    "phase5_5/pedestrian_edges.geojson": "bedb273839fdae97e9d995a49c241c0117ccc7b5561cbba3ef321fb17fc23571",
+    "phase5_5/connection_candidates.geojson": "9096e8e20bb87c424382cee7fc28e7232464f055f96e58cfa319a2e804aa84cb",
+    "phase5_5/network_validation.json": "59711af250b25fcdb9206c6d7fe8d71588ef3452251c0337170c9bd3b6f96342",
+    "phase5_5/route_validation.json": "fadc3a7b122fa18bd527f1da620100c712a907e05426b766288d3434f8bc39d6",
+    "phase5_5/walking_access_review.geojson": "111abb3926df15197d7c70584064654eadf0b9053ccb099b90024caf7f873921",
+    "phase5_5/connection_evidence.csv": "5cef4cc1353bb50de5e007d0ca65dea7b3f2af7746d5f0ecb0ff1c9fe91ecfc8",
+    "sinchon_osm_expanded.json": "4f02326bc99f5985a69ee5e5d85cdf78aa65cfa4775d59dfacf1e1130e5d5351",
+    "phase5/phase5_graph_validation.json": "5a0ce70600c2393c802edbf5bba0f914694723267ec612a54663eaf2dd3e16ae"
+  }
+}

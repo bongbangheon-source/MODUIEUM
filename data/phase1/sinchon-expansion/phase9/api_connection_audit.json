@@ -1,0 +1,8 @@
+{
+  "seoulOpenData": {"configured": true, "publicSampleCode": "INFO-000", "keyAuthentication": "not_tested_https_failed", "publicSheetSuccessfulQueries": 2},
+  "dataGoKr": {"configured": true, "dataset": "15092317", "httpStatus": 403, "providerCode": "30"},
+  "accessibilityCloud": {"configured": true, "httpStatus": 200, "places": 25, "placesWithWheelchairData": 4, "placesWithEntranceData": 0},
+  "kakao": {"configured": true, "liveRetest": false},
+  "openAi": {"configured": true, "liveRetest": false},
+  "supabase": {"configured": true, "liveRetest": false}
+}

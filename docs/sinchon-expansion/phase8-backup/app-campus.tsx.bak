@@ -1,0 +1,337 @@
+"use client";
+
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { ArrowRight, Footprints, Layers3, Map as MapIcon, MapPin, MessageCircle, Navigation, RotateCw, X } from "lucide-react";
+import CampusMap from "./campus-map";
+import { RouteControls } from "./route-controls";
+import { MobilityPanel } from "./mobility-panel";
+import type { Simulation } from "./simulation";
+import { compareWheelchairRoutes, planRoute } from "./routing";
+import { assessWheelchair } from "./wheelchair";
+import { resolveTravelPoints, routeInput, type Conditions } from "./mobility-chat";
+import { applyExtracted, changePoint, createTravel, profileConditions, switchProfile, updateConditions } from "./travel-state";
+import { PlacePicker } from "./place-picker";
+import { matchPhase7Landmarks } from "./phase7-landmarks";
+import type { ExternalSearchResponse, RouteEndpoint } from "./external-route-types";
+import { groupPlaces, type Place, type PlaceGroup } from "./places";
+import { accessLabels, lanes, types, type Edge, type Network, type Point } from "./network";
+
+type Pick = "start" | "end";
+const titles = {start:"출발지", end:"목적지"};
+const defaultFilters = {walk:true, steps:true, unknown:true};
+
+export default function Campus({kakaoKey}: {kakaoKey: string}) {
+  const [data, setData] = useState<Network>();
+  const [error, setError] = useState("");
+  const [loading, setLoading] = useState(true);
+  const [request, setRequest] = useState(0);
+  const [filters, setFilters] = useState(defaultFilters);
+  const [mobile, setMobile] = useState<"map" | "chat">("map");
+  const [pick, setPick] = useState<Pick>();
+  const [endpointLabels,setEndpointLabels] = useState<Partial<Record<Pick,PlaceGroup>>>({});
+  const [unlinkedPlaces,setUnlinkedPlaces] = useState<Partial<Record<Pick,Place>>>({});
+  const [external,setExternal] = useState<{key:string;pending:boolean;response?:ExternalSearchResponse;error?:string}>();
+  const [externalChoice,setExternalChoice] = useState<string>();
+  const externalRequest=useRef<AbortController|null>(null);
+  const [travel,setTravel] = useState(createTravel);
+  const [routeChoice,setRouteChoice] = useState(0);
+  const [simulationView,setSimulationView] = useState(false);
+  const [simulation,setSimulation] = useState<Simulation>();
+  const [simulationEdge,setSimulationEdge] = useState<Edge>();
+  const [detail, setDetail] = useState<{point?: Point; edge?: Edge}>();
+
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch("/api/network",{signal:controller.signal,cache:"no-store"}).then(async response => {
+      const body = await response.json();
+      if (!response.ok) throw new Error(body.error || "보행 데이터를 불러오지 못했습니다.");
+      setData(body);
+      setSimulation(undefined);setSimulationEdge(undefined);
+      setRouteChoice(0);setSimulationView(false);
+    }).catch((e: Error) => {
+      if (!controller.signal.aborted) setError(e.message);
+    }).finally(() => { if (!controller.signal.aborted) setLoading(false); });
+    return () => controller.abort();
+  },[request]);
+
+  const resetView = useCallback(() => {
+    setRouteChoice(0);setSimulation(undefined);setSimulationView(false);setExternalChoice(undefined);
+  }, []);
+  const select = useCallback((point:Point, slot:Pick, place?:PlaceGroup) => {
+    const grouped=place??(point.kind==="building"&&data?groupPlaces([{
+      id:point.id,name:point.name,position:point.position,source:point.source,
+    }],data.points,data.edges)[0]:undefined);
+    if (point.kind==="building"&&!grouped) return;
+    setUnlinkedPlaces(places=>({...places,[slot]:undefined}));
+    setEndpointLabels(labels=>({...labels,[slot]:grouped}));
+    setTravel(state=>changePoint(state,slot,grouped?.node.id??point.id));
+    setPick(undefined);resetView();
+  }, [data,resetView]);
+  const selectUnlinked = (place:Place, slot:Pick) => {
+    const exact=data?.points.find(p=>p.kind==="node"&&p.id===place.entranceId);
+    if(exact){
+      select(exact,slot,{place,node:exact,meters:0,alternatives:[]});
+    }else{
+      setEndpointLabels(labels=>({...labels,[slot]:undefined}));
+      setUnlinkedPlaces(places=>({...places,[slot]:place}));
+      setTravel(state=>changePoint(state,slot));
+      setPick(undefined);resetView();
+    }
+  };
+  const chooseProfile = (profile:"solo"|"accompanied") => {
+    setTravel(state=>switchProfile(state,profile));resetView();
+  };
+  const changeConditions = (patch:Partial<Conditions>) => {
+    setTravel(state=>updateConditions(state,patch));resetView();
+  };
+  const acceptConditions = (previous:Conditions,next:Conditions) => {
+    setTravel(state=>applyExtracted(state,previous,next));resetView();
+  };
+  const chooseTarget = (edge:Edge) => {
+    setSimulationEdge(edge);setSimulation(undefined);setSimulationView(false);setDetail(undefined);
+    requestAnimationFrame(()=>document.getElementById("simulation-title")?.focus());
+  };
+  const showMobile = (tab:"map"|"chat") => {
+    setMobile(tab);
+    requestAnimationFrame(()=>document.getElementById(tab==="map"?"map-title":"chat-title")?.focus({preventScroll:true}));
+  };
+  const {input,endpoints,result,comparison,wheelchairComparison}=useMemo(()=>{
+    const points=data?.points??[];
+    const picked={start:points.find(p=>p.id===travel.points.start),end:points.find(p=>p.id===travel.points.end)};
+    const {conditions}=travel;
+    const resolved=resolveTravelPoints(conditions,points,picked);
+    const label=(point:Point|undefined,slot:Pick,explicit:string|null)=>{
+      const place=endpointLabels[slot];
+      return !explicit&&place&&point&&point.id===place.node.id?{...point,name:place.place.name}:point;
+    };
+    const endpoints={
+      start:label(resolved.start??(conditions.origin===null?picked.start:undefined),"start",conditions.origin),
+      end:label(resolved.end??(conditions.destination===null?picked.end:undefined),"end",conditions.destination),
+    };
+    const input=routeInput(conditions,points,picked);
+    const wheelchairComparison=input.ready&&data&&input.options.wheelchairMode
+      ? compareWheelchairRoutes(data,input.start.id,input.end.id,input.options) : undefined;
+    const result=input.ready&&data
+      ? wheelchairComparison&&input.options.wheelchairMode?wheelchairComparison.results[input.options.wheelchairMode]
+        : planRoute(data,input.start.id,input.end.id,input.options)
+      : undefined;
+    const compare=(profile:"solo"|"accompanied")=>{
+      const alternative=profileConditions(travel,profile);
+      const fields=["wheelchair","avoidSteps","avoidSteep","maxSlope","maxDistance","wheelchairMode"] as const;
+      if(fields.every(key=>alternative[key]===conditions[key])) return {conditions:alternative,result};
+      const context=routeInput(alternative,points,picked);
+      return {conditions:alternative,result:context.ready&&data?planRoute(data,context.start.id,context.end.id,context.options):undefined};
+    };
+    return {input,endpoints,result,wheelchairComparison,comparison:{solo:compare("solo"),accompanied:compare("accompanied")}};
+  },[data,travel,endpointLabels]);
+  const route=routeChoice===1?result?.alternative??result?.primary:result?.primary;
+  const visibleSimulation=simulationView?simulation:undefined;
+  const selectedPlace=(slot:Pick) => {
+    const named=slot==="start"?travel.conditions.origin:travel.conditions.destination;
+    if(named)return matchPhase7Landmarks(named,true)[0];
+    return unlinkedPlaces[slot]??endpointLabels[slot]?.place;
+  };
+  const routeEndpoint=(slot:Pick):RouteEndpoint|undefined=>{
+    const place=selectedPlace(slot), node=endpoints[slot];
+    if(place)return {position:place.position,entranceId:place.entranceId??(place.id===node?.id?node?.id:undefined)};
+    return node?{position:node.position,entranceId:node.id}:undefined;
+  };
+  const origin=routeEndpoint("start"), destination=routeEndpoint("end");
+  const externalPayload=JSON.stringify({origin,destination,wheelchair:travel.conditions.wheelchair===true,
+    avoidSteps:travel.conditions.avoidSteps===true,wheelchairMode:travel.conditions.wheelchair===true?
+      travel.conditions.wheelchairMode??"balanced":undefined,verifiedOnly:travel.conditions.wheelchair===true&&travel.conditions.wheelchairMode==="verified",
+    maxSlope:travel.conditions.maxSlope??undefined,maxDistance:travel.conditions.maxDistance??undefined});
+  useEffect(()=>()=>externalRequest.current?.abort(),[externalPayload]);
+  const shownExternal=external?.key===externalPayload?external:undefined;
+  const displayExternal=shownExternal?.response?.routes.find(r=>r.id===externalChoice);
+  const findExternal=async()=>{
+    externalRequest.current?.abort();
+    const controller=new AbortController();
+    externalRequest.current=controller;
+    setExternalChoice(undefined);
+    setExternal({key:externalPayload,pending:true});
+    try{
+      const response=await fetch("/api/external-routes",{method:"POST",headers:{"Content-Type":"application/json"},
+        body:externalPayload,signal:controller.signal});
+      const body=await response.json() as ExternalSearchResponse;
+      if(!response.ok)throw new Error("경로 후보를 조회하지 못했습니다.");
+      if(controller.signal.aborted)return;
+      setExternal({key:externalPayload,pending:false,response:body});
+      if(!route&&body.routes[0]){
+        setExternalChoice(body.routes[0].id);
+        setSimulationView(false);
+      }
+    }catch{
+      if(!controller.signal.aborted)setExternal({key:externalPayload,pending:false,error:"경로 후보를 조회하지 못했습니다."});
+    }
+  };
+  const question=loading?"보행 데이터를 불러오는 중입니다.":error?"지도 데이터를 다시 불러와 주세요.":input.ready?undefined:input.question;
+  const handlePoint = useCallback((point: Point) => {
+    setDetail({point});
+    if (pick) select(point,pick);
+  },[pick,select]);
+  const handleEdge = useCallback((edge: Edge) => setDetail({edge}),[]);
+  const closePicker = () => {
+    const slot=pick;
+    setPick(undefined);
+    requestAnimationFrame(()=>document.querySelector<HTMLButtonElement>(".endpoint-row."+slot+" .endpoint-choice")?.focus());
+  };
+  const adjoining = useMemo(() => detail?.point?.kind === "node"
+    ? data?.edges.filter(e=>e.from===detail.point?.id||e.to===detail.point?.id) ?? [] : [],
+    [data,detail]);
+  const buildingLink=useMemo(()=>{
+    const point=detail?.point;
+    return data&&point?.kind==="building"?groupPlaces([{
+      id:point.id,name:point.name,position:point.position,source:point.source,
+    }],data.points,data.edges)[0]:undefined;
+  },[data,detail]);
+  const selected = detail?.edge;
+  const selectedEvidence=selected&&travel.conditions.wheelchair===true
+    ? route?.segments.find(segment=>segment.id===selected.id)?.evidence??assessWheelchair(selected) : undefined;
+  const detailName = detail?.point?.name ?? selected?.tags["name:ko"] ?? selected?.tags.name
+    ?? (selected ? types[selected.highway] ?? selected.highway : "");
+  const typeText = selected ? types[selected.highway] ?? selected.highway
+    : detail?.point?.kind === "building" ? "건물"
+    : [...new Set(adjoining.map(e => types[e.highway] ?? e.highway))].join(" · ") || "보행 노드";
+  const wheelchair = (flag: boolean | null) => flag === null ? "미확인" : flag ? "원본 통행 가능 태그" : "원본 통행 불가 태그";
+  const buildingWheelchair = detail?.point?.tags?.wheelchair;
+  const wheelchairText = selected ? wheelchair(selected.wheelchair)
+    : detail?.point?.kind === "building" ? wheelchair(buildingWheelchair === "yes" ? true : buildingWheelchair === "no" ? false : null)
+    : adjoining.length ? [...new Set(adjoining.map(e=>wheelchair(e.wheelchair)))].join(" · ") : "미확인";
+  const status = selected?.status ?? detail?.point?.status;
+  const statusText = status === "verified" ? "검증됨" : status === "rejected" ? "검증 반려" : "미검증";
+  const retry = () => { setLoading(true);setError("");resetView();setSimulationEdge(undefined);setData(undefined);setRequest(value=>value+1); };
+
+  return <div className="shell">
+    <a href="#planner-title" className="skip-nav">이동 조건과 경로로 건너뛰기</a>
+    <header className="topbar">
+      <div className="brand"><div className="brand-icon"><Footprints size={22}/></div>
+        <div><strong>모두이음</strong><span>캠퍼스 접근성 지도</span></div>
+      </div>
+      <div className="campus-site"><MapPin size={16}/> 연세대학교 신촌캠퍼스</div>
+    </header>
+    <div className="mobile-tabs" aria-label="모바일 화면 전환">
+      <button aria-pressed={mobile==="map"} aria-controls="map-pane" onClick={()=>showMobile("map")}><MapIcon size={17}/> 지도</button>
+      <button aria-pressed={mobile==="chat"} aria-controls="chat-pane" onClick={()=>showMobile("chat")}><MessageCircle size={17}/> AI 채팅</button>
+    </div>
+    <main className={"workspace mobile-"+mobile}>
+      <section id="map-pane" className="map-panel" aria-labelledby="map-title" aria-busy={loading}>
+        <CampusMap kakaoKey={kakaoKey} data={data} filters={filters}
+          endpoints={[endpoints.start,endpoints.end]} route={visibleSimulation||displayExternal ? undefined : route}
+          externalRoute={visibleSimulation?undefined:displayExternal} simulation={visibleSimulation} onPoint={handlePoint} onEdge={handleEdge}/>
+        <div className="map-heading">
+          <div className="map-heading-icon"><MapIcon size={19}/></div>
+          <div><h1 id="map-title" tabIndex={-1}>캠퍼스 보행 지도</h1><p>연세대학교 신촌캠퍼스</p></div>
+        </div>
+        <div className="legend">
+          <div className="legend-title"><Layers3 size={16}/> 지도 범례</div>
+          {(Object.keys(lanes) as (keyof typeof lanes)[]).map(key=>
+            <button className="filter" key={key} aria-pressed={filters[key]} onClick={()=>setFilters(f=>({...f,[key]:!f[key]}))}>
+              <i className={key}/>{lanes[key].label}
+            </button>)}
+          {displayExternal&&!visibleSimulation&&<div className="wheelchair-legend">{displayExternal.source==="phase55"?"로컬 후보 그래프":"외부 보행 후보"}</div>}
+          {route?.uncertainty&&!displayExternal&&!visibleSimulation&&<div className="wheelchair-legend"><i/> 명시 가능 구간<br/><i/> 접근성 미확인 구간</div>}
+          {visibleSimulation && <div className="simulation-legend"><i/> 가상 경사로{visibleSimulation.usesRamp&&<><br/><i className="sim-route"/> 가상 개선 후 경로</>}</div>}
+        </div>
+        {visibleSimulation&&<div className="scenario-banner" role="status">가상 설치 시나리오 · 실제 지도 데이터와 분리</div>}
+        <div className="data-state" role="status">
+          {loading ? "보행 데이터 불러오는 중" : error ? <>
+            <span>{error}</span><button className="retry" aria-label="데이터 다시 불러오기" onClick={retry}><RotateCw size={15}/></button>
+          </> : data?.mode==="snapshot" ? <>
+            <span><strong>로컬 OSM 스냅샷</strong><small>{data.reason}</small></span>
+            <button className="retry" aria-label="Supabase 다시 조회" onClick={retry}><RotateCw size={15}/></button>
+          </> : <span><strong>Supabase 보행 데이터</strong> · {data?.edges.length.toLocaleString("ko-KR")}개 구간</span>}
+        </div>
+        <div className="attribution"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors</a></div>
+        {detail && <aside className="detail" aria-label="선택한 위치 정보">
+          <button className="close" aria-label="위치 정보 닫기" onClick={()=>setDetail(undefined)}><X size={19}/></button>
+          <strong>{detailName}</strong>
+          <dl>
+            <dt>경로 유형</dt><dd>{typeText}</dd>
+            <dt>휠체어 통행</dt><dd>{wheelchairText}</dd>
+            <dt>경사</dt><dd>{selected?.slope != null ? typeof selected.slope==="number" ? selected.slope+"%" : selected.slope : "미확인"}</dd>
+            {selected && <><dt>보행 접근</dt><dd>{accessLabels[selected.access] ?? selected.access}</dd></>}
+            <dt>데이터 출처</dt><dd>{detail.point?.source ?? selected?.source} · {statusText}</dd>
+            {selectedEvidence&&<>
+              <dt>휠체어 판정</dt><dd>{selectedEvidence.state==="verified_accessible"?"명시 가능 태그":selectedEvidence.state==="verified_inaccessible"?"통행 제한":"미확인"}</dd>
+              <dt>판정 근거</dt><dd>{selectedEvidence.reasons.join(", ")||"명시 가능 태그"}</dd>
+              <dt>OSM way ID</dt><dd>{selected?.id.split(":")[0]}</dd>
+              <dt>데이터 기준</dt><dd>{selectedEvidence.snapshotAt??"미기록"}</dd>
+            </>}
+          </dl>
+          {[...(selected?.highway==="steps"?[selected]:[]),...adjoining.filter(edge=>edge.highway==="steps")]
+            .map(edge=><button key={edge.id} className="simulation-pick" onClick={()=>chooseTarget(edge)}>가상 경사로 대상 선택 · {edge.id}</button>)}
+          {detail.point?.kind==="building"&&data&&!buildingLink&&<p className="route-note">이 건물 주변의 경로용 보행 지점을 찾지 못했습니다.</p>}
+          {detail.point && (detail.point.kind==="node"||buildingLink) && <div className="detail-actions">
+            <button onClick={()=>select(detail.point!,"start",buildingLink)}>출발지로 선택</button>
+            <button onClick={()=>select(detail.point!,"end",buildingLink)}>목적지로 선택</button>
+          </div>}
+        </aside>}
+      </section>
+
+      <aside className="sidebar">
+        <section className="planner" aria-labelledby="planner-title">
+          <div className="section-top"><div className="section-icon"><Navigation size={18}/></div><h2 id="planner-title" tabIndex={-1}>이동 지점 선택</h2></div>
+          <div className="endpoint-fields">
+            {(["start","end"] as const).map(slot => <div className={"endpoint-row " + slot} key={slot}>
+              <span className="endpoint-dot"><MapPin size={15}/></span>
+              <button className="endpoint-choice" aria-expanded={pick===slot} aria-controls={pick===slot?"endpoint-picker":undefined} onClick={()=>setPick(current=>current===slot?undefined:slot)}>
+                <b>{titles[slot]}</b><span className="endpoint-summary">
+                  <span>{selectedPlace(slot)?.name ?? endpoints[slot]?.name ?? (slot==="start"?travel.conditions.origin:travel.conditions.destination) ?? titles[slot]+"를 선택하세요"}</span>
+                  {endpointLabels[slot]&&endpoints[slot]?.name===endpointLabels[slot]?.place.name&&
+                    <small>{endpointLabels[slot]?.place.address??"인근 보행 지점"}</small>}
+                </span><ArrowRight size={15}/>
+              </button>
+              {(selectedPlace(slot)||endpoints[slot]||(slot==="start"?travel.conditions.origin:travel.conditions.destination)) && <button className="clear-point" aria-label={titles[slot]+" 지우기"} onClick={()=>{setTravel(state=>changePoint(state,slot));setEndpointLabels(labels=>({...labels,[slot]:undefined}));setUnlinkedPlaces(places=>({...places,[slot]:undefined}));resetView();}}><X size={15}/></button>}
+            </div>)}
+          </div>
+          {pick&&<PlacePicker key={pick} title={titles[pick]} network={data}
+            onSelect={place=>{select(place.node,pick,place);setDetail(undefined);requestAnimationFrame(()=>document.querySelector<HTMLButtonElement>(".endpoint-row."+pick+" .endpoint-choice")?.focus());}}
+            onUnlinked={place=>{selectUnlinked(place,pick);setDetail(undefined);}}
+            onClose={closePicker} onMap={()=>{showMobile("map");document.getElementById("map-title")?.scrollIntoView({block:"nearest"});}}/>}
+          <p className="route-note">장소를 선택하면 지도에 인근 보행 지점을 표시합니다. 건물 출입구까지의 연결은 확인되지 않았습니다.</p>
+          <RouteControls network={data} start={endpoints.start} end={endpoints.end}
+            conditions={travel.conditions} profile={travel.profile} question={question}
+            options={input.ready?input.options:{}} wheelchairComparison={wheelchairComparison} result={result} selected={routeChoice}
+            onConditions={changeConditions} onProfile={chooseProfile} onTarget={chooseTarget}
+            onSelect={index=>{setRouteChoice(index);setSimulationView(false);setExternalChoice(undefined);}}
+            onCalculate={()=>{setRouteChoice(0);setSimulationView(false);setExternalChoice(undefined);document.getElementById("route-results-title")?.focus();}}
+            simulationEdge={simulationEdge} simulation={simulation} simulationView={!!visibleSimulation}
+            onSimulation={value=>{setSimulation(value);setSimulationView(!!value);}}
+            onClear={()=>{setSimulationEdge(undefined);setSimulation(undefined);setSimulationView(false);}}
+            onViewSimulation={()=>setSimulationView(true)}/>
+          <section aria-label="신촌 보행 후보" className="route-results">
+            <button type="button" className="find-route" onClick={()=>void findExternal()}
+              disabled={!origin||!destination||shownExternal?.pending===true||
+                (travel.conditions.avoidSteep===true&&travel.conditions.maxSlope===null)}>
+              {shownExternal?.pending?"후보 조회 중":"신촌 보행 후보 조회"}
+            </button>
+            <p className="route-note">외부 후보를 조회할 때는 출발·도착 좌표가 경로 제공자에게 전송될 수 있습니다.</p>
+            {shownExternal?.error&&<p className="route-note" role="status">{shownExternal.error}</p>}
+            {shownExternal?.response?.routes.length===0&&<p className="route-note" role="status">
+              {shownExternal.response.reason||"추가 보행 후보를 찾지 못했습니다."}
+            </p>}
+            {shownExternal?.response?.diagnostics&&
+              (shownExternal.response.diagnostics.originPartial.length>1||shownExternal.response.diagnostics.destinationPartial.length>1)&&
+              <p className="route-note">일부 구간은 계산됐습니다. 양 끝점을 잇는 후보는 확보되지 않았습니다.</p>}
+            {shownExternal?.response?.routes.map(candidate=><button key={candidate.id} type="button"
+              className="route-card" aria-pressed={candidate.id===externalChoice}
+              onClick={()=>{setExternalChoice(candidate.id);setSimulationView(false);}}>
+              <strong>{candidate.source==="phase55"?"신촌 로컬 후보":candidate.source==="ors"?"openrouteservice 보행 후보":"Valhalla 보행 후보"} · {candidate.distance.toFixed(1)}m</strong>
+              {candidate.role&&<span>{candidate.role} · 약 {Math.ceil(candidate.seconds/60)}분 (공급자 추정)</span>}
+              <span>{candidate.profile==="wheelchair"?"휠체어 조건 프로필":"일반 보행 프로필"} · 현장 통행 미검증</span>
+              <span>휠체어 접근성 미확인 거리 {(candidate.unknownRatio*100).toFixed(0)}%</span>
+              <span>출발지 {candidate.originConnected?"OSM 접근점 일치":"접속 미확인"} · 목적지 {candidate.destinationConnected?"OSM 접근점 일치":"접속 미확인"}</span>
+              {candidate.warnings.length>0&&<span>{candidate.warnings.join(" · ")}</span>}
+              <span>{candidate.attribution}</span>
+            </button>)}
+          </section>
+        </section>
+        <MobilityPanel selected={{start:selectedPlace("start")??endpoints.start,end:selectedPlace("end")??endpoints.end}} conditions={travel.conditions} comparison={comparison}
+          current={result} externalCandidate={displayExternal??(!result?.primary?shownExternal?.response?.routes[0]:undefined)} question={question} onApply={acceptConditions}
+          onClear={()=>{setTravel(state=>({...createTravel(),points:state.points}));resetView();}} onMap={()=>showMobile("map")}
+          onShow={index=>{setRouteChoice(index);setExternalChoice(undefined);setSimulationView(false);setDetail(undefined);showMobile("map");}}/>
+      </aside>
+    </main>
+  </div>;
+}

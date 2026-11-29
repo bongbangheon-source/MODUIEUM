@@ -1,0 +1,267 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "OpenStreetMap contributors",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "note": "Diagnostics only. Nearness is not a connection; G is a publicly mapped approach reference, not an exact Sogang gate.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Y",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9368064,
+          37.5604517
+        ]
+      },
+      "properties": {
+        "name": "연세대학교 정문",
+        "kind": "gate",
+        "osm_id": "5799952872",
+        "graph_node_id": "5799952872",
+        "nearest_node": "5799952872",
+        "nearest_distance_m": 0,
+        "nearest_component": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "S",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9370061,
+          37.5555878
+        ]
+      },
+      "properties": {
+        "name": "신촌역 2호선 3번 출구",
+        "kind": "subway_entrance",
+        "osm_id": "3404915395",
+        "graph_node_id": null,
+        "nearest_node": "6280085429",
+        "nearest_distance_m": 474.3,
+        "nearest_component": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "R",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9367833,
+          37.5565333
+        ]
+      },
+      "properties": {
+        "name": "연세로·스타광장 정류장",
+        "kind": "representative_stop",
+        "osm_id": null,
+        "graph_node_id": null,
+        "nearest_node": "6280085429",
+        "nearest_distance_m": 368.6,
+        "nearest_component": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9456142,
+          37.5568458
+        ]
+      },
+      "properties": {
+        "name": "이대역 2호선 1번 출구",
+        "kind": "subway_entrance",
+        "osm_id": "3404904818",
+        "graph_node_id": null,
+        "nearest_node": "4973475979",
+        "nearest_distance_m": 347.1,
+        "nearest_component": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "G",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937961,
+          37.5514949
+        ]
+      },
+      "properties": {
+        "name": "서강대 정문 인근 보행 접근점",
+        "kind": "approach",
+        "osm_id": "9958202193",
+        "graph_node_id": null,
+        "nearest_node": "6280085429",
+        "nearest_distance_m": 934.9,
+        "nearest_component": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nearest-5799952872",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9368064,
+          37.5604517
+        ]
+      },
+      "properties": {
+        "kind": "nearest_graph_node",
+        "osm_id": "5799952872",
+        "component": 1,
+        "ways": [
+          "123432894"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nearest-6280085429",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9367242,
+          37.5598495
+        ]
+      },
+      "properties": {
+        "kind": "nearest_graph_node",
+        "osm_id": "6280085429",
+        "component": 1,
+        "ways": [
+          "1182081720"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nearest-4973475979",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9456175,
+          37.5599689
+        ]
+      },
+      "properties": {
+        "kind": "nearest_graph_node",
+        "osm_id": "4973475979",
+        "component": 15,
+        "ways": [
+          "540933654"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "current_extent",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.925582,
+              37.5597872
+            ],
+            [
+              126.9492421,
+              37.5597872
+            ],
+            [
+              126.9492421,
+              37.5777767
+            ],
+            [
+              126.925582,
+              37.5777767
+            ],
+            [
+              126.925582,
+              37.5597872
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "current_extent"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "proposed_service_boundary",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.931,
+              37.5495
+            ],
+            [
+              126.95,
+              37.5495
+            ],
+            [
+              126.95,
+              37.5778
+            ],
+            [
+              126.931,
+              37.5778
+            ],
+            [
+              126.931,
+              37.5495
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "proposed_service_boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "proposed_collection_envelope",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.9225,
+              37.5465
+            ],
+            [
+              126.954,
+              37.5465
+            ],
+            [
+              126.954,
+              37.5805
+            ],
+            [
+              126.9225,
+              37.5805
+            ],
+            [
+              126.9225,
+              37.5465
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "proposed_collection_envelope"
+      }
+    }
+  ]
+}

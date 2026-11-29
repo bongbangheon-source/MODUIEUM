@@ -1,0 +1,84 @@
+{
+  "type": "FeatureCollection",
+  "note": "Diagnostic markers only. No inferred links, no route edges.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ewha",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9456142,
+          37.5568458
+        ]
+      },
+      "properties": {
+        "kind": "unmapped_landmark",
+        "name": "Ewha Line 2 exit 1",
+        "reason": "No OSM way shares the exit node"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogang",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937925314256,
+          37.5516352233547
+        ]
+      },
+      "properties": {
+        "kind": "unmapped_landmark",
+        "name": "Sogang main gate",
+        "reason": "Gate POI has no verified walk-node cross-reference"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewha-nearest",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9462559,
+          37.5571735
+        ]
+      },
+      "properties": {
+        "kind": "nearest_unconnected_node",
+        "node": "13891755868",
+        "component": 594
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ewhaApproach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9434262,
+          37.5567861
+        ]
+      },
+      "properties": {
+        "kind": "ground_reference_only",
+        "node": "13663812073"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sogangApproach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.937961,
+          37.5514949
+        ]
+      },
+      "properties": {
+        "kind": "ground_reference_only",
+        "node": "9958202193"
+      }
+    }
+  ]
+}

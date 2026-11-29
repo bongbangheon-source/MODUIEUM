@@ -1,0 +1,36 @@
+{
+  "testDateKst": "2026-11-30",
+  "hosts": [
+    {
+      "provider": "openrouteservice",
+      "host": "api.heigit.org",
+      "dnsIpv4": "129.206.5.53",
+      "sandboxHttps": {"curlExit": 7, "httpStatus": null},
+      "approvedHttps": {"path": "/openrouteservice/health", "httpStatus": 404, "meaning": "HTTPS reached. Hosted health path is not a directions or authentication test."},
+      "credentialsPresent": false,
+      "directionsAttempts": 0,
+      "reason": "No existing ORS Directions API key in process or local environment files. No account created."
+    },
+    {
+      "provider": "valhalla",
+      "host": "valhalla1.openstreetmap.de",
+      "dnsIpv4": "162.55.103.19",
+      "sandboxHttps": {"curlExit": 7, "httpStatus": null},
+      "approvedHttps": {"path": "/status", "httpStatus": 200, "serverVersion": "3.9.3-4d8b206", "tilesetLastModifiedUnix": 1795949522},
+      "directionsAttemptsSaved": 10,
+      "successfulDirectionsCallsSaved": 10,
+      "normalizedGeometriesSaved": 20,
+      "extraSmokeCalls": "Two initial A diagnostics; the format=osrm read returned one LineString at 573m. A separate live B browser smoke is in live/browser_smoke.json.",
+      "ratePolicy": "One active benchmark request, at least 1250ms between calls, no retry on the demo.",
+      "directionsOutput": "live/provider_calls.json"
+    }
+  ],
+  "localValhalla": {
+    "dockerCliFound": false,
+    "nativeValhallaCliFound": false,
+    "osmiumCliFound": false,
+    "localPbfFound": false,
+    "decision": "The supplied Overpass JSON lacks a complete PBF graph and required Valhalla tile build inputs. No download or build was started."
+  },
+  "operationalChanges": 0
+}

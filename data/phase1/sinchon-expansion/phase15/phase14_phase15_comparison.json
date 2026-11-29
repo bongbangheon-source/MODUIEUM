@@ -1,0 +1,146 @@
+{
+  "fixedAt": "2026-11-29T19:10:55.453Z",
+  "legacyBefore": {
+    "total": 39,
+    "generated": 9,
+    "states": {
+      "complete_connected": 5,
+      "approach_only": 0,
+      "endpoint_unverified": 4,
+      "blocked": 26,
+      "no_route": 4
+    },
+    "verifiedWheelchair": 0,
+    "timing": {
+      "count": 44,
+      "medianMs": 7.6164000000007945,
+      "p95Ms": 754.2952999999998
+    }
+  },
+  "legacyAfter": {
+    "total": 39,
+    "generated": 9,
+    "states": {
+      "complete_connected": 5,
+      "approach_only": 0,
+      "endpoint_unverified": 4,
+      "blocked": 26,
+      "no_route": 4
+    },
+    "verifiedWheelchair": 0,
+    "timing": {
+      "count": 44,
+      "medianMs": 3.072900000000118,
+      "p95Ms": 434.8083000000006
+    }
+  },
+  "placesBefore": {
+    "total": 21,
+    "generated": 8,
+    "states": {
+      "complete_connected": 0,
+      "approach_only": 6,
+      "endpoint_unverified": 2,
+      "blocked": 0,
+      "no_route": 13
+    },
+    "verifiedWheelchair": 0,
+    "timing": {
+      "count": 21,
+      "medianMs": 297.5916999999972,
+      "p95Ms": 1497.8891999999978
+    }
+  },
+  "placesAfterSame21": {
+    "total": 21,
+    "generated": 8,
+    "states": {
+      "complete_connected": 0,
+      "approach_only": 6,
+      "endpoint_unverified": 2,
+      "blocked": 0,
+      "no_route": 13
+    },
+    "verifiedWheelchair": 0,
+    "timing": {
+      "count": 21,
+      "medianMs": 356.53889999999956,
+      "p95Ms": 1383.6524000000009
+    }
+  },
+  "placesExpanded": {
+    "total": 50,
+    "generated": 19,
+    "states": {
+      "complete_connected": 1,
+      "approach_only": 14,
+      "endpoint_unverified": 4,
+      "blocked": 0,
+      "no_route": 31
+    },
+    "verifiedWheelchair": 0,
+    "timing": {
+      "count": 50,
+      "medianMs": 241.77289999999994,
+      "p95Ms": 1279.0195999999996
+    }
+  },
+  "generalBefore": {
+    "total": 11,
+    "generated": 6,
+    "states": {
+      "complete_connected": 2,
+      "approach_only": 2,
+      "endpoint_unverified": 2,
+      "blocked": 3,
+      "no_route": 2
+    },
+    "verifiedWheelchair": 0,
+    "timing": {
+      "count": 11,
+      "medianMs": 192.41409999999814,
+      "p95Ms": 936.7615000000005
+    }
+  },
+  "generalAfter": {
+    "total": 11,
+    "generated": 6,
+    "states": {
+      "complete_connected": 2,
+      "approach_only": 2,
+      "endpoint_unverified": 2,
+      "blocked": 3,
+      "no_route": 2
+    },
+    "verifiedWheelchair": 0,
+    "timing": {
+      "count": 11,
+      "medianMs": 185.95390000000043,
+      "p95Ms": 1233.9856
+    }
+  },
+  "preservedFirst": 9,
+  "knownViolations": 0,
+  "stageTiming": {
+    "snap": {
+      "count": 115,
+      "medianMs": 0.03569999999672291,
+      "p95Ms": 1.2404000000024098
+    },
+    "graph": {
+      "count": 82,
+      "medianMs": 7.485099999998056,
+      "p95Ms": 15.4929000000011
+    },
+    "searchAndEvidence": {
+      "count": 82,
+      "medianMs": 110.79440000000068,
+      "p95Ms": 688.8450000000012
+    },
+    "ranking": {
+      "count": 80,
+      "medianMs": 0.8175999999994019,
+      "p95Ms": 447.51450000000114
+    }
+  }
+}

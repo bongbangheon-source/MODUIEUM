@@ -1,0 +1,11 @@
+{
+  "examinedArchivedNodes": 17484,
+  "examinedArchivedEdges": 17799,
+  "distinctEdgeIds": 17799,
+  "missingEndpoints": [],
+  "inconsistentOriginalWayAdjacency": [],
+  "edgeBearingComponents": 441,
+  "addedPhysicalNodes": 0,
+  "addedPhysicalEdges": 0,
+  "scope": "stored core adjacency and references; no proof of a physical join between different ways or across levels"
+}

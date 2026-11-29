@@ -1,0 +1,458 @@
+[
+  {
+    "id": "P8-18",
+    "failures": [
+      "GRAPH_COMPONENT_DISCONNECTED",
+      "PROVIDER_NO_CANDIDATE"
+    ],
+    "checks": [
+      {
+        "origin": [
+          "12556885288"
+        ],
+        "destination": [
+          "12799886474"
+        ],
+        "pairs": [
+          {
+            "originId": "12556885288",
+            "destinationId": "12799886474",
+            "candidateCount": 0,
+            "failure": "disconnected"
+          }
+        ],
+        "graph": {
+          "starts": [
+            {
+              "id": "12556885288",
+              "componentAnchor": "10951396298",
+              "componentSize": 175
+            }
+          ],
+          "ends": [
+            {
+              "id": "12799886474",
+              "componentAnchor": "10682109803",
+              "componentSize": 13422
+            }
+          ],
+          "stages": [
+            {
+              "stage": "topology",
+              "visitedNodes": 175,
+              "reachableDestinations": [],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "direction",
+              "visitedNodes": 175,
+              "reachableDestinations": [],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "access",
+              "visitedNodes": 175,
+              "reachableDestinations": [],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "steps",
+              "visitedNodes": 10,
+              "reachableDestinations": [],
+              "directedArcs": 32572,
+              "excludedFrontierEdges": 3,
+              "exampleExcludedEdgeIds": [
+                "1356725512:0",
+                "1356725515:0",
+                "1368536828:0"
+              ]
+            },
+            {
+              "stage": "wheelchair",
+              "visitedNodes": 10,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "slope",
+              "visitedNodes": 10,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "dimensions",
+              "visitedNodes": 10,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            }
+          ],
+          "firstUnreachableStage": "topology"
+        }
+      }
+    ]
+  },
+  {
+    "id": "P8-19",
+    "failures": [
+      "VERIFIED_ACCESSIBILITY_BLOCK",
+      "PROVIDER_NO_CANDIDATE"
+    ],
+    "checks": [
+      {
+        "origin": [
+          "5799952872"
+        ],
+        "destination": [
+          "12799886463"
+        ],
+        "pairs": [
+          {
+            "originId": "5799952872",
+            "destinationId": "12799886463",
+            "candidateCount": 0,
+            "failure": "steps"
+          }
+        ],
+        "graph": {
+          "starts": [
+            {
+              "id": "5799952872",
+              "componentAnchor": "10682109803",
+              "componentSize": 13422
+            }
+          ],
+          "ends": [
+            {
+              "id": "12799886463",
+              "componentAnchor": "10682109803",
+              "componentSize": 13422
+            }
+          ],
+          "stages": [
+            {
+              "stage": "topology",
+              "visitedNodes": 13422,
+              "reachableDestinations": [
+                "12799886463"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "direction",
+              "visitedNodes": 13422,
+              "reachableDestinations": [
+                "12799886463"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "access",
+              "visitedNodes": 13422,
+              "reachableDestinations": [
+                "12799886463"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "steps",
+              "visitedNodes": 10663,
+              "reachableDestinations": [],
+              "directedArcs": 32572,
+              "excludedFrontierEdges": 347,
+              "exampleExcludedEdgeIds": [
+                "196065152:0",
+                "196065152:20",
+                "338087910:0",
+                "338087910:13",
+                "338087911:3",
+                "338087913:2",
+                "338087914:4",
+                "379198786:0",
+                "444688337:0",
+                "444999099:0",
+                "445339748:0",
+                "445915029:0"
+              ]
+            },
+            {
+              "stage": "wheelchair",
+              "visitedNodes": 10658,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 5,
+              "exampleExcludedEdgeIds": [
+                "1180118234:0",
+                "1356764769:5",
+                "1436159559:0",
+                "1436163439:0",
+                "1436163451:0"
+              ]
+            },
+            {
+              "stage": "slope",
+              "visitedNodes": 10658,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "dimensions",
+              "visitedNodes": 10658,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            }
+          ],
+          "firstUnreachableStage": "steps"
+        }
+      }
+    ]
+  },
+  {
+    "id": "P8-25",
+    "failures": [
+      "VERIFIED_ACCESSIBILITY_BLOCK",
+      "PROVIDER_NO_CANDIDATE"
+    ],
+    "checks": [
+      {
+        "origin": [
+          "11662278287"
+        ],
+        "destination": [
+          "11662278292"
+        ],
+        "pairs": [
+          {
+            "originId": "11662278287",
+            "destinationId": "11662278292",
+            "candidateCount": 0,
+            "failure": "steps"
+          }
+        ],
+        "graph": {
+          "starts": [
+            {
+              "id": "11662278287",
+              "componentAnchor": "11662278286",
+              "componentSize": 9
+            }
+          ],
+          "ends": [
+            {
+              "id": "11662278292",
+              "componentAnchor": "11662278286",
+              "componentSize": 9
+            }
+          ],
+          "stages": [
+            {
+              "stage": "topology",
+              "visitedNodes": 9,
+              "reachableDestinations": [
+                "11662278292"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "direction",
+              "visitedNodes": 9,
+              "reachableDestinations": [
+                "11662278292"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "access",
+              "visitedNodes": 9,
+              "reachableDestinations": [
+                "11662278292"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "steps",
+              "visitedNodes": 1,
+              "reachableDestinations": [],
+              "directedArcs": 32572,
+              "excludedFrontierEdges": 1,
+              "exampleExcludedEdgeIds": [
+                "1254537964:2"
+              ]
+            },
+            {
+              "stage": "wheelchair",
+              "visitedNodes": 1,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "slope",
+              "visitedNodes": 1,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "dimensions",
+              "visitedNodes": 1,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            }
+          ],
+          "firstUnreachableStage": "steps"
+        }
+      }
+    ]
+  },
+  {
+    "id": "P8-26",
+    "failures": [
+      "VERIFIED_ACCESSIBILITY_BLOCK",
+      "PROVIDER_NO_CANDIDATE"
+    ],
+    "checks": [
+      {
+        "origin": [
+          "12674932114"
+        ],
+        "destination": [
+          "13227209317"
+        ],
+        "pairs": [
+          {
+            "originId": "12674932114",
+            "destinationId": "13227209317",
+            "candidateCount": 0,
+            "failure": "steps"
+          }
+        ],
+        "graph": {
+          "starts": [
+            {
+              "id": "12674932114",
+              "componentAnchor": "10951396298",
+              "componentSize": 175
+            }
+          ],
+          "ends": [
+            {
+              "id": "13227209317",
+              "componentAnchor": "10951396298",
+              "componentSize": 175
+            }
+          ],
+          "stages": [
+            {
+              "stage": "topology",
+              "visitedNodes": 175,
+              "reachableDestinations": [
+                "13227209317"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "direction",
+              "visitedNodes": 175,
+              "reachableDestinations": [
+                "13227209317"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "access",
+              "visitedNodes": 175,
+              "reachableDestinations": [
+                "13227209317"
+              ],
+              "directedArcs": 35482,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "steps",
+              "visitedNodes": 150,
+              "reachableDestinations": [],
+              "directedArcs": 32572,
+              "excludedFrontierEdges": 18,
+              "exampleExcludedEdgeIds": [
+                "1356725512:0",
+                "1368536828:0",
+                "1441572692:0",
+                "1441572696:0",
+                "1441572698:0",
+                "1441572699:0",
+                "1441572701:0",
+                "1441572705:0",
+                "1441572706:0",
+                "1441572707:0",
+                "1441572708:0",
+                "1441572709:0"
+              ]
+            },
+            {
+              "stage": "wheelchair",
+              "visitedNodes": 150,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "slope",
+              "visitedNodes": 150,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            },
+            {
+              "stage": "dimensions",
+              "visitedNodes": 150,
+              "reachableDestinations": [],
+              "directedArcs": 32556,
+              "excludedFrontierEdges": 0,
+              "exampleExcludedEdgeIds": []
+            }
+          ],
+          "firstUnreachableStage": "steps"
+        }
+      }
+    ]
+  }
+]

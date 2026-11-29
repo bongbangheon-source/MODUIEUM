@@ -1,0 +1,11 @@
+{
+  "newFieldVerifiedRoutes": 0,
+  "newGraphAttachments": 0,
+  "demUsedForFineSlope": false,
+  "checks": [
+    "Confirm Ewha exit 1 and Sogang main gate connections",
+    "Review 1096 municipal-to-OSM spatial candidates",
+    "Measure kerbs, grades, effective widths and crossing endpoints",
+    "Check live Kakao tiles and markers on desktop and mobile"
+  ]
+}

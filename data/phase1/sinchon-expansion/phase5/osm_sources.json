@@ -1,0 +1,22 @@
+{
+  "ewha-exit": {
+    "url": "https://api.openstreetmap.org/api/0.6/node/3404904818.json",
+    "response_date": "Sun, 29 Nov 2026 14:42:51 GMT",
+    "objects": 1
+  },
+  "ewha-exit-ways": {
+    "url": "https://api.openstreetmap.org/api/0.6/node/3404904818/ways.json",
+    "response_date": "Sun, 29 Nov 2026 14:42:51 GMT",
+    "objects": 0
+  },
+  "sogang-approach": {
+    "url": "https://api.openstreetmap.org/api/0.6/node/9958202193.json",
+    "response_date": "Sun, 29 Nov 2026 14:42:51 GMT",
+    "objects": 1
+  },
+  "sogang-approach-ways": {
+    "url": "https://api.openstreetmap.org/api/0.6/node/9958202193/ways.json",
+    "response_date": "Sun, 29 Nov 2026 14:42:51 GMT",
+    "objects": 2
+  }
+}

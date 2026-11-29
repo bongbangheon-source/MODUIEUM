@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "repeatSeeds": [123, 321, 7102],
+  "pairsPerBlock": 6,
+  "perStage": 60,
+  "plateauPatience": 50,
+  "minUnknownRatioImprovement": 0.01,
+  "qMinReciprocalRankImprovement": 0.01,
+  "minDetourImprovement": 0.01,
+  "initialPolicy": {"alpha":1,"beta":0,"gamma":0,"delta":null,"snapRadiusMeters":50,"maxSnapCandidates":1,"entrancePreferenceWeight":1},
+  "space": {
+    "alpha":[0,0.25,0.5,1,2,4,8,16],
+    "beta":[0,0.5,1,2,4,8,16],
+    "gamma":[0,0.5,1,2,4,8],
+    "delta":[0,0.1,0.2,0.3,0.5],
+    "snapRadiusMeters":[20,50,100,150],
+    "maxSnapCandidates":[1,3,5,8],
+    "entrancePreferenceWeight":[0,0.5,1,2,4]
+  }
+}

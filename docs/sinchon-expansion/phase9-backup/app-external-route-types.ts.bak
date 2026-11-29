@@ -1,0 +1,31 @@
+import type { Position } from "./network";
+import type { ConnectionStatus } from "./entrance-evidence";
+import type { WheelchairMode } from "./wheelchair";
+
+export type RouteEndpoint = { position: Position; entranceId?: string; placeId?:string };
+export type ExternalSearchInput = {
+  origin: RouteEndpoint; destination: RouteEndpoint; wheelchair: boolean;
+  avoidSteps: boolean; verifiedOnly: boolean; wheelchairMode?:WheelchairMode; maxSlope?: number; maxDistance?: number;
+};
+export type DisplayLastMeter = {
+  status:ConnectionStatus; representativePoint:Position|null; entrancePoint:Position|null; providerSnappedPoint:Position|null;
+  connectedGraphNodeId:string|null; entranceToSnapMeters:number|null;
+  documentedOuterWidth?:{meters:number;source:{sourceUrl?:string}}|null;
+};
+export type DisplayRoute = {
+  id: string; source: "phase55" | "ors" | "valhalla"; profile: "walk" | "wheelchair";
+  geometry: Position[]; distance: number; seconds: number; unknownRatio: number;
+  originConnected: boolean; destinationConnected: boolean; warnings: string[];
+  attribution: string; role?: string;
+  lastMeter?:{origin:DisplayLastMeter;destination:DisplayLastMeter};
+  evidenceScore?:number; unknownItems?:string[]; knownSteps?:boolean|null;
+  dataUpdatedAt?:string|null; collectedAt?:string|null; recommendationReason?:string;
+  evidenceLegs?:{geometry:Position[];recorded:boolean}[];
+};
+export type ExternalSearchResponse = {
+  routes: DisplayRoute[];
+  providers: { provider: string; status: string; attempted: boolean; elapsedMs: number }[];
+  reason?: string;
+  diagnostics?: {localFailure:string; originPartial:Position[]; destinationPartial:Position[];
+    originMapped:boolean; destinationMapped:boolean};
+};

@@ -1,0 +1,17 @@
+{
+  "kind": "live_provider_browser_smoke",
+  "case": "B",
+  "provider": "valhalla",
+  "httpStatus": 200,
+  "distanceMeters": 819.943,
+  "points": 43,
+  "destinationConnected": false,
+  "unknownRatio": 1,
+  "clickToRenderMs": 2658.8758000000007,
+  "sdkMode": "svg_fallback_forced",
+  "viewportChecks": [
+    "desktop",
+    "mobile"
+  ],
+  "setup": "App request served by configured Valhalla; legacy network and place-search responses are browser fixtures."
+}

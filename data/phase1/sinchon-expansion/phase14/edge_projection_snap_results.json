@@ -1,0 +1,2116 @@
+{
+  "focus": {
+    "id": "edge_midpoints",
+    "count": 2,
+    "elapsedMs": [
+      129.82909999999902
+    ],
+    "states": [
+      "complete_connected"
+    ],
+    "origin": {
+      "type": "OUTDOOR_POINT",
+      "position": [
+        126.93690795,
+        37.5605791
+      ]
+    },
+    "destination": {
+      "type": "OUTDOOR_POINT",
+      "position": [
+        126.9369449,
+        37.5605152
+      ]
+    },
+    "endpoints": [
+      {
+        "origin": [
+          "projection:1436636965:0:0.5000000001"
+        ],
+        "destination": [
+          "projection:1436636963:0:0.5"
+        ]
+      }
+    ],
+    "reasons": [],
+    "failureCodes": [
+      []
+    ],
+    "routes": [
+      {
+        "id": "phase55:1436636965:0:split:1-1432487591:1-1436636963:0:split:0",
+        "source": "phase55",
+        "status": "complete_connected",
+        "grade": "A",
+        "score": 40,
+        "rank": 1,
+        "meters": 10.901491498976092,
+        "estimatedSeconds": 14,
+        "coverage": 0,
+        "unknownRatio": 1,
+        "facilityEntryVerified": false,
+        "lastMeter": {
+          "origin": {
+            "status": "verified_osm_topology",
+            "representativePoint": [
+              126.93690795,
+              37.5605791
+            ],
+            "entrancePoint": null,
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "projection:1436636965:0:0.5000000001",
+            "entranceToSnapMeters": null,
+            "graphPoint": [
+              126.93690795,
+              37.5605791
+            ],
+            "requestedToGraphMeters": 0
+          },
+          "destination": {
+            "status": "verified_osm_topology",
+            "representativePoint": [
+              126.9369449,
+              37.5605152
+            ],
+            "entrancePoint": null,
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "projection:1436636963:0:0.5",
+            "entranceToSnapMeters": null,
+            "graphPoint": [
+              126.9369449,
+              37.5605152
+            ],
+            "requestedToGraphMeters": 0
+          }
+        }
+      },
+      {
+        "id": "phase55:1436636965:0:split:0-123432894:27-123432894:28-1179640217:2-1436636963:4-1436636963:3-1436636963:2-1436636963:1-1436636963:0:split:1",
+        "source": "phase55",
+        "status": "complete_connected",
+        "grade": "A",
+        "score": 30.9,
+        "rank": 2,
+        "meters": 93.33527250102391,
+        "estimatedSeconds": 117,
+        "coverage": 0.05555555555555555,
+        "unknownRatio": 1,
+        "facilityEntryVerified": false,
+        "lastMeter": {
+          "origin": {
+            "status": "verified_osm_topology",
+            "representativePoint": [
+              126.93690795,
+              37.5605791
+            ],
+            "entrancePoint": null,
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "projection:1436636965:0:0.5000000001",
+            "entranceToSnapMeters": null,
+            "graphPoint": [
+              126.93690795,
+              37.5605791
+            ],
+            "requestedToGraphMeters": 0
+          },
+          "destination": {
+            "status": "verified_osm_topology",
+            "representativePoint": [
+              126.9369449,
+              37.5605152
+            ],
+            "entrancePoint": null,
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "projection:1436636963:0:0.5",
+            "entranceToSnapMeters": null,
+            "graphPoint": [
+              126.9369449,
+              37.5605152
+            ],
+            "requestedToGraphMeters": 0
+          }
+        }
+      }
+    ]
+  },
+  "runs": [
+    {
+      "id": "edge_midpoints",
+      "origin": {
+        "type": "OUTDOOR_POINT",
+        "position": [
+          126.93690795,
+          37.5605791
+        ]
+      },
+      "destination": {
+        "type": "OUTDOOR_POINT",
+        "position": [
+          126.9369449,
+          37.5605152
+        ]
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "projection:1436636965:0:0.5000000001",
+              "meters": 0,
+              "documented": true,
+              "edgeIds": [
+                "1436636965:0"
+              ],
+              "projection": {
+                "edgeId": "1436636965:0",
+                "fraction": 0.5000000001
+              }
+            }
+          ],
+          "destination": [
+            {
+              "id": "projection:1436636963:0:0.5",
+              "meters": 0,
+              "documented": true,
+              "edgeIds": [
+                "1436636963:0"
+              ],
+              "projection": {
+                "edgeId": "1436636963:0",
+                "fraction": 0.5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outdoor_to_outdoor",
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9370048,
+          37.5590675
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "10977420183",
+              "meters": 0,
+              "documented": true,
+              "edgeIds": [
+                "1179640217:1",
+                "1179640217:2",
+                "1182081724:4",
+                "1436636963:4"
+              ]
+            }
+          ],
+          "destination": [
+            {
+              "id": "12573805503",
+              "meters": 0,
+              "documented": true,
+              "edgeIds": [
+                "1358559632:4",
+                "1358559636:0",
+                "1358559636:1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sidewalk_to_cafe",
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9381472,
+          37.5632945
+        ],
+        "type": "PLACE_APPROACH"
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "10977420183",
+              "meters": 0,
+              "documented": true,
+              "edgeIds": [
+                "1179640217:1",
+                "1179640217:2",
+                "1182081724:4",
+                "1436636963:4"
+              ]
+            }
+          ],
+          "destination": [
+            {
+              "id": "projection:1444557739:2:0.000429013",
+              "meters": 4.485407130942513,
+              "documented": false,
+              "edgeIds": [
+                "1444557739:2"
+              ],
+              "projection": {
+                "edgeId": "1444557739:2",
+                "fraction": 0.000429013
+              }
+            },
+            {
+              "id": "13754452393",
+              "meters": 4.485421421177308,
+              "documented": false,
+              "edgeIds": [
+                "1444557739:1",
+                "1444557739:2",
+                "1502774573:0"
+              ]
+            },
+            {
+              "id": "13254600235",
+              "meters": 6.183691874373856,
+              "documented": false,
+              "edgeIds": [
+                "1444557739:0",
+                "1444557739:1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cafe_to_station",
+      "origin": {
+        "position": [
+          126.9381472,
+          37.5632945
+        ],
+        "type": "PLACE_APPROACH"
+      },
+      "destination": {
+        "position": [
+          126.9370061,
+          37.5555878
+        ],
+        "placeId": "phase7:sinchon",
+        "entranceId": "3404915395"
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "projection:1444557739:2:0.000429013",
+              "meters": 4.485407130942513,
+              "documented": false,
+              "edgeIds": [
+                "1444557739:2"
+              ],
+              "projection": {
+                "edgeId": "1444557739:2",
+                "fraction": 0.000429013
+              }
+            },
+            {
+              "id": "13754452393",
+              "meters": 4.485421421177308,
+              "documented": false,
+              "edgeIds": [
+                "1444557739:1",
+                "1444557739:2",
+                "1502774573:0"
+              ]
+            },
+            {
+              "id": "13254600235",
+              "meters": 6.183691874373856,
+              "documented": false,
+              "edgeIds": [
+                "1444557739:0",
+                "1444557739:1"
+              ]
+            }
+          ],
+          "destination": []
+        }
+      ]
+    },
+    {
+      "id": "closed_building_surroundings",
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9351978,
+          37.5621651
+        ],
+        "type": "PLACE_APPROACH"
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "10977420183",
+              "meters": 0,
+              "documented": true,
+              "edgeIds": [
+                "1179640217:1",
+                "1179640217:2",
+                "1182081724:4",
+                "1436636963:4"
+              ]
+            }
+          ],
+          "destination": [
+            {
+              "id": "projection:1358526663:4:0.9636712914",
+              "meters": 2.716225976223127,
+              "documented": false,
+              "edgeIds": [
+                "1358526663:4"
+              ],
+              "projection": {
+                "edgeId": "1358526663:4",
+                "fraction": 0.9636712914
+              }
+            },
+            {
+              "id": "12573658317",
+              "meters": 2.7169746597165436,
+              "documented": false,
+              "edgeIds": [
+                "1358526663:4",
+                "1444467445:0"
+              ]
+            },
+            {
+              "id": "13327568365",
+              "meters": 3.2000285298510507,
+              "documented": false,
+              "edgeIds": [
+                "1358526663:3",
+                "1358526663:4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "closed_entrance_strict",
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9351978,
+          37.5621651
+        ],
+        "entranceId": "4631204190"
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "10977420183",
+              "meters": 0,
+              "documented": true,
+              "edgeIds": [
+                "1179640217:1",
+                "1179640217:2",
+                "1182081724:4",
+                "1436636963:4"
+              ]
+            }
+          ],
+          "destination": []
+        }
+      ]
+    },
+    {
+      "id": "closed_entrance_approach",
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9351978,
+          37.5621651
+        ],
+        "entranceId": "4631204190"
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "10977420183",
+              "meters": 0,
+              "documented": true,
+              "edgeIds": [
+                "1179640217:1",
+                "1179640217:2",
+                "1182081724:4",
+                "1436636963:4"
+              ]
+            }
+          ],
+          "destination": [
+            {
+              "id": "projection:1358526663:4:0.9636712914",
+              "meters": 2.716225976223127,
+              "documented": false,
+              "edgeIds": [
+                "1358526663:4"
+              ],
+              "projection": {
+                "edgeId": "1358526663:4",
+                "fraction": 0.9636712914
+              }
+            },
+            {
+              "id": "12573658317",
+              "meters": 2.7169746597165436,
+              "documented": false,
+              "edgeIds": [
+                "1358526663:4",
+                "1444467445:0"
+              ]
+            },
+            {
+              "id": "13327568365",
+              "meters": 3.2000285298510507,
+              "documented": false,
+              "edgeIds": [
+                "1358526663:3",
+                "1358526663:4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indoor_specific_floor",
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "id": "13227209317",
+        "position": [
+          126.9348662,
+          37.5637789
+        ],
+        "entranceId": "13227209317",
+        "placeId": "phase8:science-b1",
+        "type": "INDOOR_DESTINATION"
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "10977420183",
+              "meters": 0,
+              "documented": true,
+              "edgeIds": [
+                "1179640217:1",
+                "1179640217:2",
+                "1182081724:4",
+                "1436636963:4"
+              ]
+            }
+          ],
+          "destination": []
+        }
+      ]
+    },
+    {
+      "id": "wheelchair_blocked_entrance",
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9364458,
+          37.5554764
+        ],
+        "entranceId": "3404915393"
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "10977420183",
+              "meters": 0,
+              "documented": true,
+              "edgeIds": [
+                "1179640217:1",
+                "1179640217:2",
+                "1182081724:4",
+                "1436636963:4"
+              ]
+            }
+          ],
+          "destination": []
+        }
+      ]
+    },
+    {
+      "id": "wheelchair_blocked_entrance_approach",
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9364458,
+          37.5554764
+        ],
+        "entranceId": "3404915393"
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "10977420183",
+              "meters": 0,
+              "documented": true,
+              "edgeIds": [
+                "1179640217:1",
+                "1179640217:2",
+                "1182081724:4",
+                "1436636963:4"
+              ]
+            }
+          ],
+          "destination": [
+            {
+              "id": "projection:1436163443:11:0.5110067743",
+              "meters": 2.6933345254958945,
+              "documented": false,
+              "edgeIds": [
+                "1436163443:11"
+              ],
+              "projection": {
+                "edgeId": "1436163443:11",
+                "fraction": 0.5110067743
+              }
+            },
+            {
+              "id": "13200578555",
+              "meters": 3.0321443510746304,
+              "documented": false,
+              "edgeIds": [
+                "1436163439:1",
+                "1436163443:11"
+              ]
+            },
+            {
+              "id": "13200578557",
+              "meters": 3.061451677016082,
+              "documented": false,
+              "edgeIds": [
+                "1436163443:10",
+                "1436163443:11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unverified_point",
+      "origin": {
+        "position": [
+          126.9370065,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9370048,
+          37.5590675
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "projection:1179640217:1:0.6246395648",
+              "meters": 0.06679683256639038,
+              "documented": false,
+              "edgeIds": [
+                "1179640217:1"
+              ],
+              "projection": {
+                "edgeId": "1179640217:1",
+                "fraction": 0.6246395648
+              }
+            },
+            {
+              "id": "10977420183",
+              "meters": 3.085101503147405,
+              "documented": false,
+              "edgeIds": [
+                "1179640217:1",
+                "1179640217:2",
+                "1182081724:4",
+                "1436636963:4"
+              ]
+            },
+            {
+              "id": "10977420190",
+              "meters": 5.133167210228999,
+              "documented": false,
+              "edgeIds": [
+                "1179640217:0",
+                "1179640217:1",
+                "1182081726:0"
+              ]
+            }
+          ],
+          "destination": [
+            {
+              "id": "12573805503",
+              "meters": 0,
+              "documented": true,
+              "edgeIds": [
+                "1358559632:4",
+                "1358559636:0",
+                "1358559636:1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coordinate_walking",
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9370048,
+          37.5590675
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "10977420183",
+              "meters": 0,
+              "documented": true,
+              "edgeIds": [
+                "1179640217:1",
+                "1179640217:2",
+                "1182081724:4",
+                "1436636963:4"
+              ]
+            }
+          ],
+          "destination": [
+            {
+              "id": "12573805503",
+              "meters": 0,
+              "documented": true,
+              "edgeIds": [
+                "1358559632:4",
+                "1358559636:0",
+                "1358559636:1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLACE-1",
+      "origin": {
+        "id": "phase7:yonsei",
+        "name": "연세대학교 정문",
+        "position": [
+          126.9368064,
+          37.5604517
+        ],
+        "source": "OpenStreetMap",
+        "entranceId": "5799952872"
+      },
+      "destination": {
+        "id": "phase7:ewha",
+        "name": "이대역 2호선 1번 출구",
+        "position": [
+          126.9456142,
+          37.5568458
+        ],
+        "source": "OpenStreetMap"
+      },
+      "snaps": [
+        {
+          "origin": [],
+          "destination": []
+        }
+      ]
+    },
+    {
+      "id": "PLACE-2",
+      "origin": {
+        "id": "phase7:sogang",
+        "name": "서강대학교 정문",
+        "position": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "source": "기존 장소 근거"
+      },
+      "destination": {
+        "id": "osm:node:1585369995",
+        "name": "Cafe Grand",
+        "position": [
+          126.9232384,
+          37.5603958
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:46:16Z",
+        "openingHours": null
+      },
+      "snaps": [
+        {
+          "origin": [],
+          "destination": [
+            {
+              "id": "projection:687753841:10:0.2184181261",
+              "meters": 7.511196144693189,
+              "documented": false,
+              "edgeIds": [
+                "687753841:10"
+              ],
+              "projection": {
+                "edgeId": "687753841:10",
+                "fraction": 0.2184181261
+              }
+            },
+            {
+              "id": "12147253948",
+              "meters": 17.200507806760022,
+              "documented": false,
+              "edgeIds": [
+                "687753841:9",
+                "687753841:10"
+              ]
+            },
+            {
+              "id": "projection:617411770:14:0.4500868635",
+              "meters": 21.31205203890142,
+              "documented": false,
+              "edgeIds": [
+                "617411770:14"
+              ],
+              "projection": {
+                "edgeId": "617411770:14",
+                "fraction": 0.4500868635
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLACE-3",
+      "origin": {
+        "id": "phase7:sinchon",
+        "name": "신촌역 2호선 3번 출구",
+        "position": [
+          126.9370061,
+          37.5555878
+        ],
+        "source": "OpenStreetMap",
+        "entranceId": "3404915395"
+      },
+      "destination": {
+        "id": "osm:node:1891008555",
+        "name": "Snow Mounteen",
+        "position": [
+          126.9248139,
+          37.5572672
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:45:15Z",
+        "openingHours": null
+      },
+      "snaps": [
+        {
+          "origin": [],
+          "destination": [
+            {
+              "id": "projection:596037749:10:0.5099374859",
+              "meters": 8.911074749298457,
+              "documented": false,
+              "edgeIds": [
+                "596037749:10"
+              ],
+              "projection": {
+                "edgeId": "596037749:10",
+                "fraction": 0.5099374859
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLACE-4",
+      "origin": {
+        "id": "phase7:ewha",
+        "name": "이대역 2호선 1번 출구",
+        "position": [
+          126.9456142,
+          37.5568458
+        ],
+        "source": "OpenStreetMap"
+      },
+      "destination": {
+        "id": "osm:node:4181423902",
+        "name": "Deux Copains",
+        "position": [
+          126.9218295,
+          37.5593683
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2019-05-18T07:51:08Z",
+        "openingHours": null
+      },
+      "snaps": [
+        {
+          "origin": [],
+          "destination": []
+        }
+      ]
+    },
+    {
+      "id": "PLACE-5",
+      "origin": {
+        "id": "osm:node:1585369995",
+        "name": "Cafe Grand",
+        "position": [
+          126.9232384,
+          37.5603958
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:46:16Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:4684976215",
+        "name": "공차",
+        "position": [
+          126.9374235,
+          37.5604343
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-30T05:08:57Z",
+        "openingHours": null
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "projection:687753841:10:0.2184181261",
+              "meters": 7.511196144693189,
+              "documented": false,
+              "edgeIds": [
+                "687753841:10"
+              ],
+              "projection": {
+                "edgeId": "687753841:10",
+                "fraction": 0.2184181261
+              }
+            },
+            {
+              "id": "12147253948",
+              "meters": 17.200507806760022,
+              "documented": false,
+              "edgeIds": [
+                "687753841:9",
+                "687753841:10"
+              ]
+            },
+            {
+              "id": "projection:617411770:14:0.4500868635",
+              "meters": 21.31205203890142,
+              "documented": false,
+              "edgeIds": [
+                "617411770:14"
+              ],
+              "projection": {
+                "edgeId": "617411770:14",
+                "fraction": 0.4500868635
+              }
+            }
+          ],
+          "destination": [
+            {
+              "id": "13269522514",
+              "meters": 11.696141155377553,
+              "documented": false,
+              "edgeIds": [
+                "1180118234:1",
+                "1180118234:2"
+              ]
+            },
+            {
+              "id": "10960666092",
+              "meters": 15.808733538912998,
+              "documented": false,
+              "edgeIds": [
+                "1180118234:0",
+                "1180118234:1",
+                "1422604422:0"
+              ]
+            },
+            {
+              "id": "projection:1443390483:1:0.7543570556",
+              "meters": 20.08168749643313,
+              "documented": false,
+              "edgeIds": [
+                "1443390483:1"
+              ],
+              "projection": {
+                "edgeId": "1443390483:1",
+                "fraction": 0.7543570556
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLACE-6",
+      "origin": {
+        "id": "osm:node:1891008555",
+        "name": "Snow Mounteen",
+        "position": [
+          126.9248139,
+          37.5572672
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:45:15Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:1891008553",
+        "name": "Popeyes",
+        "position": [
+          126.9210391,
+          37.5552177
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2024-04-08T18:27:07Z",
+        "openingHours": null
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "projection:596037749:10:0.5099374859",
+              "meters": 8.911074749298457,
+              "documented": false,
+              "edgeIds": [
+                "596037749:10"
+              ],
+              "projection": {
+                "edgeId": "596037749:10",
+                "fraction": 0.5099374859
+              }
+            }
+          ],
+          "destination": []
+        }
+      ]
+    },
+    {
+      "id": "PLACE-7",
+      "origin": {
+        "id": "osm:node:4181423902",
+        "name": "Deux Copains",
+        "position": [
+          126.9218295,
+          37.5593683
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2019-05-18T07:51:08Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:1891008554",
+        "name": "Beluca's Table",
+        "position": [
+          126.9249266,
+          37.5573501
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:44:14Z",
+        "openingHours": null
+      },
+      "snaps": [
+        {
+          "origin": [],
+          "destination": [
+            {
+              "id": "projection:596037749:10:0.3753619063",
+              "meters": 9.221714311887823,
+              "documented": false,
+              "edgeIds": [
+                "596037749:10"
+              ],
+              "projection": {
+                "edgeId": "596037749:10",
+                "fraction": 0.3753619063
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLACE-8",
+      "origin": {
+        "id": "osm:node:4684976215",
+        "name": "공차",
+        "position": [
+          126.9374235,
+          37.5604343
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-30T05:08:57Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:2637912677",
+        "name": "교동집",
+        "position": [
+          126.9236259,
+          37.5585615
+        ],
+        "category": "식당",
+        "address": "동교로 208",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-03-15T15:21:18Z",
+        "openingHours": "10:00-01:00"
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "13269522514",
+              "meters": 11.696141155377553,
+              "documented": false,
+              "edgeIds": [
+                "1180118234:1",
+                "1180118234:2"
+              ]
+            },
+            {
+              "id": "10960666092",
+              "meters": 15.808733538912998,
+              "documented": false,
+              "edgeIds": [
+                "1180118234:0",
+                "1180118234:1",
+                "1422604422:0"
+              ]
+            },
+            {
+              "id": "projection:1443390483:1:0.7543570556",
+              "meters": 20.08168749643313,
+              "documented": false,
+              "edgeIds": [
+                "1443390483:1"
+              ],
+              "projection": {
+                "edgeId": "1443390483:1",
+                "fraction": 0.7543570556
+              }
+            }
+          ],
+          "destination": []
+        }
+      ]
+    },
+    {
+      "id": "PLACE-9",
+      "origin": {
+        "id": "osm:node:1891008553",
+        "name": "Popeyes",
+        "position": [
+          126.9210391,
+          37.5552177
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2024-04-08T18:27:07Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:4427891398",
+        "name": "부를샘 학식당",
+        "position": [
+          126.9383502,
+          37.5630111
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-04-23T08:32:56Z",
+        "openingHours": null
+      },
+      "snaps": [
+        {
+          "origin": [],
+          "destination": [
+            {
+              "id": "projection:445342842:1:0.4586750218",
+              "meters": 10.979449289432644,
+              "documented": false,
+              "edgeIds": [
+                "445342842:1"
+              ],
+              "projection": {
+                "edgeId": "445342842:1",
+                "fraction": 0.4586750218
+              }
+            },
+            {
+              "id": "projection:1356624341:1:0.7757660454",
+              "meters": 12.616106542223244,
+              "documented": false,
+              "edgeIds": [
+                "1356624341:1"
+              ],
+              "projection": {
+                "edgeId": "1356624341:1",
+                "fraction": 0.7757660454
+              }
+            },
+            {
+              "id": "4427891394",
+              "meters": 13.453580753803392,
+              "documented": false,
+              "edgeIds": [
+                "445342842:0",
+                "445342842:1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLACE-10",
+      "origin": {
+        "id": "osm:node:1891008554",
+        "name": "Beluca's Table",
+        "position": [
+          126.9249266,
+          37.5573501
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:44:14Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:2639771132",
+        "name": "GS25",
+        "position": [
+          126.9262904,
+          37.5453282
+        ],
+        "category": "상점",
+        "address": "토정로",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-01-11T17:58:56Z",
+        "openingHours": null
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "projection:596037749:10:0.3753619063",
+              "meters": 9.221714311887823,
+              "documented": false,
+              "edgeIds": [
+                "596037749:10"
+              ],
+              "projection": {
+                "edgeId": "596037749:10",
+                "fraction": 0.3753619063
+              }
+            }
+          ],
+          "destination": []
+        }
+      ]
+    },
+    {
+      "id": "PLACE-11",
+      "origin": {
+        "id": "osm:node:2637912677",
+        "name": "교동집",
+        "position": [
+          126.9236259,
+          37.5585615
+        ],
+        "category": "식당",
+        "address": "동교로 208",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-03-15T15:21:18Z",
+        "openingHours": "10:00-01:00"
+      },
+      "destination": {
+        "id": "osm:node:4642118672",
+        "name": "GS25",
+        "position": [
+          126.9337536,
+          37.5637329
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-12T05:53:21Z",
+        "openingHours": null
+      },
+      "snaps": [
+        {
+          "origin": [],
+          "destination": [
+            {
+              "id": "3825309167",
+              "meters": 18.346751707126106,
+              "documented": false,
+              "edgeIds": [
+                "1494935782:0"
+              ]
+            },
+            {
+              "id": "10951396299",
+              "meters": 21.96765940943615,
+              "documented": false,
+              "edgeIds": [
+                "1441567918:0"
+              ]
+            },
+            {
+              "id": "13227166649",
+              "meters": 23.56973279031513,
+              "documented": false,
+              "edgeIds": [
+                "1441567918:0"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLACE-12",
+      "origin": {
+        "id": "osm:node:4427891398",
+        "name": "부를샘 학식당",
+        "position": [
+          126.9383502,
+          37.5630111
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-04-23T08:32:56Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:5582345422",
+        "name": "다이소",
+        "position": [
+          126.9355604,
+          37.5553233
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-07T12:16:34Z",
+        "openingHours": null
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "projection:445342842:1:0.4586750218",
+              "meters": 10.979449289432644,
+              "documented": false,
+              "edgeIds": [
+                "445342842:1"
+              ],
+              "projection": {
+                "edgeId": "445342842:1",
+                "fraction": 0.4586750218
+              }
+            },
+            {
+              "id": "projection:1356624341:1:0.7757660454",
+              "meters": 12.616106542223244,
+              "documented": false,
+              "edgeIds": [
+                "1356624341:1"
+              ],
+              "projection": {
+                "edgeId": "1356624341:1",
+                "fraction": 0.7757660454
+              }
+            },
+            {
+              "id": "4427891394",
+              "meters": 13.453580753803392,
+              "documented": false,
+              "edgeIds": [
+                "445342842:0",
+                "445342842:1"
+              ]
+            }
+          ],
+          "destination": [
+            {
+              "id": "projection:1436170962:2:0.3345937988",
+              "meters": 11.587419584468313,
+              "documented": false,
+              "edgeIds": [
+                "1436170962:2"
+              ],
+              "projection": {
+                "edgeId": "1436170962:2",
+                "fraction": 0.3345937988
+              }
+            },
+            {
+              "id": "13668404263",
+              "meters": 15.866024361655116,
+              "documented": false,
+              "edgeIds": [
+                "1436170962:1",
+                "1436170962:2"
+              ]
+            },
+            {
+              "id": "13200657140",
+              "meters": 24.470861020577416,
+              "documented": false,
+              "edgeIds": [
+                "1436170962:2",
+                "1436170964:1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLACE-13",
+      "origin": {
+        "id": "osm:node:2639771132",
+        "name": "GS25",
+        "position": [
+          126.9262904,
+          37.5453282
+        ],
+        "category": "상점",
+        "address": "토정로",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-01-11T17:58:56Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:5743148451",
+        "name": "술퍼마켓",
+        "position": [
+          126.9250146,
+          37.5589052
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-04-10T13:00:10Z",
+        "openingHours": null
+      },
+      "snaps": [
+        {
+          "origin": [],
+          "destination": [
+            {
+              "id": "3809415662",
+              "meters": 5.406946921676806,
+              "documented": false,
+              "edgeIds": [
+                "377564001:0"
+              ]
+            },
+            {
+              "id": "projection:596037731:3:0.6123925507",
+              "meters": 10.32331524072458,
+              "documented": false,
+              "edgeIds": [
+                "596037731:3"
+              ],
+              "projection": {
+                "edgeId": "596037731:3",
+                "fraction": 0.6123925507
+              }
+            },
+            {
+              "id": "13068180300",
+              "meters": 11.029497508716322,
+              "documented": false,
+              "edgeIds": [
+                "377564001:0",
+                "377564001:1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLACE-14",
+      "origin": {
+        "id": "osm:node:4642118672",
+        "name": "GS25",
+        "position": [
+          126.9337536,
+          37.5637329
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-12T05:53:21Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:368602462",
+        "name": "연남치안센터",
+        "position": [
+          126.923646,
+          37.56033
+        ],
+        "category": "공공시설",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-11-25T11:43:26Z",
+        "openingHours": null
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "3825309167",
+              "meters": 18.346751707126106,
+              "documented": false,
+              "edgeIds": [
+                "1494935782:0"
+              ]
+            },
+            {
+              "id": "10951396299",
+              "meters": 21.96765940943615,
+              "documented": false,
+              "edgeIds": [
+                "1441567918:0"
+              ]
+            },
+            {
+              "id": "13227166649",
+              "meters": 23.56973279031513,
+              "documented": false,
+              "edgeIds": [
+                "1441567918:0"
+              ]
+            }
+          ],
+          "destination": [
+            {
+              "id": "projection:617411770:14:0.6740687038",
+              "meters": 4.823330158144495,
+              "documented": false,
+              "edgeIds": [
+                "617411770:14"
+              ],
+              "projection": {
+                "edgeId": "617411770:14",
+                "fraction": 0.6740687038
+              }
+            },
+            {
+              "id": "projection:687753841:10:0.5792448606",
+              "meters": 18.77399445315802,
+              "documented": false,
+              "edgeIds": [
+                "687753841:10"
+              ],
+              "projection": {
+                "edgeId": "687753841:10",
+                "fraction": 0.5792448606
+              }
+            },
+            {
+              "id": "5679165559",
+              "meters": 22.160020309120835,
+              "documented": false,
+              "edgeIds": [
+                "596037733:0"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLACE-15",
+      "origin": {
+        "id": "osm:node:5582345422",
+        "name": "다이소",
+        "position": [
+          126.9355604,
+          37.5553233
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-07T12:16:34Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:12570603182",
+        "name": "한국희귀·난치성질환연합회",
+        "position": [
+          126.9306323,
+          37.5638854
+        ],
+        "category": "공공시설",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-02-10T07:47:59Z",
+        "openingHours": "Mo-Fr 09:30-18:30"
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "projection:1436170962:2:0.3345937988",
+              "meters": 11.587419584468313,
+              "documented": false,
+              "edgeIds": [
+                "1436170962:2"
+              ],
+              "projection": {
+                "edgeId": "1436170962:2",
+                "fraction": 0.3345937988
+              }
+            },
+            {
+              "id": "13668404263",
+              "meters": 15.866024361655116,
+              "documented": false,
+              "edgeIds": [
+                "1436170962:1",
+                "1436170962:2"
+              ]
+            },
+            {
+              "id": "13200657140",
+              "meters": 24.470861020577416,
+              "documented": false,
+              "edgeIds": [
+                "1436170962:2",
+                "1436170964:1"
+              ]
+            }
+          ],
+          "destination": [
+            {
+              "id": "projection:1353890035:5:0.1709941864",
+              "meters": 28.502008460948858,
+              "documented": false,
+              "edgeIds": [
+                "1353890035:5"
+              ],
+              "projection": {
+                "edgeId": "1353890035:5",
+                "fraction": 0.1709941864
+              }
+            },
+            {
+              "id": "12573539150",
+              "meters": 30.306812419242835,
+              "documented": false,
+              "edgeIds": [
+                "1353890035:4",
+                "1353890035:5"
+              ]
+            },
+            {
+              "id": "12573676091",
+              "meters": 31.401105814598758,
+              "documented": false,
+              "edgeIds": [
+                "1353890035:3",
+                "1353890035:4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLACE-16",
+      "origin": {
+        "id": "osm:node:5743148451",
+        "name": "술퍼마켓",
+        "position": [
+          126.9250146,
+          37.5589052
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-04-10T13:00:10Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:368875791",
+        "name": "서울연세대학교우체국",
+        "position": [
+          126.9384341,
+          37.5639216
+        ],
+        "category": "우체국",
+        "address": "연세로 50",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-03-15T15:21:18Z",
+        "openingHours": null
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "3809415662",
+              "meters": 5.406946921676806,
+              "documented": false,
+              "edgeIds": [
+                "377564001:0"
+              ]
+            },
+            {
+              "id": "projection:596037731:3:0.6123925507",
+              "meters": 10.32331524072458,
+              "documented": false,
+              "edgeIds": [
+                "596037731:3"
+              ],
+              "projection": {
+                "edgeId": "596037731:3",
+                "fraction": 0.6123925507
+              }
+            },
+            {
+              "id": "13068180300",
+              "meters": 11.029497508716322,
+              "documented": false,
+              "edgeIds": [
+                "377564001:0",
+                "377564001:1"
+              ]
+            }
+          ],
+          "destination": [
+            {
+              "id": "projection:1368560377:1:0.850280247",
+              "meters": 11.535489765142039,
+              "documented": false,
+              "edgeIds": [
+                "1368560377:1"
+              ],
+              "projection": {
+                "edgeId": "1368560377:1",
+                "fraction": 0.850280247
+              }
+            },
+            {
+              "id": "12557579816",
+              "meters": 11.559407223224248,
+              "documented": false,
+              "edgeIds": [
+                "1368560377:1",
+                "1368560377:2"
+              ]
+            },
+            {
+              "id": "13253656879",
+              "meters": 12.28345121022678,
+              "documented": false,
+              "edgeIds": [
+                "1368560377:0",
+                "1368560377:1",
+                "1444448652:0"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PLACE-17",
+      "origin": {
+        "id": "osm:node:368602462",
+        "name": "연남치안센터",
+        "position": [
+          126.923646,
+          37.56033
+        ],
+        "category": "공공시설",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-11-25T11:43:26Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "oa23030:20155840439",
+        "name": "별정우체국연금관리단빌딩",
+        "position": [
+          126.9529893,
+          37.54597292
+        ],
+        "source": "서울시 시설 목록",
+        "category": "금융업소 등 일반업무시설",
+        "address": "서울특별시 마포구 마포대로130(공덕동)",
+        "dataUpdatedAt": "2026-11-29"
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "projection:617411770:14:0.6740687038",
+              "meters": 4.823330158144495,
+              "documented": false,
+              "edgeIds": [
+                "617411770:14"
+              ],
+              "projection": {
+                "edgeId": "617411770:14",
+                "fraction": 0.6740687038
+              }
+            },
+            {
+              "id": "projection:687753841:10:0.5792448606",
+              "meters": 18.77399445315802,
+              "documented": false,
+              "edgeIds": [
+                "687753841:10"
+              ],
+              "projection": {
+                "edgeId": "687753841:10",
+                "fraction": 0.5792448606
+              }
+            },
+            {
+              "id": "5679165559",
+              "meters": 22.160020309120835,
+              "documented": false,
+              "edgeIds": [
+                "596037733:0"
+              ]
+            }
+          ],
+          "destination": []
+        }
+      ]
+    },
+    {
+      "id": "PLACE-18",
+      "origin": {
+        "id": "osm:node:12570603182",
+        "name": "한국희귀·난치성질환연합회",
+        "position": [
+          126.9306323,
+          37.5638854
+        ],
+        "category": "공공시설",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-02-10T07:47:59Z",
+        "openingHours": "Mo-Fr 09:30-18:30"
+      },
+      "destination": {
+        "id": "phase7:yonsei",
+        "name": "연세대학교 정문",
+        "position": [
+          126.9368064,
+          37.5604517
+        ],
+        "source": "OpenStreetMap",
+        "entranceId": "5799952872"
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "projection:1353890035:5:0.1709941864",
+              "meters": 28.502008460948858,
+              "documented": false,
+              "edgeIds": [
+                "1353890035:5"
+              ],
+              "projection": {
+                "edgeId": "1353890035:5",
+                "fraction": 0.1709941864
+              }
+            },
+            {
+              "id": "12573539150",
+              "meters": 30.306812419242835,
+              "documented": false,
+              "edgeIds": [
+                "1353890035:4",
+                "1353890035:5"
+              ]
+            },
+            {
+              "id": "12573676091",
+              "meters": 31.401105814598758,
+              "documented": false,
+              "edgeIds": [
+                "1353890035:3",
+                "1353890035:4"
+              ]
+            }
+          ],
+          "destination": []
+        }
+      ]
+    },
+    {
+      "id": "PLACE-19",
+      "origin": {
+        "id": "osm:node:368875791",
+        "name": "서울연세대학교우체국",
+        "position": [
+          126.9384341,
+          37.5639216
+        ],
+        "category": "우체국",
+        "address": "연세로 50",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-03-15T15:21:18Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "phase7:sogang",
+        "name": "서강대학교 정문",
+        "position": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "source": "기존 장소 근거"
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "projection:1368560377:1:0.850280247",
+              "meters": 11.535489765142039,
+              "documented": false,
+              "edgeIds": [
+                "1368560377:1"
+              ],
+              "projection": {
+                "edgeId": "1368560377:1",
+                "fraction": 0.850280247
+              }
+            },
+            {
+              "id": "12557579816",
+              "meters": 11.559407223224248,
+              "documented": false,
+              "edgeIds": [
+                "1368560377:1",
+                "1368560377:2"
+              ]
+            },
+            {
+              "id": "13253656879",
+              "meters": 12.28345121022678,
+              "documented": false,
+              "edgeIds": [
+                "1368560377:0",
+                "1368560377:1",
+                "1444448652:0"
+              ]
+            }
+          ],
+          "destination": []
+        }
+      ]
+    },
+    {
+      "id": "PLACE-20",
+      "origin": {
+        "id": "oa23030:20155840439",
+        "name": "별정우체국연금관리단빌딩",
+        "position": [
+          126.9529893,
+          37.54597292
+        ],
+        "source": "서울시 시설 목록",
+        "category": "금융업소 등 일반업무시설",
+        "address": "서울특별시 마포구 마포대로130(공덕동)",
+        "dataUpdatedAt": "2026-11-29"
+      },
+      "destination": {
+        "id": "phase7:sinchon",
+        "name": "신촌역 2호선 3번 출구",
+        "position": [
+          126.9370061,
+          37.5555878
+        ],
+        "source": "OpenStreetMap",
+        "entranceId": "3404915395"
+      },
+      "snaps": [
+        {
+          "origin": [],
+          "destination": []
+        }
+      ]
+    },
+    {
+      "id": "PLACE-21",
+      "origin": {
+        "id": "audited-sidewalk-point",
+        "name": "OSM 보행 간선 위 지도 선택 위치",
+        "position": [
+          126.93690795,
+          37.5605791
+        ],
+        "source": "Phase 13.5 OSM 실제 후보 폴리라인",
+        "category": "보도"
+      },
+      "destination": {
+        "id": "osm:node:1585369995",
+        "name": "Cafe Grand",
+        "position": [
+          126.9232384,
+          37.5603958
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:46:16Z",
+        "openingHours": null
+      },
+      "snaps": [
+        {
+          "origin": [
+            {
+              "id": "projection:1436636965:0:0.5000000001",
+              "meters": 0,
+              "documented": true,
+              "edgeIds": [
+                "1436636965:0"
+              ],
+              "projection": {
+                "edgeId": "1436636965:0",
+                "fraction": 0.5000000001
+              }
+            }
+          ],
+          "destination": [
+            {
+              "id": "projection:687753841:10:0.2184181261",
+              "meters": 7.511196144693189,
+              "documented": false,
+              "edgeIds": [
+                "687753841:10"
+              ],
+              "projection": {
+                "edgeId": "687753841:10",
+                "fraction": 0.2184181261
+              }
+            },
+            {
+              "id": "12147253948",
+              "meters": 17.200507806760022,
+              "documented": false,
+              "edgeIds": [
+                "687753841:9",
+                "687753841:10"
+              ]
+            },
+            {
+              "id": "projection:617411770:14:0.4500868635",
+              "meters": 21.31205203890142,
+              "documented": false,
+              "edgeIds": [
+                "617411770:14"
+              ],
+              "projection": {
+                "edgeId": "617411770:14",
+                "fraction": 0.4500868635
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

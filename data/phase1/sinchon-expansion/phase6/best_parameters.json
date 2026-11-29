@@ -1,0 +1,50 @@
+{
+  "params": {
+    "alpha": 1,
+    "beta": 0,
+    "gamma": 0,
+    "delta": null,
+    "snapRadiusMeters": 50,
+    "maxSnapCandidates": 1,
+    "entrancePreferenceWeight": 1
+  },
+  "qWeights": {
+    "T": 0.2,
+    "S": 0.2,
+    "L": 0.2,
+    "A": 0.2,
+    "B": 0.2
+  },
+  "dataVersion": "2026-11-29T13:30:21Z",
+  "seeds": [
+    42,
+    123,
+    321,
+    7102
+  ],
+  "trainingCount": 84,
+  "validationCount": 18,
+  "holdoutCount": 18,
+  "combinations": 170,
+  "selection": "retained phase4 balanced baseline",
+  "policy": {
+    "coverage": "no degradation",
+    "unknownRatioImprovement": 0.01,
+    "detourImprovementIfNoUnknownRegression": 0.01,
+    "hardViolations": 0,
+    "note": "Timing is shown on Pareto frontier but does not settle noisy ties in policy."
+  },
+  "improvements": {
+    "validationCoverage": 0,
+    "validationUnknownRatio": 0,
+    "validationDetour": 0
+  },
+  "unidentified": {
+    "alpha": 2,
+    "outcomePatterns": 2,
+    "beta": "constant M=0 on the admitted graph",
+    "gamma": "observational burden proxy; no accessibility labels",
+    "entrances": "no real same-place multi-entrance evidence",
+    "q": "evidence priority evaluated separately"
+  }
+}

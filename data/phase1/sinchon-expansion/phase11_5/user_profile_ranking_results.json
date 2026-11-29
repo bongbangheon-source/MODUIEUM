@@ -1,0 +1,773 @@
+{
+  "baseline": [
+    {
+      "id": "valhalla-5dc71eea06defe4fe614dbd8",
+      "meters": 561,
+      "estimatedSeconds": 527.144,
+      "ranking": {
+        "grade": "A",
+        "rank": 1,
+        "score": 40,
+        "coverage": 0,
+        "unknownRatio": 1,
+        "criticalCount": 0,
+        "comparisonUncertain": true,
+        "knownRisk": 0,
+        "criticalUnknownRatio": null,
+        "observedObstacles": 0,
+        "closestOverlap": null,
+        "stability": 1,
+        "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 12m 짧습니다.",
+        "dominantFactors": [
+          "연결 근거",
+          "거리·시간"
+        ],
+        "decisiveUnknowns": [
+          "slope",
+          "steps",
+          "width"
+        ]
+      },
+      "recordedProvider": true,
+      "lastMeter": {
+        "origin": {
+          "status": "verified_osm_topology",
+          "representativePoint": null,
+          "entrancePoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "providerSnappedPoint": [
+            126.936806,
+            37.560452
+          ],
+          "connectedGraphNodeId": "5799952872",
+          "entranceToSnapMeters": 0.04853794652534969,
+          "documentedOuterWidth": null
+        },
+        "destination": {
+          "status": "verified_osm_topology",
+          "representativePoint": null,
+          "entrancePoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "providerSnappedPoint": [
+            126.937006,
+            37.555588
+          ],
+          "connectedGraphNodeId": "3404915395",
+          "entranceToSnapMeters": 0.02392238133999246,
+          "documentedOuterWidth": {
+            "meters": 4.1,
+            "source": {
+              "sourceId": "seoul-metro-canopy:15082999:3404915395",
+              "sourceType": "official",
+              "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+              "evidenceLevel": "documented",
+              "verificationMethod": "station_line_and_exit_number_match"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "valhalla-2a346d486df5abbde46bf560",
+      "meters": 573,
+      "estimatedSeconds": 533.618,
+      "ranking": {
+        "grade": "A",
+        "rank": 2,
+        "score": 40,
+        "coverage": 0,
+        "unknownRatio": 1,
+        "criticalCount": 0,
+        "comparisonUncertain": true,
+        "knownRisk": 0,
+        "criticalUnknownRatio": null,
+        "observedObstacles": 0,
+        "closestOverlap": 0.10554766851857744,
+        "stability": 0,
+        "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 23m 짧습니다.",
+        "dominantFactors": [
+          "연결 근거",
+          "거리·시간"
+        ],
+        "decisiveUnknowns": [
+          "slope",
+          "steps",
+          "width"
+        ]
+      },
+      "recordedProvider": true,
+      "lastMeter": {
+        "origin": {
+          "status": "verified_osm_topology",
+          "representativePoint": null,
+          "entrancePoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "providerSnappedPoint": [
+            126.936806,
+            37.560452
+          ],
+          "connectedGraphNodeId": "5799952872",
+          "entranceToSnapMeters": 0.04853794652534969,
+          "documentedOuterWidth": null
+        },
+        "destination": {
+          "status": "verified_osm_topology",
+          "representativePoint": null,
+          "entrancePoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "providerSnappedPoint": [
+            126.937006,
+            37.555588
+          ],
+          "connectedGraphNodeId": "3404915395",
+          "entranceToSnapMeters": 0.02392238133999246,
+          "documentedOuterWidth": {
+            "meters": 4.1,
+            "source": {
+              "sourceId": "seoul-metro-canopy:15082999:3404915395",
+              "sourceType": "official",
+              "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+              "evidenceLevel": "documented",
+              "verificationMethod": "station_line_and_exit_number_match"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "phase55:123432894:27-1436636965:0-1432487591:1-1436636963:0-1436636963:1-1436636963:2-1436636963:3-1436636963:4-1182081724:4-1182081724:3-1182081724:2-1182081723:4-1182081723:5-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0-1358559636:1-1358559633:0-1358559633:1-1358559633:2-1382189535:1-1382189535:0-1499250110:0-1499250110:1-1471868180:0-1471868180:1-1471868180:2-1471868180:3-1471868180:4-1471868180:5-1471868182:1-1471868182:0-1471868181:1-1471868181:0-1492976154:0-1492976154:1-1358559637:0-1358559637:1-1358559637:2-1358559637:3-1358559637:4-1358559637:5-1436159563:0-1436159562:0",
+      "meters": 595.981339,
+      "estimatedSeconds": 745,
+      "ranking": {
+        "grade": "A",
+        "rank": 3,
+        "score": 33.4,
+        "coverage": 0.010416666666666666,
+        "unknownRatio": 1,
+        "criticalCount": 4,
+        "comparisonUncertain": true,
+        "knownRisk": 0.36273493268301815,
+        "criticalUnknownRatio": 1,
+        "observedObstacles": 1,
+        "closestOverlap": 0.8534475132437646,
+        "stability": 0,
+        "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 35m 깁니다.",
+        "dominantFactors": [
+          "연결 근거",
+          "거리·시간"
+        ],
+        "decisiveUnknowns": [
+          "crossing",
+          "entrance",
+          "slope",
+          "steps",
+          "width",
+          "kerb",
+          "two_sided_kerb"
+        ]
+      },
+      "recordedProvider": false,
+      "lastMeter": {
+        "origin": {
+          "status": "verified_osm_topology",
+          "representativePoint": null,
+          "entrancePoint": [
+            126.9368064,
+            37.5604517
+          ],
+          "providerSnappedPoint": null,
+          "connectedGraphNodeId": "5799952872",
+          "entranceToSnapMeters": null,
+          "documentedOuterWidth": null
+        },
+        "destination": {
+          "status": "verified_osm_topology",
+          "representativePoint": null,
+          "entrancePoint": [
+            126.9370061,
+            37.5555878
+          ],
+          "providerSnappedPoint": null,
+          "connectedGraphNodeId": "3404915395",
+          "entranceToSnapMeters": null,
+          "documentedOuterWidth": {
+            "meters": 4.1,
+            "source": {
+              "sourceId": "seoul-metro-canopy:15082999:3404915395",
+              "sourceType": "official",
+              "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+              "evidenceLevel": "documented",
+              "verificationMethod": "station_line_and_exit_number_match"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "rows": [
+    {
+      "id": "manual_limits",
+      "conditions": {
+        "wheelchairType": "manual",
+        "maxSlope": 5,
+        "minWidthMeters": 1.2,
+        "maxKerbMeters": 0.02
+      },
+      "elapsedMs": [
+        883.0390000000007
+      ],
+      "routes": [
+        {
+          "id": "valhalla-5dc71eea06defe4fe614dbd8",
+          "meters": 561,
+          "estimatedSeconds": 527.144,
+          "ranking": {
+            "grade": "A",
+            "rank": 1,
+            "score": 40,
+            "coverage": 0,
+            "unknownRatio": 1,
+            "criticalCount": 0,
+            "comparisonUncertain": true,
+            "knownRisk": 0,
+            "criticalUnknownRatio": null,
+            "observedObstacles": 0,
+            "closestOverlap": null,
+            "stability": 1,
+            "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 12m 짧습니다.",
+            "dominantFactors": [
+              "연결 근거",
+              "거리·시간"
+            ],
+            "decisiveUnknowns": [
+              "kerb",
+              "slope",
+              "steps",
+              "width"
+            ]
+          },
+          "recordedProvider": true,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "valhalla-2a346d486df5abbde46bf560",
+          "meters": 573,
+          "estimatedSeconds": 533.618,
+          "ranking": {
+            "grade": "A",
+            "rank": 2,
+            "score": 40,
+            "coverage": 0,
+            "unknownRatio": 1,
+            "criticalCount": 0,
+            "comparisonUncertain": true,
+            "knownRisk": 0,
+            "criticalUnknownRatio": null,
+            "observedObstacles": 0,
+            "closestOverlap": 0.10554766851857744,
+            "stability": 0,
+            "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 23m 짧습니다.",
+            "dominantFactors": [
+              "연결 근거",
+              "거리·시간"
+            ],
+            "decisiveUnknowns": [
+              "kerb",
+              "slope",
+              "steps",
+              "width"
+            ]
+          },
+          "recordedProvider": true,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "phase55:123432894:27-1436636965:0-1432487591:1-1436636963:0-1436636963:1-1436636963:2-1436636963:3-1436636963:4-1182081724:4-1182081724:3-1182081724:2-1182081723:4-1182081723:5-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0-1358559636:1-1358559633:0-1358559633:1-1358559633:2-1382189535:1-1382189535:0-1499250110:0-1499250110:1-1471868180:0-1471868180:1-1471868180:2-1471868180:3-1471868180:4-1471868180:5-1471868182:1-1471868182:0-1471868181:1-1471868181:0-1492976154:0-1492976154:1-1358559637:0-1358559637:1-1358559637:2-1358559637:3-1358559637:4-1358559637:5-1436159563:0-1436159562:0",
+          "meters": 595.981339,
+          "estimatedSeconds": 745,
+          "ranking": {
+            "grade": "A",
+            "rank": 3,
+            "score": 33.4,
+            "coverage": 0.005952380952380952,
+            "unknownRatio": 1,
+            "criticalCount": 4,
+            "comparisonUncertain": true,
+            "knownRisk": 0.36273493268301815,
+            "criticalUnknownRatio": 1,
+            "observedObstacles": 1,
+            "closestOverlap": 0.8534475132437646,
+            "stability": 0,
+            "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 35m 깁니다.",
+            "dominantFactors": [
+              "연결 근거",
+              "거리·시간"
+            ],
+            "decisiveUnknowns": [
+              "crossing",
+              "entrance",
+              "kerb",
+              "slope",
+              "steps",
+              "width",
+              "two_sided_kerb"
+            ]
+          },
+          "recordedProvider": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": null
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "rejectedByProvider": 0,
+      "reasons": []
+    },
+    {
+      "id": "powered_limits",
+      "conditions": {
+        "wheelchairType": "powered",
+        "maxSlope": 8,
+        "minWidthMeters": 1,
+        "maxKerbMeters": 0.04
+      },
+      "elapsedMs": [
+        883.9632000000001
+      ],
+      "routes": [
+        {
+          "id": "valhalla-5dc71eea06defe4fe614dbd8",
+          "meters": 561,
+          "estimatedSeconds": 527.144,
+          "ranking": {
+            "grade": "A",
+            "rank": 1,
+            "score": 40,
+            "coverage": 0,
+            "unknownRatio": 1,
+            "criticalCount": 0,
+            "comparisonUncertain": true,
+            "knownRisk": 0,
+            "criticalUnknownRatio": null,
+            "observedObstacles": 0,
+            "closestOverlap": null,
+            "stability": 1,
+            "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 12m 짧습니다.",
+            "dominantFactors": [
+              "연결 근거",
+              "거리·시간"
+            ],
+            "decisiveUnknowns": [
+              "kerb",
+              "slope",
+              "steps",
+              "width"
+            ]
+          },
+          "recordedProvider": true,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "valhalla-2a346d486df5abbde46bf560",
+          "meters": 573,
+          "estimatedSeconds": 533.618,
+          "ranking": {
+            "grade": "A",
+            "rank": 2,
+            "score": 40,
+            "coverage": 0,
+            "unknownRatio": 1,
+            "criticalCount": 0,
+            "comparisonUncertain": true,
+            "knownRisk": 0,
+            "criticalUnknownRatio": null,
+            "observedObstacles": 0,
+            "closestOverlap": 0.10554766851857744,
+            "stability": 0,
+            "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 23m 짧습니다.",
+            "dominantFactors": [
+              "연결 근거",
+              "거리·시간"
+            ],
+            "decisiveUnknowns": [
+              "kerb",
+              "slope",
+              "steps",
+              "width"
+            ]
+          },
+          "recordedProvider": true,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "phase55:123432894:27-1436636965:0-1432487591:1-1436636963:0-1436636963:1-1436636963:2-1436636963:3-1436636963:4-1182081724:4-1182081724:3-1182081724:2-1182081723:4-1182081723:5-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0-1358559636:1-1358559633:0-1358559633:1-1358559633:2-1382189535:1-1382189535:0-1499250110:0-1499250110:1-1471868180:0-1471868180:1-1471868180:2-1471868180:3-1471868180:4-1471868180:5-1471868182:1-1471868182:0-1471868181:1-1471868181:0-1492976154:0-1492976154:1-1358559637:0-1358559637:1-1358559637:2-1358559637:3-1358559637:4-1358559637:5-1436159563:0-1436159562:0",
+          "meters": 595.981339,
+          "estimatedSeconds": 745,
+          "ranking": {
+            "grade": "A",
+            "rank": 3,
+            "score": 33.4,
+            "coverage": 0.005952380952380952,
+            "unknownRatio": 1,
+            "criticalCount": 4,
+            "comparisonUncertain": true,
+            "knownRisk": 0.36273493268301815,
+            "criticalUnknownRatio": 1,
+            "observedObstacles": 1,
+            "closestOverlap": 0.8534475132437646,
+            "stability": 0,
+            "relativeReason": "근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 35m 깁니다.",
+            "dominantFactors": [
+              "연결 근거",
+              "거리·시간"
+            ],
+            "decisiveUnknowns": [
+              "crossing",
+              "entrance",
+              "kerb",
+              "slope",
+              "steps",
+              "width",
+              "two_sided_kerb"
+            ]
+          },
+          "recordedProvider": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": null
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "rejectedByProvider": 0,
+      "reasons": []
+    },
+    {
+      "id": "distance_limit",
+      "conditions": {
+        "maxDistance": 565
+      },
+      "elapsedMs": [
+        880.8183000000008
+      ],
+      "routes": [
+        {
+          "id": "valhalla-5dc71eea06defe4fe614dbd8",
+          "meters": 561,
+          "estimatedSeconds": 527.144,
+          "ranking": {
+            "grade": "A",
+            "rank": 1,
+            "score": 40,
+            "coverage": 0,
+            "unknownRatio": 1,
+            "criticalCount": 0,
+            "comparisonUncertain": true,
+            "knownRisk": 0,
+            "criticalUnknownRatio": null,
+            "observedObstacles": 0,
+            "closestOverlap": null,
+            "stability": null,
+            "relativeReason": "같은 등급에서 비교할 다른 형상이 없습니다.",
+            "dominantFactors": [
+              "연결 근거",
+              "거리·시간"
+            ],
+            "decisiveUnknowns": [
+              "slope",
+              "steps",
+              "width"
+            ]
+          },
+          "recordedProvider": true,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "rejectedByProvider": 1,
+      "reasons": []
+    },
+    {
+      "id": "verified_only",
+      "conditions": {
+        "verifiedOnly": true
+      },
+      "elapsedMs": [
+        879.7304999999997
+      ],
+      "routes": [],
+      "rejectedByProvider": 0,
+      "reasons": [
+        "확인 전용 조건을 충족하는 로컬 경로가 없습니다."
+      ]
+    }
+  ]
+}

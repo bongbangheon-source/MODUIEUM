@@ -1,0 +1,59 @@
+{
+  "osmGraphMeters": 169639.94087,
+  "nonConflictingRecordedGraphMeters": {
+    "surface": 16322.501295999997,
+    "slope": 635.6111500000002,
+    "step_count": 67.872375,
+    "width": 1057.517597,
+    "tactile_paving": 78.892718,
+    "kerb": 7.05765,
+    "wheelchair": 2.066844
+  },
+  "basis": "exact way identity and geometry; repeated baseline observations can be included",
+  "dem": {
+    "source": "https://www.data.go.kr/data/15059920/fileData.do",
+    "file": "37608.img",
+    "bytes": 400099,
+    "sha256": "54bfb8916fcc819e9a07e69c4fc9672315b4a183fcf2227bbda9b60824d7ac04",
+    "driver": "HFA",
+    "crs": "EPSG:5179",
+    "sizePixels": [
+      253,
+      316
+    ],
+    "pixelResolution": [
+      90.0,
+      90.0
+    ],
+    "approxCellMetersAtCenter": [
+      90.0,
+      90.0
+    ],
+    "bboxWgs84": [
+      126.74593753227308,
+      37.49286578372811,
+      127.00609278069585,
+      37.75055721594787
+    ],
+    "containsEntireReviewBox": true,
+    "dtype": "float32",
+    "verticalUnitMetadata": null,
+    "noData": -9999.0,
+    "validCells": 79948,
+    "validElevationRange": [
+      -3.8344614505767822,
+      812.1343383789062
+    ],
+    "landmarkGridElevations": {
+      "연세대 정문": 27.72156524658203,
+      "신촌역 3번": 18.7309513092041,
+      "이대역 1번": 50.34895324707031,
+      "서강대 정문": 27.594907760620117
+    },
+    "comparisonEdges": 17799,
+    "bothEndpointsWithValidElevation": 17799,
+    "samePixelEdges": 15614,
+    "routeSlopeApplied": 0,
+    "reason": "Coarse terrain grid. Equal cells can hide substantial local grades. No measured sidewalk grade."
+  }
+}

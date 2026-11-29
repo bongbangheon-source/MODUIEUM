@@ -1,0 +1,18 @@
+{
+  "verifiedPairsAvailable": 0,
+  "trainingRun": false,
+  "productionModel": "deterministic",
+  "minimumDevelopmentGate": {
+    "trainingPairs": 100,
+    "evaluationPairs": 50,
+    "accuracyGain": 0.03,
+    "profileEvaluationPairs": 10,
+    "profileObservedOutcomes": 10,
+    "repeatability": 1,
+    "constraintViolations": 0
+  },
+  "requiresConsent": true,
+  "requiresGeographicAndTemporalHoldout": true,
+  "modelPromotion": "manual review only",
+  "rollback": "keep deterministic ranker active"
+}

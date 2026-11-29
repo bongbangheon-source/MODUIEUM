@@ -1,0 +1,5085 @@
+{
+  "q": {
+    "seed": 42,
+    "selectedWeights": {
+      "T": 0.2,
+      "S": 0.2,
+      "L": 0.2,
+      "A": 0.2,
+      "B": 0.2
+    },
+    "proposedWeights": {
+      "T": 0,
+      "S": 0.25,
+      "L": 0.25,
+      "A": 0.5,
+      "B": 0
+    },
+    "evaluations": 71,
+    "trainingRanking": [
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.25,
+          "L": 0.25,
+          "A": 0.5,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.00649875953106673,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.2,
+          "S": 0.2,
+          "L": 0.2,
+          "A": 0.2,
+          "B": 0.2
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006494171286792344,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.25,
+          "L": 0.25,
+          "A": 0.25,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006494171286792344,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.25,
+          "L": 0.5,
+          "A": 0.25,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006494171286792344,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0.25,
+          "L": 0.25,
+          "A": 0.25,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006494171286792344,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.5,
+          "L": 0.25,
+          "A": 0.25,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006491878788237696,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.25,
+          "L": 0.25,
+          "A": 0,
+          "B": 0.5
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006487713291962035,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.25,
+          "L": 0.5,
+          "A": 0,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006487713291962035,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.25,
+          "L": 0.75,
+          "A": 0,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006487713291962035,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.5,
+          "L": 0.25,
+          "A": 0,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006487713291962035,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.5,
+          "L": 0.5,
+          "A": 0,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006487713291962035,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.75,
+          "L": 0.25,
+          "A": 0,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006487713291962035,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0.25,
+          "L": 0.25,
+          "A": 0,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006487713291962035,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0.25,
+          "L": 0.5,
+          "A": 0,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006487713291962035,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0.5,
+          "L": 0.25,
+          "A": 0,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006487713291962035,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.5,
+          "S": 0.25,
+          "L": 0.25,
+          "A": 0,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006487713291962035,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0,
+          "L": 0.25,
+          "A": 0.25,
+          "B": 0.5
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006483102551859515,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0,
+          "L": 0.25,
+          "A": 0.5,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006483102551859515,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0,
+          "L": 0.25,
+          "A": 0.75,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006483102551859515,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0,
+          "L": 0.5,
+          "A": 0.25,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006483102551859515,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0,
+          "L": 0.5,
+          "A": 0.5,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006483102551859515,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0,
+          "L": 0.75,
+          "A": 0.25,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006483102551859515,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0,
+          "L": 0.25,
+          "A": 0.25,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006483102551859515,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0,
+          "L": 0.25,
+          "A": 0.5,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006483102551859515,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0,
+          "L": 0.5,
+          "A": 0.25,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006483102551859515,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.5,
+          "S": 0,
+          "L": 0.25,
+          "A": 0.25,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.006483102551859515,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0,
+          "L": 0.25,
+          "A": 0,
+          "B": 0.75
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.004212150175226789,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0,
+          "L": 0.5,
+          "A": 0,
+          "B": 0.5
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.004212150175226789,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0,
+          "L": 0.75,
+          "A": 0,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.004212150175226789,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0,
+          "L": 1,
+          "A": 0,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.004212150175226789,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0,
+          "L": 0.25,
+          "A": 0,
+          "B": 0.5
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.004212150175226789,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0,
+          "L": 0.5,
+          "A": 0,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.004212150175226789,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0,
+          "L": 0.75,
+          "A": 0,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.004212150175226789,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.5,
+          "S": 0,
+          "L": 0.25,
+          "A": 0,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.004212150175226789,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.5,
+          "S": 0,
+          "L": 0.5,
+          "A": 0,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.004212150175226789,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.75,
+          "S": 0,
+          "L": 0.25,
+          "A": 0,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.004212150175226789,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 4.166666666666667,
+            "expectedKnownPositiveFraction": 0.20833333333333334
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.25,
+          "L": 0,
+          "A": 0.5,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.0028431553594511876,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.25,
+          "L": 0,
+          "A": 0.75,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.0028431553594511876,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0.25,
+          "L": 0,
+          "A": 0.5,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.0028431553594511876,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.25,
+          "L": 0,
+          "A": 0.25,
+          "B": 0.5
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.0028385671151768,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.5,
+          "L": 0,
+          "A": 0.5,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.0028385671151768,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0.25,
+          "L": 0,
+          "A": 0.25,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.0028385671151768,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.5,
+          "S": 0.25,
+          "L": 0,
+          "A": 0.25,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.0028385671151768,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.5,
+          "L": 0,
+          "A": 0.25,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.0028362746166221524,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.75,
+          "L": 0,
+          "A": 0.25,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.0028362746166221524,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0.5,
+          "L": 0,
+          "A": 0.25,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.0028362746166221524,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.25,
+          "L": 0,
+          "A": 0,
+          "B": 0.75
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002832109120346491,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.5,
+          "L": 0,
+          "A": 0,
+          "B": 0.5
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002832109120346491,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0.75,
+          "L": 0,
+          "A": 0,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002832109120346491,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 1,
+          "L": 0,
+          "A": 0,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002832109120346491,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0.25,
+          "L": 0,
+          "A": 0,
+          "B": 0.5
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002832109120346491,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0.5,
+          "L": 0,
+          "A": 0,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002832109120346491,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0.75,
+          "L": 0,
+          "A": 0,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002832109120346491,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.5,
+          "S": 0.25,
+          "L": 0,
+          "A": 0,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002832109120346491,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.5,
+          "S": 0.5,
+          "L": 0,
+          "A": 0,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002832109120346491,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.75,
+          "S": 0.25,
+          "L": 0,
+          "A": 0,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002832109120346491,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9184549356223175,
+            "expectedKnownPositiveFraction": 0.1459227467811159
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0,
+          "L": 0,
+          "A": 0.25,
+          "B": 0.75
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002824858757062147,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9137199434229135,
+            "expectedKnownPositiveFraction": 0.14568599717114566
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0,
+          "L": 0,
+          "A": 0.5,
+          "B": 0.5
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002824858757062147,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9137199434229135,
+            "expectedKnownPositiveFraction": 0.14568599717114566
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0,
+          "L": 0,
+          "A": 0.75,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002824858757062147,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9137199434229135,
+            "expectedKnownPositiveFraction": 0.14568599717114566
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0,
+          "L": 0,
+          "A": 1,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002824858757062147,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9137199434229135,
+            "expectedKnownPositiveFraction": 0.14568599717114566
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0,
+          "L": 0,
+          "A": 0.25,
+          "B": 0.5
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002824858757062147,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9137199434229135,
+            "expectedKnownPositiveFraction": 0.14568599717114566
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0,
+          "L": 0,
+          "A": 0.5,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002824858757062147,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9137199434229135,
+            "expectedKnownPositiveFraction": 0.14568599717114566
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0,
+          "L": 0,
+          "A": 0.75,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002824858757062147,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9137199434229135,
+            "expectedKnownPositiveFraction": 0.14568599717114566
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.5,
+          "S": 0,
+          "L": 0,
+          "A": 0.25,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002824858757062147,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9137199434229135,
+            "expectedKnownPositiveFraction": 0.14568599717114566
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.5,
+          "S": 0,
+          "L": 0,
+          "A": 0.5,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002824858757062147,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9137199434229135,
+            "expectedKnownPositiveFraction": 0.14568599717114566
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.75,
+          "S": 0,
+          "L": 0,
+          "A": 0.25,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.002824858757062147,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 2.9137199434229135,
+            "expectedKnownPositiveFraction": 0.14568599717114566
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0,
+          "S": 0,
+          "L": 0,
+          "A": 0,
+          "B": 1
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.00034686090877558104,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 0.35732870771899394,
+            "expectedKnownPositiveFraction": 0.017866435385949696
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.25,
+          "S": 0,
+          "L": 0,
+          "A": 0,
+          "B": 0.75
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.00034686090877558104,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 0.35732870771899394,
+            "expectedKnownPositiveFraction": 0.017866435385949696
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.5,
+          "S": 0,
+          "L": 0,
+          "A": 0,
+          "B": 0.5
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.00034686090877558104,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 0.35732870771899394,
+            "expectedKnownPositiveFraction": 0.017866435385949696
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 0.75,
+          "S": 0,
+          "L": 0,
+          "A": 0,
+          "B": 0.25
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.00034686090877558104,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 0.35732870771899394,
+            "expectedKnownPositiveFraction": 0.017866435385949696
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      },
+      {
+        "weights": {
+          "T": 1,
+          "S": 0,
+          "L": 0,
+          "A": 0,
+          "B": 0
+        },
+        "train": {
+          "reviewPool": 5765,
+          "maskedPositives": 105,
+          "eligibleMasked": 103,
+          "meanReciprocalMidrank": 0.00034686090877558104,
+          "at20": {
+            "reviews": 20,
+            "expectedMaskedPositivesWithUniformTies": 0.35732870771899394,
+            "expectedKnownPositiveFraction": 0.017866435385949696
+          },
+          "knownRejects": 53,
+          "knownRejectsExcluded": 53
+        }
+      }
+    ],
+    "validation": {
+      "baseline": {
+        "reviewPool": 1006,
+        "maskedPositives": 53,
+        "eligibleMasked": 51,
+        "meanReciprocalMidrank": 0.03283013725093249,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 9.388349514563107,
+          "expectedKnownPositiveFraction": 0.46941747572815534
+        },
+        "knownRejects": 34,
+        "knownRejectsExcluded": 34
+      },
+      "proposed": {
+        "reviewPool": 1006,
+        "maskedPositives": 53,
+        "eligibleMasked": 51,
+        "meanReciprocalMidrank": 0.03287090698348305,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 9.388349514563107,
+          "expectedKnownPositiveFraction": 0.46941747572815534
+        },
+        "knownRejects": 34,
+        "knownRejectsExcluded": 34
+      },
+      "minImprovement": 0.01,
+      "proposalImproves": false
+    },
+    "holdout": {
+      "reviewPool": 709,
+      "maskedPositives": 20,
+      "eligibleMasked": 20,
+      "meanReciprocalMidrank": 0.07265694076038903,
+      "at20": {
+        "reviews": 20,
+        "expectedMaskedPositivesWithUniformTies": 5.306666666666667,
+        "expectedKnownPositiveFraction": 0.2653333333333333
+      },
+      "knownRejects": 19,
+      "knownRejectsExcluded": 19
+    },
+    "spatialBlocks": {
+      "27925:10422": "train",
+      "27926:10420": "train",
+      "27923:10427": "train",
+      "27922:10420": "train",
+      "27929:10418": "train",
+      "27927:10420": "train",
+      "27925:10420": "train",
+      "27924:10423": "train",
+      "27927:10421": "train",
+      "27930:10421": "train",
+      "27926:10427": "train",
+      "27923:10418": "train",
+      "27924:10428": "train",
+      "27924:10429": "train",
+      "27924:10426": "train",
+      "27930:10422": "train",
+      "27922:10422": "train",
+      "27922:10421": "train",
+      "27926:10418": "train",
+      "27925:10428": "train",
+      "27928:10423": "train",
+      "27926:10425": "train",
+      "27922:10429": "train",
+      "27926:10424": "train",
+      "27923:10424": "train",
+      "27929:10423": "train",
+      "27928:10419": "train",
+      "27924:10420": "train",
+      "27925:10419": "train",
+      "27930:10426": "train",
+      "27928:10425": "train",
+      "27925:10423": "train",
+      "27927:10423": "train",
+      "27928:10427": "train",
+      "27922:10426": "train",
+      "27930:10425": "train",
+      "27924:10419": "train",
+      "27929:10421": "train",
+      "27921:10425": "train",
+      "27925:10426": "train",
+      "27927:10424": "train",
+      "27927:10419": "train",
+      "27923:10426": "train",
+      "27924:10424": "train",
+      "27922:10428": "train",
+      "27923:10416": "train",
+      "27929:10422": "train",
+      "27923:10423": "train",
+      "27924:10418": "train",
+      "27929:10419": "train",
+      "27926:10421": "train",
+      "27928:10426": "train",
+      "27928:10418": "train",
+      "27928:10422": "train",
+      "27930:10423": "train",
+      "27924:10422": "train",
+      "27922:10425": "train",
+      "27923:10428": "train",
+      "27929:10427": "train",
+      "27923:10419": "train",
+      "27927:10428": "train",
+      "27926:10419": "train",
+      "27924:10421": "train",
+      "27926:10423": "train",
+      "27926:10422": "train",
+      "27930:10420": "train",
+      "27926:10428": "train",
+      "27928:10421": "train",
+      "27925:10421": "train",
+      "27923:10422": "train",
+      "27927:10426": "validation",
+      "27922:10424": "validation",
+      "27928:10428": "validation",
+      "27929:10424": "validation",
+      "27923:10421": "validation",
+      "27929:10426": "validation",
+      "27922:10427": "validation",
+      "27928:10424": "validation",
+      "27926:10426": "validation",
+      "27924:10425": "validation",
+      "27922:10419": "validation",
+      "27923:10425": "validation",
+      "27927:10422": "validation",
+      "27923:10420": "validation",
+      "27927:10427": "validation",
+      "27921:10427": "test",
+      "27925:10424": "test",
+      "27928:10420": "test",
+      "27925:10427": "test",
+      "27930:10424": "test",
+      "27922:10423": "test",
+      "27927:10425": "test",
+      "27925:10417": "test",
+      "27930:10427": "test",
+      "27929:10425": "test",
+      "27929:10428": "test",
+      "27925:10418": "test",
+      "27925:10425": "test",
+      "27924:10427": "test",
+      "27929:10420": "test"
+    },
+    "byBlock": {
+      "27925:10422": {
+        "reviewPool": 110,
+        "maskedPositives": 2,
+        "eligibleMasked": 2,
+        "meanReciprocalMidrank": 0.5,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 2,
+          "expectedKnownPositiveFraction": 0.1
+        },
+        "knownRejects": 3,
+        "knownRejectsExcluded": 3
+      },
+      "27926:10420": {
+        "reviewPool": 221,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 0.031746031746031744,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0.3225806451612903,
+          "expectedKnownPositiveFraction": 0.016129032258064516
+        },
+        "knownRejects": 1,
+        "knownRejectsExcluded": 1
+      },
+      "27923:10427": {
+        "reviewPool": 70,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27922:10420": {
+        "reviewPool": 3,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 3,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27929:10418": {
+        "reviewPool": 2,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 2,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27927:10420": {
+        "reviewPool": 106,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 0.044444444444444446,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0.45454545454545453,
+          "expectedKnownPositiveFraction": 0.022727272727272728
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27925:10420": {
+        "reviewPool": 75,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 2,
+        "knownRejectsExcluded": 2
+      },
+      "27924:10423": {
+        "reviewPool": 134,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 0.07692307692307693,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0.8260869565217391,
+          "expectedKnownPositiveFraction": 0.041304347826086954
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27927:10421": {
+        "reviewPool": 42,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27930:10421": {
+        "reviewPool": 1,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 1,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27926:10427": {
+        "reviewPool": 88,
+        "maskedPositives": 4,
+        "eligibleMasked": 4,
+        "meanReciprocalMidrank": 0.2857142857142857,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 4,
+          "expectedKnownPositiveFraction": 0.2
+        },
+        "knownRejects": 3,
+        "knownRejectsExcluded": 3
+      },
+      "27923:10418": {
+        "reviewPool": 3,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 3,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27924:10428": {
+        "reviewPool": 53,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27924:10429": {
+        "reviewPool": 1,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 1,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27924:10426": {
+        "reviewPool": 72,
+        "maskedPositives": 2,
+        "eligibleMasked": 2,
+        "meanReciprocalMidrank": 0.6666666666666666,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 2,
+          "expectedKnownPositiveFraction": 0.1
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27930:10422": {
+        "reviewPool": 2,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 2,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27922:10422": {
+        "reviewPool": 4,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 4,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27922:10421": {
+        "reviewPool": 19,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 19,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27926:10418": {
+        "reviewPool": 1,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 1,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27925:10428": {
+        "reviewPool": 75,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 1,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 1,
+          "expectedKnownPositiveFraction": 0.05
+        },
+        "knownRejects": 1,
+        "knownRejectsExcluded": 1
+      },
+      "27928:10423": {
+        "reviewPool": 33,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27926:10425": {
+        "reviewPool": 146,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 0.09090909090909091,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0.9523809523809523,
+          "expectedKnownPositiveFraction": 0.047619047619047616
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27922:10429": {
+        "reviewPool": 1,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 1,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27926:10424": {
+        "reviewPool": 327,
+        "maskedPositives": 4,
+        "eligibleMasked": 4,
+        "meanReciprocalMidrank": 0.02702702702702703,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 1.095890410958904,
+          "expectedKnownPositiveFraction": 0.0547945205479452
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27923:10424": {
+        "reviewPool": 141,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27929:10423": {
+        "reviewPool": 55,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27928:10419": {
+        "reviewPool": 112,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27924:10420": {
+        "reviewPool": 40,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 0.6666666666666666,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 1,
+          "expectedKnownPositiveFraction": 0.05
+        },
+        "knownRejects": 2,
+        "knownRejectsExcluded": 2
+      },
+      "27925:10419": {
+        "reviewPool": 52,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27930:10426": {
+        "reviewPool": 9,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 9,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27928:10425": {
+        "reviewPool": 67,
+        "maskedPositives": 6,
+        "eligibleMasked": 6,
+        "meanReciprocalMidrank": 0.25,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 6,
+          "expectedKnownPositiveFraction": 0.3
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27925:10423": {
+        "reviewPool": 421,
+        "maskedPositives": 5,
+        "eligibleMasked": 5,
+        "meanReciprocalMidrank": 0.016,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0.4807692307692308,
+          "expectedKnownPositiveFraction": 0.02403846153846154
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27927:10423": {
+        "reviewPool": 148,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 3,
+        "knownRejectsExcluded": 3
+      },
+      "27928:10427": {
+        "reviewPool": 24,
+        "maskedPositives": 20,
+        "eligibleMasked": 20,
+        "meanReciprocalMidrank": 0.08129432624113475,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 17.19047619047619,
+          "expectedKnownPositiveFraction": 0.8595238095238095
+        },
+        "knownRejects": 3,
+        "knownRejectsExcluded": 3
+      },
+      "27922:10426": {
+        "reviewPool": 10,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 10,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27930:10425": {
+        "reviewPool": 2,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 1,
+        "at20": {
+          "reviews": 2,
+          "expectedMaskedPositivesWithUniformTies": 1,
+          "expectedKnownPositiveFraction": 0.5
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27924:10419": {
+        "reviewPool": 65,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27929:10421": {
+        "reviewPool": 21,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27921:10425": {
+        "reviewPool": 1,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 1,
+        "at20": {
+          "reviews": 1,
+          "expectedMaskedPositivesWithUniformTies": 1,
+          "expectedKnownPositiveFraction": 1
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27925:10426": {
+        "reviewPool": 53,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 0.6666666666666666,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 1,
+          "expectedKnownPositiveFraction": 0.05
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27927:10424": {
+        "reviewPool": 222,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 0.14285714285714285,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 1,
+          "expectedKnownPositiveFraction": 0.05
+        },
+        "knownRejects": 3,
+        "knownRejectsExcluded": 3
+      },
+      "27927:10419": {
+        "reviewPool": 65,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27923:10426": {
+        "reviewPool": 51,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27924:10424": {
+        "reviewPool": 119,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27922:10428": {
+        "reviewPool": 15,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 15,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27923:10416": {
+        "reviewPool": 1,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 1,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27929:10422": {
+        "reviewPool": 79,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27923:10423": {
+        "reviewPool": 158,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27924:10418": {
+        "reviewPool": 2,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 2,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27929:10419": {
+        "reviewPool": 163,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27926:10421": {
+        "reviewPool": 117,
+        "maskedPositives": 3,
+        "eligibleMasked": 3,
+        "meanReciprocalMidrank": 0.11764705882352942,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 3,
+          "expectedKnownPositiveFraction": 0.15
+        },
+        "knownRejects": 6,
+        "knownRejectsExcluded": 6
+      },
+      "27928:10426": {
+        "reviewPool": 28,
+        "maskedPositives": 13,
+        "eligibleMasked": 13,
+        "meanReciprocalMidrank": 0.125,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 13,
+          "expectedKnownPositiveFraction": 0.65
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27928:10418": {
+        "reviewPool": 3,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 3,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27928:10422": {
+        "reviewPool": 144,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27930:10423": {
+        "reviewPool": 6,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 6,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27924:10422": {
+        "reviewPool": 67,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27922:10425": {
+        "reviewPool": 41,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27923:10428": {
+        "reviewPool": 136,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 1,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 1,
+          "expectedKnownPositiveFraction": 0.05
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27929:10427": {
+        "reviewPool": 46,
+        "maskedPositives": 3,
+        "eligibleMasked": 3,
+        "meanReciprocalMidrank": 0.5,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 3,
+          "expectedKnownPositiveFraction": 0.15
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27923:10419": {
+        "reviewPool": 100,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 5,
+        "knownRejectsExcluded": 5
+      },
+      "27927:10428": {
+        "reviewPool": 15,
+        "maskedPositives": 16,
+        "eligibleMasked": 14,
+        "meanReciprocalMidrank": 0.125,
+        "at20": {
+          "reviews": 15,
+          "expectedMaskedPositivesWithUniformTies": 14,
+          "expectedKnownPositiveFraction": 0.9333333333333333
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27926:10419": {
+        "reviewPool": 108,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27924:10421": {
+        "reviewPool": 153,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 2,
+        "knownRejectsExcluded": 2
+      },
+      "27926:10423": {
+        "reviewPool": 467,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 0.03225806451612903,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0.3018867924528302,
+          "expectedKnownPositiveFraction": 0.01509433962264151
+        },
+        "knownRejects": 14,
+        "knownRejectsExcluded": 14
+      },
+      "27926:10422": {
+        "reviewPool": 224,
+        "maskedPositives": 3,
+        "eligibleMasked": 3,
+        "meanReciprocalMidrank": 0.06666666666666667,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 2.16,
+          "expectedKnownPositiveFraction": 0.10800000000000001
+        },
+        "knownRejects": 3,
+        "knownRejectsExcluded": 3
+      },
+      "27930:10420": {
+        "reviewPool": 1,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 1,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27926:10428": {
+        "reviewPool": 34,
+        "maskedPositives": 9,
+        "eligibleMasked": 9,
+        "meanReciprocalMidrank": 0.2,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 9,
+          "expectedKnownPositiveFraction": 0.45
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27928:10421": {
+        "reviewPool": 85,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27925:10421": {
+        "reviewPool": 179,
+        "maskedPositives": 2,
+        "eligibleMasked": 2,
+        "meanReciprocalMidrank": 0.09523809523809523,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 2,
+          "expectedKnownPositiveFraction": 0.1
+        },
+        "knownRejects": 2,
+        "knownRejectsExcluded": 2
+      },
+      "27923:10422": {
+        "reviewPool": 126,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 0.2222222222222222,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 1,
+          "expectedKnownPositiveFraction": 0.05
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27927:10426": {
+        "reviewPool": 24,
+        "maskedPositives": 22,
+        "eligibleMasked": 20,
+        "meanReciprocalMidrank": 0.09523809523809523,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 20,
+          "expectedKnownPositiveFraction": 1
+        },
+        "knownRejects": 2,
+        "knownRejectsExcluded": 2
+      },
+      "27922:10424": {
+        "reviewPool": 12,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 12,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27928:10428": {
+        "reviewPool": 14,
+        "maskedPositives": 8,
+        "eligibleMasked": 8,
+        "meanReciprocalMidrank": 0.1875,
+        "at20": {
+          "reviews": 14,
+          "expectedMaskedPositivesWithUniformTies": 8,
+          "expectedKnownPositiveFraction": 0.5714285714285714
+        },
+        "knownRejects": 18,
+        "knownRejectsExcluded": 18
+      },
+      "27929:10424": {
+        "reviewPool": 16,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 16,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27923:10421": {
+        "reviewPool": 131,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 1,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 1,
+          "expectedKnownPositiveFraction": 0.05
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27929:10426": {
+        "reviewPool": 30,
+        "maskedPositives": 3,
+        "eligibleMasked": 3,
+        "meanReciprocalMidrank": 0.5555555555555555,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 3,
+          "expectedKnownPositiveFraction": 0.15
+        },
+        "knownRejects": 3,
+        "knownRejectsExcluded": 3
+      },
+      "27922:10427": {
+        "reviewPool": 5,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 5,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27928:10424": {
+        "reviewPool": 132,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27926:10426": {
+        "reviewPool": 156,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 0.2,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 1,
+          "expectedKnownPositiveFraction": 0.05
+        },
+        "knownRejects": 1,
+        "knownRejectsExcluded": 1
+      },
+      "27924:10425": {
+        "reviewPool": 91,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27922:10419": {
+        "reviewPool": 17,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 17,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27923:10425": {
+        "reviewPool": 91,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27927:10422": {
+        "reviewPool": 106,
+        "maskedPositives": 2,
+        "eligibleMasked": 2,
+        "meanReciprocalMidrank": 0.25,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 2,
+          "expectedKnownPositiveFraction": 0.1
+        },
+        "knownRejects": 1,
+        "knownRejectsExcluded": 1
+      },
+      "27923:10420": {
+        "reviewPool": 165,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 0.022988505747126436,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 5,
+        "knownRejectsExcluded": 5
+      },
+      "27927:10427": {
+        "reviewPool": 16,
+        "maskedPositives": 15,
+        "eligibleMasked": 15,
+        "meanReciprocalMidrank": 0.1764705882352941,
+        "at20": {
+          "reviews": 16,
+          "expectedMaskedPositivesWithUniformTies": 15,
+          "expectedKnownPositiveFraction": 0.9375
+        },
+        "knownRejects": 4,
+        "knownRejectsExcluded": 4
+      },
+      "27921:10427": {
+        "reviewPool": 1,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 1,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27925:10424": {
+        "reviewPool": 123,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 2,
+        "knownRejectsExcluded": 2
+      },
+      "27928:10420": {
+        "reviewPool": 122,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27925:10427": {
+        "reviewPool": 128,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 1,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 1,
+          "expectedKnownPositiveFraction": 0.05
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27930:10424": {
+        "reviewPool": 1,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 1,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27922:10423": {
+        "reviewPool": 8,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 8,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27927:10425": {
+        "reviewPool": 23,
+        "maskedPositives": 3,
+        "eligibleMasked": 3,
+        "meanReciprocalMidrank": 0.5,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 3,
+          "expectedKnownPositiveFraction": 0.15
+        },
+        "knownRejects": 1,
+        "knownRejectsExcluded": 1
+      },
+      "27925:10417": {
+        "reviewPool": 1,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 1,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27930:10427": {
+        "reviewPool": 1,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 1,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27929:10425": {
+        "reviewPool": 12,
+        "maskedPositives": 9,
+        "eligibleMasked": 9,
+        "meanReciprocalMidrank": 0.2727272727272727,
+        "at20": {
+          "reviews": 12,
+          "expectedMaskedPositivesWithUniformTies": 9,
+          "expectedKnownPositiveFraction": 0.75
+        },
+        "knownRejects": 7,
+        "knownRejectsExcluded": 7
+      },
+      "27929:10428": {
+        "reviewPool": 12,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 12,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 2,
+        "knownRejectsExcluded": 2
+      },
+      "27925:10418": {
+        "reviewPool": 2,
+        "maskedPositives": 0,
+        "eligibleMasked": 0,
+        "meanReciprocalMidrank": null,
+        "at20": {
+          "reviews": 2,
+          "expectedMaskedPositivesWithUniformTies": 0,
+          "expectedKnownPositiveFraction": 0
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27925:10425": {
+        "reviewPool": 113,
+        "maskedPositives": 2,
+        "eligibleMasked": 2,
+        "meanReciprocalMidrank": 0.15384615384615385,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 2,
+          "expectedKnownPositiveFraction": 0.1
+        },
+        "knownRejects": 2,
+        "knownRejectsExcluded": 2
+      },
+      "27924:10427": {
+        "reviewPool": 75,
+        "maskedPositives": 1,
+        "eligibleMasked": 1,
+        "meanReciprocalMidrank": 1,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 1,
+          "expectedKnownPositiveFraction": 0.05
+        },
+        "knownRejects": 0,
+        "knownRejectsExcluded": 0
+      },
+      "27929:10420": {
+        "reviewPool": 87,
+        "maskedPositives": 4,
+        "eligibleMasked": 4,
+        "meanReciprocalMidrank": 0.043478260869565216,
+        "at20": {
+          "reviews": 20,
+          "expectedMaskedPositivesWithUniformTies": 1.7777777777777777,
+          "expectedKnownPositiveFraction": 0.08888888888888888
+        },
+        "knownRejects": 5,
+        "knownRejectsExcluded": 5
+      }
+    },
+    "hardVetoCount": 112,
+    "automaticallyApproved": 0,
+    "proof": "Ranking is measured on reconstructed connections mixed with unlabeled real gaps. Genuine missing-link accuracy is unavailable."
+  },
+  "simulations": {
+    "A": {
+      "existingEdges": 17799,
+      "eligibleSamplePopulation": 9600,
+      "maskedCount": 178,
+      "detectedCandidatePairs": 792,
+      "rediscovered": 174,
+      "maskedEdges": [
+        {
+          "id": "mask:1566741257:52",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564384284:8",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568520422:74",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568216525:3",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1443387295:5",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:468727929:8",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1499530834:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1499906244:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:541475563:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:379198972:3",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1182081720:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1499891810:0",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568532587:16",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1354349270:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566715094:48",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1567304629:82",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566741253:26",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1382189537:0",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568520427:11",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1159703025:11",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566432005:83",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566741256:22",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:814406823:5",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566432002:5",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566666181:5",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1441567929:2",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1563929800:29",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:763253558:13",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568520428:2",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566768555:12",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566670874:10",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1204580927:8",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1565145961:10",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564560713:14",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564384284:16",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:354608886:14",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1565154671:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566432001:25",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564409680:8",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564626111:7",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566670874:14",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566659663:9",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1447620683:27",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1497860998:0",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568234381:4",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564409666:23",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568234366:61",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:784681856:8",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1530596391:10",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566741249:5",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568237014:13",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564576043:26",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1444457449:23",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1366186859:2",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1501348845:2",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564626114:16",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1563932434:39",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568525221:10",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1567047193:35",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566715094:51",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1567047193:4",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568525225:86",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566713280:8",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568234366:31",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564644776:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568510801:6",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566432007:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:608075856:0",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566715413:12",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1358511844:2",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566731638:5",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568234366:8",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564566023:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566768544:6",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:778205280:10",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1567304629:19",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1359820708:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:774229454:42",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:196065152:10",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568512857:5",
+          "rediscovered": false,
+          "veto": "not_detected_by_nearby_endpoints"
+        },
+        {
+          "id": "mask:1563929807:3",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:784681855:2",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1567044142:2",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566659677:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:902577565:2",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566431993:7",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564639047:9",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1370778376:4",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568234386:17",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1563932421:40",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566741256:27",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568520425:15",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1567299150:5",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568520422:151",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1490880065:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1563929809:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566741263:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566731641:3",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568216535:5",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568532573:0",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1565145961:28",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1530596401:5",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568644803:5",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568512854:25",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566432005:40",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1356999709:2",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1354350238:0",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:306196514:9",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566768535:2",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564639066:0",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:778205275:10",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:880321354:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1563932421:20",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:778205281:4",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1500972699:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1443387300:2",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568234366:19",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566768537:4",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568512857:4",
+          "rediscovered": false,
+          "veto": "not_detected_by_nearby_endpoints"
+        },
+        {
+          "id": "mask:1485145478:7",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1275296596:7",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:774229457:10",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1499518461:0",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:761865901:17",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568234372:0",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564560707:2",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1567304629:74",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568520427:8",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566659661:21",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564644788:15",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1436173311:3",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568520422:82",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1451339268:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566715098:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:902577553:5",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568520422:49",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564576027:2",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1563932422:27",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564564827:2",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1563932421:29",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:899373381:9",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566715094:66",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1567047193:23",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566670868:11",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564422242:3",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564560713:7",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568525227:48",
+          "rediscovered": false,
+          "veto": "not_detected_by_nearby_endpoints"
+        },
+        {
+          "id": "mask:1452276624:0",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:778205282:21",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564568162:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1567304635:3",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564384278:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1567209056:4",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1565125628:3",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1441830988:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1354342930:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566731637:4",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566674371:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1565125617:17",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1567236523:2",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566741263:85",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568532580:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568525227:47",
+          "rediscovered": false,
+          "veto": "not_detected_by_nearby_endpoints"
+        },
+        {
+          "id": "mask:1567233916:32",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566432005:60",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:607358407:12",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1563795133:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:523336064:8",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:777651560:1",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564639069:7",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566741263:108",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566741255:2",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1564563252:4",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1568234385:15",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1499513297:0",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1446196163:12",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1566432001:6",
+          "rediscovered": true,
+          "veto": null
+        },
+        {
+          "id": "mask:1567233916:43",
+          "rediscovered": true,
+          "veto": null
+        }
+      ]
+    },
+    "B": {
+      "tested": 16,
+      "separated": [
+        {
+          "maskedEdgeId": "1499530834:1",
+          "before": {
+            "found": true,
+            "distance": 8.223074,
+            "edgeIds": [
+              "1499530834:1"
+            ],
+            "uncertainty": null
+          },
+          "after": {
+            "found": false,
+            "reason": "disconnected"
+          }
+        },
+        {
+          "maskedEdgeId": "379198972:3",
+          "before": {
+            "found": true,
+            "distance": 11.930355,
+            "edgeIds": [
+              "379198972:3"
+            ],
+            "uncertainty": null
+          },
+          "after": {
+            "found": false,
+            "reason": "disconnected"
+          }
+        },
+        {
+          "maskedEdgeId": "1499891810:0",
+          "before": {
+            "found": true,
+            "distance": 6.743768,
+            "edgeIds": [
+              "1499891810:0"
+            ],
+            "uncertainty": null
+          },
+          "after": {
+            "found": false,
+            "reason": "disconnected"
+          }
+        }
+      ]
+    },
+    "D": {
+      "trials": [
+        {
+          "edgeId": "1159702979:5",
+          "beforeState": "unknown",
+          "afterState": "unknown",
+          "beforeScore": 0.9,
+          "afterScore": 0.95,
+          "before": {
+            "found": true,
+            "distance": 23.301992,
+            "edgeIds": [
+              "1159702979:5"
+            ],
+            "uncertainty": 0.9
+          },
+          "after": {
+            "found": true,
+            "distance": 23.301992,
+            "edgeIds": [
+              "1159702979:5"
+            ],
+            "uncertainty": 0.95
+          }
+        },
+        {
+          "edgeId": "525850991:0",
+          "beforeState": "unknown",
+          "afterState": "unknown",
+          "beforeScore": 0.9,
+          "afterScore": 0.95,
+          "before": {
+            "found": true,
+            "distance": 19.2593,
+            "edgeIds": [
+              "525850991:0"
+            ],
+            "uncertainty": 0.8999999999999999
+          },
+          "after": {
+            "found": true,
+            "distance": 19.2593,
+            "edgeIds": [
+              "525850991:0"
+            ],
+            "uncertainty": 0.95
+          }
+        },
+        {
+          "edgeId": "634521313:6",
+          "beforeState": "unknown",
+          "afterState": "unknown",
+          "beforeScore": 0.9,
+          "afterScore": 0.95,
+          "before": {
+            "found": true,
+            "distance": 51.443868,
+            "edgeIds": [
+              "634521313:6"
+            ],
+            "uncertainty": 0.9
+          },
+          "after": {
+            "found": true,
+            "distance": 51.443868,
+            "edgeIds": [
+              "634521313:6"
+            ],
+            "uncertainty": 0.95
+          }
+        },
+        {
+          "edgeId": "541721925:9",
+          "beforeState": "unknown",
+          "afterState": "unknown",
+          "beforeScore": 0.9,
+          "afterScore": 0.95,
+          "before": {
+            "found": true,
+            "distance": 8.242825,
+            "edgeIds": [
+              "541721925:9"
+            ],
+            "uncertainty": 0.9
+          },
+          "after": {
+            "found": true,
+            "distance": 8.242825,
+            "edgeIds": [
+              "541721925:9"
+            ],
+            "uncertainty": 0.95
+          }
+        },
+        {
+          "edgeId": "1370778376:4",
+          "beforeState": "unknown",
+          "afterState": "unknown",
+          "beforeScore": 0.9,
+          "afterScore": 0.95,
+          "before": {
+            "found": true,
+            "distance": 2.803074,
+            "edgeIds": [
+              "1370778376:4"
+            ],
+            "uncertainty": 0.9
+          },
+          "after": {
+            "found": true,
+            "distance": 2.803074,
+            "edgeIds": [
+              "1370778376:4"
+            ],
+            "uncertainty": 0.9500000000000001
+          }
+        },
+        {
+          "edgeId": "1179640215:0",
+          "beforeState": "unknown",
+          "afterState": "unknown",
+          "beforeScore": 0.9,
+          "afterScore": 0.95,
+          "before": {
+            "found": true,
+            "distance": 3.912861,
+            "edgeIds": [
+              "1179640215:0"
+            ],
+            "uncertainty": 0.9
+          },
+          "after": {
+            "found": true,
+            "distance": 3.912861,
+            "edgeIds": [
+              "1179640215:0"
+            ],
+            "uncertainty": 0.95
+          }
+        },
+        {
+          "edgeId": "168229964:6",
+          "beforeState": "unknown",
+          "afterState": "unknown",
+          "beforeScore": 0.9,
+          "afterScore": 0.95,
+          "before": {
+            "found": true,
+            "distance": 6.87644,
+            "edgeIds": [
+              "168229964:6"
+            ],
+            "uncertainty": 0.9
+          },
+          "after": {
+            "found": true,
+            "distance": 6.87644,
+            "edgeIds": [
+              "168229964:6"
+            ],
+            "uncertainty": 0.95
+          }
+        },
+        {
+          "edgeId": "408125136:5",
+          "beforeState": "unknown",
+          "afterState": "unknown",
+          "beforeScore": 0.9,
+          "afterScore": 0.95,
+          "before": {
+            "found": true,
+            "distance": 17.615254,
+            "edgeIds": [
+              "408125136:5"
+            ],
+            "uncertainty": 0.9
+          },
+          "after": {
+            "found": true,
+            "distance": 17.615254,
+            "edgeIds": [
+              "408125136:5"
+            ],
+            "uncertainty": 0.9499999999999998
+          }
+        }
+      ]
+    },
+    "E": {
+      "trials": [
+        {
+          "blockedEdgeId": "1566741257:52",
+          "before": {
+            "found": true,
+            "distance": 2.870871,
+            "edgeIds": [
+              "1566741257:52"
+            ],
+            "uncertainty": null
+          },
+          "after": {
+            "found": true,
+            "distance": 196.46752800000002,
+            "edgeIds": [
+              "1566741257:51",
+              "1566741257:50",
+              "1566741257:49",
+              "1566741257:48",
+              "1566741257:47",
+              "1566741257:46",
+              "1566741257:45",
+              "1566741257:44",
+              "1566741257:43",
+              "1566741257:42",
+              "1566741257:41",
+              "1566741257:40",
+              "1566741257:39",
+              "1566741257:38",
+              "1566741257:37",
+              "1566741257:36",
+              "1566741257:35",
+              "1566741257:34",
+              "1566741257:33",
+              "1566741257:32",
+              "1566741257:31",
+              "1566741257:30",
+              "1566741257:29",
+              "1566741257:28",
+              "1566741257:27",
+              "1566741257:26",
+              "1566741255:37",
+              "1566741255:36",
+              "1566741255:35",
+              "1566741255:34",
+              "1566741255:33",
+              "1566741255:32",
+              "1566741255:31",
+              "1566741255:30",
+              "1566741255:29",
+              "1566741255:28",
+              "1566741255:27",
+              "1566741255:26",
+              "1566741255:25",
+              "1566741255:24",
+              "1566741256:16",
+              "1566741256:17",
+              "1566741256:18",
+              "1566741256:19",
+              "1566741256:20",
+              "1566741256:21",
+              "1566741256:22",
+              "1566741256:23",
+              "1566741256:24",
+              "1566741256:25",
+              "1566741256:26",
+              "1566741256:27",
+              "1566741256:28",
+              "1566741256:29",
+              "1566741256:30",
+              "763253560:6",
+              "763253560:5",
+              "763253560:4",
+              "763253560:3",
+              "763253560:2",
+              "1566741257:68",
+              "1566741257:67",
+              "1566741257:66",
+              "1566741257:65",
+              "1566741257:64",
+              "1566741257:63",
+              "1566741257:62",
+              "1566741257:61",
+              "1566741257:60",
+              "1566741257:59",
+              "1566741257:58",
+              "1566741257:57",
+              "1566741257:56",
+              "1566741257:55",
+              "1566741257:54",
+              "1566741257:53"
+            ],
+            "uncertainty": null
+          },
+          "violation": false
+        },
+        {
+          "blockedEdgeId": "1358521665:1",
+          "before": {
+            "found": true,
+            "distance": 19.120008,
+            "edgeIds": [
+              "1358521665:1"
+            ],
+            "uncertainty": null
+          },
+          "after": {
+            "found": true,
+            "distance": 37.732988999999996,
+            "edgeIds": [
+              "1432483317:0",
+              "444687982:0",
+              "1499844561:0",
+              "1358521665:2"
+            ],
+            "uncertainty": null
+          },
+          "violation": false
+        },
+        {
+          "blockedEdgeId": "1444457410:1",
+          "before": {
+            "found": true,
+            "distance": 3.178623,
+            "edgeIds": [
+              "1444457410:1"
+            ],
+            "uncertainty": null
+          },
+          "after": {
+            "found": true,
+            "distance": 142.13810900000001,
+            "edgeIds": [
+              "1444457410:0",
+              "1358518045:1",
+              "1358518045:2",
+              "1358518045:3",
+              "1433186334:0",
+              "1433186334:1",
+              "1358518044:7",
+              "1358518044:6",
+              "1358518044:5"
+            ],
+            "uncertainty": null
+          },
+          "violation": false
+        },
+        {
+          "blockedEdgeId": "1566666182:0",
+          "before": {
+            "found": true,
+            "distance": 2.77445,
+            "edgeIds": [
+              "1566666182:0"
+            ],
+            "uncertainty": null
+          },
+          "after": {
+            "found": true,
+            "distance": 111.023957,
+            "edgeIds": [
+              "1566659675:15",
+              "1566659675:14",
+              "1566659675:13",
+              "1566659675:12",
+              "1566659675:11",
+              "1566659675:10",
+              "1566659675:9",
+              "1566659675:8",
+              "1566659675:7",
+              "1566659675:6",
+              "1566659675:5",
+              "1566659675:4",
+              "1566659675:3",
+              "1566659675:2",
+              "1566659675:1",
+              "1566659675:0",
+              "1566659673:7",
+              "1566659673:8",
+              "1566659673:9",
+              "1566659673:10",
+              "1566659673:11",
+              "1566659673:12",
+              "1566659673:13",
+              "1566659673:14",
+              "1566659673:15",
+              "1566659674:21",
+              "1566659674:20",
+              "1566659674:19",
+              "1566659674:18",
+              "1566659674:17",
+              "1566659674:16",
+              "1566659674:15",
+              "1566659674:14",
+              "1566659674:13",
+              "1566659674:12",
+              "1566666182:28",
+              "1566666182:27",
+              "1566666182:26",
+              "1566666182:25",
+              "1566666182:24",
+              "1566666182:23",
+              "1566666182:22",
+              "1566666182:21",
+              "1566666182:20",
+              "1566666182:19",
+              "1566666182:18",
+              "1566666182:17",
+              "1566666182:16",
+              "1566666182:15",
+              "1566666182:14",
+              "1566666182:13",
+              "1566666182:12",
+              "1566666182:11",
+              "1566666182:10",
+              "1566666182:9",
+              "1566666182:8",
+              "1566666182:7",
+              "1566666182:6",
+              "1566666182:5",
+              "1566666182:4",
+              "1566666182:3",
+              "1566666182:2",
+              "1566666182:1"
+            ],
+            "uncertainty": null
+          },
+          "violation": false
+        },
+        {
+          "blockedEdgeId": "1564384284:8",
+          "before": {
+            "found": true,
+            "distance": 2.693625,
+            "edgeIds": [
+              "1564384284:8"
+            ],
+            "uncertainty": null
+          },
+          "after": {
+            "found": true,
+            "distance": 355.1326569999999,
+            "edgeIds": [
+              "1564384284:7",
+              "1564384284:6",
+              "1564384284:5",
+              "1564384284:4",
+              "1564384284:3",
+              "1564384284:2",
+              "1564384284:1",
+              "1564384284:0",
+              "303283922:34",
+              "303283922:33",
+              "303283922:32",
+              "303283922:31",
+              "303283922:30",
+              "303283922:29",
+              "303283922:28",
+              "303283922:27",
+              "303283922:26",
+              "303283922:25",
+              "303283922:24",
+              "1564384281:4",
+              "1564384281:3",
+              "1564384281:2",
+              "1564384281:1",
+              "1564384281:0",
+              "303283922:17",
+              "303283922:16",
+              "303283922:15",
+              "303283922:14",
+              "303283922:13",
+              "303283922:12",
+              "303283922:11",
+              "1564384280:49",
+              "1564384280:48",
+              "1564384280:47",
+              "1564384280:46",
+              "1564384280:45",
+              "1564384280:44",
+              "1564384280:43",
+              "1564384280:42",
+              "1564384280:41",
+              "1564384280:40",
+              "1564384280:39",
+              "1564384280:38",
+              "1564384280:37",
+              "1564384280:36",
+              "1564384280:35",
+              "1564384280:34",
+              "1564384280:33",
+              "1564384280:32",
+              "1564384280:31",
+              "1564384280:30",
+              "1564384280:29",
+              "1564384280:28",
+              "1564384280:27",
+              "1564384280:26",
+              "1564384280:25",
+              "1564384280:24",
+              "1564384280:23",
+              "1564384280:22",
+              "1564384280:21",
+              "1564384280:20",
+              "1564384280:19",
+              "1564384280:18",
+              "1564384280:17",
+              "1564384280:16",
+              "1564384280:15",
+              "1564384280:14",
+              "1564384280:13",
+              "1564384280:12",
+              "1564384280:11",
+              "1564384280:10",
+              "1564384280:9",
+              "1564384280:8",
+              "1564384280:7",
+              "1564384280:6",
+              "1564384280:5",
+              "1564384280:4",
+              "1564384280:3",
+              "1564384280:2",
+              "1564384280:1",
+              "1564384280:0",
+              "1564384284:17",
+              "1564384284:16",
+              "1564384284:15",
+              "1564384284:14",
+              "1564384284:13",
+              "1564384284:12",
+              "1564384284:11",
+              "1564384284:10",
+              "1564384284:9"
+            ],
+            "uncertainty": null
+          },
+          "violation": false
+        },
+        {
+          "blockedEdgeId": "1568520422:74",
+          "before": {
+            "found": true,
+            "distance": 1.334233,
+            "edgeIds": [
+              "1568520422:74"
+            ],
+            "uncertainty": null
+          },
+          "after": {
+            "found": true,
+            "distance": 2178.243862999998,
+            "edgeIds": [
+              "1568520422:73",
+              "1568520422:72",
+              "1568520422:71",
+              "1568520422:70",
+              "1568520422:69",
+              "1568520422:68",
+              "1568520422:67",
+              "1568520422:66",
+              "1568520422:65",
+              "1568520422:64",
+              "1568520422:63",
+              "1568520422:62",
+              "1568520422:61",
+              "1568520422:60",
+              "1568520422:59",
+              "1568520422:58",
+              "1568520422:57",
+              "1568520422:56",
+              "1568520422:55",
+              "1568520422:54",
+              "1568520422:53",
+              "1568520422:52",
+              "1568520422:51",
+              "1568520422:50",
+              "1568520422:49",
+              "1568520422:48",
+              "1568520422:47",
+              "1568520422:46",
+              "1568520422:45",
+              "1568520422:44",
+              "1568520422:43",
+              "1568520422:42",
+              "1568520422:41",
+              "1568520422:40",
+              "1568520422:39",
+              "1568520422:38",
+              "1568520422:37",
+              "1568520422:36",
+              "1568520422:35",
+              "1568520422:34",
+              "1568520422:33",
+              "1568520422:32",
+              "1568520422:31",
+              "1568520422:30",
+              "1568520422:29",
+              "1568520422:28",
+              "1568520422:27",
+              "1568520422:26",
+              "1568520422:25",
+              "1568520422:24",
+              "1568520422:23",
+              "1568520422:22",
+              "1568520422:21",
+              "1568520422:20",
+              "1568520422:19",
+              "1568520422:18",
+              "1568520422:17",
+              "1568520422:16",
+              "1568520422:15",
+              "1568520422:14",
+              "1568520422:13",
+              "1568520422:12",
+              "1568520422:11",
+              "1568520422:10",
+              "1568520422:9",
+              "1568520422:8",
+              "1568520422:7",
+              "1568520422:6",
+              "1568520422:5",
+              "1568520422:4",
+              "1568520422:3",
+              "1568520422:2",
+              "1568520422:1",
+              "1568520422:0",
+              "1568512860:8",
+              "1568512860:7",
+              "1568512860:6",
+              "1568512860:5",
+              "1568512860:4",
+              "1568512860:3",
+              "1568512860:2",
+              "1568512860:1",
+              "1568512860:0",
+              "778205280:11",
+              "778205280:10",
+              "778205280:9",
+              "778205280:8",
+              "778205280:7",
+              "778205280:6",
+              "778205280:5",
+              "778205280:4",
+              "778205280:3",
+              "778205280:2",
+              "778205280:1",
+              "778205280:0",
+              "1568510805:3",
+              "1568510805:2",
+              "1568510805:1",
+              "1568510805:0",
+              "1568510797:3",
+              "1568510797:2",
+              "1568510797:1",
+              "1568510797:0",
+              "763253559:9",
+              "763253559:10",
+              "763253559:11",
+              "763253559:12",
+              "763253559:13",
+              "763253559:14",
+              "763253559:15",
+              "1568510800:0",
+              "1568510800:1",
+              "1568510800:2",
+              "1568510800:3",
+              "1568510800:4",
+              "1568510800:5",
+              "1568510800:6",
+              "1568510800:7",
+              "1568510800:8",
+              "1568510800:9",
+              "1568510800:10",
+              "778205279:34",
+              "778205279:33",
+              "778205279:32",
+              "778205279:31",
+              "1568510796:0",
+              "1568510796:1",
+              "1568510796:2",
+              "1568510796:3",
+              "1568510796:4",
+              "1568510796:5",
+              "1568510796:6",
+              "1568510796:7",
+              "1568510808:0",
+              "763253558:32",
+              "763253558:31",
+              "763253558:30",
+              "763253558:29",
+              "763253558:28",
+              "763253558:27",
+              "763253558:26",
+              "763253558:25",
+              "763253558:24",
+              "763253558:23",
+              "763253558:22",
+              "763253558:21",
+              "763253558:20",
+              "763253558:19",
+              "763253558:18",
+              "763253558:17",
+              "763253558:16",
+              "763253558:15",
+              "763253558:14",
+              "763253558:13",
+              "763253558:12",
+              "763253558:11",
+              "763253558:10",
+              "763253558:9",
+              "763253558:8",
+              "763253558:7",
+              "1567237607:20",
+              "1567237607:19",
+              "1567237607:18",
+              "1567237607:17",
+              "1567237607:16",
+              "1567237607:15",
+              "1567237607:14",
+              "1567237607:13",
+              "1567237607:12",
+              "1567237607:11",
+              "1567237607:10",
+              "1567237607:9",
+              "1567237607:8",
+              "1567237607:7",
+              "1567237607:6",
+              "1567237607:5",
+              "1567237607:4",
+              "1567237607:3",
+              "1567237607:2",
+              "1567237607:1",
+              "1567237607:0",
+              "1566741246:9",
+              "1566741246:8",
+              "1566741246:7",
+              "1566741246:6",
+              "1566741246:5",
+              "1566741246:4",
+              "1566741246:3",
+              "1566741246:2",
+              "1566741246:1",
+              "1566741246:0",
+              "1566741242:0",
+              "1566741240:39",
+              "1566741240:38",
+              "1566741240:37",
+              "1566741240:36",
+              "1567237603:13",
+              "1567237603:12",
+              "1567237603:11",
+              "1567237603:10",
+              "1567237603:9",
+              "1567237603:8",
+              "1567237603:7",
+              "1567237603:6",
+              "1567237603:5",
+              "1567237603:4",
+              "1567237603:3",
+              "1567237603:2",
+              "1567237603:1",
+              "1567237603:0",
+              "763253560:21",
+              "763253560:22",
+              "763253560:23",
+              "763253560:24",
+              "763253560:25",
+              "763253560:26",
+              "763253560:27",
+              "763253560:28",
+              "763253560:29",
+              "763253560:30",
+              "763253560:31",
+              "763253560:32",
+              "763253560:33",
+              "763253560:34",
+              "763253560:35",
+              "763253560:36",
+              "763253560:37",
+              "763253560:38",
+              "763253560:39",
+              "1566668958:0",
+              "1566668958:1",
+              "1566668958:2",
+              "338087912:0",
+              "338087912:1",
+              "338087912:2",
+              "338087912:3",
+              "338087912:4",
+              "338087912:5",
+              "338087912:6",
+              "338087912:7",
+              "338087912:8",
+              "338087912:9",
+              "338087912:10",
+              "338087912:11",
+              "338087912:12",
+              "338087912:13",
+              "338087912:14",
+              "338087912:15",
+              "338087912:16",
+              "338087912:17",
+              "338087912:18",
+              "338087912:19",
+              "338087912:20",
+              "338087912:21",
+              "338087912:22",
+              "338087912:23",
+              "338087912:24",
+              "338087912:25",
+              "338087912:26",
+              "338087912:27",
+              "338087912:28",
+              "338087912:29",
+              "338087912:30",
+              "338087912:31",
+              "338087912:32",
+              "338087912:33",
+              "338087912:34",
+              "338087912:35",
+              "338087912:36",
+              "338087912:37",
+              "338087912:38",
+              "338087912:39",
+              "338087912:40",
+              "338087912:41",
+              "338087912:42",
+              "338087912:43",
+              "338087912:44",
+              "763253562:0",
+              "763253562:1",
+              "763253562:2",
+              "763253562:3",
+              "763253562:4",
+              "763253562:5",
+              "763253562:6",
+              "763253562:7",
+              "763253562:8",
+              "763253562:9",
+              "763253562:10",
+              "763253562:11",
+              "1566668957:0",
+              "1566668957:1",
+              "1566668957:2",
+              "1566668957:3",
+              "1564626113:0",
+              "1564626113:1",
+              "1564626113:2",
+              "1564626113:3",
+              "1564626113:4",
+              "1564626113:5",
+              "1564626113:6",
+              "1564626113:7",
+              "1564626113:8",
+              "1564626113:9",
+              "1564626113:10",
+              "1564626113:11",
+              "1564626113:12",
+              "1564626113:13",
+              "1564626113:14",
+              "1564626113:15",
+              "1564626113:16",
+              "1564626112:0",
+              "1564626112:1",
+              "1564626112:2",
+              "1564626112:3",
+              "1564626112:4",
+              "1564626112:5",
+              "1564626112:6",
+              "1564626112:7",
+              "1564626112:8",
+              "1564626112:9",
+              "303283510:12",
+              "303283510:11",
+              "303283510:10",
+              "303283510:9",
+              "1568520426:48",
+              "1568520426:47",
+              "1568520426:46",
+              "1568520426:45",
+              "1568520426:44",
+              "1568520426:43",
+              "1568520426:42",
+              "1568520426:41",
+              "1568520426:40",
+              "1568520426:39",
+              "1568520426:38",
+              "1568520426:37",
+              "1568520426:36",
+              "1568520426:35",
+              "1568520426:34",
+              "1568520426:33",
+              "1568520426:32",
+              "1568520426:31",
+              "1568520426:30",
+              "1568520426:29",
+              "1568520426:28",
+              "1568520426:27",
+              "1568520426:26",
+              "1568520426:25",
+              "1568520426:24",
+              "1568520426:23",
+              "1568520426:22",
+              "1568520426:21",
+              "1568520426:20",
+              "1568520426:19",
+              "1568520426:18",
+              "1568520426:17",
+              "1568520426:16",
+              "1568520426:15",
+              "1568520426:14",
+              "1568520426:13",
+              "1568520426:12",
+              "1568520426:11",
+              "1568520426:10",
+              "1568520426:9",
+              "1568520426:8",
+              "1568520426:7",
+              "1568520426:6",
+              "1568520426:5",
+              "1568520426:4",
+              "1568520426:3",
+              "1568520426:2",
+              "1568520426:1",
+              "1568520426:0",
+              "1568520422:186",
+              "1568520422:185",
+              "1568520422:184",
+              "1568520422:183",
+              "1568520422:182",
+              "1568520422:181",
+              "1568520422:180",
+              "1568520422:179",
+              "1568520422:178",
+              "1568520422:177",
+              "1568520422:176",
+              "1568520422:175",
+              "1568520422:174",
+              "1568520422:173",
+              "1568520422:172",
+              "1568520422:171",
+              "1568520422:170",
+              "1568520422:169",
+              "1568520422:168",
+              "1568520422:167",
+              "1568520422:166",
+              "1568520422:165",
+              "1568520422:164",
+              "1568520422:163",
+              "1568520422:162",
+              "1568520422:161",
+              "1568520422:160",
+              "1568520422:159",
+              "1568520422:158",
+              "1568520422:157",
+              "1568520422:156",
+              "1568520422:155",
+              "1568520422:154",
+              "1568520422:153",
+              "1568520422:152",
+              "1568520422:151",
+              "1568520422:150",
+              "1568520422:149",
+              "1568520422:148",
+              "1568520422:147",
+              "1568520422:146",
+              "1568520422:145",
+              "1568520422:144",
+              "1568520422:143",
+              "1568520422:142",
+              "1568520422:141",
+              "1568520422:140",
+              "1568520422:139",
+              "1568520422:138",
+              "1568520422:137",
+              "1568520422:136",
+              "1568520422:135",
+              "1568520422:134",
+              "1568520422:133",
+              "1568520422:132",
+              "1568520422:131",
+              "1568520422:130",
+              "1568520422:129",
+              "1568520422:128",
+              "1568520422:127",
+              "1568520422:126",
+              "1568520422:125",
+              "1568520422:124",
+              "1568520422:123",
+              "1568520422:122",
+              "1568520422:121",
+              "1568520422:120",
+              "1568520422:119",
+              "1568520422:118",
+              "1568520422:117",
+              "1568520422:116",
+              "1568520422:115",
+              "1568520422:114",
+              "1568520422:113",
+              "1568520422:112",
+              "1568520422:111",
+              "1568520422:110",
+              "1568520422:109",
+              "1568520422:108",
+              "1568520422:107",
+              "1568520422:106",
+              "1568520422:105",
+              "1568520422:104",
+              "1568520422:103",
+              "1568520422:102",
+              "1568520422:101",
+              "1568520422:100",
+              "1568520422:99",
+              "1568520422:98",
+              "1568520422:97",
+              "1568520422:96",
+              "1568520422:95",
+              "1568520422:94",
+              "1568520422:93",
+              "1568520422:92",
+              "1568520422:91",
+              "1568520422:90",
+              "1568520422:89",
+              "1568520422:88",
+              "1568520422:87",
+              "1568520422:86",
+              "1568520422:85",
+              "1568520422:84",
+              "1568520422:83",
+              "1568520422:82",
+              "1568520422:81",
+              "1568520422:80",
+              "1568520422:79",
+              "1568520422:78",
+              "1568520422:77",
+              "1568520422:76",
+              "1568520422:75"
+            ],
+            "uncertainty": null
+          },
+          "violation": false
+        },
+        {
+          "blockedEdgeId": "1568216525:3",
+          "before": {
+            "found": true,
+            "distance": 1.99403,
+            "edgeIds": [
+              "1568216525:3"
+            ],
+            "uncertainty": null
+          },
+          "after": {
+            "found": false,
+            "reason": "steps"
+          },
+          "violation": false
+        },
+        {
+          "blockedEdgeId": "1443387295:5",
+          "before": {
+            "found": true,
+            "distance": 6.772254,
+            "edgeIds": [
+              "1443387295:5"
+            ],
+            "uncertainty": null
+          },
+          "after": {
+            "found": true,
+            "distance": 251.243171,
+            "edgeIds": [
+              "1443387295:4",
+              "1443387295:3",
+              "1443387295:2",
+              "1443387295:1",
+              "1443387295:0",
+              "1443387303:1",
+              "1443387303:0",
+              "1443387292:0",
+              "1443387304:0",
+              "1443387304:1",
+              "1443387304:2",
+              "1449593626:0",
+              "1441830132:2",
+              "1441830132:1",
+              "1441830132:0",
+              "1499247325:0",
+              "1441830130:1",
+              "1441830130:2",
+              "1471540940:1",
+              "1471540940:0",
+              "1471540939:0",
+              "1471540939:1",
+              "1471540939:2",
+              "1471545537:0",
+              "1471545537:1",
+              "1471545538:0",
+              "1471548011:0",
+              "1471548011:1",
+              "1443387295:8",
+              "1443387295:7",
+              "1443387295:6"
+            ],
+            "uncertainty": null
+          },
+          "violation": false
+        }
+      ],
+      "violations": 0
+    }
+  }
+}

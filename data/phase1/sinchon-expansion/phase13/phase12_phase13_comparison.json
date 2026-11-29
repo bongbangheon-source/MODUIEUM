@@ -1,0 +1,338 @@
+{
+  "scope": "fixed KST time, same archived OSM graph and provider files, live official notices disabled in both baselines",
+  "fixedTime": "2026-11-29T19:10:55.453Z",
+  "summary": {
+    "ae": {
+      "requests": 5,
+      "before": 5,
+      "after": 5,
+      "gradeA": 1,
+      "gradeB": 4,
+      "preservedPrimary": 5,
+      "totalPreviouslyValid": 5,
+      "multipleAdmittedEndpoints": 0,
+      "originSnapPass": 5,
+      "destinationSnapPass": 1
+    },
+    "service": {
+      "requests": 34,
+      "before": 4,
+      "after": 4,
+      "gradeA": 4,
+      "gradeB": 0,
+      "preservedPrimary": 4,
+      "totalPreviouslyValid": 4,
+      "multipleAdmittedEndpoints": 0,
+      "originSnapPass": 11,
+      "destinationSnapPass": 17
+    }
+  },
+  "timing": {
+    "before": {
+      "n": 44,
+      "median": 2.4934000000002925,
+      "p95": 279.7574999999997
+    },
+    "after": {
+      "n": 44,
+      "median": 3.369300000000294,
+      "p95": 476.27050000000054
+    }
+  },
+  "knownViolationsReturned": 0,
+  "entranceBlockedODs": 26,
+  "blockedOnlySchedule": 16,
+  "blockedOnlyAccessibility": 3,
+  "both": 7,
+  "clearedArchivedFailureIds": [],
+  "archivedFailures": {
+    "P8-01": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-02": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-05": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-06": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-07": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-09": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-10": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-11": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-12": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-13": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-14": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-15": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-16": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-17": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-18": [
+      "no_candidate_under_current_graph_and_constraints"
+    ],
+    "P8-19": [
+      "no_candidate_under_current_graph_and_constraints"
+    ],
+    "P8-20": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-21": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-22": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-23": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-24": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-25": [
+      "no_candidate_under_current_graph_and_constraints"
+    ],
+    "P8-26": [
+      "no_candidate_under_current_graph_and_constraints"
+    ],
+    "P8-27": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-28": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-29": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-31": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-32": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-33": [
+      "recorded_entrance_closure_or_request_restriction"
+    ],
+    "P8-34": [
+      "recorded_entrance_closure_or_request_restriction"
+    ]
+  },
+  "currentFailures": [
+    {
+      "id": "P8-01",
+      "codes": [
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "ENTRANCE_STATUS_UNKNOWN"
+      ]
+    },
+    {
+      "id": "P8-02",
+      "codes": [
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "ENTRANCE_STATUS_UNKNOWN"
+      ]
+    },
+    {
+      "id": "P8-05",
+      "codes": [
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "ENTRANCE_STATUS_UNKNOWN",
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-06",
+      "codes": [
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "ENTRANCE_STATUS_UNKNOWN",
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-07",
+      "codes": [
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-09",
+      "codes": [
+        "REQUEST_RESTRICTION",
+        "VERIFIED_ACCESSIBILITY_BLOCK"
+      ]
+    },
+    {
+      "id": "P8-10",
+      "codes": [
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-11",
+      "codes": [
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-12",
+      "codes": [
+        "REQUEST_RESTRICTION",
+        "VERIFIED_ACCESSIBILITY_BLOCK"
+      ]
+    },
+    {
+      "id": "P8-13",
+      "codes": [
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-14",
+      "codes": [
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-15",
+      "codes": [
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-16",
+      "codes": [
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-17",
+      "codes": [
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-18",
+      "codes": [
+        "GRAPH_COMPONENT_DISCONNECTED",
+        "PROVIDER_NO_CANDIDATE"
+      ]
+    },
+    {
+      "id": "P8-19",
+      "codes": [
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "PROVIDER_NO_CANDIDATE"
+      ]
+    },
+    {
+      "id": "P8-20",
+      "codes": [
+        "REQUEST_RESTRICTION",
+        "VERIFIED_ACCESSIBILITY_BLOCK"
+      ]
+    },
+    {
+      "id": "P8-21",
+      "codes": [
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-22",
+      "codes": [
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-23",
+      "codes": [
+        "REQUEST_RESTRICTION",
+        "VERIFIED_ACCESSIBILITY_BLOCK"
+      ]
+    },
+    {
+      "id": "P8-24",
+      "codes": [
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-25",
+      "codes": [
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "PROVIDER_NO_CANDIDATE"
+      ]
+    },
+    {
+      "id": "P8-26",
+      "codes": [
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "PROVIDER_NO_CANDIDATE"
+      ]
+    },
+    {
+      "id": "P8-27",
+      "codes": [
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-28",
+      "codes": [
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-29",
+      "codes": [
+        "REQUEST_RESTRICTION",
+        "VERIFIED_ACCESSIBILITY_BLOCK"
+      ]
+    },
+    {
+      "id": "P8-31",
+      "codes": [
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-32",
+      "codes": [
+        "VERIFIED_ACCESSIBILITY_BLOCK",
+        "ENTRANCE_STATUS_UNKNOWN"
+      ]
+    },
+    {
+      "id": "P8-33",
+      "codes": [
+        "REQUEST_RESTRICTION"
+      ]
+    },
+    {
+      "id": "P8-34",
+      "codes": [
+        "REQUEST_RESTRICTION"
+      ]
+    }
+  ]
+}

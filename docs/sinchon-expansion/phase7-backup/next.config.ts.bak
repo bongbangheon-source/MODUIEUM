@@ -1,0 +1,6 @@
+import type { NextConfig } from "next";
+
+const config: NextConfig = {
+  outputFileTracingIncludes: { "/api/network": ["./data/phase1/walk_network.geojson"] },
+};
+export default config;

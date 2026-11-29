@@ -1,0 +1,443 @@
+{
+  "fixture": {
+    "id": "osm:node:1891008555",
+    "name": "Snow Mounteen",
+    "position": [
+      126.9248139,
+      37.5572672
+    ],
+    "category": "카페",
+    "source": "OpenStreetMap",
+    "dataUpdatedAt": "2012-09-07T01:45:15Z",
+    "openingHours": null
+  },
+  "sameSearchIdAsRouting": true,
+  "routeCase": {
+    "id": "PLACE-3",
+    "origin": {
+      "id": "phase7:sinchon",
+      "name": "신촌역 2호선 3번 출구",
+      "position": [
+        126.9370061,
+        37.5555878
+      ],
+      "source": "OpenStreetMap",
+      "entranceId": "3404915395"
+    },
+    "destination": {
+      "id": "osm:node:1891008555",
+      "name": "Snow Mounteen",
+      "position": [
+        126.9248139,
+        37.5572672
+      ],
+      "category": "카페",
+      "source": "OpenStreetMap",
+      "dataUpdatedAt": "2012-09-07T01:45:15Z",
+      "openingHours": null
+    },
+    "elapsedMs": [
+      339.07130000000325
+    ],
+    "status": "approach_only",
+    "failures": [
+      []
+    ],
+    "reasons": [],
+    "conditions": {
+      "origin": {
+        "position": [
+          126.9370061,
+          37.5555878
+        ],
+        "entranceId": "3404915395",
+        "placeId": "phase7:sinchon"
+      },
+      "destination": {
+        "position": [
+          126.9248139,
+          37.5572672
+        ],
+        "type": "PLACE_APPROACH"
+      },
+      "wheelchair": true,
+      "avoidSteps": true,
+      "verifiedOnly": false,
+      "localOnly": true,
+      "allowApproach": false
+    },
+    "candidates": [
+      {
+        "id": "phase55:1436159562:0-1436159563:0-1436159558:0-1436163432:0-1436163432:1-1436163436:0-541475569:3-541475569:2-541475569:1-541475569:0-1436163445:0-1436163445:1-1436163445:2-1436163445:3-1436163448:0-1436163448:1-1436163447:0-1436163447:1-1436163447:2-1436163447:3-1436163447:4-1436163449:0-1436163449:1-617411765:9-617411765:8-617411765:7-617411765:6-617411765:5-617411765:4-617411765:3-617411765:2-617411765:1-617411765:0-1491400571:0-1491400571:1-1504853349:1-1504853349:0-1504853350:0-1504853350:1-1491395824:1-1491395824:0-1421971226:21-1421971226:20-1421971226:19-1421971226:18-1421971226:17-1421971226:16-1421971226:15-596037758:2-596037758:1-596037758:0-596037749:1-596037749:2-596037749:3-596037749:4-596037749:5-596037749:6-596037749:7-596037749:8-596037749:9-596037749:10:split:0",
+        "distance": 1245.9661627194969,
+        "seconds": 1558,
+        "grade": "B",
+        "score": 28.9,
+        "rank": 1,
+        "movement": {
+          "status": "approach_only",
+          "originType": "TRANSIT_ACCESS",
+          "destinationType": "PLACE_APPROACH",
+          "facilityEntryVerified": false,
+          "originAccess": "connected",
+          "destinationEntry": "unverified",
+          "outdoor": {
+            "meters": 1245.9661627194969,
+            "estimatedSeconds": 1558,
+            "source": "© OpenStreetMap contributors",
+            "failedChecks": [],
+            "unresolvedChecks": [
+              "access",
+              "wheelchair",
+              "steps",
+              "surface"
+            ]
+          }
+        },
+        "lastMeter": {
+          "origin": {
+            "status": "verified_osm_topology",
+            "representativePoint": null,
+            "entrancePoint": [
+              126.9370061,
+              37.5555878
+            ],
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "3404915395",
+            "entranceToSnapMeters": null,
+            "documentedOuterWidth": {
+              "meters": 4.1,
+              "source": {
+                "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                "sourceType": "official",
+                "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                "evidenceLevel": "documented",
+                "verificationMethod": "station_line_and_exit_number_match"
+              }
+            },
+            "entranceId": "3404915395",
+            "alternativeEntrance": false
+          },
+          "destination": {
+            "status": "candidate_connection",
+            "representativePoint": [
+              126.9248139,
+              37.5572672
+            ],
+            "entrancePoint": null,
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "projection:596037749:10:0.5099374859",
+            "entranceToSnapMeters": null,
+            "graphPoint": [
+              126.92474345921156,
+              37.557324680440146
+            ],
+            "requestedToGraphMeters": 8.911074749298457
+          }
+        },
+        "unknownRatio": 1,
+        "evidence": {
+          "assessedMeters": 1245.9661627194969,
+          "anyRecordedMeters": 330.60822071949684,
+          "unresolvedMeters": 1245.9661627194969,
+          "estimatedMeters": 0,
+          "estimatedRisk": null,
+          "fieldVerified": false,
+          "byAttribute": {
+            "steps": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "slope": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "width": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "kerb": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "surface": {
+              "meters": 249.68858371949676,
+              "ratio": 0.20039756390696534
+            },
+            "smoothness": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "crossing": {
+              "meters": 80.91963700000001,
+              "ratio": 0.06494529259396699
+            },
+            "admission": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "wheelchair": {
+              "meters": 0,
+              "ratio": 0
+            }
+          }
+        }
+      },
+      {
+        "id": "phase55:1436159562:0-1436159563:0-1436159558:0-1436163432:0-1436163432:1-1436163436:0-541475569:3-541475569:2-541475569:1-541475569:0-1436163445:0-1436163445:1-1436163445:2-1436163445:3-1436163448:0-1436163448:1-1436163447:0-1436163447:1-1436163447:2-1436163447:3-1436163447:4-1436163449:0-1436163449:1-617411765:9-617411765:8-617411765:7-617411765:6-617411765:5-617411765:4-617411765:3-617411765:2-617411765:1-617411765:0-1491400571:0-1491400571:1-1504853349:1-1504853349:0-1504853350:0-1504853350:1-1491395824:1-1491400581:2-1491400581:1-1491400581:0-1491400573:4-1491400578:0-1491400578:1-1491400577:0-1491400579:1-1491400579:0-1491400575:2-1491400575:1-1491400575:0-1491400576:0-1491400576:1-1491400574:0-596037749:0-596037749:1-596037749:2-596037749:3-596037749:4-596037749:5-596037749:6-596037749:7-596037749:8-596037749:9-596037749:10:split:0",
+        "distance": 1245.7801237194972,
+        "seconds": 1558,
+        "grade": "B",
+        "score": 28.9,
+        "rank": 2,
+        "movement": {
+          "status": "approach_only",
+          "originType": "TRANSIT_ACCESS",
+          "destinationType": "PLACE_APPROACH",
+          "facilityEntryVerified": false,
+          "originAccess": "connected",
+          "destinationEntry": "unverified",
+          "outdoor": {
+            "meters": 1245.7801237194972,
+            "estimatedSeconds": 1558,
+            "source": "© OpenStreetMap contributors",
+            "failedChecks": [],
+            "unresolvedChecks": [
+              "access",
+              "wheelchair",
+              "steps",
+              "surface"
+            ]
+          }
+        },
+        "lastMeter": {
+          "origin": {
+            "status": "verified_osm_topology",
+            "representativePoint": null,
+            "entrancePoint": [
+              126.9370061,
+              37.5555878
+            ],
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "3404915395",
+            "entranceToSnapMeters": null,
+            "documentedOuterWidth": {
+              "meters": 4.1,
+              "source": {
+                "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                "sourceType": "official",
+                "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                "evidenceLevel": "documented",
+                "verificationMethod": "station_line_and_exit_number_match"
+              }
+            },
+            "entranceId": "3404915395",
+            "alternativeEntrance": false
+          },
+          "destination": {
+            "status": "candidate_connection",
+            "representativePoint": [
+              126.9248139,
+              37.5572672
+            ],
+            "entrancePoint": null,
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "projection:596037749:10:0.5099374859",
+            "entranceToSnapMeters": null,
+            "graphPoint": [
+              126.92474345921156,
+              37.557324680440146
+            ],
+            "requestedToGraphMeters": 8.911074749298457
+          }
+        },
+        "unknownRatio": 1,
+        "evidence": {
+          "assessedMeters": 1245.7801237194972,
+          "anyRecordedMeters": 412.74209571949683,
+          "unresolvedMeters": 1245.7801237194972,
+          "estimatedMeters": 0,
+          "estimatedRisk": null,
+          "fieldVerified": false,
+          "byAttribute": {
+            "steps": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "slope": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "width": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "kerb": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "surface": {
+              "meters": 308.4441487194968,
+              "ratio": 0.24759116223381553
+            },
+            "smoothness": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "crossing": {
+              "meters": 104.29794700000001,
+              "ratio": 0.08372099138056563
+            },
+            "admission": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "wheelchair": {
+              "meters": 0,
+              "ratio": 0
+            }
+          }
+        }
+      },
+      {
+        "id": "phase55:1436159562:0-1436159563:0-1436159558:0-1436163432:0-1436163432:1-1436163436:0-541475569:3-541475569:2-541475569:1-541475569:0-1436163445:0-1436163445:1-1436163445:2-1436163446:2-1436163446:1-1436163446:0-1436941336:1-1436941336:0-1436941337:2-1436941337:1-1436941337:0-1436170963:0-1436170964:0-1436170964:1-1436170962:2-1436170962:1-1436170962:0-1436170967:0-1436170967:1-1436170966:0-1436170966:1-1436170966:2-1436170966:3-1436381651:1-1436381651:0-1436381648:0-1436381648:1-1436381648:2-1436381653:0-1491400568:0-1491400568:1-1491400567:1-1491400567:0-1491400570:0-1491400570:1-1491400569:0-1491400582:0-1491400582:1-1491400572:0-1491400572:1-1491400572:2-1491400572:3-1491400572:4-1499881607:1-1499881607:0-1491400573:2-1491400573:3-1491400573:4-1491400578:0-1491400578:1-1491400577:0-1491400579:1-1491400579:0-1491400575:2-1491400575:1-1491400575:0-1491400576:0-1491400576:1-1491400574:0-596037749:0-596037749:1-596037749:2-596037749:3-596037749:4-596037749:5-596037749:6-596037749:7-596037749:8-596037749:9-596037749:10:split:0",
+        "distance": 1242.877649719497,
+        "seconds": 1554,
+        "grade": "B",
+        "score": 28.8,
+        "rank": 3,
+        "movement": {
+          "status": "approach_only",
+          "originType": "TRANSIT_ACCESS",
+          "destinationType": "PLACE_APPROACH",
+          "facilityEntryVerified": false,
+          "originAccess": "connected",
+          "destinationEntry": "unverified",
+          "outdoor": {
+            "meters": 1242.877649719497,
+            "estimatedSeconds": 1554,
+            "source": "© OpenStreetMap contributors",
+            "failedChecks": [],
+            "unresolvedChecks": [
+              "access",
+              "wheelchair",
+              "steps",
+              "surface"
+            ]
+          }
+        },
+        "lastMeter": {
+          "origin": {
+            "status": "verified_osm_topology",
+            "representativePoint": null,
+            "entrancePoint": [
+              126.9370061,
+              37.5555878
+            ],
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "3404915395",
+            "entranceToSnapMeters": null,
+            "documentedOuterWidth": {
+              "meters": 4.1,
+              "source": {
+                "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                "sourceType": "official",
+                "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                "evidenceLevel": "documented",
+                "verificationMethod": "station_line_and_exit_number_match"
+              }
+            },
+            "entranceId": "3404915395",
+            "alternativeEntrance": false
+          },
+          "destination": {
+            "status": "candidate_connection",
+            "representativePoint": [
+              126.9248139,
+              37.5572672
+            ],
+            "entrancePoint": null,
+            "providerSnappedPoint": null,
+            "connectedGraphNodeId": "projection:596037749:10:0.5099374859",
+            "entranceToSnapMeters": null,
+            "graphPoint": [
+              126.92474345921156,
+              37.557324680440146
+            ],
+            "requestedToGraphMeters": 8.911074749298457
+          }
+        },
+        "unknownRatio": 1,
+        "evidence": {
+          "assessedMeters": 1242.877649719497,
+          "anyRecordedMeters": 439.1411047194968,
+          "unresolvedMeters": 1242.877649719497,
+          "estimatedMeters": 0,
+          "estimatedRisk": null,
+          "fieldVerified": false,
+          "byAttribute": {
+            "steps": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "slope": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "width": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "kerb": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "surface": {
+              "meters": 308.4441487194968,
+              "ratio": 0.24816935825429726
+            },
+            "smoothness": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "crossing": {
+              "meters": 130.696956,
+              "ratio": 0.10515673528242847
+            },
+            "admission": {
+              "meters": 0,
+              "ratio": 0
+            },
+            "wheelchair": {
+              "meters": 0,
+              "ratio": 0
+            }
+          }
+        }
+      }
+    ]
+  },
+  "browser": {
+    "origin": "Sinchon Exit 3",
+    "destination": "Snow Mounteen",
+    "placeSearch": "real /api/places local index",
+    "kakaoSdk": true,
+    "searchMarker": true,
+    "approachMarker": true,
+    "addressSearch": true,
+    "keyboardAutocomplete": true,
+    "placeFound": true,
+    "selectedFromMap": true,
+    "wheelchairCandidates": 3,
+    "selectedAlternative": true,
+    "groundedRankingChat": true,
+    "nearbyCafeChat": true,
+    "stairPreference": true,
+    "strategyChanged": true,
+    "profileComparison": true,
+    "keepsNoRoutePlaces": true,
+    "chatChangedDestination": true,
+    "noHorizontalOverflow": true,
+    "sessionRestored": true
+  }
+}

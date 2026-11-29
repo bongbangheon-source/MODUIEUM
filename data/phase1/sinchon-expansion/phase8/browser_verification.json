@@ -1,0 +1,11 @@
+{
+  "kind": "phase8_browser_replay",
+  "liveRoutingRequests": 0,
+  "liveOpenAI": false,
+  "kakaoSdk": "loaded_and_external_path",
+  "svgFallback": true,
+  "aiFixture": true,
+  "aiOutageManual": true,
+  "mobile": true,
+  "routeFixtureRequests": 1
+}

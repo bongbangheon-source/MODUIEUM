@@ -1,0 +1,98 @@
+{
+  "snapshot": "2026-11-29T13:30:21Z",
+  "from": "5799952872",
+  "to": "3404915395",
+  "modes": {
+    "verified": {
+      "reason": "unverified"
+    },
+    "uncertainty_minimized": {
+      "distance": 557.288961,
+      "segments": 42,
+      "confirmedDistance": 0,
+      "unknownDistance": 557.288961,
+      "unknownSegments": 42,
+      "unknownRatio": 1,
+      "blocked": false,
+      "score": 0.9481556568101478,
+      "reasons": [
+        "수치 경사",
+        "폭",
+        "노면 상태",
+        "단차",
+        "휠체어 통행 가능 여부",
+        "표면 재질"
+      ],
+      "method": "osm-tag-heuristic-v1",
+      "estimatedPassabilityProbability": null,
+      "modelVersion": null,
+      "calibrationStatus": "uncalibrated",
+      "sampleSize": null,
+      "confidenceInterval": null,
+      "evidenceSource": "OSM and explicit graph attributes"
+    },
+    "balanced": {
+      "distance": 557.288961,
+      "segments": 42,
+      "confirmedDistance": 0,
+      "unknownDistance": 557.288961,
+      "unknownSegments": 42,
+      "unknownRatio": 1,
+      "blocked": false,
+      "score": 0.9481556568101478,
+      "reasons": [
+        "수치 경사",
+        "폭",
+        "노면 상태",
+        "단차",
+        "휠체어 통행 가능 여부",
+        "표면 재질"
+      ],
+      "method": "osm-tag-heuristic-v1",
+      "estimatedPassabilityProbability": null,
+      "modelVersion": null,
+      "calibrationStatus": "uncalibrated",
+      "sampleSize": null,
+      "confidenceInterval": null,
+      "evidenceSource": "OSM and explicit graph attributes"
+    },
+    "distance_first": {
+      "distance": 557.288961,
+      "segments": 42,
+      "confirmedDistance": 0,
+      "unknownDistance": 557.288961,
+      "unknownSegments": 42,
+      "unknownRatio": 1,
+      "blocked": false,
+      "score": 0.9481556568101478,
+      "reasons": [
+        "수치 경사",
+        "폭",
+        "노면 상태",
+        "단차",
+        "휠체어 통행 가능 여부",
+        "표면 재질"
+      ],
+      "method": "osm-tag-heuristic-v1",
+      "estimatedPassabilityProbability": null,
+      "modelVersion": null,
+      "calibrationStatus": "uncalibrated",
+      "sampleSize": null,
+      "confidenceInterval": null,
+      "evidenceSource": "OSM and explicit graph attributes"
+    }
+  },
+  "groups": [
+    [
+      "uncertainty_minimized",
+      "balanced",
+      "distance_first"
+    ]
+  ],
+  "regression": {
+    "campus": 18.666677,
+    "normal": 557.288961,
+    "noSteps": 557.288961,
+    "ewha": "endpoint"
+  }
+}

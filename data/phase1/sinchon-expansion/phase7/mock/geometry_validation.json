@@ -1,0 +1,214 @@
+{
+  "mockOnly": true,
+  "actualNetworkCalls": 0,
+  "result": {
+    "route": {
+      "routeId": "mock-geometry",
+      "provider": "ors",
+      "profile": "walk",
+      "origin": [
+        1,
+        1
+      ],
+      "destination": [
+        1.0002,
+        1
+      ],
+      "geometry": [
+        [
+          1,
+          1
+        ],
+        [
+          1.0002,
+          1
+        ]
+      ],
+      "distanceMeters": 22.2,
+      "durationSeconds": 19,
+      "attribution": "Synthetic geometry fixture",
+      "providerGraphVersion": null,
+      "sourceTimestamp": null,
+      "pedestrianStatus": "provider_candidate",
+      "wheelchairStatus": "unknown",
+      "segmentEvidence": [],
+      "warnings": [],
+      "rawResponseReference": null
+    },
+    "eligible": true,
+    "reasons": [],
+    "warnings": [
+      "last_meter_unverified",
+      "wheelchair_access_unverified"
+    ],
+    "lastMeter": {
+      "origin": {
+        "userRequestedPoint": [
+          1,
+          1
+        ],
+        "providerSnappedPoint": [
+          1,
+          1
+        ],
+        "verifiedEntrancePoint": null,
+        "lastMeterConnectionStatus": "unknown"
+      },
+      "destination": {
+        "userRequestedPoint": [
+          1.0002,
+          1
+        ],
+        "providerSnappedPoint": [
+          1.0002,
+          1
+        ],
+        "verifiedEntrancePoint": null,
+        "lastMeterConnectionStatus": "unknown"
+      }
+    },
+    "segments": [
+      {
+        "geometry": [
+          [
+            1,
+            1
+          ],
+          [
+            1.0000666666666667,
+            1
+          ]
+        ],
+        "geometryIndex": 0,
+        "distanceMeters": 7.411876312281042,
+        "comparison": "local_data_missing",
+        "alignment": "unmatched",
+        "source": "ors",
+        "localEdgeIds": [],
+        "localWayIds": [],
+        "evidence": {
+          "steps": null,
+          "incline": null,
+          "surface": null,
+          "smoothness": null,
+          "kerb": null,
+          "widthMeters": null,
+          "access": null,
+          "crossing": null,
+          "entrance": null
+        },
+        "providerEvidence": null,
+        "u": 1,
+        "m": 1,
+        "x": null,
+        "wheelchairStatus": "unknown"
+      },
+      {
+        "geometry": [
+          [
+            1.0000666666666667,
+            1
+          ],
+          [
+            1.0001333333333333,
+            1
+          ]
+        ],
+        "geometryIndex": 0,
+        "distanceMeters": 7.411876312281042,
+        "comparison": "local_data_missing",
+        "alignment": "unmatched",
+        "source": "ors",
+        "localEdgeIds": [],
+        "localWayIds": [],
+        "evidence": {
+          "steps": null,
+          "incline": null,
+          "surface": null,
+          "smoothness": null,
+          "kerb": null,
+          "widthMeters": null,
+          "access": null,
+          "crossing": null,
+          "entrance": null
+        },
+        "providerEvidence": null,
+        "u": 1,
+        "m": 1,
+        "x": null,
+        "wheelchairStatus": "unknown"
+      },
+      {
+        "geometry": [
+          [
+            1.0001333333333333,
+            1
+          ],
+          [
+            1.0002,
+            1
+          ]
+        ],
+        "geometryIndex": 0,
+        "distanceMeters": 7.411876312281042,
+        "comparison": "local_data_missing",
+        "alignment": "unmatched",
+        "source": "ors",
+        "localEdgeIds": [],
+        "localWayIds": [],
+        "evidence": {
+          "steps": null,
+          "incline": null,
+          "surface": null,
+          "smoothness": null,
+          "kerb": null,
+          "widthMeters": null,
+          "access": null,
+          "crossing": null,
+          "entrance": null
+        },
+        "providerEvidence": null,
+        "u": 1,
+        "m": 1,
+        "x": null,
+        "wheelchairStatus": "unknown"
+      }
+    ],
+    "missingSegments": [
+      {
+        "geometry": [
+          [
+            1,
+            1
+          ],
+          [
+            1.0000666666666667,
+            1
+          ],
+          [
+            1.0001333333333333,
+            1
+          ],
+          [
+            1.0002,
+            1
+          ]
+        ],
+        "startIndex": 0,
+        "endIndex": 1,
+        "distanceMeters": 22.235628936843128,
+        "nearbyOsmWayIds": [],
+        "status": "investigation_candidate"
+      }
+    ],
+    "unknownRatio": 1,
+    "geometryLengthMeters": 22.235628936843128,
+    "wheelchairStatus": "unknown",
+    "costBasis": {
+      "u": 1,
+      "m": 1,
+      "x": 0,
+      "xUnknownRatio": 1
+    }
+  }
+}

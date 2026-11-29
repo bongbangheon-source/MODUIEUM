@@ -1,0 +1,13 @@
+{
+  "stage": 3,
+  "completed": 170,
+  "attempts": 52,
+  "stopReason": "plateau after 50 accepted candidates in stage 3",
+  "bestTraining": [
+    "[0,0,0,0,100,1,0.5]",
+    "[0,0,0,0,150,1,0.5]",
+    "[0,0,0,0,50,1,1]",
+    "[0,0,0,0,50,3,0.5]",
+    "[0,0,0,0.1,20,3,0.5]"
+  ]
+}

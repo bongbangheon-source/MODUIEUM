@@ -1,0 +1,1111 @@
+{
+  "scope": "fixed KST time, same archived OSM graph and provider files, live official notices disabled in both baselines",
+  "fixedTime": "2026-11-29T19:10:55.453Z",
+  "summary": {
+    "ae": {
+      "requests": 5,
+      "before": 5,
+      "after": 5,
+      "gradeA": 1,
+      "gradeB": 4,
+      "preservedPrimary": 5,
+      "totalPreviouslyValid": 5,
+      "multipleAdmittedEndpoints": 0,
+      "originSnapPass": 5,
+      "destinationSnapPass": 1
+    },
+    "service": {
+      "requests": 34,
+      "before": 4,
+      "after": 4,
+      "gradeA": 4,
+      "gradeB": 0,
+      "preservedPrimary": 4,
+      "totalPreviouslyValid": 4,
+      "multipleAdmittedEndpoints": 0,
+      "originSnapPass": 11,
+      "destinationSnapPass": 17
+    }
+  },
+  "timing": {
+    "before": {
+      "n": 44,
+      "median": 2.4934000000002925,
+      "p95": 279.7574999999997
+    },
+    "after": {
+      "n": 44,
+      "median": 3.369300000000294,
+      "p95": 476.27050000000054
+    }
+  },
+  "knownViolationsReturned": 0,
+  "entranceBlockedODs": 26,
+  "blockedOnlySchedule": 16,
+  "blockedOnlyAccessibility": 3,
+  "both": 7,
+  "clearedArchivedFailureIds": [],
+  "ae": [
+    {
+      "id": "A",
+      "before": [
+        {
+          "id": "valhalla-5dc71eea06defe4fe614dbd8",
+          "grade": "A",
+          "rank": 1,
+          "score": 40,
+          "distance": 561,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "valhalla-2a346d486df5abbde46bf560",
+          "grade": "A",
+          "rank": 2,
+          "score": 40,
+          "distance": 573,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "phase55:123432894:27-1436636965:0-1432487591:1-1436636963:0-1436636963:1-1436636963:2-1436636963:3-1436636963:4-1182081724:4-1182081724:3-1182081724:2-1182081723:4-1182081723:5-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0-1358559636:1-1358559633:0-1358559633:1-1358559633:2-1382189535:1-1382189535:0-1499250110:0-1499250110:1-1471868180:0-1471868180:1-1471868180:2-1471868180:3-1471868180:4-1471868180:5-1471868182:1-1471868182:0-1471868181:1-1471868181:0-1492976154:0-1492976154:1-1358559637:0-1358559637:1-1358559637:2-1358559637:3-1358559637:4-1358559637:5-1436159563:0-1436159562:0",
+          "grade": "A",
+          "rank": 3,
+          "score": 33.4,
+          "distance": 595.981339,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": null
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "after": [
+        {
+          "id": "valhalla-5dc71eea06defe4fe614dbd8",
+          "grade": "A",
+          "rank": 1,
+          "score": 40,
+          "distance": 561,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null,
+              "entranceId": "5799952872",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            }
+          }
+        },
+        {
+          "id": "valhalla-2a346d486df5abbde46bf560",
+          "grade": "A",
+          "rank": 2,
+          "score": 40,
+          "distance": 573,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null,
+              "entranceId": "5799952872",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            }
+          }
+        },
+        {
+          "id": "phase55:123432894:27-1436636965:0-1432487591:1-1436636963:0-1436636963:1-1436636963:2-1436636963:3-1436636963:4-1182081724:4-1182081724:3-1182081724:2-1182081723:4-1182081723:5-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0-1358559636:1-1358559633:0-1358559633:1-1358559633:2-1382189535:1-1382189535:0-1499250110:0-1499250110:1-1471868180:0-1471868180:1-1471868180:2-1471868180:3-1471868180:4-1471868180:5-1471868182:1-1471868182:0-1471868181:1-1471868181:0-1492976154:0-1492976154:1-1358559637:0-1358559637:1-1358559637:2-1358559637:3-1358559637:4-1358559637:5-1436159563:0-1436159562:0",
+          "grade": "A",
+          "rank": 3,
+          "score": 33.4,
+          "distance": 595.981339,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": null,
+              "entranceId": "5799952872",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "before": [
+        {
+          "id": "valhalla-2aa08f33ad4617803d2a7ca4",
+          "grade": "B",
+          "rank": 1,
+          "score": 31.5,
+          "distance": 833.943,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            },
+            "destination": {
+              "status": "disconnected",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9456142,
+                37.5568458
+              ],
+              "providerSnappedPoint": [
+                126.945615,
+                37.556837
+              ],
+              "connectedGraphNodeId": null,
+              "entranceToSnapMeters": 0.9810545296204864,
+              "documentedOuterWidth": {
+                "meters": 2.47,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404904818",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "valhalla-00c9d09992c9f4083fbda60b",
+          "grade": "B",
+          "rank": 2,
+          "score": 29.9,
+          "distance": 919.943,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            },
+            "destination": {
+              "status": "disconnected",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9456142,
+                37.5568458
+              ],
+              "providerSnappedPoint": [
+                126.945615,
+                37.556837
+              ],
+              "connectedGraphNodeId": null,
+              "entranceToSnapMeters": 0.9810545296204864,
+              "documentedOuterWidth": {
+                "meters": 2.47,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404904818",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "after": [
+        {
+          "id": "valhalla-2aa08f33ad4617803d2a7ca4",
+          "grade": "B",
+          "rank": 1,
+          "score": 31.5,
+          "distance": 833.943,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "disconnected",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9456142,
+                37.5568458
+              ],
+              "providerSnappedPoint": [
+                126.945615,
+                37.556837
+              ],
+              "connectedGraphNodeId": null,
+              "entranceToSnapMeters": 0.9810545296204864,
+              "documentedOuterWidth": {
+                "meters": 2.47,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404904818",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404904818",
+              "alternativeEntrance": false
+            }
+          }
+        },
+        {
+          "id": "valhalla-00c9d09992c9f4083fbda60b",
+          "grade": "B",
+          "rank": 2,
+          "score": 29.9,
+          "distance": 919.943,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "disconnected",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9456142,
+                37.5568458
+              ],
+              "providerSnappedPoint": [
+                126.945615,
+                37.556837
+              ],
+              "connectedGraphNodeId": null,
+              "entranceToSnapMeters": 0.9810545296204864,
+              "documentedOuterWidth": {
+                "meters": 2.47,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404904818",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404904818",
+              "alternativeEntrance": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "before": [
+        {
+          "id": "valhalla-0ac636e1059df320a1ccc460",
+          "grade": "B",
+          "rank": 1,
+          "score": 31.5,
+          "distance": 615,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            },
+            "destination": {
+              "status": "unknown",
+              "representativePoint": [
+                126.937925314256,
+                37.5516352233547
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": [
+                126.937931,
+                37.551676
+              ],
+              "connectedGraphNodeId": null,
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": null
+            }
+          }
+        },
+        {
+          "id": "valhalla-97fcdada6a21658aa5d43a50",
+          "grade": "B",
+          "rank": 2,
+          "score": 31,
+          "distance": 638,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            },
+            "destination": {
+              "status": "unknown",
+              "representativePoint": [
+                126.937925314256,
+                37.5516352233547
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": [
+                126.937931,
+                37.551676
+              ],
+              "connectedGraphNodeId": null,
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": null
+            }
+          }
+        }
+      ],
+      "after": [
+        {
+          "id": "valhalla-0ac636e1059df320a1ccc460",
+          "grade": "B",
+          "rank": 1,
+          "score": 31.5,
+          "distance": 615,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "unknown",
+              "representativePoint": [
+                126.937925314256,
+                37.5516352233547
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": [
+                126.937931,
+                37.551676
+              ],
+              "connectedGraphNodeId": null,
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": null,
+              "entranceId": null,
+              "alternativeEntrance": false
+            }
+          }
+        },
+        {
+          "id": "valhalla-97fcdada6a21658aa5d43a50",
+          "grade": "B",
+          "rank": 2,
+          "score": 31,
+          "distance": 638,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": [
+                126.937006,
+                37.555588
+              ],
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": 0.02392238133999246,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "unknown",
+              "representativePoint": [
+                126.937925314256,
+                37.5516352233547
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": [
+                126.937931,
+                37.551676
+              ],
+              "connectedGraphNodeId": null,
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": null,
+              "entranceId": null,
+              "alternativeEntrance": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "before": [
+        {
+          "id": "valhalla-59bc5a4d9d52463c08934dfa",
+          "grade": "B",
+          "rank": 1,
+          "score": 31.5,
+          "distance": 1113,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null
+            },
+            "destination": {
+              "status": "unknown",
+              "representativePoint": [
+                126.937925314256,
+                37.5516352233547
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": [
+                126.937931,
+                37.551676
+              ],
+              "connectedGraphNodeId": null,
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": null
+            }
+          }
+        }
+      ],
+      "after": [
+        {
+          "id": "valhalla-59bc5a4d9d52463c08934dfa",
+          "grade": "B",
+          "rank": 1,
+          "score": 31.5,
+          "distance": 1113,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null,
+              "entranceId": "5799952872",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "unknown",
+              "representativePoint": [
+                126.937925314256,
+                37.5516352233547
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": [
+                126.937931,
+                37.551676
+              ],
+              "connectedGraphNodeId": null,
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": null,
+              "entranceId": null,
+              "alternativeEntrance": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "before": [
+        {
+          "id": "valhalla-977e54bd914fbd5c04741108",
+          "grade": "B",
+          "rank": 1,
+          "score": 31.5,
+          "distance": 1145.943,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null
+            },
+            "destination": {
+              "status": "disconnected",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9456142,
+                37.5568458
+              ],
+              "providerSnappedPoint": [
+                126.945615,
+                37.556837
+              ],
+              "connectedGraphNodeId": null,
+              "entranceToSnapMeters": 0.9810545296204864,
+              "documentedOuterWidth": {
+                "meters": 2.47,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404904818",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "valhalla-2c51efb73d5f7891dc3e0c7f",
+          "grade": "B",
+          "rank": 2,
+          "score": 31,
+          "distance": 1184.943,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null
+            },
+            "destination": {
+              "status": "disconnected",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9456142,
+                37.5568458
+              ],
+              "providerSnappedPoint": [
+                126.945615,
+                37.556837
+              ],
+              "connectedGraphNodeId": null,
+              "entranceToSnapMeters": 0.9810545296204864,
+              "documentedOuterWidth": {
+                "meters": 2.47,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404904818",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "after": [
+        {
+          "id": "valhalla-977e54bd914fbd5c04741108",
+          "grade": "B",
+          "rank": 1,
+          "score": 31.5,
+          "distance": 1145.943,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null,
+              "entranceId": "5799952872",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "disconnected",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9456142,
+                37.5568458
+              ],
+              "providerSnappedPoint": [
+                126.945615,
+                37.556837
+              ],
+              "connectedGraphNodeId": null,
+              "entranceToSnapMeters": 0.9810545296204864,
+              "documentedOuterWidth": {
+                "meters": 2.47,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404904818",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404904818",
+              "alternativeEntrance": false
+            }
+          }
+        },
+        {
+          "id": "valhalla-2c51efb73d5f7891dc3e0c7f",
+          "grade": "B",
+          "rank": 2,
+          "score": 31,
+          "distance": 1184.943,
+          "unknownDistanceRatio": 1,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null,
+              "entranceId": "5799952872",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "disconnected",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9456142,
+                37.5568458
+              ],
+              "providerSnappedPoint": [
+                126.945615,
+                37.556837
+              ],
+              "connectedGraphNodeId": null,
+              "entranceToSnapMeters": 0.9810545296204864,
+              "documentedOuterWidth": {
+                "meters": 2.47,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404904818",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404904818",
+              "alternativeEntrance": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

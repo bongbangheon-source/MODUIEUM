@@ -1,0 +1,51 @@
+{
+  "source": "phase7/live/provider_calls.json",
+  "liveReplay": {
+    "calls": 10,
+    "successful": 10,
+    "geometry": 20,
+    "phase8LiveCalls": 0
+  },
+  "mock": {
+    "rateLimit": "rate_limited",
+    "cooldownApplied": true,
+    "cooldownMs": 30000,
+    "upstream429Calls": 1,
+    "auth": "auth_error",
+    "timeout": "timeout",
+    "otherProvider": "ok"
+  },
+  "policy": {
+    "publicDemoMaximumConcurrent": 1,
+    "publicDemoMinimumIntervalMs": 1100,
+    "successCacheMs": 30000,
+    "defaultTimeoutMs": 4500,
+    "rateLimitFallbackMs": 30000,
+    "maxRetryAfterMs": 120000,
+    "retriesDefault": 0
+  },
+  "analytics": {
+    "publicLoadTest": false,
+    "fieldEvidence": false
+  },
+  "operations": [
+    {
+      "approach": "self_hosted_valhalla",
+      "cost": "own tile build, compute and storage",
+      "freshness": "controlled extracts and update process",
+      "dependency": "operator responsible for availability"
+    },
+    {
+      "approach": "managed_provider",
+      "cost": "contract and quota dependent",
+      "freshness": "provider releases",
+      "dependency": "service limits and credential availability"
+    },
+    {
+      "approach": "local_plus_external",
+      "cost": "local data maintenance, capped external use",
+      "freshness": "separate OSM and provider vintages",
+      "dependency": "local candidate survives provider outages"
+    }
+  ]
+}

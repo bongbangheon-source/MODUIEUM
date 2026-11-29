@@ -1,0 +1,1451 @@
+{
+  "summary": {
+    "requests": 11,
+    "withCandidates": 6,
+    "complete": 2,
+    "approachOnly": 2,
+    "endpointUnverified": 2,
+    "facilityEntryVerified": 0
+  },
+  "timing": {
+    "n": 11,
+    "medianMs": 178.97050000000309,
+    "p95Ms": 884.8998999999967
+  },
+  "rows": [
+    {
+      "id": "outdoor_to_outdoor",
+      "requestCount": 1,
+      "states": [
+        "complete_connected"
+      ],
+      "elapsedMs": [
+        136.8614000000016
+      ],
+      "routes": [
+        {
+          "id": "phase55:1182081724:4-1182081724:3-1182081724:2-1182081723:4-1182081723:5-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0",
+          "meters": 138.793535,
+          "estimatedSeconds": 174,
+          "grade": "A",
+          "score": 39.8,
+          "rank": 1,
+          "unknownRatio": 1,
+          "scope": {
+            "status": "complete_connected",
+            "originType": "OUTDOOR_POINT",
+            "destinationType": "OUTDOOR_POINT",
+            "facilityEntryVerified": false,
+            "originAccess": "connected",
+            "destinationEntry": "not_requested",
+            "outdoor": {
+              "meters": 138.793535,
+              "estimatedSeconds": 174,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access",
+                "wheelchair",
+                "steps",
+                "surface"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573805503",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "requestedToGraphMeters": 0
+            }
+          }
+        },
+        {
+          "id": "phase55:1179640217:1-1182081726:0-1182081726:1-1182081726:2-1182081726:3-1182081726:4-1182081721:10-1182081721:11-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0",
+          "meters": 143.078338,
+          "estimatedSeconds": 179,
+          "grade": "A",
+          "score": 39.2,
+          "rank": 2,
+          "unknownRatio": 1,
+          "scope": {
+            "status": "complete_connected",
+            "originType": "OUTDOOR_POINT",
+            "destinationType": "OUTDOOR_POINT",
+            "facilityEntryVerified": false,
+            "originAccess": "connected",
+            "destinationEntry": "not_requested",
+            "outdoor": {
+              "meters": 143.078338,
+              "estimatedSeconds": 179,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access",
+                "wheelchair",
+                "steps",
+                "surface"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573805503",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "requestedToGraphMeters": 0
+            }
+          }
+        },
+        {
+          "id": "phase55:1182081724:4-1182081724:3-1182081724:2-1182081724:1-1182081724:0-1499253023:0-1434541121:0-1434541121:1-1436624982:1-1436624982:0-1436624981:0-475582066:0-1358559641:1-1358559632:0-1358559632:1-1358559632:2-1358559632:3-1358559632:4",
+          "meters": 154.43473499999996,
+          "estimatedSeconds": 194,
+          "grade": "A",
+          "score": 37.2,
+          "rank": 3,
+          "unknownRatio": 1,
+          "scope": {
+            "status": "complete_connected",
+            "originType": "OUTDOOR_POINT",
+            "destinationType": "OUTDOOR_POINT",
+            "facilityEntryVerified": false,
+            "originAccess": "connected",
+            "destinationEntry": "not_requested",
+            "outdoor": {
+              "meters": 154.43473499999996,
+              "estimatedSeconds": 194,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access",
+                "wheelchair",
+                "steps",
+                "surface"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573805503",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "requestedToGraphMeters": 0
+            }
+          }
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9370048,
+          37.5590675
+        ],
+        "type": "OUTDOOR_POINT"
+      }
+    },
+    {
+      "id": "sidewalk_to_cafe",
+      "requestCount": 1,
+      "states": [
+        "approach_only"
+      ],
+      "elapsedMs": [
+        191.72060000000056
+      ],
+      "routes": [
+        {
+          "id": "phase55:1436636963:4-1436636963:3-1436636963:2-1436636963:1-1436636963:0-1432487591:1-1436636965:0-123432894:26-123432894:25-123432894:24-123432894:23-123432894:22-123432894:21-123432894:20-123432894:19-123432894:18-123432894:17-123432894:16-123432894:15-123432894:14-123432894:13-1432749012:0-1432749009:0-1382174601:6-1356624341:0-1446200734:0-1444557739:2",
+          "meters": 396.97215499999993,
+          "estimatedSeconds": 497,
+          "grade": "B",
+          "score": 32.4,
+          "rank": 1,
+          "unknownRatio": 1,
+          "scope": {
+            "status": "approach_only",
+            "originType": "OUTDOOR_POINT",
+            "destinationType": "PLACE_APPROACH",
+            "facilityEntryVerified": false,
+            "originAccess": "connected",
+            "destinationEntry": "unverified",
+            "outdoor": {
+              "meters": 396.97215499999993,
+              "estimatedSeconds": 497,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access",
+                "wheelchair",
+                "steps",
+                "surface"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9381472,
+                37.5632945
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13754452393",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9380979,
+                37.5633045
+              ],
+              "requestedToGraphMeters": 4.485421421177308
+            }
+          }
+        },
+        {
+          "id": "phase55:1436636963:4-1436636963:3-1436636963:2-1436636963:1-1436636963:0-1432487591:1-1432487591:0-1443390481:0-1356777128:0-1356777128:1-1356777128:2-1356777128:3-1356777128:4-1356777128:5-1356777128:6-1356624346:1-1452267095:0-1432482834:0-1382174601:0-1382174601:1-1382174601:2-1382174601:3-1382174601:4-1382174601:5-1382174601:6-1356624341:0-1446200734:0-1444557739:2",
+          "meters": 375.106306,
+          "estimatedSeconds": 469,
+          "grade": "B",
+          "score": 32.2,
+          "rank": 2,
+          "unknownRatio": 1,
+          "scope": {
+            "status": "approach_only",
+            "originType": "OUTDOOR_POINT",
+            "destinationType": "PLACE_APPROACH",
+            "facilityEntryVerified": false,
+            "originAccess": "connected",
+            "destinationEntry": "unverified",
+            "outdoor": {
+              "meters": 375.106306,
+              "estimatedSeconds": 469,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access",
+                "wheelchair",
+                "steps",
+                "surface"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9381472,
+                37.5632945
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13754452393",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9380979,
+                37.5633045
+              ],
+              "requestedToGraphMeters": 4.485421421177308
+            }
+          }
+        },
+        {
+          "id": "phase55:1436636963:4-1436636963:3-1436636963:2-1436636963:1-1436636963:0-1432487591:1-1436636965:0-123432894:26-123432894:25-123432894:24-123432894:23-123432894:22-123432894:21-123432894:20-123432894:19-123432894:18-123432894:17-123432894:16-123432894:15-123432894:14-123432894:13-1432749012:0-1432749009:0-1382174601:6-1359826170:2-1359826170:1-1368560379:1",
+          "meters": 404.7730219999999,
+          "estimatedSeconds": 506,
+          "grade": "B",
+          "score": 32.1,
+          "rank": 3,
+          "unknownRatio": 1,
+          "scope": {
+            "status": "approach_only",
+            "originType": "OUTDOOR_POINT",
+            "destinationType": "PLACE_APPROACH",
+            "facilityEntryVerified": false,
+            "originAccess": "connected",
+            "destinationEntry": "unverified",
+            "outdoor": {
+              "meters": 404.7730219999999,
+              "estimatedSeconds": 506,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access",
+                "wheelchair",
+                "steps",
+                "surface"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9381472,
+                37.5632945
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13254600232",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9381215,
+                37.5633775
+              ],
+              "requestedToGraphMeters": 9.503122960556553
+            }
+          }
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9381472,
+          37.5632945
+        ],
+        "type": "PLACE_APPROACH"
+      }
+    },
+    {
+      "id": "cafe_to_station",
+      "requestCount": 1,
+      "states": [
+        "endpoint_unverified"
+      ],
+      "elapsedMs": [
+        249.5601999999999
+      ],
+      "routes": [
+        {
+          "id": "phase55:1444557739:2-1446200734:0-1356624341:0-1382174601:6-1382174601:5-1382174601:4-1382174601:3-1382174601:2-1382174601:1-1382174601:0-1432482834:0-1452267095:0-1356624346:1-1356777128:6-1356777128:5-1356777128:4-1356777128:3-1356777128:2-1356777128:1-1356777128:0-1443390481:0-1432487591:0-1432487591:1-1436636963:0-1436636963:1-1436636963:2-1436636963:3-1436636963:4-1182081724:4-1182081724:3-1182081724:2-1182081723:4-1182081723:5-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0-1358559636:1-1358559633:0-1358559633:1-1358559633:2-1382189535:1-1382189535:0-1499250110:0-1499250110:1-1471868180:0-1471868180:1-1471868180:2-1471868180:3-1471868180:4-1471868180:5-1471868182:1-1471868182:0-1471868181:1-1471868181:0-1492976154:0-1492976154:1-1358559637:0-1358559637:1-1358559637:2-1358559637:3-1358559637:4-1358559637:5-1436159563:0-1436159562:0",
+          "meters": 907.7661520000001,
+          "estimatedSeconds": 1135,
+          "grade": "B",
+          "score": 29.1,
+          "rank": 1,
+          "unknownRatio": 1,
+          "scope": {
+            "status": "endpoint_unverified",
+            "originType": "PLACE_APPROACH",
+            "destinationType": "TRANSIT_ACCESS",
+            "facilityEntryVerified": false,
+            "originAccess": "unverified",
+            "destinationEntry": "unverified",
+            "outdoor": {
+              "meters": 907.7661520000001,
+              "estimatedSeconds": 1135,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access",
+                "wheelchair",
+                "steps",
+                "surface"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9381472,
+                37.5632945
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13754452393",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9380979,
+                37.5633045
+              ],
+              "requestedToGraphMeters": 4.485421421177308
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            }
+          }
+        },
+        {
+          "id": "phase55:1368560379:1-1359826170:1-1359826170:2-1382174601:6-1382174601:5-1382174601:4-1382174601:3-1382174601:2-1382174601:1-1382174601:0-1432482834:0-1452267095:0-1356624346:1-1356777128:6-1356777128:5-1356777128:4-1356777128:3-1356777128:2-1356777128:1-1356777128:0-1443390481:0-1432487591:0-1432487591:1-1436636963:0-1436636963:1-1436636963:2-1436636963:3-1436636963:4-1179640217:1-1182081726:0-1182081726:1-1182081726:2-1182081726:3-1182081726:4-1182081721:10-1182081721:11-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0-1358559636:1-1358559633:0-1358559633:1-1358559633:2-1382189535:1-1382189535:0-1499250110:0-1499250110:1-1471868180:0-1471868180:1-1471868180:2-1471868180:3-1471868180:4-1471868180:5-1471868182:1-1471868182:0-1471868181:1-1471868181:0-1492976154:0-1492976154:1-1358559637:0-1358559637:1-1358559637:2-1358559637:3-1358559637:4-1358559637:5-1436159563:0-1436159562:0",
+          "meters": 919.8518220000002,
+          "estimatedSeconds": 1150,
+          "grade": "B",
+          "score": 28.9,
+          "rank": 2,
+          "unknownRatio": 1,
+          "scope": {
+            "status": "endpoint_unverified",
+            "originType": "PLACE_APPROACH",
+            "destinationType": "TRANSIT_ACCESS",
+            "facilityEntryVerified": false,
+            "originAccess": "unverified",
+            "destinationEntry": "unverified",
+            "outdoor": {
+              "meters": 919.8518220000002,
+              "estimatedSeconds": 1150,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access",
+                "wheelchair",
+                "steps",
+                "surface"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9381472,
+                37.5632945
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13254600232",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9381215,
+                37.5633775
+              ],
+              "requestedToGraphMeters": 9.503122960556553
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            }
+          }
+        },
+        {
+          "id": "phase55:1444557739:2-1446200734:0-1356624341:0-1382174601:6-1382174601:5-1382174601:4-1382174601:3-1382174601:2-1382174601:1-1382174601:0-1432482834:0-1452267095:0-1356624346:1-1356777128:6-1356777128:5-1356777128:4-1356777128:3-1356777128:2-1356777128:1-1356777128:0-1443390481:0-1179640215:5-1179640215:4-1179640215:3-1179640215:2-1179640215:1-1179640215:0-1359824959:0-1359824960:0-1359824960:1-1179640217:0-1182081726:0-1182081726:1-1182081726:2-1182081726:3-1182081726:4-1182081721:10-1182081721:11-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0-1358559636:1-1358559633:0-1358559633:1-1358559633:2-1382189535:1-1382189535:0-1499250110:0-1499250110:1-1471868180:0-1471868180:1-1471868180:2-1471868180:3-1471868180:4-1471868180:5-1471868182:1-1471868182:0-1471868181:1-1471868181:0-1492976154:0-1492976154:1-1358559637:0-1358559637:1-1358559637:2-1358559637:3-1358559637:4-1358559637:5-1436159563:0-1436159562:0",
+          "meters": 921.3220540000003,
+          "estimatedSeconds": 1152,
+          "grade": "B",
+          "score": 28.9,
+          "rank": 3,
+          "unknownRatio": 1,
+          "scope": {
+            "status": "endpoint_unverified",
+            "originType": "PLACE_APPROACH",
+            "destinationType": "TRANSIT_ACCESS",
+            "facilityEntryVerified": false,
+            "originAccess": "unverified",
+            "destinationEntry": "unverified",
+            "outdoor": {
+              "meters": 921.3220540000003,
+              "estimatedSeconds": 1152,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access",
+                "wheelchair",
+                "steps",
+                "surface"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9381472,
+                37.5632945
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13754452393",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9380979,
+                37.5633045
+              ],
+              "requestedToGraphMeters": 4.485421421177308
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            }
+          }
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "origin": {
+        "position": [
+          126.9381472,
+          37.5632945
+        ],
+        "type": "PLACE_APPROACH"
+      },
+      "destination": {
+        "position": [
+          126.9370061,
+          37.5555878
+        ],
+        "placeId": "phase7:sinchon",
+        "entranceId": "3404915395"
+      }
+    },
+    {
+      "id": "closed_building_surroundings",
+      "requestCount": 1,
+      "states": [
+        "no_route"
+      ],
+      "elapsedMs": [
+        884.8998999999967
+      ],
+      "routes": [],
+      "reasons": [
+        "보행망에서 계단 또는 통행 제한을 제외한 경로를 찾지 못했습니다."
+      ],
+      "failureCodes": [
+        [
+          "VERIFIED_ACCESSIBILITY_BLOCK",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9351978,
+          37.5621651
+        ],
+        "type": "PLACE_APPROACH"
+      }
+    },
+    {
+      "id": "closed_entrance_strict",
+      "requestCount": 1,
+      "states": [
+        "blocked"
+      ],
+      "elapsedMs": [
+        26.745100000000093
+      ],
+      "routes": [],
+      "reasons": [
+        "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+      ],
+      "failureCodes": [
+        [
+          "REQUEST_RESTRICTION"
+        ]
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9351978,
+          37.5621651
+        ],
+        "entranceId": "4631204190"
+      }
+    },
+    {
+      "id": "closed_entrance_approach",
+      "requestCount": 1,
+      "states": [
+        "blocked"
+      ],
+      "elapsedMs": [
+        853.0428000000029
+      ],
+      "routes": [],
+      "reasons": [
+        "보행망에서 계단 또는 통행 제한을 제외한 경로를 찾지 못했습니다."
+      ],
+      "failureCodes": [
+        [
+          "REQUEST_RESTRICTION",
+          "VERIFIED_ACCESSIBILITY_BLOCK",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9351978,
+          37.5621651
+        ],
+        "entranceId": "4631204190"
+      }
+    },
+    {
+      "id": "indoor_specific_floor",
+      "requestCount": 1,
+      "states": [
+        "no_route"
+      ],
+      "elapsedMs": [
+        694.5041000000056
+      ],
+      "routes": [],
+      "reasons": [
+        "현재 보행망에서 두 접속점 사이의 연결이 확인되지 않았습니다."
+      ],
+      "failureCodes": [
+        [
+          "GRAPH_COMPONENT_DISCONNECTED",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "id": "13227209317",
+        "position": [
+          126.9348662,
+          37.5637789
+        ],
+        "entranceId": "13227209317",
+        "placeId": "phase8:science-b1",
+        "type": "INDOOR_DESTINATION"
+      }
+    },
+    {
+      "id": "wheelchair_blocked_entrance",
+      "requestCount": 1,
+      "states": [
+        "blocked"
+      ],
+      "elapsedMs": [
+        27.3946999999971
+      ],
+      "routes": [],
+      "reasons": [
+        "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+      ],
+      "failureCodes": [
+        [
+          "VERIFIED_ACCESSIBILITY_BLOCK",
+          "ENTRANCE_STATUS_UNKNOWN"
+        ]
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9364458,
+          37.5554764
+        ],
+        "entranceId": "3404915393"
+      }
+    },
+    {
+      "id": "wheelchair_blocked_entrance_approach",
+      "requestCount": 1,
+      "states": [
+        "approach_only"
+      ],
+      "elapsedMs": [
+        178.97050000000309
+      ],
+      "routes": [
+        {
+          "id": "phase55:1182081724:4-1182081724:3-1182081724:2-1182081724:1-1182081724:0-1499253023:0-1434541121:0-1434541121:1-1436624982:1-1436624982:0-1436624981:0-475582066:0-1358559641:1-1358559641:0-1358559634:0-1358559634:1-1499249188:0-1382189534:0-1382189533:0-1436627686:0-1436627686:1-1382189531:1-1382189531:0-1382189537:0-1382189537:1-1382189530:9-1382189530:8-1382189530:7-1382189530:6-1382189530:5-1382189530:4-1382189530:3-1382189530:2-1382189530:1-1382189530:0-1436163433:0-1436163435:0-1436163443:0-1436163443:1-1436163443:2-1436163443:3-1436163443:4-1436163443:5-1436163443:6-1436163443:7-1436163443:8-1436163443:9",
+          "meters": 560.0501839999997,
+          "estimatedSeconds": 701,
+          "grade": "B",
+          "score": 28.8,
+          "rank": 1,
+          "unknownRatio": 1,
+          "scope": {
+            "status": "approach_only",
+            "originType": "OUTDOOR_POINT",
+            "destinationType": "FACILITY_ENTRANCE",
+            "facilityEntryVerified": false,
+            "originAccess": "connected",
+            "destinationEntry": "restricted",
+            "outdoor": {
+              "meters": 560.0501839999997,
+              "estimatedSeconds": 701,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access",
+                "wheelchair",
+                "steps",
+                "surface"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9364458,
+                37.5554764
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13200578570",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9364675,
+                37.5554432
+              ],
+              "requestedToGraphMeters": 4.157837073880935
+            }
+          }
+        },
+        {
+          "id": "phase55:1182081724:4-1182081724:3-1182081724:2-1182081723:4-1182081723:5-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0-1358559636:1-1358559633:0-1358559633:1-1358559633:2-1382189535:1-1382189535:0-1499250110:0-1499250110:1-1471868180:0-1471868180:1-1471868180:2-1471868180:3-1471868180:4-1471868180:5-1471868182:1-1471868182:0-1471868181:1-1471868181:0-1492976154:0-1492976154:1-1358559637:0-1358559637:1-1358559637:2-1358559637:3-1358559637:4-1358559637:5-1436159558:0-1436163432:0-1436163432:1-1436163436:0-1436163443:0-1436163443:1-1436163443:2-1436163443:3-1436163443:4-1436163443:5-1436163443:6-1436163443:7-1436163443:8-1436163443:9",
+          "meters": 572.5577759999999,
+          "estimatedSeconds": 716,
+          "grade": "B",
+          "score": 28.6,
+          "rank": 2,
+          "unknownRatio": 1,
+          "scope": {
+            "status": "approach_only",
+            "originType": "OUTDOOR_POINT",
+            "destinationType": "FACILITY_ENTRANCE",
+            "facilityEntryVerified": false,
+            "originAccess": "connected",
+            "destinationEntry": "restricted",
+            "outdoor": {
+              "meters": 572.5577759999999,
+              "estimatedSeconds": 716,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access",
+                "wheelchair",
+                "steps",
+                "surface"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9364458,
+                37.5554764
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13200578570",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9364675,
+                37.5554432
+              ],
+              "requestedToGraphMeters": 4.157837073880935
+            }
+          }
+        },
+        {
+          "id": "phase55:1179640217:1-1182081726:0-1182081726:1-1182081726:2-1182081726:3-1182081726:4-1182081721:10-1182081721:11-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0-1358559636:1-1358559633:0-1358559633:1-1358559633:2-1382189535:1-1382189535:0-1499250110:0-1499250110:1-1471868180:0-1471868180:1-1471868180:2-1471868180:3-1471868180:4-1471868180:5-1471868182:1-1471868182:0-1471868181:1-1471868181:0-1492976154:0-1492976154:1-1358559637:0-1358559637:1-1358559637:2-1358559637:3-1358559637:4-1358559637:5-1436159558:0-1436163432:0-1436163432:1-1436163436:0-1436163443:0-1436163443:1-1436163443:2-1436163443:3-1436163443:4-1436163443:5-1436163443:6-1436163443:7-1436163443:8-1436163443:9-1436163443:10",
+          "meters": 579.5072329999999,
+          "estimatedSeconds": 725,
+          "grade": "B",
+          "score": 28.4,
+          "rank": 3,
+          "unknownRatio": 1,
+          "scope": {
+            "status": "approach_only",
+            "originType": "OUTDOOR_POINT",
+            "destinationType": "FACILITY_ENTRANCE",
+            "facilityEntryVerified": false,
+            "originAccess": "connected",
+            "destinationEntry": "restricted",
+            "outdoor": {
+              "meters": 579.5072329999999,
+              "estimatedSeconds": 725,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access",
+                "wheelchair",
+                "steps",
+                "surface"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9364458,
+                37.5554764
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13200578557",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9364384,
+                37.5554495
+              ],
+              "requestedToGraphMeters": 3.061451677016082
+            }
+          }
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        [
+          "VERIFIED_ACCESSIBILITY_BLOCK"
+        ]
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9364458,
+          37.5554764
+        ],
+        "entranceId": "3404915393"
+      }
+    },
+    {
+      "id": "unverified_point",
+      "requestCount": 1,
+      "states": [
+        "endpoint_unverified"
+      ],
+      "elapsedMs": [
+        135.72449999999662
+      ],
+      "routes": [
+        {
+          "id": "phase55:1182081724:3-1182081724:2-1182081723:4-1182081723:5-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0",
+          "meters": 133.93871900000002,
+          "estimatedSeconds": 168,
+          "grade": "B",
+          "score": 30.7,
+          "rank": 1,
+          "unknownRatio": 1,
+          "scope": {
+            "status": "endpoint_unverified",
+            "originType": "OUTDOOR_POINT",
+            "destinationType": "OUTDOOR_POINT",
+            "facilityEntryVerified": false,
+            "originAccess": "unverified",
+            "destinationEntry": "not_requested",
+            "outdoor": {
+              "meters": 133.93871900000002,
+              "estimatedSeconds": 168,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access",
+                "wheelchair",
+                "steps",
+                "surface"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9370065,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420188",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369739,
+                37.560207
+              ],
+              "requestedToGraphMeters": 5.645296431014165
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573805503",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "requestedToGraphMeters": 0
+            }
+          }
+        },
+        {
+          "id": "phase55:1182081726:0-1182081726:1-1182081726:2-1182081726:3-1182081726:4-1182081721:10-1182081721:11-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0",
+          "meters": 134.841798,
+          "estimatedSeconds": 169,
+          "grade": "B",
+          "score": 30.5,
+          "rank": 2,
+          "unknownRatio": 1,
+          "scope": {
+            "status": "endpoint_unverified",
+            "originType": "OUTDOOR_POINT",
+            "destinationType": "OUTDOOR_POINT",
+            "facilityEntryVerified": false,
+            "originAccess": "unverified",
+            "destinationEntry": "not_requested",
+            "outdoor": {
+              "meters": 134.841798,
+              "estimatedSeconds": 169,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access",
+                "wheelchair",
+                "steps",
+                "surface"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9370065,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420190",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370647,
+                37.5602491
+              ],
+              "requestedToGraphMeters": 5.133167210228999
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573805503",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "requestedToGraphMeters": 0
+            }
+          }
+        },
+        {
+          "id": "phase55:1182081726:0-1182081726:1-1182081726:2-1182081726:3-1182081726:4-1182081721:9-1182081721:8-1421971222:0-1421971220:0-1421971220:1-1421971221:0-382846515:0-1358559636:0",
+          "meters": 155.583233,
+          "estimatedSeconds": 195,
+          "grade": "B",
+          "score": 28.3,
+          "rank": 3,
+          "unknownRatio": 1,
+          "scope": {
+            "status": "endpoint_unverified",
+            "originType": "OUTDOOR_POINT",
+            "destinationType": "OUTDOOR_POINT",
+            "facilityEntryVerified": false,
+            "originAccess": "unverified",
+            "destinationEntry": "not_requested",
+            "outdoor": {
+              "meters": 155.583233,
+              "estimatedSeconds": 195,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access",
+                "wheelchair",
+                "steps",
+                "surface"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9370065,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420190",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370647,
+                37.5602491
+              ],
+              "requestedToGraphMeters": 5.133167210228999
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573805503",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "requestedToGraphMeters": 0
+            }
+          }
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "origin": {
+        "position": [
+          126.9370065,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9370048,
+          37.5590675
+        ],
+        "type": "OUTDOOR_POINT"
+      }
+    },
+    {
+      "id": "coordinate_walking",
+      "requestCount": 1,
+      "states": [
+        "complete_connected"
+      ],
+      "elapsedMs": [
+        81.65280000000348
+      ],
+      "routes": [
+        {
+          "id": "phase55:1182081724:4-1182081724:3-1182081724:2-1182081723:4-1182081723:5-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0",
+          "meters": 138.793535,
+          "estimatedSeconds": 116,
+          "scope": {
+            "status": "complete_connected",
+            "originType": "OUTDOOR_POINT",
+            "destinationType": "OUTDOOR_POINT",
+            "facilityEntryVerified": false,
+            "originAccess": "connected",
+            "destinationEntry": "not_requested",
+            "outdoor": {
+              "meters": 138.793535,
+              "estimatedSeconds": 116,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573805503",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "requestedToGraphMeters": 0
+            }
+          }
+        },
+        {
+          "id": "phase55:1179640217:1-1182081726:0-1182081726:1-1182081726:2-1182081726:3-1182081726:4-1182081721:10-1182081721:11-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0",
+          "meters": 143.078338,
+          "estimatedSeconds": 120,
+          "scope": {
+            "status": "complete_connected",
+            "originType": "OUTDOOR_POINT",
+            "destinationType": "OUTDOOR_POINT",
+            "facilityEntryVerified": false,
+            "originAccess": "connected",
+            "destinationEntry": "not_requested",
+            "outdoor": {
+              "meters": 143.078338,
+              "estimatedSeconds": 120,
+              "source": "© OpenStreetMap contributors",
+              "failedChecks": [],
+              "unresolvedChecks": [
+                "access"
+              ]
+            }
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573805503",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "requestedToGraphMeters": 0
+            }
+          }
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9370048,
+          37.5590675
+        ],
+        "type": "OUTDOOR_POINT"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "totals": {
+    "ae": {
+      "requests": 5,
+      "phase11_5WithCandidates": 5,
+      "phase12WithCandidates": 5,
+      "gradeA": 1,
+      "gradeB": 4,
+      "matchedWithAttributeChanges": 0,
+      "knownHardViolationsReturned": 0,
+      "firstChoiceChangedAfterEvidence": 0
+    },
+    "service": {
+      "requests": 34,
+      "phase11_5WithCandidates": 4,
+      "phase12WithCandidates": 4,
+      "gradeA": 4,
+      "gradeB": 0,
+      "matchedWithAttributeChanges": 0,
+      "knownHardViolationsReturned": 0,
+      "firstChoiceChangedAfterEvidence": 0
+    }
+  },
+  "failures": {
+    "recorded_entrance_closure_or_request_restriction": 26,
+    "no_candidate_under_current_graph_and_constraints": 4
+  },
+  "archiveAt": "2026-11-29T19:10:55.453Z",
+  "withoutEvidenceAt": "2026-11-29T19:24:50.354Z",
+  "withEvidenceAt": "2026-11-29T19:24:50.419Z",
+  "scope": "frozen archive rerank plus two live local runs using retained sources and the same OD inputs",
+  "apiTiming": {
+    "wheelchairRequests": 44,
+    "medianMs": 3.975199999999859,
+    "p95Ms": 370.3572000000004
+  }
+}

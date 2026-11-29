@@ -1,0 +1,11 @@
+{
+  "points": 17484,
+  "edges": 17799,
+  "edgeBearingComponentsBefore": 441,
+  "edgeBearingComponentsAfter": 441,
+  "addedNodes": 0,
+  "addedEdges": 0,
+  "operationalGraphChanged": false,
+  "graph": "phase5_5/pedestrian_edges.geojson",
+  "snapshotRepresentation": "existing graph plus empty verified cross-dataset connector list"
+}

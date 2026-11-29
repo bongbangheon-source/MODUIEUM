@@ -1,0 +1,20 @@
+{
+  "origin": "Sinchon Exit 3",
+  "destination": "Snow Mounteen",
+  "placeSearch": "real /api/places local index",
+  "kakaoSdk": true,
+  "searchMarker": true,
+  "approachMarker": true,
+  "placeFound": true,
+  "wheelchairCandidates": 3,
+  "selectedAlternative": true,
+  "groundedRankingChat": true,
+  "nearbyCafeChat": true,
+  "strategyControl": true,
+  "soloCompanionComparison": true,
+  "routeAwareCafe": {
+    "candidateListed": true,
+    "answer": "공차 561m · 실외 접근 후보공차 목적지로 선택"
+  },
+  "noHorizontalOverflow": true
+}

@@ -1,0 +1,12 @@
+{
+  "case": "Phase9 browser smoke",
+  "csvConfirmed": 1,
+  "placeAssessment": "unknown",
+  "cloudRuntimeStatus": "ok",
+  "cloudApiStudy": "Separate from canonical 25-place probe",
+  "routingGeometry": "locally replayed Phase7 real Valhalla data",
+  "fullRouteClassification": "C",
+  "kakaoSdkLoaded": true,
+  "aiFixture": true,
+  "mobile": true
+}

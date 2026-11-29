@@ -1,0 +1,203 @@
+{
+  "checkedOn": "2026-11-30",
+  "datasets": [
+    {
+      "id": "OA-21699",
+      "url": "https://data.seoul.go.kr/dataList/OA-21699/S/1/datasetView.do",
+      "format": "Phase 8 SHP/DBF",
+      "total": 16786,
+      "crs": "WGS84",
+      "fields": "29 fields; ramp 16713, door width band 10202, gap 16690, weekday opening 9822 nonempty",
+      "date": "2022-11-23",
+      "license": "KOGL 1",
+      "use": "2 public entrance markers; 0 confirmed network attachments"
+    },
+    {
+      "id": "OA-23030",
+      "url": "https://data.seoul.go.kr/dataList/OA-23030/S/1/datasetView.do",
+      "format": "user CSV, CP949/EUC-KR",
+      "total": 29153,
+      "crs": "longitude and latitude; datum not proven",
+      "fields": "facility name, address, type, identifiers; 5078 coordinate placeholders; detailed access fields absent",
+      "date": "portal update 2026-11-29",
+      "license": "unrestricted in catalog",
+      "use": "1063 searchable representative locations"
+    },
+    {
+      "id": "OA-15994",
+      "url": "https://data.seoul.go.kr/dataList/OA-15994/S/1/datasetView.do",
+      "format": "user CSV and Seoul public sheet",
+      "total": 2808,
+      "crs": null,
+      "fields": "station code, equipment name/type, location, floors, operation status; no equipment ID or observation timestamp",
+      "date": "row date unavailable; hourly catalog frequency",
+      "license": "unrestricted in catalog",
+      "use": "7 elevators in two stations"
+    },
+    {
+      "id": "OA-22500",
+      "url": "https://data.seoul.go.kr/dataList/OA-22500/S/1/datasetView.do",
+      "format": "Seoul public sheet",
+      "total": 302,
+      "crs": "published numeric coordinates, facility precision unverified",
+      "fields": "name, line, gate, nearby exit, hours, location and date",
+      "date": "2024-06-28 for regional rows",
+      "license": null,
+      "use": "2 restroom notices"
+    },
+    {
+      "id": "OA-22122",
+      "url": "https://data.seoul.go.kr/dataList/OA-22122/S/1/datasetView.do",
+      "format": "Seoul public sheet",
+      "total": 8,
+      "crs": null,
+      "fields": "line, station, affected facility, dates, reasons and detour text",
+      "date": "fetch 2026-11-30",
+      "license": "unrestricted in data.go.kr linked catalog",
+      "use": "0 active notices scoped to the two stations"
+    },
+    {
+      "id": "15120993",
+      "url": "https://www.data.go.kr/data/15120993/openapi.do",
+      "format": "linked catalog for OA-22122",
+      "total": null,
+      "crs": null,
+      "fields": "station/line and closure dates",
+      "date": null,
+      "license": "unrestricted",
+      "use": "same class of operator evidence, not double counted"
+    },
+    {
+      "id": "15082999",
+      "url": "https://www.data.go.kr/data/15082999/fileData.do",
+      "format": "six Phase 8 observations",
+      "total": null,
+      "crs": null,
+      "fields": "station, line, exit, canopy type and external width",
+      "date": "2026-08-31",
+      "license": null,
+      "use": "six station detail rows"
+    },
+    {
+      "id": "15044261",
+      "url": "https://www.data.go.kr/data/15044261/fileData.do",
+      "format": "seven Phase 8 observations",
+      "total": null,
+      "crs": null,
+      "fields": "reported floor and nearest exit; no shared key with live status",
+      "date": null,
+      "license": null,
+      "use": "match review"
+    },
+    {
+      "id": "OA-21212",
+      "url": "https://data.seoul.go.kr/dataList/OA-21212/S/1/datasetView.do",
+      "format": "bounded public sheet plus Phase 8",
+      "total": 552,
+      "crs": "WGS84",
+      "fields": "node ID, station grouping and WKT",
+      "date": "source description 2020",
+      "license": "KOGL 1",
+      "use": "one Ewha historical marker; Sinchon group includes two lines"
+    },
+    {
+      "id": "OA-21211",
+      "url": "https://data.seoul.go.kr/dataList/OA-21211/S/1/datasetView.do",
+      "format": "public sheet sample",
+      "total": 83,
+      "crs": "WGS84",
+      "fields": "node ID, station and WKT",
+      "date": "source description 2020",
+      "license": "KOGL 1",
+      "use": "not linked to service stations"
+    },
+    {
+      "id": "OA-21213",
+      "url": "https://data.seoul.go.kr/dataList/OA-21213/S/1/datasetView.do",
+      "format": "bounded public sheet sample",
+      "total": 6563,
+      "crs": "WGS84",
+      "fields": "municipal nodes/links, geometry and elevator/lift markers",
+      "date": "source description 2020",
+      "license": "KOGL 1",
+      "use": "network namespace not linked to OSM"
+    },
+    {
+      "id": "OA-22725",
+      "url": "https://data.seoul.go.kr/dataList/OA-22725/S/1/datasetView.do",
+      "format": "public sheet attempt",
+      "total": null,
+      "crs": null,
+      "fields": "not obtained",
+      "date": null,
+      "license": null,
+      "use": "no recognized schema"
+    },
+    {
+      "id": "OA-22741",
+      "url": "https://data.seoul.go.kr/dataList/OA-22741/S/1/datasetView.do",
+      "format": "public sheet attempt",
+      "total": null,
+      "crs": null,
+      "fields": "not obtained",
+      "date": null,
+      "license": null,
+      "use": "OA-22500 used instead"
+    },
+    {
+      "id": "15004974",
+      "url": "https://www.data.go.kr/data/15004974/fileData.do",
+      "format": "catalog documentation",
+      "total": null,
+      "crs": null,
+      "fields": "JPG station diagrams",
+      "date": null,
+      "license": "unrestricted",
+      "use": "reference only; no topology generated"
+    },
+    {
+      "id": "15092317",
+      "url": "https://www.data.go.kr/data/15092317/openapi.do",
+      "format": "official authenticated XML request",
+      "total": null,
+      "crs": null,
+      "fields": "facility ID and equipment detail list",
+      "date": null,
+      "license": "unrestricted",
+      "use": "HTTP 403 code 30"
+    },
+    {
+      "id": "OA-22586",
+      "url": "https://data.seoul.go.kr/dataList/OA-22586/S/1/datasetView.do",
+      "format": "five-row public sheet sample",
+      "total": 4547,
+      "crs": null,
+      "fields": "restroom name/address/hours and accessibility attribute codes",
+      "date": null,
+      "license": null,
+      "use": "regional semantic mapping not verified"
+    },
+    {
+      "id": "OA-22906",
+      "url": "https://data.seoul.go.kr/dataList/OA-22906/S/1/datasetView.do",
+      "format": "catalog documentation",
+      "total": null,
+      "crs": null,
+      "fields": "crossing ID, location and related facilities",
+      "date": null,
+      "license": null,
+      "use": "no new route edges"
+    },
+    {
+      "id": "OA-21208",
+      "url": "https://data.seoul.go.kr/dataList/OA-21208/S/1/datasetView.do",
+      "format": "catalog documentation",
+      "total": null,
+      "crs": null,
+      "fields": "pedestrian network and connections",
+      "date": null,
+      "license": null,
+      "use": "no new route edges"
+    }
+  ]
+}

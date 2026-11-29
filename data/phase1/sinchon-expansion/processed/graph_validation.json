@@ -1,0 +1,222 @@
+{
+  "source": "sinchon_osm_expanded.json",
+  "sha256": "4f02326bc99f5985a69ee5e5d85cdf78aa65cfa4775d59dfacf1e1130e5d5351",
+  "old_sha256": "684fd7e8a478c2408972cd934982f91d393dda06c3ec90b8222b2bccaa100a36",
+  "bytes": 7824314,
+  "old": {
+    "objects": {
+      "way": 1939
+    },
+    "unique_object_keys": 1939,
+    "coordinate_node_ids": 8039,
+    "bbox": [
+      126.925582,
+      37.5597872,
+      126.9492421,
+      37.5777767
+    ],
+    "highway_by_way": {
+      "pedestrian": 30,
+      "unknown": 1,
+      "service": 363,
+      "path": 303,
+      "steps": 287,
+      "footway": 944,
+      "residential": 3,
+      "living_street": 8
+    },
+    "tags_by_type": {
+      "wheelchair": {
+        "way": 1
+      },
+      "incline": {
+        "way": 11
+      },
+      "width": {},
+      "surface": {
+        "way": 39
+      },
+      "smoothness": {},
+      "crossing": {
+        "way": 150
+      },
+      "entrance": {},
+      "barrier": {
+        "way": 1
+      },
+      "kerb": {},
+      "step:height": {},
+      "level": {},
+      "layer": {
+        "way": 82
+      },
+      "foot": {
+        "way": 9
+      },
+      "access": {
+        "way": 11
+      }
+    },
+    "elevator_by_type": {},
+    "subway_entrances": 0,
+    "snapshot_at": "2026-11-28T09:23:39Z",
+    "generator": "Overpass API 0.7.62.4 2390de5a",
+    "format_version": 0.6
+  },
+  "expanded": {
+    "objects": {
+      "node": 1192,
+      "way": 6852,
+      "relation": 66
+    },
+    "unique_object_keys": 8110,
+    "coordinate_node_ids": 28164,
+    "bbox": [
+      126.9167236,
+      37.5381475,
+      126.9599085,
+      37.5883603
+    ],
+    "highway_by_way": {
+      "secondary": 120,
+      "tertiary": 43,
+      "primary": 97,
+      "residential": 1257,
+      "pedestrian": 88,
+      "service": 1011,
+      "living_street": 56,
+      "steps": 637,
+      "primary_link": 3,
+      "track": 18,
+      "footway": 2362,
+      "path": 810,
+      "unclassified": 9,
+      "cycleway": 2,
+      "secondary_link": 1,
+      "corridor": 334,
+      "elevator": 2,
+      "busway": 2
+    },
+    "tags_by_type": {
+      "wheelchair": {
+        "node": 38,
+        "way": 38
+      },
+      "incline": {
+        "way": 34
+      },
+      "width": {
+        "way": 3
+      },
+      "surface": {
+        "way": 423
+      },
+      "smoothness": {
+        "way": 2
+      },
+      "crossing": {
+        "node": 410,
+        "way": 367
+      },
+      "entrance": {
+        "node": 416
+      },
+      "barrier": {
+        "node": 110
+      },
+      "kerb": {
+        "node": 3
+      },
+      "step:height": {},
+      "level": {
+        "node": 64,
+        "way": 3
+      },
+      "layer": {
+        "node": 1,
+        "way": 269
+      },
+      "foot": {
+        "node": 9,
+        "way": 32
+      },
+      "access": {
+        "node": 11,
+        "way": 41
+      }
+    },
+    "elevator_by_type": {
+      "node": 77,
+      "way": 2
+    },
+    "subway_entrances": 41,
+    "snapshot_at": "2026-11-29T13:30:21Z",
+    "generator": "Overpass API 0.7.62.4 2390de5a",
+    "format_version": 0.6
+  },
+  "objects_diff": {
+    "added": 6172,
+    "identical": 1938,
+    "missing": 1
+  },
+  "nodes_diff": {
+    "shared": 8037,
+    "added": 20127,
+    "missing": 2,
+    "coordinate_changes": 0
+  },
+  "legacy_way_versions_available": 0,
+  "excluded_ways": {
+    "secondary": 120,
+    "tertiary": 43,
+    "primary": 97,
+    "residential": 1252,
+    "primary_link": 2,
+    "track": 18,
+    "unclassified": 9,
+    "cycleway": 1,
+    "area": 68,
+    "corridor": 334,
+    "elevator": 2,
+    "busway": 2
+  },
+  "skipped_segments": {},
+  "nodes": 21263,
+  "edges": 21782,
+  "components": 608,
+  "largest": 15957,
+  "isolates": 0,
+  "dangling_nodes": 2618,
+  "coincident_distinct_components": 0,
+  "shared_nodes": 4679,
+  "repeated_undirected_pairs": 3,
+  "node_restricted_edges": 11,
+  "edge_highways": {
+    "pedestrian": 151,
+    "residential": 33,
+    "service": 3679,
+    "living_street": 236,
+    "steps": 1518,
+    "footway": 6993,
+    "path": 9131,
+    "cycleway": 25,
+    "primary_link": 8,
+    "secondary_link": 8
+  },
+  "edge_access": {
+    "yes": 174,
+    "service_review": 3543,
+    "untagged_review": 17574,
+    "designated": 25,
+    "permissive": 26,
+    "restricted": 10,
+    "prohibited": 430
+  },
+  "unknown": {
+    "wheelchair": 21767,
+    "slope": 21754,
+    "step_height": 21782,
+    "width": 21755,
+    "surface": 20638
+  }
+}

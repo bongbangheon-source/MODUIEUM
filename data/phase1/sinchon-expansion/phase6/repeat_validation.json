@@ -1,0 +1,5272 @@
+{
+  "top": [
+    "[0,0,0,0,100,1,0.5]",
+    "[0,0,0,0,150,1,0.5]",
+    "[0,0,0,0,50,1,1]",
+    "[0,0,0,0,50,3,0.5]",
+    "[0,0,0,0.1,20,3,0.5]"
+  ],
+  "validation": [
+    {
+      "label": "search",
+      "key": "[0,0,0,0,100,1,0.5]",
+      "params": {
+        "alpha": 0,
+        "beta": 0,
+        "gamma": 0,
+        "delta": 0,
+        "snapRadiusMeters": 100,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 0.5
+      },
+      "n": 18,
+      "found": 13,
+      "coverage": 0.7222222222222222,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.051922222222199506,
+      "p95Ms": 0.1554999999998472,
+      "rssBytes": 338845696,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 4
+      },
+      "fingerprint": "e2abd929080e7be6331e678ed1c588736ad538902d4ecf28556ddc5fc86da588",
+      "results": [
+        {
+          "id": "2451940967~3648412325",
+          "category": "accessibility_unknown",
+          "block": "3:2",
+          "distance": 138.355085,
+          "nodes": [
+            "3648412325",
+            "13055795176",
+            "13055795177",
+            "13055795178",
+            "2451940967"
+          ],
+          "edgeIds": [
+            "360259173:0",
+            "360259173:1",
+            "360259173:2",
+            "360259173:3"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 138.355085,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "2451940967"
+          ],
+          "ms": 0.08169999999972788,
+          "detour": 1
+        },
+        {
+          "id": "13055795178~3648412325",
+          "category": "short",
+          "block": "3:2",
+          "distance": 95.222005,
+          "nodes": [
+            "3648412325",
+            "13055795176",
+            "13055795177",
+            "13055795178"
+          ],
+          "edgeIds": [
+            "360259173:0",
+            "360259173:1",
+            "360259173:2"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 95.222005,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "13055795178"
+          ],
+          "ms": 0.020000000000436557,
+          "detour": 1
+        },
+        {
+          "id": "3339450493~3648412325",
+          "category": "medium",
+          "block": "3:2",
+          "distance": 603.827225,
+          "nodes": [
+            "3648412325",
+            "4056368591",
+            "4056368597",
+            "14233063063",
+            "14233063139",
+            "4591791031",
+            "3339450793",
+            "3339438294",
+            "2147528582",
+            "3339544627",
+            "3339450693",
+            "3339544626",
+            "3339450593",
+            "3339544625",
+            "3339450493"
+          ],
+          "edgeIds": [
+            "403275004:1",
+            "403275004:0",
+            "463990440:0",
+            "795858158:0",
+            "795858158:1",
+            "327214351:2",
+            "327214351:1",
+            "327214351:0",
+            "327214348:6",
+            "327214348:5",
+            "327214348:4",
+            "327214348:3",
+            "327214348:2",
+            "327214348:1"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 603.827225,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "3339450493"
+          ],
+          "ms": 0.1554999999998472,
+          "detour": 1
+        },
+        {
+          "id": "2451940979~4056367773",
+          "category": "long",
+          "block": "3:2",
+          "distance": 287.378735,
+          "nodes": [
+            "4056367773",
+            "4056370656",
+            "4056367774",
+            "4056367775",
+            "2451940978",
+            "2451940979"
+          ],
+          "edgeIds": [
+            "237264695:2",
+            "237264695:3",
+            "237264695:4",
+            "237264695:5",
+            "237264695:6"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 287.378735,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "4056367773"
+          ],
+          "to": [
+            "2451940979"
+          ],
+          "ms": 0.03960000000006403,
+          "detour": 1
+        },
+        {
+          "id": "3648412325~4056367773",
+          "category": "disconnected",
+          "block": "3:2",
+          "reason": "disconnected",
+          "ms": 0.0034000000005107722,
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "4056367773"
+          ]
+        },
+        {
+          "id": "3339544626~3648412325",
+          "category": "same_component_other",
+          "block": "3:2",
+          "distance": 536.322328,
+          "nodes": [
+            "3648412325",
+            "4056368591",
+            "4056368597",
+            "14233063063",
+            "14233063139",
+            "4591791031",
+            "3339450793",
+            "3339438294",
+            "2147528582",
+            "3339544627",
+            "3339450693",
+            "3339544626"
+          ],
+          "edgeIds": [
+            "403275004:1",
+            "403275004:0",
+            "463990440:0",
+            "795858158:0",
+            "795858158:1",
+            "327214351:2",
+            "327214351:1",
+            "327214351:0",
+            "327214348:6",
+            "327214348:5",
+            "327214348:4"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 536.322328,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "3339544626"
+          ],
+          "ms": 0.07760000000052969,
+          "detour": 1
+        },
+        {
+          "id": "14251778989~8382455319",
+          "category": "steps",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.010200000000622822,
+          "from": [
+            "14251778989"
+          ],
+          "to": [
+            "8382455319"
+          ]
+        },
+        {
+          "id": "11164407723~8382455319",
+          "category": "accessibility_unknown",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.12890000000061264,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "11164407723"
+          ]
+        },
+        {
+          "id": "8382455317~8382455319",
+          "category": "short",
+          "block": "3:5",
+          "distance": 189.902266,
+          "nodes": [
+            "8382455319",
+            "8382455318",
+            "8382372913",
+            "8382372914",
+            "8382372915",
+            "8382372916",
+            "8382455317"
+          ],
+          "edgeIds": [
+            "902497994:0",
+            "173018215:12",
+            "902497993:0",
+            "902497993:1",
+            "902497993:2",
+            "902497993:3"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 189.902266,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "8382455317"
+          ],
+          "ms": 0.05419999999958236,
+          "detour": 1
+        },
+        {
+          "id": "11164407725~8382455319",
+          "category": "medium",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.07309999999961292,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "11164407725"
+          ]
+        },
+        {
+          "id": "14134156632~8382455319",
+          "category": "long",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.05889999999999418,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "14134156632"
+          ]
+        },
+        {
+          "id": "14283076000~8382455319",
+          "category": "same_component_other",
+          "block": "3:5",
+          "distance": 167.864849,
+          "nodes": [
+            "8382455319",
+            "8382455318",
+            "8349978758",
+            "14283076006",
+            "14288096257",
+            "14283076010",
+            "14283076011",
+            "14288096254",
+            "14283076016",
+            "14283076017",
+            "14288096251",
+            "14283076020",
+            "14283076043",
+            "14283076000"
+          ],
+          "edgeIds": [
+            "902497994:0",
+            "173018215:13",
+            "1568635327:10",
+            "1568635327:9",
+            "1568635327:8",
+            "1568635327:7",
+            "1568635327:6",
+            "1568635327:5",
+            "1568635327:4",
+            "1568635327:3",
+            "1568635327:2",
+            "1568635327:1",
+            "1568635327:0"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000002,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 167.864849,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "14283076000"
+          ],
+          "ms": 0.051799999999275315,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450237058",
+          "category": "accessibility_unknown",
+          "block": "4:4",
+          "distance": 176.768619,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 176.768619,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450237058"
+          ],
+          "ms": 0.041099999999460124,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450237073",
+          "category": "medium",
+          "block": "4:4",
+          "distance": 122.273605,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9499999999999998,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 122.273605,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450237073"
+          ],
+          "ms": 0.017899999999826832,
+          "detour": 1
+        },
+        {
+          "id": "14247836210~14250647607",
+          "category": "long",
+          "block": "4:4",
+          "distance": 343.001351,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058",
+            "4450237046",
+            "4450237036",
+            "4450237030",
+            "4450237028",
+            "4450237023",
+            "4450148401",
+            "14247836210"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34",
+            "447965325:35",
+            "447965325:36",
+            "447965325:37",
+            "447965325:38",
+            "447965325:39",
+            "447965325:40",
+            "447965325:41"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 343.001351,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "14247836210"
+          ],
+          "ms": 0.037400000000161526,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~7257403396",
+          "category": "short",
+          "block": "4:4",
+          "distance": 95.045706,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 95.045706,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "7257403396"
+          ],
+          "ms": 0.013100000000122236,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450148401",
+          "category": "same_component_other",
+          "block": "4:4",
+          "distance": 306.243424,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058",
+            "4450237046",
+            "4450237036",
+            "4450237030",
+            "4450237028",
+            "4450237023",
+            "4450148401"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34",
+            "447965325:35",
+            "447965325:36",
+            "447965325:37",
+            "447965325:38",
+            "447965325:39",
+            "447965325:40"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 306.243424,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450148401"
+          ],
+          "ms": 0.025899999999637657,
+          "detour": 1
+        },
+        {
+          "id": "14250384106~14250647607",
+          "category": "same_component_other",
+          "block": "4:4",
+          "distance": 164.113,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9499999999999998,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 164.113,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "14250384106"
+          ],
+          "ms": 0.04429999999956635,
+          "detour": 1
+        }
+      ]
+    },
+    {
+      "label": "search",
+      "key": "[0,0,0,0,150,1,0.5]",
+      "params": {
+        "alpha": 0,
+        "beta": 0,
+        "gamma": 0,
+        "delta": 0,
+        "snapRadiusMeters": 150,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 0.5
+      },
+      "n": 18,
+      "found": 13,
+      "coverage": 0.7222222222222222,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.008555555555429036,
+      "p95Ms": 0.017700000000331784,
+      "rssBytes": 338845696,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 4
+      },
+      "fingerprint": "e2abd929080e7be6331e678ed1c588736ad538902d4ecf28556ddc5fc86da588",
+      "results": [
+        {
+          "id": "2451940967~3648412325",
+          "category": "accessibility_unknown",
+          "block": "3:2",
+          "distance": 138.355085,
+          "nodes": [
+            "3648412325",
+            "13055795176",
+            "13055795177",
+            "13055795178",
+            "2451940967"
+          ],
+          "edgeIds": [
+            "360259173:0",
+            "360259173:1",
+            "360259173:2",
+            "360259173:3"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 138.355085,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "2451940967"
+          ],
+          "ms": 0.01589999999941938,
+          "detour": 1
+        },
+        {
+          "id": "13055795178~3648412325",
+          "category": "short",
+          "block": "3:2",
+          "distance": 95.222005,
+          "nodes": [
+            "3648412325",
+            "13055795176",
+            "13055795177",
+            "13055795178"
+          ],
+          "edgeIds": [
+            "360259173:0",
+            "360259173:1",
+            "360259173:2"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 95.222005,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "13055795178"
+          ],
+          "ms": 0.009000000000014552,
+          "detour": 1
+        },
+        {
+          "id": "3339450493~3648412325",
+          "category": "medium",
+          "block": "3:2",
+          "distance": 603.827225,
+          "nodes": [
+            "3648412325",
+            "4056368591",
+            "4056368597",
+            "14233063063",
+            "14233063139",
+            "4591791031",
+            "3339450793",
+            "3339438294",
+            "2147528582",
+            "3339544627",
+            "3339450693",
+            "3339544626",
+            "3339450593",
+            "3339544625",
+            "3339450493"
+          ],
+          "edgeIds": [
+            "403275004:1",
+            "403275004:0",
+            "463990440:0",
+            "795858158:0",
+            "795858158:1",
+            "327214351:2",
+            "327214351:1",
+            "327214351:0",
+            "327214348:6",
+            "327214348:5",
+            "327214348:4",
+            "327214348:3",
+            "327214348:2",
+            "327214348:1"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 603.827225,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "3339450493"
+          ],
+          "ms": 0.017700000000331784,
+          "detour": 1
+        },
+        {
+          "id": "2451940979~4056367773",
+          "category": "long",
+          "block": "3:2",
+          "distance": 287.378735,
+          "nodes": [
+            "4056367773",
+            "4056370656",
+            "4056367774",
+            "4056367775",
+            "2451940978",
+            "2451940979"
+          ],
+          "edgeIds": [
+            "237264695:2",
+            "237264695:3",
+            "237264695:4",
+            "237264695:5",
+            "237264695:6"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 287.378735,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "4056367773"
+          ],
+          "to": [
+            "2451940979"
+          ],
+          "ms": 0.009500000000116415,
+          "detour": 1
+        },
+        {
+          "id": "3648412325~4056367773",
+          "category": "disconnected",
+          "block": "3:2",
+          "reason": "disconnected",
+          "ms": 0.0036000000000058208,
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "4056367773"
+          ]
+        },
+        {
+          "id": "3339544626~3648412325",
+          "category": "same_component_other",
+          "block": "3:2",
+          "distance": 536.322328,
+          "nodes": [
+            "3648412325",
+            "4056368591",
+            "4056368597",
+            "14233063063",
+            "14233063139",
+            "4591791031",
+            "3339450793",
+            "3339438294",
+            "2147528582",
+            "3339544627",
+            "3339450693",
+            "3339544626"
+          ],
+          "edgeIds": [
+            "403275004:1",
+            "403275004:0",
+            "463990440:0",
+            "795858158:0",
+            "795858158:1",
+            "327214351:2",
+            "327214351:1",
+            "327214351:0",
+            "327214348:6",
+            "327214348:5",
+            "327214348:4"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 536.322328,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "3339544626"
+          ],
+          "ms": 0.008499999999912689,
+          "detour": 1
+        },
+        {
+          "id": "14251778989~8382455319",
+          "category": "steps",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.005000000000109139,
+          "from": [
+            "14251778989"
+          ],
+          "to": [
+            "8382455319"
+          ]
+        },
+        {
+          "id": "11164407723~8382455319",
+          "category": "accessibility_unknown",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.004200000000309956,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "11164407723"
+          ]
+        },
+        {
+          "id": "8382455317~8382455319",
+          "category": "short",
+          "block": "3:5",
+          "distance": 189.902266,
+          "nodes": [
+            "8382455319",
+            "8382455318",
+            "8382372913",
+            "8382372914",
+            "8382372915",
+            "8382372916",
+            "8382455317"
+          ],
+          "edgeIds": [
+            "902497994:0",
+            "173018215:12",
+            "902497993:0",
+            "902497993:1",
+            "902497993:2",
+            "902497993:3"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 189.902266,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "8382455317"
+          ],
+          "ms": 0.009699999999611464,
+          "detour": 1
+        },
+        {
+          "id": "11164407725~8382455319",
+          "category": "medium",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.004600000000209548,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "11164407725"
+          ]
+        },
+        {
+          "id": "14134156632~8382455319",
+          "category": "long",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.004399999999805004,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "14134156632"
+          ]
+        },
+        {
+          "id": "14283076000~8382455319",
+          "category": "same_component_other",
+          "block": "3:5",
+          "distance": 167.864849,
+          "nodes": [
+            "8382455319",
+            "8382455318",
+            "8349978758",
+            "14283076006",
+            "14288096257",
+            "14283076010",
+            "14283076011",
+            "14288096254",
+            "14283076016",
+            "14283076017",
+            "14288096251",
+            "14283076020",
+            "14283076043",
+            "14283076000"
+          ],
+          "edgeIds": [
+            "902497994:0",
+            "173018215:13",
+            "1568635327:10",
+            "1568635327:9",
+            "1568635327:8",
+            "1568635327:7",
+            "1568635327:6",
+            "1568635327:5",
+            "1568635327:4",
+            "1568635327:3",
+            "1568635327:2",
+            "1568635327:1",
+            "1568635327:0"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000002,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 167.864849,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "14283076000"
+          ],
+          "ms": 0.01269999999931315,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450237058",
+          "category": "accessibility_unknown",
+          "block": "4:4",
+          "distance": 176.768619,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 176.768619,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450237058"
+          ],
+          "ms": 0.009900000000016007,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450237073",
+          "category": "medium",
+          "block": "4:4",
+          "distance": 122.273605,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9499999999999998,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 122.273605,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450237073"
+          ],
+          "ms": 0.008399999999710417,
+          "detour": 1
+        },
+        {
+          "id": "14247836210~14250647607",
+          "category": "long",
+          "block": "4:4",
+          "distance": 343.001351,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058",
+            "4450237046",
+            "4450237036",
+            "4450237030",
+            "4450237028",
+            "4450237023",
+            "4450148401",
+            "14247836210"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34",
+            "447965325:35",
+            "447965325:36",
+            "447965325:37",
+            "447965325:38",
+            "447965325:39",
+            "447965325:40",
+            "447965325:41"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 343.001351,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "14247836210"
+          ],
+          "ms": 0.0091999999995096,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~7257403396",
+          "category": "short",
+          "block": "4:4",
+          "distance": 95.045706,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 95.045706,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "7257403396"
+          ],
+          "ms": 0.005699999999706051,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450148401",
+          "category": "same_component_other",
+          "block": "4:4",
+          "distance": 306.243424,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058",
+            "4450237046",
+            "4450237036",
+            "4450237030",
+            "4450237028",
+            "4450237023",
+            "4450148401"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34",
+            "447965325:35",
+            "447965325:36",
+            "447965325:37",
+            "447965325:38",
+            "447965325:39",
+            "447965325:40"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 306.243424,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450148401"
+          ],
+          "ms": 0.00889999999981228,
+          "detour": 1
+        },
+        {
+          "id": "14250384106~14250647607",
+          "category": "same_component_other",
+          "block": "4:4",
+          "distance": 164.113,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9499999999999998,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 164.113,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "14250384106"
+          ],
+          "ms": 0.00709999999980937,
+          "detour": 1
+        }
+      ]
+    },
+    {
+      "label": "search",
+      "key": "[0,0,0,0,50,1,1]",
+      "params": {
+        "alpha": 0,
+        "beta": 0,
+        "gamma": 0,
+        "delta": 0,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "n": 18,
+      "found": 13,
+      "coverage": 0.7222222222222222,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.00956666666671582,
+      "p95Ms": 0.04750000000058208,
+      "rssBytes": 338845696,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 4
+      },
+      "fingerprint": "e2abd929080e7be6331e678ed1c588736ad538902d4ecf28556ddc5fc86da588",
+      "results": [
+        {
+          "id": "2451940967~3648412325",
+          "category": "accessibility_unknown",
+          "block": "3:2",
+          "distance": 138.355085,
+          "nodes": [
+            "3648412325",
+            "13055795176",
+            "13055795177",
+            "13055795178",
+            "2451940967"
+          ],
+          "edgeIds": [
+            "360259173:0",
+            "360259173:1",
+            "360259173:2",
+            "360259173:3"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 138.355085,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "2451940967"
+          ],
+          "ms": 0.01040000000011787,
+          "detour": 1
+        },
+        {
+          "id": "13055795178~3648412325",
+          "category": "short",
+          "block": "3:2",
+          "distance": 95.222005,
+          "nodes": [
+            "3648412325",
+            "13055795176",
+            "13055795177",
+            "13055795178"
+          ],
+          "edgeIds": [
+            "360259173:0",
+            "360259173:1",
+            "360259173:2"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 95.222005,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "13055795178"
+          ],
+          "ms": 0.005699999999706051,
+          "detour": 1
+        },
+        {
+          "id": "3339450493~3648412325",
+          "category": "medium",
+          "block": "3:2",
+          "distance": 603.827225,
+          "nodes": [
+            "3648412325",
+            "4056368591",
+            "4056368597",
+            "14233063063",
+            "14233063139",
+            "4591791031",
+            "3339450793",
+            "3339438294",
+            "2147528582",
+            "3339544627",
+            "3339450693",
+            "3339544626",
+            "3339450593",
+            "3339544625",
+            "3339450493"
+          ],
+          "edgeIds": [
+            "403275004:1",
+            "403275004:0",
+            "463990440:0",
+            "795858158:0",
+            "795858158:1",
+            "327214351:2",
+            "327214351:1",
+            "327214351:0",
+            "327214348:6",
+            "327214348:5",
+            "327214348:4",
+            "327214348:3",
+            "327214348:2",
+            "327214348:1"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 603.827225,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "3339450493"
+          ],
+          "ms": 0.009700000000520959,
+          "detour": 1
+        },
+        {
+          "id": "2451940979~4056367773",
+          "category": "long",
+          "block": "3:2",
+          "distance": 287.378735,
+          "nodes": [
+            "4056367773",
+            "4056370656",
+            "4056367774",
+            "4056367775",
+            "2451940978",
+            "2451940979"
+          ],
+          "edgeIds": [
+            "237264695:2",
+            "237264695:3",
+            "237264695:4",
+            "237264695:5",
+            "237264695:6"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 287.378735,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "4056367773"
+          ],
+          "to": [
+            "2451940979"
+          ],
+          "ms": 0.007599999999911233,
+          "detour": 1
+        },
+        {
+          "id": "3648412325~4056367773",
+          "category": "disconnected",
+          "block": "3:2",
+          "reason": "disconnected",
+          "ms": 0.0037000000002080924,
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "4056367773"
+          ]
+        },
+        {
+          "id": "3339544626~3648412325",
+          "category": "same_component_other",
+          "block": "3:2",
+          "distance": 536.322328,
+          "nodes": [
+            "3648412325",
+            "4056368591",
+            "4056368597",
+            "14233063063",
+            "14233063139",
+            "4591791031",
+            "3339450793",
+            "3339438294",
+            "2147528582",
+            "3339544627",
+            "3339450693",
+            "3339544626"
+          ],
+          "edgeIds": [
+            "403275004:1",
+            "403275004:0",
+            "463990440:0",
+            "795858158:0",
+            "795858158:1",
+            "327214351:2",
+            "327214351:1",
+            "327214351:0",
+            "327214348:6",
+            "327214348:5",
+            "327214348:4"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 536.322328,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "3339544626"
+          ],
+          "ms": 0.006899999999404827,
+          "detour": 1
+        },
+        {
+          "id": "14251778989~8382455319",
+          "category": "steps",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.0036000000000058208,
+          "from": [
+            "14251778989"
+          ],
+          "to": [
+            "8382455319"
+          ]
+        },
+        {
+          "id": "11164407723~8382455319",
+          "category": "accessibility_unknown",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.004599999999300053,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "11164407723"
+          ]
+        },
+        {
+          "id": "8382455317~8382455319",
+          "category": "short",
+          "block": "3:5",
+          "distance": 189.902266,
+          "nodes": [
+            "8382455319",
+            "8382455318",
+            "8382372913",
+            "8382372914",
+            "8382372915",
+            "8382372916",
+            "8382455317"
+          ],
+          "edgeIds": [
+            "902497994:0",
+            "173018215:12",
+            "902497993:0",
+            "902497993:1",
+            "902497993:2",
+            "902497993:3"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 189.902266,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "8382455317"
+          ],
+          "ms": 0.007300000000213913,
+          "detour": 1
+        },
+        {
+          "id": "11164407725~8382455319",
+          "category": "medium",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.003899999999703141,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "11164407725"
+          ]
+        },
+        {
+          "id": "14134156632~8382455319",
+          "category": "long",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.003500000000713044,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "14134156632"
+          ]
+        },
+        {
+          "id": "14283076000~8382455319",
+          "category": "same_component_other",
+          "block": "3:5",
+          "distance": 167.864849,
+          "nodes": [
+            "8382455319",
+            "8382455318",
+            "8349978758",
+            "14283076006",
+            "14288096257",
+            "14283076010",
+            "14283076011",
+            "14288096254",
+            "14283076016",
+            "14283076017",
+            "14288096251",
+            "14283076020",
+            "14283076043",
+            "14283076000"
+          ],
+          "edgeIds": [
+            "902497994:0",
+            "173018215:13",
+            "1568635327:10",
+            "1568635327:9",
+            "1568635327:8",
+            "1568635327:7",
+            "1568635327:6",
+            "1568635327:5",
+            "1568635327:4",
+            "1568635327:3",
+            "1568635327:2",
+            "1568635327:1",
+            "1568635327:0"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000002,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 167.864849,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "14283076000"
+          ],
+          "ms": 0.008799999999610009,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450237058",
+          "category": "accessibility_unknown",
+          "block": "4:4",
+          "distance": 176.768619,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 176.768619,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450237058"
+          ],
+          "ms": 0.008100000000013097,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450237073",
+          "category": "medium",
+          "block": "4:4",
+          "distance": 122.273605,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9499999999999998,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 122.273605,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450237073"
+          ],
+          "ms": 0.00650000000041473,
+          "detour": 1
+        },
+        {
+          "id": "14247836210~14250647607",
+          "category": "long",
+          "block": "4:4",
+          "distance": 343.001351,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058",
+            "4450237046",
+            "4450237036",
+            "4450237030",
+            "4450237028",
+            "4450237023",
+            "4450148401",
+            "14247836210"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34",
+            "447965325:35",
+            "447965325:36",
+            "447965325:37",
+            "447965325:38",
+            "447965325:39",
+            "447965325:40",
+            "447965325:41"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 343.001351,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "14247836210"
+          ],
+          "ms": 0.04750000000058208,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~7257403396",
+          "category": "short",
+          "block": "4:4",
+          "distance": 95.045706,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 95.045706,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "7257403396"
+          ],
+          "ms": 0.01870000000053551,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450148401",
+          "category": "same_component_other",
+          "block": "4:4",
+          "distance": 306.243424,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058",
+            "4450237046",
+            "4450237036",
+            "4450237030",
+            "4450237028",
+            "4450237023",
+            "4450148401"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34",
+            "447965325:35",
+            "447965325:36",
+            "447965325:37",
+            "447965325:38",
+            "447965325:39",
+            "447965325:40"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 306.243424,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450148401"
+          ],
+          "ms": 0.00889999999981228,
+          "detour": 1
+        },
+        {
+          "id": "14250384106~14250647607",
+          "category": "same_component_other",
+          "block": "4:4",
+          "distance": 164.113,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9499999999999998,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 164.113,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "14250384106"
+          ],
+          "ms": 0.00680000000011205,
+          "detour": 1
+        }
+      ]
+    },
+    {
+      "label": "search",
+      "key": "[0,0,0,0,50,3,0.5]",
+      "params": {
+        "alpha": 0,
+        "beta": 0,
+        "gamma": 0,
+        "delta": 0,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 3,
+        "entrancePreferenceWeight": 0.5
+      },
+      "n": 18,
+      "found": 13,
+      "coverage": 0.7222222222222222,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.010155555555633732,
+      "p95Ms": 0.045900000000074215,
+      "rssBytes": 338845696,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 4
+      },
+      "fingerprint": "e2abd929080e7be6331e678ed1c588736ad538902d4ecf28556ddc5fc86da588",
+      "results": [
+        {
+          "id": "2451940967~3648412325",
+          "category": "accessibility_unknown",
+          "block": "3:2",
+          "distance": 138.355085,
+          "nodes": [
+            "3648412325",
+            "13055795176",
+            "13055795177",
+            "13055795178",
+            "2451940967"
+          ],
+          "edgeIds": [
+            "360259173:0",
+            "360259173:1",
+            "360259173:2",
+            "360259173:3"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 138.355085,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "2451940967"
+          ],
+          "ms": 0.012900000000627188,
+          "detour": 1
+        },
+        {
+          "id": "13055795178~3648412325",
+          "category": "short",
+          "block": "3:2",
+          "distance": 95.222005,
+          "nodes": [
+            "3648412325",
+            "13055795176",
+            "13055795177",
+            "13055795178"
+          ],
+          "edgeIds": [
+            "360259173:0",
+            "360259173:1",
+            "360259173:2"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 95.222005,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "13055795178"
+          ],
+          "ms": 0.0059000000001105946,
+          "detour": 1
+        },
+        {
+          "id": "3339450493~3648412325",
+          "category": "medium",
+          "block": "3:2",
+          "distance": 603.827225,
+          "nodes": [
+            "3648412325",
+            "4056368591",
+            "4056368597",
+            "14233063063",
+            "14233063139",
+            "4591791031",
+            "3339450793",
+            "3339438294",
+            "2147528582",
+            "3339544627",
+            "3339450693",
+            "3339544626",
+            "3339450593",
+            "3339544625",
+            "3339450493"
+          ],
+          "edgeIds": [
+            "403275004:1",
+            "403275004:0",
+            "463990440:0",
+            "795858158:0",
+            "795858158:1",
+            "327214351:2",
+            "327214351:1",
+            "327214351:0",
+            "327214348:6",
+            "327214348:5",
+            "327214348:4",
+            "327214348:3",
+            "327214348:2",
+            "327214348:1"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 603.827225,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "3339450493"
+          ],
+          "ms": 0.010299999999915599,
+          "detour": 1
+        },
+        {
+          "id": "2451940979~4056367773",
+          "category": "long",
+          "block": "3:2",
+          "distance": 287.378735,
+          "nodes": [
+            "4056367773",
+            "4056370656",
+            "4056367774",
+            "4056367775",
+            "2451940978",
+            "2451940979"
+          ],
+          "edgeIds": [
+            "237264695:2",
+            "237264695:3",
+            "237264695:4",
+            "237264695:5",
+            "237264695:6"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 287.378735,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "4056367773"
+          ],
+          "to": [
+            "2451940979"
+          ],
+          "ms": 0.0072000000000116415,
+          "detour": 1
+        },
+        {
+          "id": "3648412325~4056367773",
+          "category": "disconnected",
+          "block": "3:2",
+          "reason": "disconnected",
+          "ms": 0.0029999999997016857,
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "4056367773"
+          ]
+        },
+        {
+          "id": "3339544626~3648412325",
+          "category": "same_component_other",
+          "block": "3:2",
+          "distance": 536.322328,
+          "nodes": [
+            "3648412325",
+            "4056368591",
+            "4056368597",
+            "14233063063",
+            "14233063139",
+            "4591791031",
+            "3339450793",
+            "3339438294",
+            "2147528582",
+            "3339544627",
+            "3339450693",
+            "3339544626"
+          ],
+          "edgeIds": [
+            "403275004:1",
+            "403275004:0",
+            "463990440:0",
+            "795858158:0",
+            "795858158:1",
+            "327214351:2",
+            "327214351:1",
+            "327214351:0",
+            "327214348:6",
+            "327214348:5",
+            "327214348:4"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 536.322328,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "3339544626"
+          ],
+          "ms": 0.02070000000003347,
+          "detour": 1
+        },
+        {
+          "id": "14251778989~8382455319",
+          "category": "steps",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.004199999999400461,
+          "from": [
+            "14251778989"
+          ],
+          "to": [
+            "8382455319"
+          ]
+        },
+        {
+          "id": "11164407723~8382455319",
+          "category": "accessibility_unknown",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.045900000000074215,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "11164407723"
+          ]
+        },
+        {
+          "id": "8382455317~8382455319",
+          "category": "short",
+          "block": "3:5",
+          "distance": 189.902266,
+          "nodes": [
+            "8382455319",
+            "8382455318",
+            "8382372913",
+            "8382372914",
+            "8382372915",
+            "8382372916",
+            "8382455317"
+          ],
+          "edgeIds": [
+            "902497994:0",
+            "173018215:12",
+            "902497993:0",
+            "902497993:1",
+            "902497993:2",
+            "902497993:3"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 189.902266,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "8382455317"
+          ],
+          "ms": 0.012000000000625732,
+          "detour": 1
+        },
+        {
+          "id": "11164407725~8382455319",
+          "category": "medium",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.004399999999805004,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "11164407725"
+          ]
+        },
+        {
+          "id": "14134156632~8382455319",
+          "category": "long",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.004600000000209548,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "14134156632"
+          ]
+        },
+        {
+          "id": "14283076000~8382455319",
+          "category": "same_component_other",
+          "block": "3:5",
+          "distance": 167.864849,
+          "nodes": [
+            "8382455319",
+            "8382455318",
+            "8349978758",
+            "14283076006",
+            "14288096257",
+            "14283076010",
+            "14283076011",
+            "14288096254",
+            "14283076016",
+            "14283076017",
+            "14288096251",
+            "14283076020",
+            "14283076043",
+            "14283076000"
+          ],
+          "edgeIds": [
+            "902497994:0",
+            "173018215:13",
+            "1568635327:10",
+            "1568635327:9",
+            "1568635327:8",
+            "1568635327:7",
+            "1568635327:6",
+            "1568635327:5",
+            "1568635327:4",
+            "1568635327:3",
+            "1568635327:2",
+            "1568635327:1",
+            "1568635327:0"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000002,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 167.864849,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "14283076000"
+          ],
+          "ms": 0.008499999999912689,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450237058",
+          "category": "accessibility_unknown",
+          "block": "4:4",
+          "distance": 176.768619,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 176.768619,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450237058"
+          ],
+          "ms": 0.009000000000014552,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450237073",
+          "category": "medium",
+          "block": "4:4",
+          "distance": 122.273605,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9499999999999998,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 122.273605,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450237073"
+          ],
+          "ms": 0.006100000000515138,
+          "detour": 1
+        },
+        {
+          "id": "14247836210~14250647607",
+          "category": "long",
+          "block": "4:4",
+          "distance": 343.001351,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058",
+            "4450237046",
+            "4450237036",
+            "4450237030",
+            "4450237028",
+            "4450237023",
+            "4450148401",
+            "14247836210"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34",
+            "447965325:35",
+            "447965325:36",
+            "447965325:37",
+            "447965325:38",
+            "447965325:39",
+            "447965325:40",
+            "447965325:41"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 343.001351,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "14247836210"
+          ],
+          "ms": 0.009100000000216824,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~7257403396",
+          "category": "short",
+          "block": "4:4",
+          "distance": 95.045706,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 95.045706,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "7257403396"
+          ],
+          "ms": 0.005500000000211003,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450148401",
+          "category": "same_component_other",
+          "block": "4:4",
+          "distance": 306.243424,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058",
+            "4450237046",
+            "4450237036",
+            "4450237030",
+            "4450237028",
+            "4450237023",
+            "4450148401"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34",
+            "447965325:35",
+            "447965325:36",
+            "447965325:37",
+            "447965325:38",
+            "447965325:39",
+            "447965325:40"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 306.243424,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450148401"
+          ],
+          "ms": 0.007499999999708962,
+          "detour": 1
+        },
+        {
+          "id": "14250384106~14250647607",
+          "category": "same_component_other",
+          "block": "4:4",
+          "distance": 164.113,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9499999999999998,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 164.113,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "14250384106"
+          ],
+          "ms": 0.006000000000312866,
+          "detour": 1
+        }
+      ]
+    },
+    {
+      "label": "search",
+      "key": "[0,0,0,0.1,20,3,0.5]",
+      "params": {
+        "alpha": 0,
+        "beta": 0,
+        "gamma": 0,
+        "delta": 0.1,
+        "snapRadiusMeters": 20,
+        "maxSnapCandidates": 3,
+        "entrancePreferenceWeight": 0.5
+      },
+      "n": 18,
+      "found": 13,
+      "coverage": 0.7222222222222222,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.004316666666707331,
+      "p95Ms": 0.008400000000619912,
+      "rssBytes": 338845696,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 4
+      },
+      "fingerprint": "e2abd929080e7be6331e678ed1c588736ad538902d4ecf28556ddc5fc86da588",
+      "results": [
+        {
+          "id": "2451940967~3648412325",
+          "category": "accessibility_unknown",
+          "block": "3:2",
+          "distance": 138.355085,
+          "nodes": [
+            "3648412325",
+            "13055795176",
+            "13055795177",
+            "13055795178",
+            "2451940967"
+          ],
+          "edgeIds": [
+            "360259173:0",
+            "360259173:1",
+            "360259173:2",
+            "360259173:3"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 138.355085,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "2451940967"
+          ],
+          "ms": 0.008400000000619912,
+          "detour": 1
+        },
+        {
+          "id": "13055795178~3648412325",
+          "category": "short",
+          "block": "3:2",
+          "distance": 95.222005,
+          "nodes": [
+            "3648412325",
+            "13055795176",
+            "13055795177",
+            "13055795178"
+          ],
+          "edgeIds": [
+            "360259173:0",
+            "360259173:1",
+            "360259173:2"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 95.222005,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "13055795178"
+          ],
+          "ms": 0.006100000000515138,
+          "detour": 1
+        },
+        {
+          "id": "3339450493~3648412325",
+          "category": "medium",
+          "block": "3:2",
+          "distance": 603.827225,
+          "nodes": [
+            "3648412325",
+            "4056368591",
+            "4056368597",
+            "14233063063",
+            "14233063139",
+            "4591791031",
+            "3339450793",
+            "3339438294",
+            "2147528582",
+            "3339544627",
+            "3339450693",
+            "3339544626",
+            "3339450593",
+            "3339544625",
+            "3339450493"
+          ],
+          "edgeIds": [
+            "403275004:1",
+            "403275004:0",
+            "463990440:0",
+            "795858158:0",
+            "795858158:1",
+            "327214351:2",
+            "327214351:1",
+            "327214351:0",
+            "327214348:6",
+            "327214348:5",
+            "327214348:4",
+            "327214348:3",
+            "327214348:2",
+            "327214348:1"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 603.827225,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "3339450493"
+          ],
+          "ms": 0.00650000000041473,
+          "detour": 1
+        },
+        {
+          "id": "2451940979~4056367773",
+          "category": "long",
+          "block": "3:2",
+          "distance": 287.378735,
+          "nodes": [
+            "4056367773",
+            "4056370656",
+            "4056367774",
+            "4056367775",
+            "2451940978",
+            "2451940979"
+          ],
+          "edgeIds": [
+            "237264695:2",
+            "237264695:3",
+            "237264695:4",
+            "237264695:5",
+            "237264695:6"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 287.378735,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "4056367773"
+          ],
+          "to": [
+            "2451940979"
+          ],
+          "ms": 0.004500000000007276,
+          "detour": 1
+        },
+        {
+          "id": "3648412325~4056367773",
+          "category": "disconnected",
+          "block": "3:2",
+          "reason": "disconnected",
+          "ms": 0.001900000000205182,
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "4056367773"
+          ]
+        },
+        {
+          "id": "3339544626~3648412325",
+          "category": "same_component_other",
+          "block": "3:2",
+          "distance": 536.322328,
+          "nodes": [
+            "3648412325",
+            "4056368591",
+            "4056368597",
+            "14233063063",
+            "14233063139",
+            "4591791031",
+            "3339450793",
+            "3339438294",
+            "2147528582",
+            "3339544627",
+            "3339450693",
+            "3339544626"
+          ],
+          "edgeIds": [
+            "403275004:1",
+            "403275004:0",
+            "463990440:0",
+            "795858158:0",
+            "795858158:1",
+            "327214351:2",
+            "327214351:1",
+            "327214351:0",
+            "327214348:6",
+            "327214348:5",
+            "327214348:4"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 536.322328,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "3339544626"
+          ],
+          "ms": 0.00559999999950378,
+          "detour": 1
+        },
+        {
+          "id": "14251778989~8382455319",
+          "category": "steps",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.0023999999993975507,
+          "from": [
+            "14251778989"
+          ],
+          "to": [
+            "8382455319"
+          ]
+        },
+        {
+          "id": "11164407723~8382455319",
+          "category": "accessibility_unknown",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.002599999999802094,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "11164407723"
+          ]
+        },
+        {
+          "id": "8382455317~8382455319",
+          "category": "short",
+          "block": "3:5",
+          "distance": 189.902266,
+          "nodes": [
+            "8382455319",
+            "8382455318",
+            "8382372913",
+            "8382372914",
+            "8382372915",
+            "8382372916",
+            "8382455317"
+          ],
+          "edgeIds": [
+            "902497994:0",
+            "173018215:12",
+            "902497993:0",
+            "902497993:1",
+            "902497993:2",
+            "902497993:3"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 189.902266,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "8382455317"
+          ],
+          "ms": 0.004100000000107684,
+          "detour": 1
+        },
+        {
+          "id": "11164407725~8382455319",
+          "category": "medium",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.002800000000206637,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "11164407725"
+          ]
+        },
+        {
+          "id": "14134156632~8382455319",
+          "category": "long",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.002300000000104774,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "14134156632"
+          ]
+        },
+        {
+          "id": "14283076000~8382455319",
+          "category": "same_component_other",
+          "block": "3:5",
+          "distance": 167.864849,
+          "nodes": [
+            "8382455319",
+            "8382455318",
+            "8349978758",
+            "14283076006",
+            "14288096257",
+            "14283076010",
+            "14283076011",
+            "14288096254",
+            "14283076016",
+            "14283076017",
+            "14288096251",
+            "14283076020",
+            "14283076043",
+            "14283076000"
+          ],
+          "edgeIds": [
+            "902497994:0",
+            "173018215:13",
+            "1568635327:10",
+            "1568635327:9",
+            "1568635327:8",
+            "1568635327:7",
+            "1568635327:6",
+            "1568635327:5",
+            "1568635327:4",
+            "1568635327:3",
+            "1568635327:2",
+            "1568635327:1",
+            "1568635327:0"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000002,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 167.864849,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "14283076000"
+          ],
+          "ms": 0.005100000000311411,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450237058",
+          "category": "accessibility_unknown",
+          "block": "4:4",
+          "distance": 176.768619,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 176.768619,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450237058"
+          ],
+          "ms": 0.005000000000109139,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450237073",
+          "category": "medium",
+          "block": "4:4",
+          "distance": 122.273605,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9499999999999998,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 122.273605,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450237073"
+          ],
+          "ms": 0.003500000000713044,
+          "detour": 1
+        },
+        {
+          "id": "14247836210~14250647607",
+          "category": "long",
+          "block": "4:4",
+          "distance": 343.001351,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058",
+            "4450237046",
+            "4450237036",
+            "4450237030",
+            "4450237028",
+            "4450237023",
+            "4450148401",
+            "14247836210"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34",
+            "447965325:35",
+            "447965325:36",
+            "447965325:37",
+            "447965325:38",
+            "447965325:39",
+            "447965325:40",
+            "447965325:41"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 343.001351,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "14247836210"
+          ],
+          "ms": 0.005099999999401916,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~7257403396",
+          "category": "short",
+          "block": "4:4",
+          "distance": 95.045706,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 95.045706,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "7257403396"
+          ],
+          "ms": 0.003499999999803549,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450148401",
+          "category": "same_component_other",
+          "block": "4:4",
+          "distance": 306.243424,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058",
+            "4450237046",
+            "4450237036",
+            "4450237030",
+            "4450237028",
+            "4450237023",
+            "4450148401"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34",
+            "447965325:35",
+            "447965325:36",
+            "447965325:37",
+            "447965325:38",
+            "447965325:39",
+            "447965325:40"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 306.243424,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450148401"
+          ],
+          "ms": 0.004500000000007276,
+          "detour": 1
+        },
+        {
+          "id": "14250384106~14250647607",
+          "category": "same_component_other",
+          "block": "4:4",
+          "distance": 164.113,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9499999999999998,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 164.113,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "14250384106"
+          ],
+          "ms": 0.0037999999995008693,
+          "detour": 1
+        }
+      ]
+    },
+    {
+      "label": "phase4_balanced",
+      "key": "[1,0,0,null,50,1,1]",
+      "params": {
+        "alpha": 1,
+        "beta": 0,
+        "gamma": 0,
+        "delta": null,
+        "snapRadiusMeters": 50,
+        "maxSnapCandidates": 1,
+        "entrancePreferenceWeight": 1
+      },
+      "n": 18,
+      "found": 13,
+      "coverage": 0.7222222222222222,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.022816666666737245,
+      "p95Ms": 0.1301000000003114,
+      "rssBytes": 338845696,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 4
+      },
+      "fingerprint": "e2abd929080e7be6331e678ed1c588736ad538902d4ecf28556ddc5fc86da588",
+      "results": [
+        {
+          "id": "2451940967~3648412325",
+          "category": "accessibility_unknown",
+          "block": "3:2",
+          "distance": 138.355085,
+          "nodes": [
+            "3648412325",
+            "13055795176",
+            "13055795177",
+            "13055795178",
+            "2451940967"
+          ],
+          "edgeIds": [
+            "360259173:0",
+            "360259173:1",
+            "360259173:2",
+            "360259173:3"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 269.79241575,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "2451940967"
+          ],
+          "ms": 0.030200000000149885,
+          "detour": 1
+        },
+        {
+          "id": "13055795178~3648412325",
+          "category": "short",
+          "block": "3:2",
+          "distance": 95.222005,
+          "nodes": [
+            "3648412325",
+            "13055795176",
+            "13055795177",
+            "13055795178"
+          ],
+          "edgeIds": [
+            "360259173:0",
+            "360259173:1",
+            "360259173:2"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 185.68290975,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "13055795178"
+          ],
+          "ms": 0.007700000000113505,
+          "detour": 1
+        },
+        {
+          "id": "3339450493~3648412325",
+          "category": "medium",
+          "block": "3:2",
+          "distance": 603.827225,
+          "nodes": [
+            "3648412325",
+            "4056368591",
+            "4056368597",
+            "14233063063",
+            "14233063139",
+            "4591791031",
+            "3339450793",
+            "3339438294",
+            "2147528582",
+            "3339544627",
+            "3339450693",
+            "3339544626",
+            "3339450593",
+            "3339544625",
+            "3339450493"
+          ],
+          "edgeIds": [
+            "403275004:1",
+            "403275004:0",
+            "463990440:0",
+            "795858158:0",
+            "795858158:1",
+            "327214351:2",
+            "327214351:1",
+            "327214351:0",
+            "327214348:6",
+            "327214348:5",
+            "327214348:4",
+            "327214348:3",
+            "327214348:2",
+            "327214348:1"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 1177.4630887500002,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "3339450493"
+          ],
+          "ms": 0.1301000000003114,
+          "detour": 1
+        },
+        {
+          "id": "2451940979~4056367773",
+          "category": "long",
+          "block": "3:2",
+          "distance": 287.378735,
+          "nodes": [
+            "4056367773",
+            "4056370656",
+            "4056367774",
+            "4056367775",
+            "2451940978",
+            "2451940979"
+          ],
+          "edgeIds": [
+            "237264695:2",
+            "237264695:3",
+            "237264695:4",
+            "237264695:5",
+            "237264695:6"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 560.38853325,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "4056367773"
+          ],
+          "to": [
+            "2451940979"
+          ],
+          "ms": 0.016700000000128057,
+          "detour": 1
+        },
+        {
+          "id": "3648412325~4056367773",
+          "category": "disconnected",
+          "block": "3:2",
+          "reason": "disconnected",
+          "ms": 0.0011999999996987754,
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "4056367773"
+          ]
+        },
+        {
+          "id": "3339544626~3648412325",
+          "category": "same_component_other",
+          "block": "3:2",
+          "distance": 536.322328,
+          "nodes": [
+            "3648412325",
+            "4056368591",
+            "4056368597",
+            "14233063063",
+            "14233063139",
+            "4591791031",
+            "3339450793",
+            "3339438294",
+            "2147528582",
+            "3339544627",
+            "3339450693",
+            "3339544626"
+          ],
+          "edgeIds": [
+            "403275004:1",
+            "403275004:0",
+            "463990440:0",
+            "795858158:0",
+            "795858158:1",
+            "327214351:2",
+            "327214351:1",
+            "327214351:0",
+            "327214348:6",
+            "327214348:5",
+            "327214348:4"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 1045.8285396,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "3648412325"
+          ],
+          "to": [
+            "3339544626"
+          ],
+          "ms": 0.04529999999977008,
+          "detour": 1
+        },
+        {
+          "id": "14251778989~8382455319",
+          "category": "steps",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.0015000000003055902,
+          "from": [
+            "14251778989"
+          ],
+          "to": [
+            "8382455319"
+          ]
+        },
+        {
+          "id": "11164407723~8382455319",
+          "category": "accessibility_unknown",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.0015000000003055902,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "11164407723"
+          ]
+        },
+        {
+          "id": "8382455317~8382455319",
+          "category": "short",
+          "block": "3:5",
+          "distance": 189.902266,
+          "nodes": [
+            "8382455319",
+            "8382455318",
+            "8382372913",
+            "8382372914",
+            "8382372915",
+            "8382372916",
+            "8382455317"
+          ],
+          "edgeIds": [
+            "902497994:0",
+            "173018215:12",
+            "902497993:0",
+            "902497993:1",
+            "902497993:2",
+            "902497993:3"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 370.30941870000004,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "8382455317"
+          ],
+          "ms": 0.05879999999979191,
+          "detour": 1
+        },
+        {
+          "id": "11164407725~8382455319",
+          "category": "medium",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.0020999999997002305,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "11164407725"
+          ]
+        },
+        {
+          "id": "14134156632~8382455319",
+          "category": "long",
+          "block": "3:5",
+          "reason": "constraints_or_direction",
+          "ms": 0.0018000000000029104,
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "14134156632"
+          ]
+        },
+        {
+          "id": "14283076000~8382455319",
+          "category": "same_component_other",
+          "block": "3:5",
+          "distance": 167.864849,
+          "nodes": [
+            "8382455319",
+            "8382455318",
+            "8349978758",
+            "14283076006",
+            "14288096257",
+            "14283076010",
+            "14283076011",
+            "14288096254",
+            "14283076016",
+            "14283076017",
+            "14288096251",
+            "14283076020",
+            "14283076043",
+            "14283076000"
+          ],
+          "edgeIds": [
+            "902497994:0",
+            "173018215:13",
+            "1568635327:10",
+            "1568635327:9",
+            "1568635327:8",
+            "1568635327:7",
+            "1568635327:6",
+            "1568635327:5",
+            "1568635327:4",
+            "1568635327:3",
+            "1568635327:2",
+            "1568635327:1",
+            "1568635327:0"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000002,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 327.3364555499999,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "8382455319"
+          ],
+          "to": [
+            "14283076000"
+          ],
+          "ms": 0.030200000000149885,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450237058",
+          "category": "accessibility_unknown",
+          "block": "4:4",
+          "distance": 176.768619,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34"
+          ],
+          "unknownRatio": 1,
+          "u": 0.95,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 344.69880705,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450237058"
+          ],
+          "ms": 0.020000000000436557,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450237073",
+          "category": "medium",
+          "block": "4:4",
+          "distance": 122.273605,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9499999999999998,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 238.43352975,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450237073"
+          ],
+          "ms": 0.008799999999610009,
+          "detour": 1
+        },
+        {
+          "id": "14247836210~14250647607",
+          "category": "long",
+          "block": "4:4",
+          "distance": 343.001351,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058",
+            "4450237046",
+            "4450237036",
+            "4450237030",
+            "4450237028",
+            "4450237023",
+            "4450148401",
+            "14247836210"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34",
+            "447965325:35",
+            "447965325:36",
+            "447965325:37",
+            "447965325:38",
+            "447965325:39",
+            "447965325:40",
+            "447965325:41"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 668.8526344499999,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "14247836210"
+          ],
+          "ms": 0.02400000000034197,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~7257403396",
+          "category": "short",
+          "block": "4:4",
+          "distance": 95.045706,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 185.33912669999998,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "7257403396"
+          ],
+          "ms": 0.00650000000041473,
+          "detour": 1
+        },
+        {
+          "id": "14250647607~4450148401",
+          "category": "same_component_other",
+          "block": "4:4",
+          "distance": 306.243424,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106",
+            "7257403411",
+            "4450237058",
+            "4450237046",
+            "4450237036",
+            "4450237030",
+            "4450237028",
+            "4450237023",
+            "4450148401"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32",
+            "447965325:33",
+            "447965325:34",
+            "447965325:35",
+            "447965325:36",
+            "447965325:37",
+            "447965325:38",
+            "447965325:39",
+            "447965325:40"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9500000000000001,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 597.1746767999999,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "4450148401"
+          ],
+          "ms": 0.015300000000024738,
+          "detour": 1
+        },
+        {
+          "id": "14250384106~14250647607",
+          "category": "same_component_other",
+          "block": "4:4",
+          "distance": 164.113,
+          "nodes": [
+            "14250647607",
+            "4450237081",
+            "4450237078",
+            "7257403396",
+            "7257395484",
+            "4450237073",
+            "14250384106"
+          ],
+          "edgeIds": [
+            "447965325:27",
+            "447965325:28",
+            "447965325:29",
+            "447965325:30",
+            "447965325:31",
+            "447965325:32"
+          ],
+          "unknownRatio": 1,
+          "u": 0.9499999999999998,
+          "m": 0,
+          "x": 0,
+          "xMissingRatio": 1,
+          "cost": 320.02035,
+          "topology": "shared_osm_node_ids",
+          "walkingAdmission": "permitted_by_evidence",
+          "sources": [
+            "sinchon_osm_expanded.json"
+          ],
+          "fieldVerified": false,
+          "violations": {
+            "access": 0,
+            "stairs": 0,
+            "wheelchair": 0,
+            "unsupported": 0
+          },
+          "from": [
+            "14250647607"
+          ],
+          "to": [
+            "14250384106"
+          ],
+          "ms": 0.009000000000014552,
+          "detour": 1
+        }
+      ]
+    }
+  ],
+  "repeated": [
+    {
+      "seed": 123,
+      "key": "[0,0,0,0,100,1,0.5]",
+      "n": 18,
+      "found": 14,
+      "coverage": 0.7777777777777778,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.0476277777778604,
+      "p95Ms": 0.16420000000016444,
+      "rssBytes": 342691840,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 3
+      },
+      "fingerprint": "9f42124800b8e77eccd821106002c331b4a06caa43ecc188a5e0f50385c398a5"
+    },
+    {
+      "seed": 123,
+      "key": "[0,0,0,0,150,1,0.5]",
+      "n": 18,
+      "found": 14,
+      "coverage": 0.7777777777777778,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.008488888888880157,
+      "p95Ms": 0.01749999999992724,
+      "rssBytes": 342695936,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 3
+      },
+      "fingerprint": "9f42124800b8e77eccd821106002c331b4a06caa43ecc188a5e0f50385c398a5"
+    },
+    {
+      "seed": 123,
+      "key": "[0,0,0,0,50,1,1]",
+      "n": 18,
+      "found": 14,
+      "coverage": 0.7777777777777778,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.007022222222227962,
+      "p95Ms": 0.016099999999823922,
+      "rssBytes": 342761472,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 3
+      },
+      "fingerprint": "9f42124800b8e77eccd821106002c331b4a06caa43ecc188a5e0f50385c398a5"
+    },
+    {
+      "seed": 123,
+      "key": "[0,0,0,0,50,3,0.5]",
+      "n": 18,
+      "found": 14,
+      "coverage": 0.7777777777777778,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.006516666666761416,
+      "p95Ms": 0.012700000000222644,
+      "rssBytes": 342761472,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 3
+      },
+      "fingerprint": "9f42124800b8e77eccd821106002c331b4a06caa43ecc188a5e0f50385c398a5"
+    },
+    {
+      "seed": 123,
+      "key": "[0,0,0,0.1,20,3,0.5]",
+      "n": 18,
+      "found": 14,
+      "coverage": 0.7777777777777778,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.005261111111192602,
+      "p95Ms": 0.00980000000072323,
+      "rssBytes": 342761472,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 3
+      },
+      "fingerprint": "9f42124800b8e77eccd821106002c331b4a06caa43ecc188a5e0f50385c398a5"
+    },
+    {
+      "seed": 123,
+      "key": "[1,0,0,null,50,1,1]",
+      "n": 18,
+      "found": 14,
+      "coverage": 0.7777777777777778,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.025022222222307593,
+      "p95Ms": 0.13910000000032596,
+      "rssBytes": 342761472,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 3
+      },
+      "fingerprint": "9f42124800b8e77eccd821106002c331b4a06caa43ecc188a5e0f50385c398a5"
+    },
+    {
+      "seed": 321,
+      "key": "[0,0,0,0,100,1,0.5]",
+      "n": 18,
+      "found": 11,
+      "coverage": 0.6111111111111112,
+      "unknownRatio": 1,
+      "u": 0.95,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.021788888888901663,
+      "p95Ms": 0.09040000000004511,
+      "rssBytes": 344997888,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 6
+      },
+      "fingerprint": "84878755a682dbf87ec495dd85b1cf5bd8bf58054bbfc0467787e06e1bdb03c7"
+    },
+    {
+      "seed": 321,
+      "key": "[0,0,0,0,150,1,0.5]",
+      "n": 18,
+      "found": 11,
+      "coverage": 0.6111111111111112,
+      "unknownRatio": 1,
+      "u": 0.95,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.006850000000112131,
+      "p95Ms": 0.01650000000063301,
+      "rssBytes": 345006080,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 6
+      },
+      "fingerprint": "84878755a682dbf87ec495dd85b1cf5bd8bf58054bbfc0467787e06e1bdb03c7"
+    },
+    {
+      "seed": 321,
+      "key": "[0,0,0,0,50,1,1]",
+      "n": 18,
+      "found": 11,
+      "coverage": 0.6111111111111112,
+      "unknownRatio": 1,
+      "u": 0.95,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.004944444444542266,
+      "p95Ms": 0.009299999999711872,
+      "rssBytes": 345047040,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 6
+      },
+      "fingerprint": "84878755a682dbf87ec495dd85b1cf5bd8bf58054bbfc0467787e06e1bdb03c7"
+    },
+    {
+      "seed": 321,
+      "key": "[0,0,0,0,50,3,0.5]",
+      "n": 18,
+      "found": 11,
+      "coverage": 0.6111111111111112,
+      "unknownRatio": 1,
+      "u": 0.95,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.018172222222296516,
+      "p95Ms": 0.23409999999967113,
+      "rssBytes": 343363584,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 6
+      },
+      "fingerprint": "84878755a682dbf87ec495dd85b1cf5bd8bf58054bbfc0467787e06e1bdb03c7"
+    },
+    {
+      "seed": 321,
+      "key": "[0,0,0,0.1,20,3,0.5]",
+      "n": 18,
+      "found": 11,
+      "coverage": 0.6111111111111112,
+      "unknownRatio": 1,
+      "u": 0.95,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.003205555555673022,
+      "p95Ms": 0.0059000000001105946,
+      "rssBytes": 343367680,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 6
+      },
+      "fingerprint": "84878755a682dbf87ec495dd85b1cf5bd8bf58054bbfc0467787e06e1bdb03c7"
+    },
+    {
+      "seed": 321,
+      "key": "[1,0,0,null,50,1,1]",
+      "n": 18,
+      "found": 11,
+      "coverage": 0.6111111111111112,
+      "unknownRatio": 1,
+      "u": 0.95,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.010438888889034893,
+      "p95Ms": 0.03510000000005675,
+      "rssBytes": 343367680,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 6
+      },
+      "fingerprint": "84878755a682dbf87ec495dd85b1cf5bd8bf58054bbfc0467787e06e1bdb03c7"
+    },
+    {
+      "seed": 7102,
+      "key": "[0,0,0,0,100,1,0.5]",
+      "n": 18,
+      "found": 13,
+      "coverage": 0.7222222222222222,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 2.1985833333333176,
+      "p95Ms": 12.901300000000447,
+      "rssBytes": 353693696,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 4
+      },
+      "fingerprint": "780e104dd8890c1ac7b2662287f0959c1863aee05f1f52abe19aed8cc5b2a2e1"
+    },
+    {
+      "seed": 7102,
+      "key": "[0,0,0,0,150,1,0.5]",
+      "n": 18,
+      "found": 13,
+      "coverage": 0.7222222222222222,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.009566666666766347,
+      "p95Ms": 0.030899999999746797,
+      "rssBytes": 353693696,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 4
+      },
+      "fingerprint": "780e104dd8890c1ac7b2662287f0959c1863aee05f1f52abe19aed8cc5b2a2e1"
+    },
+    {
+      "seed": 7102,
+      "key": "[0,0,0,0,50,1,1]",
+      "n": 18,
+      "found": 13,
+      "coverage": 0.7222222222222222,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.0071722222222787325,
+      "p95Ms": 0.01809999999932188,
+      "rssBytes": 353693696,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 4
+      },
+      "fingerprint": "780e104dd8890c1ac7b2662287f0959c1863aee05f1f52abe19aed8cc5b2a2e1"
+    },
+    {
+      "seed": 7102,
+      "key": "[0,0,0,0,50,3,0.5]",
+      "n": 18,
+      "found": 13,
+      "coverage": 0.7222222222222222,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.00542222222232643,
+      "p95Ms": 0.014600000000427826,
+      "rssBytes": 353693696,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 4
+      },
+      "fingerprint": "780e104dd8890c1ac7b2662287f0959c1863aee05f1f52abe19aed8cc5b2a2e1"
+    },
+    {
+      "seed": 7102,
+      "key": "[0,0,0,0.1,20,3,0.5]",
+      "n": 18,
+      "found": 13,
+      "coverage": 0.7222222222222222,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.008800000000014229,
+      "p95Ms": 0.028800000000046566,
+      "rssBytes": 353693696,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 4
+      },
+      "fingerprint": "780e104dd8890c1ac7b2662287f0959c1863aee05f1f52abe19aed8cc5b2a2e1"
+    },
+    {
+      "seed": 7102,
+      "key": "[1,0,0,null,50,1,1]",
+      "n": 18,
+      "found": 13,
+      "coverage": 0.7222222222222222,
+      "unknownRatio": 1,
+      "u": 0.9499999999999998,
+      "m": 0,
+      "xMissingRatio": 1,
+      "detour": 1,
+      "meanMs": 0.03599999999995715,
+      "p95Ms": 0.17469999999957508,
+      "rssBytes": 353693696,
+      "violations": {
+        "access": 0,
+        "stairs": 0,
+        "wheelchair": 0,
+        "unsupported": 0
+      },
+      "failures": {
+        "disconnected": 1,
+        "constraints_or_direction": 4
+      },
+      "fingerprint": "780e104dd8890c1ac7b2662287f0959c1863aee05f1f52abe19aed8cc5b2a2e1"
+    }
+  ],
+  "stopReason": "plateau after 50 accepted candidates in stage 3",
+  "identify": {
+    "alpha": 2,
+    "outcomePatterns": 2,
+    "beta": "constant M=0 on the admitted graph",
+    "gamma": "observational burden proxy; no accessibility labels",
+    "entrances": "no real same-place multi-entrance evidence",
+    "q": "evidence priority evaluated separately"
+  }
+}

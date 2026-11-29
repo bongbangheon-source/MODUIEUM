@@ -1,0 +1,51 @@
+{
+  "checkedRows": 110,
+  "hardViolations": 0,
+  "preservedLegacyPrimary": 9,
+  "diversity": [
+    {
+      "id": "outdoor_to_outdoor",
+      "topPairOverlap": 0.6034042556244867
+    },
+    {
+      "id": "sidewalk_to_cafe",
+      "topPairOverlap": 0.32197210514751123
+    },
+    {
+      "id": "cafe_to_station",
+      "topPairOverlap": 0.8728845795758958
+    },
+    {
+      "id": "closed_building_surroundings",
+      "topPairOverlap": null
+    },
+    {
+      "id": "closed_entrance_strict",
+      "topPairOverlap": null
+    },
+    {
+      "id": "closed_entrance_approach",
+      "topPairOverlap": null
+    },
+    {
+      "id": "indoor_specific_floor",
+      "topPairOverlap": null
+    },
+    {
+      "id": "wheelchair_blocked_entrance",
+      "topPairOverlap": null
+    },
+    {
+      "id": "wheelchair_blocked_entrance_approach",
+      "topPairOverlap": 0.10998897119156831
+    },
+    {
+      "id": "unverified_point",
+      "topPairOverlap": 0.6401130616482401
+    },
+    {
+      "id": "coordinate_walking",
+      "topPairOverlap": 0.6034042556244867
+    }
+  ]
+}

@@ -1,0 +1,1347 @@
+{
+  "realPlaces": {
+    "total": 21,
+    "matched": 8,
+    "connected": 0,
+    "approachOnly": 6,
+    "endpointUnverified": 2,
+    "diverseDisplayed": 8,
+    "verifiedWheelchair": 0
+  },
+  "previousGeneral": {
+    "total": 11,
+    "matched": 6,
+    "connected": 2,
+    "approachOnly": 2,
+    "endpointUnverified": 2,
+    "diverseDisplayed": 6,
+    "verifiedWheelchair": 0
+  },
+  "replayedGeneral": {
+    "total": 11,
+    "matched": 6,
+    "connected": 2,
+    "approachOnly": 2,
+    "endpointUnverified": 2,
+    "diverseDisplayed": 6,
+    "verifiedWheelchair": 0
+  },
+  "oldLegacy": {
+    "total": 39,
+    "matched": 9,
+    "connected": 5,
+    "approachOnly": 0,
+    "endpointUnverified": 4,
+    "diverseDisplayed": 8,
+    "verifiedWheelchair": 0
+  },
+  "newLegacy": {
+    "total": 39,
+    "matched": 9,
+    "connected": 5,
+    "approachOnly": 0,
+    "endpointUnverified": 4,
+    "diverseDisplayed": 8,
+    "verifiedWheelchair": 0
+  },
+  "preservedPrimary": 9,
+  "hardViolations": 0,
+  "timing": {
+    "legacyBefore": {
+      "count": 44,
+      "medianMs": 3.41570000000047,
+      "p95Ms": 420.6803
+    },
+    "legacyAfter": {
+      "count": 44,
+      "medianMs": 7.6164000000007945,
+      "p95Ms": 754.2952999999998
+    },
+    "realPlaces": {
+      "count": 21,
+      "medianMs": 297.5916999999972,
+      "p95Ms": 1497.8891999999978
+    }
+  },
+  "replayedGeneralCases": [
+    {
+      "id": "outdoor_to_outdoor",
+      "count": 3,
+      "elapsedMs": [
+        128.15789999999834
+      ],
+      "states": [
+        "complete_connected"
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9370048,
+          37.5590675
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "10977420183"
+          ],
+          "destination": [
+            "12573805503"
+          ]
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "routes": [
+        {
+          "id": "phase55:1182081724:4-1182081724:3-1182081724:2-1182081723:4-1182081723:5-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0",
+          "source": "phase55",
+          "status": "complete_connected",
+          "grade": "A",
+          "score": 39.8,
+          "rank": 1,
+          "meters": 138.793535,
+          "estimatedSeconds": 174,
+          "coverage": 0.020833333333333332,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573805503",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "requestedToGraphMeters": 0
+            }
+          }
+        },
+        {
+          "id": "phase55:1179640217:1-1182081726:0-1182081726:1-1182081726:2-1182081726:3-1182081726:4-1182081721:10-1182081721:11-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0",
+          "source": "phase55",
+          "status": "complete_connected",
+          "grade": "A",
+          "score": 39.2,
+          "rank": 2,
+          "meters": 143.078338,
+          "estimatedSeconds": 179,
+          "coverage": 0.016666666666666666,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573805503",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "requestedToGraphMeters": 0
+            }
+          }
+        },
+        {
+          "id": "phase55:1182081724:4-1182081724:3-1182081724:2-1182081724:1-1182081724:0-1499253023:0-1434541121:0-1434541121:1-1436624982:1-1436624982:0-1436624981:0-475582066:0-1358559641:1-1358559632:0-1358559632:1-1358559632:2-1358559632:3-1358559632:4",
+          "source": "phase55",
+          "status": "complete_connected",
+          "grade": "A",
+          "score": 37.2,
+          "rank": 3,
+          "meters": 154.43473499999996,
+          "estimatedSeconds": 194,
+          "coverage": 0,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573805503",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "requestedToGraphMeters": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "sidewalk_to_cafe",
+      "count": 3,
+      "elapsedMs": [
+        192.41409999999814
+      ],
+      "states": [
+        "approach_only"
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9381472,
+          37.5632945
+        ],
+        "type": "PLACE_APPROACH"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "10977420183"
+          ],
+          "destination": [
+            "projection:1444557739:2:0.000429013",
+            "13754452393",
+            "13254600235"
+          ]
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "routes": [
+        {
+          "id": "phase55:1436636963:4-1436636963:3-1436636963:2-1436636963:1-1436636963:0-1432487591:1-1436636965:0-123432894:26-123432894:25-123432894:24-123432894:23-123432894:22-123432894:21-123432894:20-123432894:19-123432894:18-123432894:17-123432894:16-123432894:15-123432894:14-123432894:13-1432749012:0-1432749009:0-1382174601:6-1356624341:0-1446200734:0-1444557739:2:split:1",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 32.4,
+          "rank": 1,
+          "meters": 396.9608500496931,
+          "estimatedSeconds": 497,
+          "coverage": 0.07609725366171116,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9381472,
+                37.5632945
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:1444557739:2:0.000429013",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.93809786846755,
+                37.56330440128411
+              ],
+              "requestedToGraphMeters": 4.485407130942513
+            }
+          }
+        },
+        {
+          "id": "phase55:1436636963:4-1436636963:3-1436636963:2-1436636963:1-1436636963:0-1432487591:1-1436636965:0-123432894:26-123432894:25-123432894:24-123432894:23-123432894:22-123432894:21-123432894:20-123432894:19-123432894:18-123432894:17-123432894:16-123432894:15-123432894:14-123432894:13-123432894:12-123432894:11-1422604406:0-1422604407:0-1359826170:1-1368560379:1-1444557739:0",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 32.3,
+          "rank": 2,
+          "meters": 409.21674699999994,
+          "estimatedSeconds": 512,
+          "coverage": 0.0893193054608784,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9381472,
+                37.5632945
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13254600235",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9381097,
+                37.5633415
+              ],
+              "requestedToGraphMeters": 6.183691874373856
+            }
+          }
+        },
+        {
+          "id": "phase55:1436636963:4-1436636963:3-1436636963:2-1436636963:1-1436636963:0-1432487591:1-1432487591:0-1443390481:0-1356777128:0-1356777128:1-1356777128:2-1356777128:3-1356777128:4-1356777128:5-1356777128:6-1356624346:1-1452267095:0-1432482834:0-1382174601:0-1382174601:1-1382174601:2-1382174601:3-1382174601:4-1382174601:5-1382174601:6-1356624341:0-1446200734:0-1444557739:2:split:1",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 32.2,
+          "rank": 3,
+          "meters": 375.09500104969317,
+          "estimatedSeconds": 469,
+          "coverage": 0.0319332821458026,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9381472,
+                37.5632945
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:1444557739:2:0.000429013",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.93809786846755,
+                37.56330440128411
+              ],
+              "requestedToGraphMeters": 4.485407130942513
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "cafe_to_station",
+      "count": 3,
+      "elapsedMs": [
+        252.84230000000025
+      ],
+      "states": [
+        "endpoint_unverified"
+      ],
+      "origin": {
+        "position": [
+          126.9381472,
+          37.5632945
+        ],
+        "type": "PLACE_APPROACH"
+      },
+      "destination": {
+        "position": [
+          126.9370061,
+          37.5555878
+        ],
+        "placeId": "phase7:sinchon",
+        "entranceId": "3404915395"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "projection:1444557739:2:0.000429013",
+            "13754452393",
+            "13254600235"
+          ],
+          "destination": [
+            "3404915395"
+          ]
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "routes": [
+        {
+          "id": "phase55:1444557739:2:split:1-1446200734:0-1356624341:0-1382174601:6-1382174601:5-1382174601:4-1382174601:3-1382174601:2-1382174601:1-1382174601:0-1432482834:0-1452267095:0-1356624346:1-1356777128:6-1356777128:5-1356777128:4-1356777128:3-1356777128:2-1356777128:1-1356777128:0-1443390481:0-1432487591:0-1432487591:1-1436636963:0-1436636963:1-1436636963:2-1436636963:3-1436636963:4-1182081724:4-1182081724:3-1182081724:2-1182081723:4-1182081723:5-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0-1358559636:1-1358559633:0-1358559633:1-1358559633:2-1382189535:1-1382189535:0-1499250110:0-1499250110:1-1471868180:0-1471868180:1-1471868180:2-1471868180:3-1471868180:4-1471868180:5-1471868182:1-1471868182:0-1471868181:1-1471868181:0-1492976154:0-1492976154:1-1358559637:0-1358559637:1-1358559637:2-1358559637:3-1358559637:4-1358559637:5-1436159563:0-1436159562:0",
+          "source": "phase55",
+          "status": "endpoint_unverified",
+          "grade": "B",
+          "score": 29.1,
+          "rank": 1,
+          "meters": 907.7548470496934,
+          "estimatedSeconds": 1135,
+          "coverage": 0.024948863166953772,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9381472,
+                37.5632945
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:1444557739:2:0.000429013",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.93809786846755,
+                37.56330440128411
+              ],
+              "requestedToGraphMeters": 4.485407130942513
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            }
+          }
+        },
+        {
+          "id": "phase55:1444557739:2:split:1-1446200734:0-1356624341:0-1382174601:6-1382174601:5-1382174601:4-1382174601:3-1382174601:2-1382174601:1-1382174601:0-1432482834:0-1452267095:0-1356624346:1-1356777128:6-1356777128:5-1356777128:4-1356777128:3-1356777128:2-1356777128:1-1356777128:0-1443390481:0-1179640215:5-1179640215:4-1179640215:3-1179640215:2-1179640215:1-1179640215:0-1359824959:0-1359824960:0-1359824960:1-1179640217:0-1182081726:0-1182081726:1-1182081726:2-1182081726:3-1182081726:4-1182081721:10-1182081721:11-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0-1358559636:1-1358559633:0-1358559633:1-1358559633:2-1382189535:1-1382189535:0-1499250110:0-1499250110:1-1471868180:0-1471868180:1-1471868180:2-1471868180:3-1471868180:4-1471868180:5-1471868182:1-1471868182:0-1471868181:1-1471868181:0-1492976154:0-1492976154:1-1358559637:0-1358559637:1-1358559637:2-1358559637:3-1358559637:4-1358559637:5-1436159563:0-1436159562:0",
+          "source": "phase55",
+          "status": "endpoint_unverified",
+          "grade": "B",
+          "score": 28.9,
+          "rank": 2,
+          "meters": 921.3107490496934,
+          "estimatedSeconds": 1152,
+          "coverage": 0.03314095930680927,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9381472,
+                37.5632945
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:1444557739:2:0.000429013",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.93809786846755,
+                37.56330440128411
+              ],
+              "requestedToGraphMeters": 4.485407130942513
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            }
+          }
+        },
+        {
+          "id": "phase55:1444557739:2:split:1-1446200734:0-1356624341:0-1382174601:6-1382174601:5-1382174601:4-1382174601:3-1382174601:2-1382174601:1-1382174601:0-1432482834:0-1452267095:0-1356624346:1-1356777128:6-1356777128:5-1356777128:4-1356777128:3-1356777128:2-1356777128:1-1356777128:0-1443390481:0-1432487591:0-1432487591:1-1436636963:0-1436636963:1-1436636963:2-1436636963:3-1436636963:4-1182081724:4-1182081724:3-1182081724:2-1182081724:1-1182081724:0-1499253023:0-1434541121:0-1434541121:1-1436624982:1-1436624982:0-1436624981:0-475582066:0-1358559641:1-1358559641:0-1358559634:0-1358559634:1-1499249188:0-1382189534:0-1382189533:0-1436627686:0-1436627686:1-1382189531:1-1382189531:0-1382189537:0-1382189537:1-1382189530:9-1382189530:8-1382189530:7-1382189530:6-1382189530:5-1382189530:4-1382189530:3-1382189530:2-1382189530:1-1382189530:0-1436163433:0-1436163435:0-1436163436:0-1436163432:1-1436163432:0-1436159558:0-1436159563:0-1436159562:0",
+          "source": "phase55",
+          "status": "endpoint_unverified",
+          "grade": "B",
+          "score": 28.6,
+          "rank": 3,
+          "meters": 920.0618810496933,
+          "estimatedSeconds": 1151,
+          "coverage": 0.022071589244642476,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9381472,
+                37.5632945
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:1444557739:2:0.000429013",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.93809786846755,
+                37.56330440128411
+              ],
+              "requestedToGraphMeters": 4.485407130942513
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "closed_building_surroundings",
+      "count": 0,
+      "elapsedMs": [
+        936.7615000000005
+      ],
+      "states": [
+        "no_route"
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9351978,
+          37.5621651
+        ],
+        "type": "PLACE_APPROACH"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "10977420183"
+          ],
+          "destination": [
+            "projection:1358526663:4:0.9636712914",
+            "12573658317",
+            "13327568365"
+          ]
+        }
+      ],
+      "reasons": [
+        "보행망에서 계단 또는 통행 제한을 제외한 경로를 찾지 못했습니다."
+      ],
+      "failureCodes": [
+        [
+          "VERIFIED_ACCESSIBILITY_BLOCK",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "closed_entrance_strict",
+      "count": 0,
+      "elapsedMs": [
+        33.20650000000023
+      ],
+      "states": [
+        "blocked"
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9351978,
+          37.5621651
+        ],
+        "entranceId": "4631204190"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "10977420183"
+          ],
+          "destination": []
+        }
+      ],
+      "reasons": [
+        "요청한 시간은 선택한 출입구의 기록된 운영시간 밖입니다."
+      ],
+      "failureCodes": [
+        [
+          "REQUEST_RESTRICTION"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "closed_entrance_approach",
+      "count": 0,
+      "elapsedMs": [
+        846.9339999999975
+      ],
+      "states": [
+        "blocked"
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9351978,
+          37.5621651
+        ],
+        "entranceId": "4631204190"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "10977420183"
+          ],
+          "destination": []
+        }
+      ],
+      "reasons": [
+        "보행망에서 계단 또는 통행 제한을 제외한 경로를 찾지 못했습니다."
+      ],
+      "failureCodes": [
+        [
+          "REQUEST_RESTRICTION",
+          "VERIFIED_ACCESSIBILITY_BLOCK",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "indoor_specific_floor",
+      "count": 0,
+      "elapsedMs": [
+        674.3581000000013
+      ],
+      "states": [
+        "no_route"
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "id": "13227209317",
+        "position": [
+          126.9348662,
+          37.5637789
+        ],
+        "entranceId": "13227209317",
+        "placeId": "phase8:science-b1",
+        "type": "INDOOR_DESTINATION"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "10977420183"
+          ],
+          "destination": [
+            "13227209317",
+            "13249000596"
+          ]
+        }
+      ],
+      "reasons": [
+        "현재 보행망에서 두 접속점 사이의 연결이 확인되지 않았습니다."
+      ],
+      "failureCodes": [
+        [
+          "GRAPH_COMPONENT_DISCONNECTED",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "wheelchair_blocked_entrance",
+      "count": 0,
+      "elapsedMs": [
+        40.72560000000158
+      ],
+      "states": [
+        "blocked"
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9364458,
+          37.5554764
+        ],
+        "entranceId": "3404915393"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "10977420183"
+          ],
+          "destination": []
+        }
+      ],
+      "reasons": [
+        "선택한 출입구에 현재 이동 조건과 맞지 않는 통행 제한이 기록돼 있습니다."
+      ],
+      "failureCodes": [
+        [
+          "VERIFIED_ACCESSIBILITY_BLOCK",
+          "ENTRANCE_STATUS_UNKNOWN"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "wheelchair_blocked_entrance_approach",
+      "count": 3,
+      "elapsedMs": [
+        199.60310000000027
+      ],
+      "states": [
+        "approach_only"
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9364458,
+          37.5554764
+        ],
+        "entranceId": "3404915393"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "10977420183"
+          ],
+          "destination": []
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        [
+          "VERIFIED_ACCESSIBILITY_BLOCK"
+        ]
+      ],
+      "routes": [
+        {
+          "id": "phase55:1182081724:4-1182081724:3-1182081724:2-1182081724:1-1182081724:0-1499253023:0-1434541121:0-1434541121:1-1436624982:1-1436624982:0-1436624981:0-475582066:0-1358559641:1-1358559641:0-1358559634:0-1358559634:1-1499249188:0-1382189534:0-1382189533:0-1436627686:0-1436627686:1-1382189531:1-1382189531:0-1382189537:0-1382189537:1-1382189530:9-1382189530:8-1382189530:7-1382189530:6-1382189530:5-1382189530:4-1382189530:3-1382189530:2-1382189530:1-1382189530:0-1436163433:0-1436163435:0-1436163443:0-1436163443:1-1436163443:2-1436163443:3-1436163443:4-1436163443:5-1436163443:6-1436163443:7-1436163443:8-1436163443:9-1436163443:10",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 28.8,
+          "rank": 1,
+          "meters": 562.7148379999998,
+          "estimatedSeconds": 704,
+          "coverage": 0,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9364458,
+                37.5554764
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13200578557",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9364384,
+                37.5554495
+              ],
+              "requestedToGraphMeters": 3.061451677016082
+            }
+          }
+        },
+        {
+          "id": "phase55:1182081724:4-1182081724:3-1182081724:2-1182081723:4-1182081723:5-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0-1358559636:1-1358559633:0-1358559633:1-1358559633:2-1382189535:1-1382189535:0-1499250110:0-1499250110:1-1471868180:0-1471868180:1-1471868180:2-1471868180:3-1471868180:4-1471868180:5-1471868182:1-1471868182:0-1471868181:1-1471868181:0-1492976154:0-1492976154:1-1358559637:0-1358559637:1-1358559637:2-1358559637:3-1358559637:4-1358559637:5-1436159558:0-1436163432:0-1436163432:1-1436163436:0-1436163443:0-1436163443:1-1436163443:2-1436163443:3-1436163443:4-1436163443:5-1436163443:6-1436163443:7-1436163443:8-1436163443:9-1436163443:10",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 28.6,
+          "rank": 2,
+          "meters": 575.2224299999999,
+          "estimatedSeconds": 720,
+          "coverage": 0.0047169811320754715,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9364458,
+                37.5554764
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13200578557",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9364384,
+                37.5554495
+              ],
+              "requestedToGraphMeters": 3.061451677016082
+            }
+          }
+        },
+        {
+          "id": "phase55:1179640217:1-1182081726:0-1182081726:1-1182081726:2-1182081726:3-1182081726:4-1182081721:10-1182081721:11-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0-1358559636:1-1358559633:0-1358559633:1-1358559633:2-1382189535:1-1382189535:0-1499250110:0-1499250110:1-1471868180:0-1471868180:1-1471868180:2-1471868180:3-1471868180:4-1471868180:5-1471868182:1-1471868182:0-1471868181:1-1471868181:0-1492976154:0-1492976154:1-1358559637:0-1358559637:1-1358559637:2-1358559637:3-1358559637:4-1358559637:5-1436159558:0-1436163432:0-1436163432:1-1436163436:0-541475569:3-541475569:2-541475569:1-541475569:0-1436163439:1",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 28.5,
+          "rank": 3,
+          "meters": 580.1140519999999,
+          "estimatedSeconds": 726,
+          "coverage": 0.005,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9364458,
+                37.5554764
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13200578555",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9364139,
+                37.5554662
+              ],
+              "requestedToGraphMeters": 3.0321443510746304
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "unverified_point",
+      "count": 3,
+      "elapsedMs": [
+        155.54390000000058
+      ],
+      "states": [
+        "endpoint_unverified"
+      ],
+      "origin": {
+        "position": [
+          126.9370065,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9370048,
+          37.5590675
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "projection:1179640217:1:0.6246395648",
+            "10977420183",
+            "10977420190"
+          ],
+          "destination": [
+            "12573805503"
+          ]
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "routes": [
+        {
+          "id": "phase55:1182081726:0-1182081726:1-1182081726:2-1182081726:3-1182081726:4-1182081721:10-1182081721:11-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0",
+          "source": "phase55",
+          "status": "endpoint_unverified",
+          "grade": "B",
+          "score": 30.6,
+          "rank": 1,
+          "meters": 134.841798,
+          "estimatedSeconds": 169,
+          "coverage": 0.017857142857142856,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9370065,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420190",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370647,
+                37.5602491
+              ],
+              "requestedToGraphMeters": 5.133167210228999
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573805503",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "requestedToGraphMeters": 0
+            }
+          }
+        },
+        {
+          "id": "phase55:1182081724:4-1182081724:3-1182081724:2-1182081723:4-1182081723:5-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0",
+          "source": "phase55",
+          "status": "endpoint_unverified",
+          "grade": "B",
+          "score": 30.3,
+          "rank": 2,
+          "meters": 138.793535,
+          "estimatedSeconds": 174,
+          "coverage": 0.020833333333333332,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9370065,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 3.085101503147405
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573805503",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "requestedToGraphMeters": 0
+            }
+          }
+        },
+        {
+          "id": "phase55:1182081726:0-1182081726:1-1182081726:2-1182081726:3-1182081726:4-1182081721:9-1182081721:8-1421971222:0-1421971220:0-1421971220:1-1421971221:0-382846515:0-1358559636:0",
+          "source": "phase55",
+          "status": "endpoint_unverified",
+          "grade": "B",
+          "score": 28.3,
+          "rank": 3,
+          "meters": 155.583233,
+          "estimatedSeconds": 195,
+          "coverage": 0.019230769230769232,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9370065,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420190",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370647,
+                37.5602491
+              ],
+              "requestedToGraphMeters": 5.133167210228999
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573805503",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "requestedToGraphMeters": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "coordinate_walking",
+      "count": 2,
+      "elapsedMs": [
+        92.92180000000008
+      ],
+      "states": [
+        "complete_connected"
+      ],
+      "origin": {
+        "position": [
+          126.9369715,
+          37.5602507
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "destination": {
+        "position": [
+          126.9370048,
+          37.5590675
+        ],
+        "type": "OUTDOOR_POINT"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "10977420183"
+          ],
+          "destination": [
+            "12573805503"
+          ]
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "routes": [
+        {
+          "id": "phase55:1182081724:4-1182081724:3-1182081724:2-1182081723:4-1182081723:5-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0",
+          "source": "phase55",
+          "status": "complete_connected",
+          "meters": 138.793535,
+          "estimatedSeconds": 116,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573805503",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "requestedToGraphMeters": 0
+            }
+          }
+        },
+        {
+          "id": "phase55:1179640217:1-1182081726:0-1182081726:1-1182081726:2-1182081726:3-1182081726:4-1182081721:10-1182081721:11-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0",
+          "source": "phase55",
+          "status": "complete_connected",
+          "meters": 143.078338,
+          "estimatedSeconds": 120,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "10977420183",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9369715,
+                37.5602507
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573805503",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9370048,
+                37.5590675
+              ],
+              "requestedToGraphMeters": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,764 @@
+{
+  "schemaVersion": 1,
+  "collectedAt": "2026-11-30",
+  "scope": "서울시·공공데이터포털 및 운영기관 공식 문서에서 확보한 신촌 생활권 시설·출구 증거.",
+  "sourceInventory": "data_source_inventory.json",
+  "coordinateConvention": "[longitude, latitude]; null where no published coordinates were available.",
+  "observations": [
+    {
+      "id": "metro-canopy-row-321",
+      "placeName": "신촌역 2호선 3번 출구",
+      "facilityScope": "external_entrance_inventory",
+      "property": "recorded_external_entrance_width",
+      "value": 4.1,
+      "coordinate": null,
+      "sourceId": "seoul-metro-15082999",
+      "sourceType": "official_operator_inventory",
+      "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+      "observedAt": "2026-08-31",
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2026-10-29",
+      "evidenceLevel": "official_record",
+      "unit": "m",
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "rowId": 321,
+        "line": "2",
+        "station": "신촌",
+        "exitNumber": 3,
+        "ward": "서대문구",
+        "reportedWidth": "4.1",
+        "agency": "서울교통공사",
+        "canopyType": "표준형",
+        "canopyInstallationYear": 2013
+      },
+      "note": "외부출입구 대장 수치. 현재 또는 최소 유효 통과폭, 계단·단차, 출구 접속은 미확인."
+    },
+    {
+      "id": "metro-canopy-row-322",
+      "placeName": "신촌역 2호선 4번 출구",
+      "facilityScope": "external_entrance_inventory",
+      "property": "recorded_external_entrance_width",
+      "value": 4.1,
+      "coordinate": null,
+      "sourceId": "seoul-metro-15082999",
+      "sourceType": "official_operator_inventory",
+      "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+      "observedAt": "2026-08-31",
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2026-10-29",
+      "evidenceLevel": "official_record",
+      "unit": "m",
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "rowId": 322,
+        "line": "2",
+        "station": "신촌",
+        "exitNumber": 4,
+        "ward": "서대문구",
+        "reportedWidth": "4.1",
+        "agency": "서울교통공사",
+        "canopyType": "표준형",
+        "canopyInstallationYear": 2013
+      },
+      "note": "외부출입구 대장 수치. 현재 또는 최소 유효 통과폭, 계단·단차, 출구 접속은 미확인."
+    },
+    {
+      "id": "metro-canopy-row-324",
+      "placeName": "신촌역 2호선 6번 출구",
+      "facilityScope": "external_entrance_inventory",
+      "property": "recorded_external_entrance_width",
+      "value": 5.1,
+      "coordinate": null,
+      "sourceId": "seoul-metro-15082999",
+      "sourceType": "official_operator_inventory",
+      "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+      "observedAt": "2026-08-31",
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2026-10-29",
+      "evidenceLevel": "official_record",
+      "unit": "m",
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "rowId": 324,
+        "line": "2",
+        "station": "신촌",
+        "exitNumber": 6,
+        "ward": "마포구",
+        "reportedWidth": "5.1",
+        "agency": "서울교통공사",
+        "canopyType": "표준형",
+        "canopyInstallationYear": 2017
+      },
+      "note": "외부출입구 대장 수치. 현재 또는 최소 유효 통과폭, 계단·단차, 출구 접속은 미확인."
+    },
+    {
+      "id": "metro-canopy-row-327",
+      "placeName": "이대역 2호선 1번 출구",
+      "facilityScope": "external_entrance_inventory",
+      "property": "recorded_external_entrance_width",
+      "value": 2.47,
+      "coordinate": null,
+      "sourceId": "seoul-metro-15082999",
+      "sourceType": "official_operator_inventory",
+      "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+      "observedAt": "2026-08-31",
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2026-10-29",
+      "evidenceLevel": "official_record",
+      "unit": "m",
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "rowId": 327,
+        "line": "2",
+        "station": "이대",
+        "exitNumber": 1,
+        "ward": "서대문구",
+        "reportedWidth": "2.47",
+        "agency": "서울교통공사",
+        "canopyType": "신형",
+        "canopyInstallationYear": 2006
+      },
+      "note": "외부출입구 대장 수치. 현재 또는 최소 유효 통과폭, 계단·단차, 출구 접속은 미확인."
+    },
+    {
+      "id": "metro-canopy-row-328",
+      "placeName": "이대역 2호선 2번 출구",
+      "facilityScope": "external_entrance_inventory",
+      "property": "recorded_external_entrance_width",
+      "value": 2.63,
+      "coordinate": null,
+      "sourceId": "seoul-metro-15082999",
+      "sourceType": "official_operator_inventory",
+      "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+      "observedAt": "2026-08-31",
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2026-10-29",
+      "evidenceLevel": "official_record",
+      "unit": "m",
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "rowId": 328,
+        "line": "2",
+        "station": "이대",
+        "exitNumber": 2,
+        "ward": "서대문구",
+        "reportedWidth": "2.63",
+        "agency": "서울교통공사",
+        "canopyType": "신형",
+        "canopyInstallationYear": 2006
+      },
+      "note": "외부출입구 대장 수치. 현재 또는 최소 유효 통과폭, 계단·단차, 출구 접속은 미확인."
+    },
+    {
+      "id": "metro-canopy-row-332",
+      "placeName": "이대역 2호선 6번 출구",
+      "facilityScope": "external_entrance_inventory",
+      "property": "recorded_external_entrance_width",
+      "value": 2.6,
+      "coordinate": null,
+      "sourceId": "seoul-metro-15082999",
+      "sourceType": "official_operator_inventory",
+      "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+      "observedAt": "2026-08-31",
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2026-10-29",
+      "evidenceLevel": "official_record",
+      "unit": "m",
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "rowId": 332,
+        "line": "2",
+        "station": "이대",
+        "exitNumber": 6,
+        "ward": "마포구",
+        "reportedWidth": "2.6",
+        "agency": "서울교통공사",
+        "canopyType": "도시형",
+        "canopyInstallationYear": 2018
+      },
+      "note": "외부출입구 대장 수치. 현재 또는 최소 유효 통과폭, 계단·단차, 출구 접속은 미확인."
+    },
+    {
+      "id": "metro-elevator-row-180",
+      "placeName": "신촌역 2호선",
+      "facilityScope": "internal_station_elevator",
+      "property": "elevator_installation",
+      "value": {
+        "present": true,
+        "nearestExitNumber": null,
+        "fromLayer": "B2",
+        "toLayer": "B1"
+      },
+      "coordinate": null,
+      "sourceId": "seoul-metro-15044261",
+      "sourceType": "official_operator_inventory",
+      "sourceUrl": "https://www.data.go.kr/data/15044261/fileData.do",
+      "observedAt": "2026-09-01",
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2026-09-04",
+      "evidenceLevel": "official_record",
+      "unit": null,
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "rowId": 180,
+        "serialNumber": "0102-373",
+        "line": 2
+      },
+      "note": "설치 대장에 기록. 근접 출구는 동일 시설이라는 의미가 아님. 운영 상태·정확한 접근점·보도 연결 미확인."
+    },
+    {
+      "id": "metro-elevator-row-181",
+      "placeName": "신촌역 2호선",
+      "facilityScope": "internal_station_elevator",
+      "property": "elevator_installation",
+      "value": {
+        "present": true,
+        "nearestExitNumber": null,
+        "fromLayer": "B2",
+        "toLayer": "B1"
+      },
+      "coordinate": null,
+      "sourceId": "seoul-metro-15044261",
+      "sourceType": "official_operator_inventory",
+      "sourceUrl": "https://www.data.go.kr/data/15044261/fileData.do",
+      "observedAt": "2026-09-01",
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2026-09-04",
+      "evidenceLevel": "official_record",
+      "unit": null,
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "rowId": 181,
+        "serialNumber": "0102-374",
+        "line": 2
+      },
+      "note": "설치 대장에 기록. 근접 출구는 동일 시설이라는 의미가 아님. 운영 상태·정확한 접근점·보도 연결 미확인."
+    },
+    {
+      "id": "metro-elevator-row-182",
+      "placeName": "신촌역 2호선",
+      "facilityScope": "street_elevator_near_exit",
+      "property": "elevator_installation",
+      "value": {
+        "present": true,
+        "nearestExitNumber": 4,
+        "fromLayer": "B1",
+        "toLayer": "ground"
+      },
+      "coordinate": null,
+      "sourceId": "seoul-metro-15044261",
+      "sourceType": "official_operator_inventory",
+      "sourceUrl": "https://www.data.go.kr/data/15044261/fileData.do",
+      "observedAt": "2026-09-01",
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2026-09-04",
+      "evidenceLevel": "official_record",
+      "unit": null,
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "rowId": 182,
+        "serialNumber": "0039-954",
+        "line": 2
+      },
+      "note": "설치 대장에 기록. 근접 출구는 동일 시설이라는 의미가 아님. 운영 상태·정확한 접근점·보도 연결 미확인."
+    },
+    {
+      "id": "metro-elevator-row-183",
+      "placeName": "신촌역 2호선",
+      "facilityScope": "street_elevator_near_exit",
+      "property": "elevator_installation",
+      "value": {
+        "present": true,
+        "nearestExitNumber": 6,
+        "fromLayer": "B1",
+        "toLayer": "ground"
+      },
+      "coordinate": null,
+      "sourceId": "seoul-metro-15044261",
+      "sourceType": "official_operator_inventory",
+      "sourceUrl": "https://www.data.go.kr/data/15044261/fileData.do",
+      "observedAt": "2026-09-01",
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2026-09-04",
+      "evidenceLevel": "official_record",
+      "unit": null,
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "rowId": 183,
+        "serialNumber": "0127-889",
+        "line": 2
+      },
+      "note": "설치 대장에 기록. 근접 출구는 동일 시설이라는 의미가 아님. 운영 상태·정확한 접근점·보도 연결 미확인."
+    },
+    {
+      "id": "metro-elevator-row-184",
+      "placeName": "이대역 2호선",
+      "facilityScope": "internal_station_elevator",
+      "property": "elevator_installation",
+      "value": {
+        "present": true,
+        "nearestExitNumber": null,
+        "fromLayer": "B2",
+        "toLayer": "B1"
+      },
+      "coordinate": null,
+      "sourceId": "seoul-metro-15044261",
+      "sourceType": "official_operator_inventory",
+      "sourceUrl": "https://www.data.go.kr/data/15044261/fileData.do",
+      "observedAt": "2026-09-01",
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2026-09-04",
+      "evidenceLevel": "official_record",
+      "unit": null,
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "rowId": 184,
+        "serialNumber": "0102-372",
+        "line": 2
+      },
+      "note": "설치 대장에 기록. 근접 출구는 동일 시설이라는 의미가 아님. 운영 상태·정확한 접근점·보도 연결 미확인."
+    },
+    {
+      "id": "metro-elevator-row-185",
+      "placeName": "이대역 2호선",
+      "facilityScope": "street_elevator_near_exit",
+      "property": "elevator_installation",
+      "value": {
+        "present": true,
+        "nearestExitNumber": 6,
+        "fromLayer": "B1",
+        "toLayer": "ground"
+      },
+      "coordinate": null,
+      "sourceId": "seoul-metro-15044261",
+      "sourceType": "official_operator_inventory",
+      "sourceUrl": "https://www.data.go.kr/data/15044261/fileData.do",
+      "observedAt": "2026-09-01",
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2026-09-04",
+      "evidenceLevel": "official_record",
+      "unit": null,
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "rowId": 185,
+        "serialNumber": "0042-093",
+        "line": 2
+      },
+      "note": "설치 대장에 기록. 근접 출구는 동일 시설이라는 의미가 아님. 운영 상태·정확한 접근점·보도 연결 미확인."
+    },
+    {
+      "id": "metro-elevator-row-186",
+      "placeName": "이대역 2호선",
+      "facilityScope": "street_elevator_near_exit",
+      "property": "elevator_installation",
+      "value": {
+        "present": true,
+        "nearestExitNumber": 2,
+        "fromLayer": "B1",
+        "toLayer": "ground"
+      },
+      "coordinate": null,
+      "sourceId": "seoul-metro-15044261",
+      "sourceType": "official_operator_inventory",
+      "sourceUrl": "https://www.data.go.kr/data/15044261/fileData.do",
+      "observedAt": "2026-09-01",
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2026-09-04",
+      "evidenceLevel": "official_record",
+      "unit": null,
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "rowId": 186,
+        "serialNumber": "0152-647",
+        "line": 2
+      },
+      "note": "설치 대장에 기록. 근접 출구는 동일 시설이라는 의미가 아님. 운영 상태·정확한 접근점·보도 연결 미확인."
+    },
+    {
+      "id": "oa21699-P0344_002",
+      "placeName": "대현문화공원",
+      "facilityScope": "separate_nearby_facility_entrance",
+      "property": "published_entrance_record",
+      "value": {
+        "entranceType": "auxiliary",
+        "direction": "entry_exit",
+        "rampInstalled": false,
+        "reportedWidthBand": null,
+        "reportedHours": {
+          "weekday": "0000-2400",
+          "saturday": null,
+          "sunday": null,
+          "holiday": "0000-2400"
+        }
+      },
+      "coordinate": [
+        126.94540405273438,
+        37.55740737915039
+      ],
+      "sourceId": "seoul-OA-21699",
+      "sourceType": "public_open_data",
+      "sourceUrl": "https://data.seoul.go.kr/dataList/OA-21699/S/1/datasetView.do",
+      "observedAt": "2022-11-23",
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2023-04-21",
+      "evidenceLevel": "official_record",
+      "unit": null,
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "id": "P0344_002",
+        "sisulId": "P0344",
+        "entrcId": "002",
+        "entrcSe": "MED_CB",
+        "cmgSe": "EIO_DC",
+        "ramp": "ER_N",
+        "entrcdoorB": "",
+        "entrcGap": "",
+        "wkOpertime": "0000-2400",
+        "hlOpertime": "0000-2400"
+      },
+      "note": "2022년 공원 출입구로, 이대역 1번 출구와 다른 시설이다."
+    },
+    {
+      "id": "oa21699-B1516_001",
+      "placeName": "엘리트빌딩",
+      "facilityScope": "separate_nearby_facility_entrance",
+      "property": "published_entrance_record",
+      "value": {
+        "entranceType": "main",
+        "direction": "entry_exit",
+        "rampInstalled": true,
+        "reportedWidthBand": {
+          "minimum": 1,
+          "unit": "m"
+        },
+        "recordedDoorThreshold": "none",
+        "reportedHours": {
+          "weekday": "0000-2400",
+          "saturday": "0000-2400",
+          "sunday": "0000-2400",
+          "holiday": "0000-2400"
+        }
+      },
+      "coordinate": [
+        126.93721008300781,
+        37.555641174316406
+      ],
+      "sourceId": "seoul-OA-21699",
+      "sourceType": "public_open_data",
+      "sourceUrl": "https://data.seoul.go.kr/dataList/OA-21699/S/1/datasetView.do",
+      "observedAt": "2022-11-23",
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2023-04-21",
+      "evidenceLevel": "official_record",
+      "unit": null,
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "id": "B1516_001",
+        "sisulId": "B1516",
+        "entrcId": "001",
+        "entrcSe": "MED_CA",
+        "cmgSe": "EIO_DC",
+        "ramp": "ER_Y",
+        "entrcdoorB": "EW_FA",
+        "entrcGap": "ET_HA"
+      },
+      "note": "2022년 건물 출입구로, 신촌역 3번 출구와 다른 시설이다. 폭 구간 하한은 정확한 실측값이 아니다."
+    },
+    {
+      "id": "oa23030-20155811955",
+      "placeName": "서강대학교",
+      "facilityScope": "facility_point",
+      "property": "published_facility_location",
+      "value": {
+        "name": "서강대학교",
+        "type": "대학교",
+        "address": "서울특별시 마포구 백범로 35"
+      },
+      "coordinate": [
+        126.943025,
+        37.55146931
+      ],
+      "sourceId": "seoul-OA-23030",
+      "sourceType": "public_open_data",
+      "sourceUrl": "https://data.seoul.go.kr/dataList/OA-23030/S/1/datasetView.do",
+      "observedAt": null,
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2026-11-29",
+      "evidenceLevel": "official_record",
+      "unit": null,
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "FACL_INF_ID": "20155811955",
+        "WFCLT_ID": "1144011100-1-00010001"
+      },
+      "note": "시설 좌표다. 상세 좌표계와 측위 정확도, 출입구 연결은 미확인."
+    },
+    {
+      "id": "oa23030-20155815287",
+      "placeName": "서강대학교 기숙사",
+      "facilityScope": "facility_point",
+      "property": "published_facility_location",
+      "value": {
+        "name": "서강대학교 기숙사",
+        "type": "기숙사",
+        "address": "서울특별시 마포구 서강대길 18"
+      },
+      "coordinate": [
+        126.9401306,
+        37.54914258
+      ],
+      "sourceId": "seoul-OA-23030",
+      "sourceType": "public_open_data",
+      "sourceUrl": "https://data.seoul.go.kr/dataList/OA-23030/S/1/datasetView.do",
+      "observedAt": null,
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": "2026-11-29",
+      "evidenceLevel": "official_record",
+      "unit": null,
+      "verificationMethod": "authoritative_published_record_review",
+      "rawRecord": {
+        "FACL_INF_ID": "20155815287",
+        "WFCLT_ID": "1144011100-1-00220002"
+      },
+      "note": "시설 좌표다. 상세 좌표계와 측위 정확도, 출입구 연결은 미확인."
+    },
+    {
+      "id": "sogang-map-main-gate",
+      "placeName": "서강대학교 정문",
+      "facilityScope": "schematic_entrance_identity",
+      "property": "mapped_entrance_identity",
+      "value": {
+        "campusMapIndex": 1,
+        "name": "정문",
+        "role": "main_gate"
+      },
+      "coordinate": null,
+      "sourceId": "sogang-campus-map",
+      "sourceType": "official_schematic",
+      "sourceUrl": "https://new-cms.sogang.ac.kr/bbs/history/2474/109470/download.do",
+      "observedAt": null,
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": null,
+      "evidenceLevel": "official_schematic_identity",
+      "unit": null,
+      "verificationMethod": "manual_official_campus_map_review",
+      "note": "도식은 정문을 후문과 남문에서 구분한다. 좌표, 보행 접근점, 연결 형상은 미제공."
+    },
+    {
+      "id": "sogang-visit-parking-gate",
+      "placeName": "서강대학교 정문",
+      "facilityScope": "nearby_vehicle_parking_gate",
+      "property": "vehicle_parking_gate_relative_location",
+      "value": {
+        "name": "주차 게이트",
+        "relationToMainGate": "right"
+      },
+      "coordinate": null,
+      "sourceId": "sogang-visit-map",
+      "sourceType": "official_visit_guide",
+      "sourceUrl": "https://sbs.sogang.ac.kr/bbs/sbs/655/56374/download.do",
+      "observedAt": null,
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": null,
+      "evidenceLevel": "official_visitor_guide",
+      "unit": null,
+      "verificationMethod": "manual_official_visitor_guide_review",
+      "note": "차량 안내다. 보행 통로의 위치·접근성은 미확인."
+    },
+    {
+      "id": "sogang-time-limited-exam-access",
+      "placeName": "서강대학교 정문",
+      "facilityScope": "historical_event_access",
+      "property": "time_limited_admission_access_rule",
+      "value": {
+        "fromDate": "2026-11-21",
+        "toDate": "2026-11-22",
+        "listedAccessGates": [
+          "정문",
+          "남문",
+          "후문"
+        ],
+        "appliesNow": false
+      },
+      "coordinate": null,
+      "sourceId": "sogang-admission-access-notice",
+      "sourceType": "official_time_limited_notice",
+      "sourceUrl": "https://new-cms.sogang.ac.kr/bbs/gsot/908/420698/artclView.do",
+      "observedAt": null,
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": null,
+      "evidenceLevel": "official_time_limited_notice",
+      "unit": null,
+      "verificationMethod": "manual_official_event_notice_review",
+      "note": "논술시험 기간 별도 운영. 평시 출입 조건과 개방 시간은 미확인."
+    },
+    {
+      "id": "seoul-elevator-ewha-105709",
+      "placeName": "이대역 2호선",
+      "facilityScope": "station_elevator_location",
+      "property": "published_elevator_location",
+      "value": {
+        "municipalNodeId": "105709",
+        "nearbyExitNumber": null
+      },
+      "coordinate": [
+        126.94574117548295,
+        37.55654771193129
+      ],
+      "sourceId": "seoul-OA-21212",
+      "sourceType": "public_open_data",
+      "sourceUrl": "https://data.seoul.go.kr/dataList/OA-21212/S/1/datasetView.do",
+      "collectedAt": "2026-11-30",
+      "observedAt": "2020",
+      "lastUpdatedAt": "2026-11-29",
+      "evidenceLevel": "official_record",
+      "unit": null,
+      "verificationMethod": "official_station_sheet_target_filter",
+      "rawRecord": {
+        "SBWY_STN_CD": "134",
+        "NODE_ID": "105709",
+        "NODE_TYPE_CD": "1"
+      },
+      "note": "2020년 서울시 위치 자료. 출구 번호 및 현재 운영·외부 보행 접속은 미확인."
+    },
+    {
+      "id": "seoul-underground-ewha-link-103021",
+      "placeName": "이대역 2호선",
+      "facilityScope": "municipal_underground_network",
+      "property": "published_underground_link",
+      "value": {
+        "municipalLinkId": "103021",
+        "fromMunicipalNodeId": "212533",
+        "toMunicipalNodeId": "56267",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              126.94566446636323,
+              37.55703160607843
+            ],
+            [
+              126.94555509763326,
+              37.55691058331124
+            ]
+          ]
+        },
+        "nearbyOsmExitNodeId": "3404904818",
+        "destinationNodeApproximateDistanceToOsmExitM": 8.89
+      },
+      "coordinate": [
+        126.94555509763326,
+        37.55691058331124
+      ],
+      "sourceId": "seoul-OA-21213",
+      "sourceType": "public_open_data",
+      "sourceUrl": "https://data.seoul.go.kr/dataList/OA-21213/S/1/datasetView.do",
+      "collectedAt": "2026-11-30",
+      "observedAt": "2020",
+      "lastUpdatedAt": "2026-11-29",
+      "evidenceLevel": "official_record",
+      "unit": null,
+      "verificationMethod": "official_station_sheet_target_filter",
+      "rawRecord": {
+        "SBWY_STN_CD": "134",
+        "LNKG_ID": "103021",
+        "BGNG_LNKG_ID": "212533",
+        "END_LNKG_ID": "56267"
+      },
+      "note": "공공 자료에 지하 네트워크 내부 링크로 기록. 번호가 표시되지 않은 공식 지하도 노드는 이대역 1번 출구 또는 지상 보도와 동일 지점으로 확정하지 않았다."
+    },
+    {
+      "id": "seoul-underground-sinchon-link-233342",
+      "placeName": "신촌역 (경의중앙, 2호선)",
+      "facilityScope": "municipal_underground_network",
+      "property": "published_underground_link",
+      "value": {
+        "municipalLinkId": "233342",
+        "fromMunicipalNodeId": "2138",
+        "toMunicipalNodeId": "140091",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              126.9371988817563,
+              37.55547797035249
+            ],
+            [
+              126.93696392219529,
+              37.555574806189426
+            ]
+          ]
+        },
+        "nearbyOsmExitNodeId": "3404915395",
+        "destinationNodeApproximateDistanceToOsmExitM": 3.99
+      },
+      "coordinate": [
+        126.93696392219529,
+        37.555574806189426
+      ],
+      "sourceId": "seoul-OA-21213",
+      "sourceType": "public_open_data",
+      "sourceUrl": "https://data.seoul.go.kr/dataList/OA-21213/S/1/datasetView.do",
+      "collectedAt": "2026-11-30",
+      "observedAt": "2020",
+      "lastUpdatedAt": "2026-11-29",
+      "evidenceLevel": "official_record",
+      "unit": null,
+      "verificationMethod": "official_station_sheet_target_filter",
+      "rawRecord": {
+        "SBWY_STN_CD": "149",
+        "LNKG_ID": "233342",
+        "BGNG_LNKG_ID": "2138",
+        "END_LNKG_ID": "140091"
+      },
+      "note": "번호 없는 공식 지하도 노드. 도시 지하 네트워크 외부의 접속 또는 출구 번호에 대해 판단하지 않았다."
+    }
+  ],
+  "negativeSearchResults": [
+    {
+      "sourceId": "seoul-OA-21699",
+      "scope": "공간 파일 16,786행",
+      "results": {
+        "ewhaExit1": "not_found",
+        "sogangMainGate": "not_found",
+        "sinchonExit3": "not_found"
+      },
+      "interpretation": "자료 범위에서 미발견. 현장 부재는 미확인."
+    },
+    {
+      "sourceId": "seoul-OA-23030",
+      "scope": "시설명 이대역/서강대/신촌역 필터",
+      "results": {
+        "ewhaExit1": "station_not_found",
+        "sogangMainGate": "facility_record_only",
+        "sinchonExit3": "station_not_found"
+      },
+      "interpretation": "조회 행에 경사로, 승강기, 점자블록 등 설치 여부 필드 없음."
+    },
+    {
+      "sourceId": "seoul-metro-15044261",
+      "scope": "2026-09-01 서울교통공사 설치 대장",
+      "results": {
+        "ewhaExit1": "no_nearby_elevator_record",
+        "sinchonExit3": "no_nearby_elevator_record"
+      },
+      "interpretation": "근접 출구로 미기재. 계단만 있거나 휠체어로 통과 불가 여부는 미확인."
+    },
+    {
+      "sourceId": "seoul-OA-21211",
+      "scope": "서울시 리프트 위치 공개 시트",
+      "results": {
+        "ewha": "no_station_rows",
+        "sinchon": "no_station_rows"
+      },
+      "interpretation": "2020년 범위의 시트 필터 결과이며 현재 리프트 부재는 미확인."
+    }
+  ],
+  "classification": {
+    "fieldMeasurementsAdded": 0,
+    "verifiedExteriorConnectorGeometriesAdded": 0,
+    "graphEdgesAdmitted": 0,
+    "independentFieldWheelchairVerificationAdded": 0
+  }
+}

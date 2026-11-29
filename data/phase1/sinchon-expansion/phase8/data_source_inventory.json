@@ -1,0 +1,543 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-11-30",
+  "timezone": "Asia/Seoul",
+  "coordinateConvention": "WGS84 [longitude, latitude] when known. Facility points do not denote entrances.",
+  "sources": [
+    {
+      "sourceId": "seoul-OA-21699",
+      "name": "서울시 보행자 출입구 정보",
+      "publisher": "서울특별시 공간정보과",
+      "url": "https://data.seoul.go.kr/dataList/OA-21699/S/1/datasetView.do",
+      "sourceType": "public_open_data",
+      "retrievalStatus": "downloaded_and_inspected",
+      "license": "공공누리 제1유형 (출처 표시)",
+      "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+      "coverage": "서울시 조사대상 시설, 전수조사 아님",
+      "collectedAt": "2026-11-30",
+      "observedAt": "2022-11-23",
+      "lastUpdatedAt": "2023-04-21",
+      "metadataUpdatedAt": "2026-08-13",
+      "updateFrequency": "one_time",
+      "outputs": [
+        {
+          "label": "WGS84 shapefile export",
+          "downloadEndpoint": "https://datafile.seoul.go.kr/bigfile/iot/inf/nio_download.do?useCache=false",
+          "requestMethod": "POST",
+          "publicFormFields": {
+            "infId": "OA-21699",
+            "infSeq": "3",
+            "seq": "1"
+          },
+          "sizeBytes": 2486018,
+          "sha256": "cfcce59f1d61f6fd2393130b86a97a6b785f27134f1059f38451ba84fb82d933"
+        },
+        {
+          "label": "field definitions HWPX",
+          "downloadEndpoint": "https://datafile.seoul.go.kr/bigfile/iot/inf/nio_download.do?useCache=false",
+          "requestMethod": "POST",
+          "publicFormFields": {
+            "infId": "OA-21699",
+            "infSeq": "3",
+            "seq": "20"
+          },
+          "sizeBytes": 88727,
+          "sha256": "e057f77b97faece8e8b48bef6a1deae552d437e771e144c929df18f54bb1fb35"
+        }
+      ],
+      "records": 16786,
+      "definitionPreviewRecords": 14454,
+      "fieldCount": 29,
+      "coordinateSystem": "WGS84 geographic degrees (.prj); absolute positional accuracy not stated",
+      "extent": [
+        126.79629516601562,
+        37.43537902832031,
+        127.18053436279297,
+        37.688838958740234
+      ],
+      "actualFields": {
+        "identity": [
+          "id",
+          "newadrId",
+          "sisulId",
+          "sisulNm",
+          "entrcId"
+        ],
+        "coordinate": [
+          "latitude",
+          "longitude"
+        ],
+        "entranceType": [
+          "entrcSe",
+          "cmgSe",
+          "entrcStle"
+        ],
+        "doorWidth": "entrcdoorB (coded bands; not a measured in-row number)",
+        "ramp": "ramp (ER_Y, ER_N; blank unknown)",
+        "stepAndThreshold": [
+          "entrcHeigh",
+          "entrcGap"
+        ],
+        "openingHours": [
+          "wkOpertime",
+          "satOpertim",
+          "sumOpertim",
+          "hlOpertime"
+        ],
+        "accessRestriction": "coded weekday/weekend/holiday opening/prohibition and etc notes. No standalone general pedestrian or wheelchair access applicability field.",
+        "other": [
+          "bcyclCmg",
+          "escltr",
+          "dnsescltr",
+          "brllBlck",
+          "entrcSpce",
+          "etc",
+          "nationIdxN",
+          "refDate",
+          "frontimage",
+          "leftimage",
+          "rightimage"
+        ]
+      },
+      "nonEmptyFields": {
+        "ramp": 16713,
+        "entrcdoorB": 10202,
+        "entrcGap": 16690,
+        "wkOpertime": 9822,
+        "satOpertim": 5456,
+        "sumOpertim": 5384,
+        "hlOpertime": 9325
+      },
+      "targetCoverage": {
+        "facilityNamesContaining": {
+          "이대역": 0,
+          "신촌역": 0,
+          "서강대": 0
+        },
+        "ewha": {
+          "inside30m": 0,
+          "inside100m": 1,
+          "nearest": {
+            "id": "P0344_002",
+            "name": "대현문화공원",
+            "approximateDistanceM": 65.13
+          }
+        },
+        "sogang": {
+          "inside30m": 0,
+          "inside100m": 0,
+          "nearest": {
+            "id": "B1502_001",
+            "name": "동인빌딩",
+            "approximateDistanceM": 329.3
+          }
+        },
+        "sinchon": {
+          "inside30m": 1,
+          "inside100m": 12,
+          "nearest": {
+            "id": "B1516_001",
+            "name": "엘리트빌딩",
+            "approximateDistanceM": 18.94
+          }
+        },
+        "yonsei": {
+          "inside30m": 0,
+          "inside100m": 0,
+          "nearest": {
+            "id": "B0491_005",
+            "name": "연세대학교 박물관",
+            "approximateDistanceM": 159.05
+          }
+        }
+      },
+      "limits": [
+        "Survey-era observations cannot establish current operation.",
+        "Nearby rows belong to other facilities and do not establish connectivity to a benchmark place.",
+        "Images not downloaded; full image series is several GB."
+      ]
+    },
+    {
+      "sourceId": "seoul-OA-23030",
+      "name": "서울시 장애인편의시설 목록정보",
+      "publisher": "한국사회보장정보원, 서울 열린데이터광장",
+      "url": "https://data.seoul.go.kr/dataList/OA-23030/S/1/datasetView.do",
+      "sourceType": "public_open_data",
+      "retrievalStatus": "targeted_sheet_rows_retrieved_and_api_schema_reviewed",
+      "license": "포털의 이용허락범위 제한 없음",
+      "collectedAt": "2026-11-30",
+      "observedAt": null,
+      "lastUpdatedAt": "2026-11-29",
+      "metadataUpdatedAt": "2026-11-23",
+      "updateFrequency": "daily",
+      "coverage": "서울특별시 소재 시설을 선별한 목록",
+      "coordinateSystem": "Latitude/longitude named in schema; specific datum and positional accuracy unstated.",
+      "access": {
+        "sheet": "https://data.seoul.go.kr/dataList/dataView.do",
+        "sheetFilterField": "FACL_NM",
+        "csv": "Portal Sheet CSV download is offered. Only bounded filtered Sheet responses were retrieved.",
+        "openApiService": "welfareFacil",
+        "openApiAuth": "Production Open API requires a key from Seoul Open Data Plaza. No key or account was used for the Sheet."
+      },
+      "actualApiFields": [
+        "ESTB_DATE",
+        "FACL_INF_ID",
+        "FACL_LAT",
+        "FACL_LNG",
+        "FACL_NM",
+        "FACL_RPRN_NM",
+        "FACL_TY_CD",
+        "LC_MNAD",
+        "SAL_STA_DIV_CD",
+        "SAL_STA_NM",
+        "WFCLT_DIV_CD",
+        "WFCLT_ID"
+      ],
+      "discrepancy": "Description advertises ramp, elevator, tactile paving and parking flags. The Open API field definitions and the retrieved sheet rows do not expose such fields.",
+      "targetedQueries": [
+        {
+          "filter": "이대역",
+          "rows": 4,
+          "exactTargetRows": 0,
+          "sizeBytes": 1392,
+          "sha256": "65dc32ebc6350907f583ecf484adcf93e8af55a4af12bd63a3fffc3025c1dc03",
+          "note": "Four unrelated residential/commercial facilities; three have 0,0 placeholders."
+        },
+        {
+          "filter": "서강대",
+          "rows": 2,
+          "sizeBytes": 727,
+          "sha256": "96b3e203e54d91c94e6c44a44e48b81fcf3f5c91fd94330419e6de1fcad9f48c",
+          "note": "University and dormitory facility points. Campus facility coordinate lies approximately 450 m from the main gate POI."
+        },
+        {
+          "filter": "신촌역",
+          "rows": 0,
+          "exactTargetRows": 0,
+          "sizeBytes": 27,
+          "sha256": "2404cbfb2520263bab0c2179ba485c7fc28d6af9dbcf17f2d0a90a5120874bc9"
+        }
+      ],
+      "upstreamUrl": "https://www.data.go.kr/data/15092317/openapi.do"
+    },
+    {
+      "sourceId": "seoul-metro-15044261",
+      "name": "서울교통공사 엘리베이터 설치현황",
+      "publisher": "서울교통공사",
+      "url": "https://www.data.go.kr/data/15044261/fileData.do",
+      "sourceType": "official_operator_inventory",
+      "retrievalStatus": "downloaded_and_inspected",
+      "license": "포털의 이용허락범위 제한 없음",
+      "licenseUrl": "https://www.data.go.kr/ugs/selectPortalPolicyView.do",
+      "collectedAt": "2026-11-30",
+      "observedAt": "2026-09-01",
+      "lastUpdatedAt": "2026-09-04",
+      "coverage": "서울교통공사 역별 설치현황. 이대 및 신촌 2호선 확인.",
+      "coordinateSystem": null,
+      "format": "CSV, CP949",
+      "records": 868,
+      "sizeBytes": 75113,
+      "sha256": "87553e6baf464cb855d690ef259dee04df1ea6bae4e1d83638c1cb044e01d3c0",
+      "fields": [
+        "호선",
+        "역명",
+        "관리번호",
+        "근접 출입구 번호·상세 위치",
+        "시작/종료층",
+        "정원",
+        "일련번호",
+        "기준일"
+      ],
+      "targetCoverage": {
+        "ewha": {
+          "sourceRows": [
+            184,
+            185,
+            186
+          ],
+          "nearestExitNumbersForStreetElevators": [
+            2,
+            6
+          ]
+        },
+        "sinchon": {
+          "sourceRows": [
+            180,
+            181,
+            182,
+            183
+          ],
+          "nearestExitNumbersForStreetElevators": [
+            4,
+            6
+          ]
+        }
+      },
+      "limits": [
+        "Installation inventory, not current operation or wheelchair validation.",
+        "No coordinates, exterior sidewalk geometry, external door clearance, or step-free connecting path."
+      ]
+    },
+    {
+      "sourceId": "seoul-metro-15082999",
+      "name": "서울교통공사 외부출입구 캐노피 설치정보",
+      "publisher": "서울교통공사",
+      "url": "https://www.data.go.kr/data/15082999/fileData.do",
+      "sourceType": "official_operator_inventory",
+      "retrievalStatus": "downloaded_and_inspected",
+      "license": "포털의 이용허락범위 제한 없음",
+      "licenseUrl": "https://www.data.go.kr/ugs/selectPortalPolicyView.do",
+      "collectedAt": "2026-11-30",
+      "observedAt": "2026-08-31",
+      "lastUpdatedAt": "2026-10-29",
+      "updateFrequency": "semiannual",
+      "coverage": "서울교통공사 역사 외부출입구와 캐노피",
+      "coordinateSystem": null,
+      "format": "CSV, CP949",
+      "records": 1447,
+      "sizeBytes": 75236,
+      "sha256": "044bcfae11948720e1444bec0f8a150e46b74eddaee48bcf4cdb0b243ac60ffe",
+      "fields": [
+        "연번",
+        "호선",
+        "역명",
+        "출입구 번호",
+        "자치구",
+        "출입구폭(m)",
+        "관리주체",
+        "캐노피 종류",
+        "설치년도"
+      ],
+      "limits": [
+        "Listed outside entrance width is not a measured minimum step-free clear width, sidewalk width, or route width.",
+        "No coordinates, stairs, ramp, sidewalk connection, or operating hours."
+      ]
+    },
+    {
+      "sourceId": "seoul-metro-station-layouts",
+      "name": "서울교통공사 역이용안내도",
+      "publisher": "서울교통공사",
+      "url": "https://www.data.go.kr/data/15004974/fileData.do",
+      "sourceType": "official_operator_schematic",
+      "retrievalStatus": "metadata_reviewed",
+      "license": "포털의 이용허락범위 제한 없음",
+      "collectedAt": "2026-11-30",
+      "observedAt": "2026-08-31",
+      "lastUpdatedAt": "2026-10-29",
+      "format": "JPG",
+      "coverage": "1~8호선 역 내부와 출입구, 주요 편의시설. 대상 역 개별 도면 미사용.",
+      "coordinateSystem": null
+    },
+    {
+      "sourceId": "seoul-OA-21212",
+      "name": "서울시 지하철역 엘리베이터 위치정보",
+      "publisher": "서울특별시",
+      "url": "https://data.seoul.go.kr/dataList/OA-21212/S/1/datasetView.do",
+      "sourceType": "public_open_data",
+      "retrievalStatus": "targeted_sheet_rows_retrieved",
+      "license": "포털의 이용허락범위 제한 없음",
+      "lastUpdatedAt": "2026-11-29",
+      "observedAt": "2020",
+      "collectedAt": "2026-11-30",
+      "coordinateSystem": "WGS84 (catalog)",
+      "coverage": "2020 위치 WGS84. 이대 역명 일치 1개, 신촌 복합 역명 4개. 역 출구번호나 운영 상태는 없음.",
+      "metadataUpdatedAt": "2026-11-19",
+      "updateFrequency": "daily",
+      "access": {
+        "sheet": "https://data.seoul.go.kr/dataList/dataView.do",
+        "sheetFilterField": "SBWY_STN_NM",
+        "openApiAuth": "An API key is needed for full Open API use. Public Sheet queries used no key."
+      },
+      "targetedQueries": [
+        {
+          "query": "이대",
+          "rows": 4,
+          "targetRows": 1,
+          "sha256": "50b9aad17bef86fa8c281eff3b99465b60dd81c5a73e9017888a9a09d151452e"
+        },
+        {
+          "query": "신촌",
+          "rows": 4,
+          "targetRows": 4,
+          "sha256": "b13cdad3c3575a35fb10195f8999d112b1240a9b54ffffefacb5095320871f4b",
+          "qualification": "station label combines Gyeongui-Jungang and Line 2; inventory exit numbers are separate and were not used to assign coordinates."
+        }
+      ]
+    },
+    {
+      "sourceId": "seoul-OA-21211",
+      "name": "서울시 지하철 출입구 리프트 위치정보",
+      "publisher": "서울특별시",
+      "url": "https://data.seoul.go.kr/dataList/OA-21211/S/1/datasetView.do",
+      "sourceType": "public_open_data",
+      "retrievalStatus": "targeted_sheet_rows_retrieved",
+      "license": "포털의 이용허락범위 제한 없음",
+      "lastUpdatedAt": "2026-11-28",
+      "observedAt": "2020",
+      "collectedAt": "2026-11-30",
+      "coordinateSystem": "WGS84 (catalog)",
+      "coverage": "이대·신촌 대상 공개 시트 필터에서 리프트 행 0. 최신/현장 설치 부재는 미확인.",
+      "metadataUpdatedAt": "2026-11-19",
+      "updateFrequency": "daily",
+      "access": {
+        "sheet": "https://data.seoul.go.kr/dataList/dataView.do",
+        "sheetFilterField": "SBWY_STN_NM",
+        "openApiAuth": "An API key is needed for full Open API use. Public Sheet queries used no key."
+      },
+      "targetedQueries": [
+        {
+          "query": "이대",
+          "targetRows": 0,
+          "sha256": "2404cbfb2520263bab0c2179ba485c7fc28d6af9dbcf17f2d0a90a5120874bc9"
+        },
+        {
+          "query": "신촌",
+          "targetRows": 0,
+          "sha256": "2404cbfb2520263bab0c2179ba485c7fc28d6af9dbcf17f2d0a90a5120874bc9"
+        }
+      ]
+    },
+    {
+      "sourceId": "seoul-OA-21213",
+      "name": "서울시 지하철역 연계 지하도 공간정보",
+      "publisher": "서울특별시",
+      "url": "https://data.seoul.go.kr/dataList/OA-21213/S/1/datasetView.do",
+      "sourceType": "public_open_data",
+      "retrievalStatus": "targeted_sheet_rows_retrieved",
+      "license": "포털의 이용허락범위 제한 없음",
+      "lastUpdatedAt": "2026-11-29",
+      "observedAt": "2020",
+      "collectedAt": "2026-11-30",
+      "metadataUpdatedAt": "2026-11-19",
+      "updateFrequency": "daily",
+      "coordinateSystem": "WGS84 (catalog)",
+      "coverage": "역 연계 지하도 WGS84. 역별 도시 데이터 노드 ID와 링크 ID 확인. 출구번호, 높이/층, 지상 보도 접속이나 OSM ID의 연계는 미제공.",
+      "access": {
+        "sheet": "https://data.seoul.go.kr/dataList/dataView.do",
+        "sheetFilterField": "SBWY_STN_NM",
+        "openApiAuth": "An API key is needed for full Open API use. Public Sheet queries used no key."
+      },
+      "targetedQueries": [
+        {
+          "query": "이대",
+          "rows": 59,
+          "targetRows": 23,
+          "stationCode": "134",
+          "nodes": 12,
+          "links": 11,
+          "sha256": "ad774d3cc4e8bf70228f13d581a6c42ede88849be2b548ce12449e806cf78373"
+        },
+        {
+          "query": "신촌",
+          "rows": 38,
+          "targetRows": 38,
+          "stationCode": "149",
+          "nodes": 20,
+          "links": 18,
+          "sha256": "5f09d99766b1419742319e9f83628b70450458c4f030e4747c62439a2ad671a1"
+        }
+      ]
+    },
+    {
+      "sourceId": "sogang-campus-map",
+      "name": "서강대학교 Campus Map",
+      "publisher": "서강대학교",
+      "url": "https://new-cms.sogang.ac.kr/bbs/history/2474/109470/download.do",
+      "sourceType": "official_schematic",
+      "retrievalStatus": "public_schematic_reviewed",
+      "license": "재이용 허락 미확인; 도면 파일 미재배포",
+      "observedAt": null,
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": null,
+      "coordinateSystem": null,
+      "coverage": "정문 #1, 후문 #19, 남문 #32의 도식상 구별",
+      "limits": [
+        "도면에 측정 좌표, 보행 연결 형상, 접근 폭이나 경사 없음."
+      ]
+    },
+    {
+      "sourceId": "sogang-visit-map",
+      "name": "서강대학교 위치 및 약도",
+      "publisher": "서강대학교 경영전문대학원",
+      "url": "https://sbs.sogang.ac.kr/bbs/sbs/655/56374/download.do",
+      "sourceType": "official_visit_guide",
+      "retrievalStatus": "guide_reviewed",
+      "license": "재이용 허락 미확인; 도면 파일 미재배포",
+      "observedAt": null,
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": null,
+      "coordinateSystem": null,
+      "coverage": "정문 오른쪽 차량 주차 게이트 등 공식 방문 안내"
+    },
+    {
+      "sourceId": "sogang-admission-access-notice",
+      "name": "2027학년도 논술시험 관련 교내 출입 통제",
+      "publisher": "서강대학교",
+      "url": "https://new-cms.sogang.ac.kr/bbs/gsot/908/420698/artclView.do",
+      "sourceType": "official_time_limited_notice",
+      "retrievalStatus": "posted_notice_reviewed",
+      "license": "재이용 허락 미확인; 사실만 정리",
+      "observedAt": null,
+      "collectedAt": "2026-11-30",
+      "lastUpdatedAt": null,
+      "coordinateSystem": null,
+      "timeWindow": {
+        "startsOn": "2026-11-21",
+        "endsOn": "2026-11-22"
+      },
+      "coverage": "논술시험 기간 입구 제한. 정문·남문·후문만 출입 가능.",
+      "limits": [
+        "종료된 특별 통제, 평시나 현재 개방 시간의 근거 아님."
+      ]
+    },
+    {
+      "sourceId": "osm-project-snapshot",
+      "name": "OpenStreetMap project snapshot and verified routing inputs",
+      "publisher": "OpenStreetMap contributors",
+      "url": "https://www.openstreetmap.org/copyright",
+      "sourceType": "osm_snapshot",
+      "retrievalStatus": "workspace_snapshot_reused",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "collectedAt": "2026-11-30",
+      "observedAt": null,
+      "lastUpdatedAt": null,
+      "coordinateSystem": "WGS84 (lon/lat)",
+      "coverage": "작업공간 expanded Overpass 자료 및 5.5단계 그래프. 별도 구간 감사 참조."
+    }
+  ],
+  "externalRouting": [
+    {
+      "provider": "Valhalla",
+      "url": "https://valhalla.github.io/valhalla/",
+      "selfHostedSoftwareLicense": "MIT",
+      "baseDataLicense": "OpenStreetMap ODbL (dataset-specific sources may vary)",
+      "policy": "FOSSGIS public demo follows fair use and rate limits. Official guidance asks app publishers to notify the project and send an identifying X-Client-Id.",
+      "phase8": "Use saved Phase 7 live geometries for offline analytics; no load test.",
+      "notes": "Provider candidates originate externally. Its pedestrian wheelchair setting adjusts costing defaults, with independent accessibility and entrance evidence still needed.",
+      "sourcePolicyDetails": "https://valhalla.github.io/valhalla/api/route/api-reference/"
+    },
+    {
+      "provider": "openrouteservice",
+      "url": "https://ask.openrouteservice.org/t/url-api-openrouteservice-org-removed/8189",
+      "directionsHost": "https://api.heigit.org/openrouteservice/v2/directions",
+      "legacyHostRemovedAt": "2026-11-24",
+      "termsUrl": "https://account.heigit.org/info/tos",
+      "planUrl": "https://account.heigit.org/info/plans",
+      "configuration": {
+        "serverOnly": [
+          "OPENROUTESERVICE_API_KEY",
+          "ORS_API_KEY"
+        ],
+        "keyIssuanceUrl": "https://account.heigit.org/"
+      },
+      "phase8": "No ORS Directions requests in this data audit.",
+      "notes": "Hosted route quotas depend on account plan. The engine code is GPLv3; hosted API result terms and source attribution are separately governed. No account or key created."
+    }
+  ],
+  "methodNotes": [
+    "Dates reported as Korean local calendar dates. Source observation, collection and catalog update dates are separate.",
+    "Sources and evidence scope are independent of graph admission.",
+    "Original public download files were inspected locally as temporary files. This artifact stores hashes and selected data observations rather than full archives."
+  ]
+}

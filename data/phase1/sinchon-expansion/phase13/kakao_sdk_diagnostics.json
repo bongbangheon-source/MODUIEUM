@@ -1,0 +1,54 @@
+{
+  "sdkEndpoint": "https://dapi.kakao.com/v2/maps/sdk.js",
+  "webOrigin": "http://127.0.0.1:3467",
+  "map": {
+    "sdk": false,
+    "ready": false,
+    "tiles": 0,
+    "keyConfigured": true
+  },
+  "events": [
+    {
+      "status": 401,
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "error": "net::ERR_BLOCKED_BY_ORB",
+      "blockedReason": null
+    }
+  ],
+  "desktopFallbackPolylineChanged": true,
+  "mobileChat": true,
+  "externalKeyPrinted": false,
+  "redactedHttpProbe": {
+    "configured": true,
+    "status": 401,
+    "contentType": "application/json; charset=utf-8",
+    "category": "web_origin",
+    "providerErrorType": "AccessDeniedError",
+    "redirect": false
+  },
+  "defaultDevelopmentOriginProbe": {
+    "origin": "http://localhost:3000",
+    "status": 200,
+    "contentType": "text/javascript"
+  },
+  "authorizedOriginBrowser": {
+    "origin": "http://localhost:3000",
+    "desktop": {
+      "sdk": true,
+      "tileImages": 13,
+      "pathCount": 8250,
+      "selectedAlternativeChangesPaths": true,
+      "markers": 2
+    },
+    "mobile": {
+      "width": 390,
+      "chat": true,
+      "noOverflow": true,
+      "kakaoInstance": true,
+      "visibleKakaoMap": true,
+      "tileImages": 22
+    }
+  }
+}

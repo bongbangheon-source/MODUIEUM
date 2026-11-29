@@ -1,0 +1,20 @@
+{
+  "method": "Replay scripts/benchmark_sinchon_phase9.mjs against stored geometry and route evidence; live closure listing found no target matches",
+  "individualResults": "../phase9/phase9_route_assessment_results.json",
+  "ae": {
+    "ordinaryShape": 5,
+    "complete": 1,
+    "fieldVerified": 0,
+    "total": 5
+  },
+  "service": {
+    "ordinary": 18,
+    "complete": 15,
+    "wheelchairCandidates": 5,
+    "accessConfirmed": 0,
+    "fieldVerified": 0,
+    "total": 34
+  },
+  "newClosureAffectedRoutes": 0,
+  "newVerifiedPaths": 0
+}

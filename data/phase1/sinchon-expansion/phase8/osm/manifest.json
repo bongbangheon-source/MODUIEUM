@@ -1,0 +1,34 @@
+﻿[
+    {
+        "name":  "ewha_exit",
+        "url":  "https://api.openstreetmap.org/api/0.6/node/3404904818.json",
+        "collectedAt":  "2026-11-29T15:52:56.5066015+00:00",
+        "httpStatus":  "200",
+        "file":  "ewha_exit.json",
+        "sha256":  "0a6d5f41d09ed8d91cf892cff0076a054444d6384feab446ad1d8239a688bc31"
+    },
+    {
+        "name":  "ewha_exit_ways",
+        "url":  "https://api.openstreetmap.org/api/0.6/node/3404904818/ways.json",
+        "collectedAt":  "2026-11-29T15:52:57.5316709+00:00",
+        "httpStatus":  "200",
+        "file":  "ewha_exit_ways.json",
+        "sha256":  "3c0131c804e0d6dc063008c798f999ec4475a4bb5d67ffcf07d850788206e851"
+    },
+    {
+        "name":  "ewha_area",
+        "url":  "https://api.openstreetmap.org/api/0.6/map.json?bbox=126.9442,37.5558,126.9470,37.5579",
+        "collectedAt":  "2026-11-29T15:52:58.4195647+00:00",
+        "httpStatus":  "200",
+        "file":  "ewha_area.json",
+        "sha256":  "09c0a43cd8b6f70c09cb334ef3a31da00854774cfd7c4c5c4452cdb7c45fa8c7"
+    },
+    {
+        "name":  "sogang_area",
+        "url":  "https://api.openstreetmap.org/api/0.6/map.json?bbox=126.9365,37.5504,126.9394,37.5528",
+        "collectedAt":  "2026-11-29T15:53:00.3976834+00:00",
+        "httpStatus":  "200",
+        "file":  "sogang_area.json",
+        "sha256":  "e91f64dfd071038324476cd162e7296d3a2217cffcf8615b54bbec36adce2c86"
+    }
+]

@@ -1,0 +1,36 @@
+import { planRoute, reachableNodes, type Options } from "./routing.ts";
+import type { Network, Position } from "./network";
+
+export function simulateRamp(network: Pick<Network,"points"|"edges">, id: string,
+  start: string, end: string, options: Options, slope: number | null) {
+  const steps = network.edges.find(edge=>edge.id===id);
+  if (!steps) return {error:"missing" as const};
+  if (steps.highway!=="steps") return {error:"not_steps" as const};
+  if (slope!==null && (!Number.isFinite(slope) || slope<0)) return {error:"invalid_slope" as const};
+  const points=new Map(network.points.filter(p=>p.kind==="node").map(p=>[p.id,p.position]));
+  const a = points.get(steps.from), b=points.get(steps.to);
+  if (!a || !b || !points.has(start) || !points.has(end) || start===end) {
+    return {error:"invalid_nodes" as const};
+  }
+  if ([options.maxSlope,options.maxDistance].some(x=>x!==undefined&&(!Number.isFinite(x)||x<0))) {
+    return {error:"invalid_options" as const};
+  }
+
+  // Parallel ramp on the exact existing node pair; no reachability based on geometry.
+  const ramp = {...steps,id:"simulation:ramp:"+steps.id,highway:"footway",wheelchair:true,slope,
+    source:"가상 경사로 가정 · "+steps.source,status:steps.status==="rejected"?"rejected":"unverified",
+    tags:{...steps.tags,highway:"footway",wheelchair:"yes",incline:slope===null?undefined:slope+"%"}};
+  const modified = {...network,edges:[...network.edges,ramp]};
+  const before=planRoute(network,start,end,options), after=planRoute(modified,start,end,options);
+  const beforeReach=reachableNodes(network,start,options), afterReach=reachableNodes(modified,start,options);
+  const gained=[...afterReach.all].filter(node=>!beforeReach.all.has(node));
+  const usesRamp=after.primary?.segments.some(segment=>segment.id===ramp.id)??false;
+  return {
+    before,after,beforeReach,afterReach,gained,usesRamp,ramp,
+    geometry:[a,b] as [Position,Position],
+    distanceDelta:before.primary&&after.primary?after.primary.distance-before.primary.distance:null,
+    timeDelta:before.primary&&after.primary?after.primary.seconds-before.primary.seconds:null,
+  };
+}
+
+export type Simulation = Exclude<ReturnType<typeof simulateRamp>,{error:string}>;

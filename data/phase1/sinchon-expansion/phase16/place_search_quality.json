@@ -1,0 +1,444 @@
+{
+  "source": "archived OSM and Seoul catalog; no live Kakao REST benchmark",
+  "probes": [
+    {
+      "id": "name",
+      "params": {
+        "q": "Snow Mounteen",
+        "source": "local"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 37.78139999999985,
+      "places": [
+        {
+          "id": "osm:node:1891008555",
+          "name": "Snow Mounteen",
+          "position": [
+            126.9248139,
+            37.5572672
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2012-09-07T01:45:15Z",
+          "openingHours": null
+        }
+      ],
+      "status": "local"
+    },
+    {
+      "id": "address",
+      "params": {
+        "q": "와우산로 158",
+        "source": "local"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 9.20600000000195,
+      "places": [
+        {
+          "id": "osm:node:12043042977",
+          "name": "원신 카페 인 서울",
+          "position": [
+            126.9304735,
+            37.5549626
+          ],
+          "category": "카페",
+          "address": "와우산로 158",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:18Z",
+          "openingHours": "Mo-Su 10:00-22:00"
+        }
+      ],
+      "status": "local"
+    },
+    {
+      "id": "prefix",
+      "params": {
+        "q": "Snow",
+        "source": "local"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 7.083699999999226,
+      "places": [
+        {
+          "id": "osm:node:1891008555",
+          "name": "Snow Mounteen",
+          "position": [
+            126.9248139,
+            37.5572672
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2012-09-07T01:45:15Z",
+          "openingHours": null
+        }
+      ],
+      "status": "local"
+    },
+    {
+      "id": "category",
+      "params": {
+        "category": "카페",
+        "source": "local"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 9.995299999998679,
+      "places": [
+        {
+          "id": "osm:node:1585369995",
+          "name": "Cafe Grand",
+          "position": [
+            126.9232384,
+            37.5603958
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2012-09-07T01:46:16Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:1891008555",
+          "name": "Snow Mounteen",
+          "position": [
+            126.9248139,
+            37.5572672
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2012-09-07T01:45:15Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:4181423902",
+          "name": "Deux Copains",
+          "position": [
+            126.9218295,
+            37.5593683
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2019-05-18T07:51:08Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:4684976215",
+          "name": "공차",
+          "position": [
+            126.9374235,
+            37.5604343
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-10-30T05:08:57Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:7130976531",
+          "name": "스타벅스",
+          "position": [
+            126.941087,
+            37.561471
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-02-11T00:44:55Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:12025420687",
+          "name": "그로브 177",
+          "position": [
+            126.9292723,
+            37.5567728
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-01-11T17:59:26Z",
+          "openingHours": "12:00-22:00"
+        },
+        {
+          "id": "osm:node:12042944955",
+          "name": "커피덕",
+          "position": [
+            126.922644,
+            37.5568968
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-06-12T05:44:02Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:13236303989",
+          "name": "카페나무",
+          "position": [
+            126.925999,
+            37.5491171
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-10-18T14:44:24Z",
+          "openingHours": "Mo-Fr 08:30-19:00; PH off"
+        },
+        {
+          "id": "osm:node:11070784732",
+          "name": "아올",
+          "position": [
+            126.9259608,
+            37.5551863
+          ],
+          "category": "카페",
+          "address": "와우산로29마길 26-1",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:18Z",
+          "openingHours": "12:00-22:00"
+        },
+        {
+          "id": "osm:node:12043042977",
+          "name": "원신 카페 인 서울",
+          "position": [
+            126.9304735,
+            37.5549626
+          ],
+          "category": "카페",
+          "address": "와우산로 158",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:18Z",
+          "openingHours": "Mo-Su 10:00-22:00"
+        },
+        {
+          "id": "osm:node:12192197617",
+          "name": "어반플랜트",
+          "position": [
+            126.917158,
+            37.547901
+          ],
+          "category": "카페",
+          "address": "독막로4길 3",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:31Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:12192444696",
+          "name": "로덴드론",
+          "position": [
+            126.9323364,
+            37.5700997
+          ],
+          "category": "카페",
+          "address": "연희로25길 82",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:31Z",
+          "openingHours": "08:00-22:00"
+        }
+      ],
+      "status": "local"
+    },
+    {
+      "id": "map_center",
+      "params": {
+        "category": "카페",
+        "lng": "126.937",
+        "lat": "37.555",
+        "source": "local"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 10.02560000000085,
+      "places": [
+        {
+          "id": "osm:node:4684976215",
+          "name": "공차",
+          "position": [
+            126.9374235,
+            37.5604343
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-10-30T05:08:57Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:12025420687",
+          "name": "그로브 177",
+          "position": [
+            126.9292723,
+            37.5567728
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-01-11T17:59:26Z",
+          "openingHours": "12:00-22:00"
+        },
+        {
+          "id": "osm:node:7130976531",
+          "name": "스타벅스",
+          "position": [
+            126.941087,
+            37.561471
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-02-11T00:44:55Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:1891008555",
+          "name": "Snow Mounteen",
+          "position": [
+            126.9248139,
+            37.5572672
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2012-09-07T01:45:15Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:13236303989",
+          "name": "카페나무",
+          "position": [
+            126.925999,
+            37.5491171
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-10-18T14:44:24Z",
+          "openingHours": "Mo-Fr 08:30-19:00; PH off"
+        },
+        {
+          "id": "osm:node:12042944955",
+          "name": "커피덕",
+          "position": [
+            126.922644,
+            37.5568968
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-06-12T05:44:02Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:1585369995",
+          "name": "Cafe Grand",
+          "position": [
+            126.9232384,
+            37.5603958
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2012-09-07T01:46:16Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:4181423902",
+          "name": "Deux Copains",
+          "position": [
+            126.9218295,
+            37.5593683
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2019-05-18T07:51:08Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:12043042977",
+          "name": "원신 카페 인 서울",
+          "position": [
+            126.9304735,
+            37.5549626
+          ],
+          "category": "카페",
+          "address": "와우산로 158",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:18Z",
+          "openingHours": "Mo-Su 10:00-22:00"
+        },
+        {
+          "id": "osm:node:11070784732",
+          "name": "아올",
+          "position": [
+            126.9259608,
+            37.5551863
+          ],
+          "category": "카페",
+          "address": "와우산로29마길 26-1",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:18Z",
+          "openingHours": "12:00-22:00"
+        },
+        {
+          "id": "osm:node:12192444696",
+          "name": "로덴드론",
+          "position": [
+            126.9323364,
+            37.5700997
+          ],
+          "category": "카페",
+          "address": "연희로25길 82",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:31Z",
+          "openingHours": "08:00-22:00"
+        },
+        {
+          "id": "osm:node:12192197617",
+          "name": "어반플랜트",
+          "position": [
+            126.917158,
+            37.547901
+          ],
+          "category": "카페",
+          "address": "독막로4길 3",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:31Z",
+          "openingHours": null
+        }
+      ],
+      "status": "local"
+    },
+    {
+      "id": "fallback",
+      "params": {
+        "q": "Snow Mounteen"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 8.354599999998754,
+      "places": [
+        {
+          "id": "osm:node:1891008555",
+          "name": "Snow Mounteen",
+          "position": [
+            126.9248139,
+            37.5572672
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2012-09-07T01:45:15Z",
+          "openingHours": null
+        }
+      ],
+      "status": "provider_unavailable"
+    },
+    {
+      "id": "fallback_empty",
+      "params": {
+        "q": "missing-place-search-probe-160"
+      },
+      "httpStatus": 200,
+      "elapsedMs": 7.212499999997817,
+      "places": [],
+      "status": "provider_unavailable"
+    },
+    {
+      "id": "invalid_center",
+      "params": {
+        "lng": "200",
+        "lat": "37.55"
+      },
+      "httpStatus": 400,
+      "elapsedMs": 4.598099999999249,
+      "error": "장소 검색 조건이 올바르지 않습니다."
+    }
+  ],
+  "positiveFinds": 6
+}

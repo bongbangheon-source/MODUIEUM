@@ -1,0 +1,13 @@
+{
+  "catalog": "OA-22122",
+  "linkedNationalCatalog": "15120993",
+  "sourceRows": 8,
+  "stationCodes": [
+    "0240",
+    "0241"
+  ],
+  "activeMatchingRecords": [],
+  "newRealRoutesExcluded": 0,
+  "rule": "Exact identified landmark exit, exact exit number, matching line/name, valid active date range. Applied to external-candidate API.",
+  "scope": "Two station landmark exits; not a general guarantee that other exits are open"
+}

@@ -1,0 +1,10 @@
+{
+  "source": "https://data.seoul.go.kr/dataList/OA-15994/S/1/datasetView.do",
+  "transport": "public HTTPS sheet",
+  "facilityObservedAt": null,
+  "newVerifiedWalkwayConnections": 0,
+  "stations": [
+    {"code": "0240", "name": "신촌역 2호선", "fetchedAt": "2026-11-29T16:53:11.561Z", "elevators": 4, "available": 4, "externalExitNumbers": [4, 6]},
+    {"code": "0241", "name": "이대역 2호선", "fetchedAt": "2026-11-29T16:53:11.632Z", "elevators": 3, "available": 3, "externalExitNumbers": [2, 6]}
+  ]
+}

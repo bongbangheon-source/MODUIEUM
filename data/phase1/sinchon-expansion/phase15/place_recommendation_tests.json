@@ -1,0 +1,1645 @@
+{
+  "searches": [
+    {
+      "query": "연세대학교 정문",
+      "status": 200,
+      "elapsedMs": 17.809799999999086,
+      "places": [
+        {
+          "id": "phase7:yonsei",
+          "name": "연세대학교 정문",
+          "position": [
+            126.9368064,
+            37.5604517
+          ],
+          "source": "OpenStreetMap",
+          "entranceId": "5799952872"
+        }
+      ]
+    },
+    {
+      "query": "서강대학교 정문",
+      "status": 200,
+      "elapsedMs": 3.2404999999998836,
+      "places": [
+        {
+          "id": "phase7:sogang",
+          "name": "서강대학교 정문",
+          "position": [
+            126.937925314256,
+            37.5516352233547
+          ],
+          "source": "기존 장소 근거"
+        }
+      ]
+    },
+    {
+      "query": "신촌역",
+      "status": 200,
+      "elapsedMs": 3.0113000000001193,
+      "places": [
+        {
+          "id": "phase7:sinchon",
+          "name": "신촌역 2호선 3번 출구",
+          "position": [
+            126.9370061,
+            37.5555878
+          ],
+          "source": "OpenStreetMap",
+          "entranceId": "3404915395"
+        },
+        {
+          "id": "oa23030:20155826744",
+          "name": "신촌 스타게이트",
+          "position": [
+            126.9425358,
+            37.55808275
+          ],
+          "source": "서울시 시설 목록",
+          "category": "금융업소 등 일반업무시설",
+          "address": "서울특별시 서대문구 신촌역로 15",
+          "dataUpdatedAt": "2026-11-29"
+        },
+        {
+          "id": "oa23030:20155826973",
+          "name": "신촌가이아",
+          "position": [
+            126.9431787,
+            37.55806604
+          ],
+          "source": "서울시 시설 목록",
+          "category": "금융업소 등 일반업무시설",
+          "address": "서울특별시 서대문구 신촌역로 16",
+          "dataUpdatedAt": "2026-11-29"
+        },
+        {
+          "id": "oa23030:20155826979",
+          "name": "신촌민자역사",
+          "position": [
+            126.942387,
+            37.55982413
+          ],
+          "source": "서울시 시설 목록",
+          "category": "도매시정?소매시장",
+          "address": "서울특별시 서대문구 신촌역로 30",
+          "dataUpdatedAt": "2026-11-29"
+        },
+        {
+          "id": "oa23030:20155826980",
+          "name": "신촌푸르지오시티",
+          "position": [
+            126.9425,
+            37.55735275
+          ],
+          "source": "서울시 시설 목록",
+          "category": "금융업소 등 일반업무시설",
+          "address": "서울특별시 서대문구 신촌역로 7",
+          "dataUpdatedAt": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "query": "이대역",
+      "status": 200,
+      "elapsedMs": 3.4142999999985477,
+      "places": [
+        {
+          "id": "phase7:ewha",
+          "name": "이대역 2호선 1번 출구",
+          "position": [
+            126.9456142,
+            37.5568458
+          ],
+          "source": "OpenStreetMap"
+        },
+        {
+          "id": "oa23030:20155821497",
+          "name": "이대역 마에스트로",
+          "position": [
+            126.9464716,
+            37.55792684
+          ],
+          "source": "서울시 시설 목록",
+          "category": "연립주택",
+          "address": "서울특별시 서대문구 이화여대2나길 11",
+          "dataUpdatedAt": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "query": "카페",
+      "status": 200,
+      "elapsedMs": 3.1450000000004366,
+      "places": [
+        {
+          "id": "osm:node:1585369995",
+          "name": "Cafe Grand",
+          "position": [
+            126.9232384,
+            37.5603958
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2012-09-07T01:46:16Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:1891008555",
+          "name": "Snow Mounteen",
+          "position": [
+            126.9248139,
+            37.5572672
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2012-09-07T01:45:15Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:4181423902",
+          "name": "Deux Copains",
+          "position": [
+            126.9218295,
+            37.5593683
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2019-05-18T07:51:08Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:4684976215",
+          "name": "공차",
+          "position": [
+            126.9374235,
+            37.5604343
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-10-30T05:08:57Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:7130976531",
+          "name": "스타벅스",
+          "position": [
+            126.941087,
+            37.561471
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-02-11T00:44:55Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:11070784732",
+          "name": "아올",
+          "position": [
+            126.9259608,
+            37.5551863
+          ],
+          "category": "카페",
+          "address": "와우산로29마길 26-1",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:18Z",
+          "openingHours": "12:00-22:00"
+        },
+        {
+          "id": "osm:node:12025420687",
+          "name": "그로브 177",
+          "position": [
+            126.9292723,
+            37.5567728
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-01-11T17:59:26Z",
+          "openingHours": "12:00-22:00"
+        },
+        {
+          "id": "osm:node:12042944955",
+          "name": "커피덕",
+          "position": [
+            126.922644,
+            37.5568968
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-06-12T05:44:02Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:12043042977",
+          "name": "원신 카페 인 서울",
+          "position": [
+            126.9304735,
+            37.5549626
+          ],
+          "category": "카페",
+          "address": "와우산로 158",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:18Z",
+          "openingHours": "Mo-Su 10:00-22:00"
+        },
+        {
+          "id": "osm:node:12192197617",
+          "name": "어반플랜트",
+          "position": [
+            126.917158,
+            37.547901
+          ],
+          "category": "카페",
+          "address": "독막로4길 3",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:31Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:12192444696",
+          "name": "로덴드론",
+          "position": [
+            126.9323364,
+            37.5700997
+          ],
+          "category": "카페",
+          "address": "연희로25길 82",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:31Z",
+          "openingHours": "08:00-22:00"
+        },
+        {
+          "id": "osm:node:13236303989",
+          "name": "카페나무",
+          "position": [
+            126.925999,
+            37.5491171
+          ],
+          "category": "카페",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-10-18T14:44:24Z",
+          "openingHours": "Mo-Fr 08:30-19:00; PH off"
+        }
+      ]
+    },
+    {
+      "query": "식당",
+      "status": 200,
+      "elapsedMs": 2.88169999999991,
+      "places": [
+        {
+          "id": "osm:node:1891008553",
+          "name": "Popeyes",
+          "position": [
+            126.9210391,
+            37.5552177
+          ],
+          "category": "식당",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2024-04-08T18:27:07Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:1891008554",
+          "name": "Beluca's Table",
+          "position": [
+            126.9249266,
+            37.5573501
+          ],
+          "category": "식당",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2012-09-07T01:44:14Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:2637912677",
+          "name": "교동집",
+          "position": [
+            126.9236259,
+            37.5585615
+          ],
+          "category": "식당",
+          "address": "동교로 208",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:18Z",
+          "openingHours": "10:00-01:00"
+        },
+        {
+          "id": "osm:node:4427891398",
+          "name": "부를샘 학식당",
+          "position": [
+            126.9383502,
+            37.5630111
+          ],
+          "category": "식당",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-04-23T08:32:56Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:5106733851",
+          "name": "홍콩딤섬만두",
+          "position": [
+            126.9244329,
+            37.5535159
+          ],
+          "category": "식당",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-24T16:37:38Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:11046367777",
+          "name": "더스테이크쥬벤쿠바",
+          "position": [
+            126.9256735,
+            37.5617899
+          ],
+          "category": "식당",
+          "address": "동교로38길 27-5",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:18Z",
+          "openingHours": "11:00-22:00"
+        },
+        {
+          "id": "osm:node:11521643281",
+          "name": "느린마을",
+          "position": [
+            126.9219456,
+            37.5537738
+          ],
+          "category": "식당",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-01-11T17:58:56Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:11626628069",
+          "name": "Dogtown Pizza",
+          "position": [
+            126.9168207,
+            37.5487427
+          ],
+          "category": "식당",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-01-11T17:58:56Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:11891665471",
+          "name": "브런치가",
+          "position": [
+            126.9214779,
+            37.5580695
+          ],
+          "category": "식당",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2024-10-01T09:24:56Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:11927833206",
+          "name": "파이 리퍼블릭",
+          "position": [
+            126.9257081,
+            37.5592856
+          ],
+          "category": "식당",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-01-11T17:59:26Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:12025420685",
+          "name": "브루클린 베이글 팜",
+          "position": [
+            126.928474,
+            37.5570547
+          ],
+          "category": "식당",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-01-11T17:59:26Z",
+          "openingHours": "Mo-Sa 09:00-19:00; Su 09:00-17:00"
+        },
+        {
+          "id": "osm:node:12121499329",
+          "name": "더리얼치즈버거",
+          "position": [
+            126.9277424,
+            37.5562365
+          ],
+          "category": "식당",
+          "address": "와우산로29길 48-29",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:31Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:12192211799",
+          "name": "고미정",
+          "position": [
+            126.9370704,
+            37.5726908
+          ],
+          "category": "식당",
+          "address": "연희로26길 28",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:31Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:12213698642",
+          "name": "Super Duper Burger",
+          "position": [
+            126.9237378,
+            37.5572419
+          ],
+          "category": "식당",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-01-11T18:03:51Z",
+          "openingHours": "10:30-22:30"
+        },
+        {
+          "id": "osm:node:12218197797",
+          "name": "담산",
+          "position": [
+            126.935112,
+            37.5562553
+          ],
+          "category": "식당",
+          "address": "연세로5다길 5",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:31Z",
+          "openingHours": null
+        }
+      ]
+    },
+    {
+      "query": "상점",
+      "status": 200,
+      "elapsedMs": 3.0938999999998487,
+      "places": [
+        {
+          "id": "osm:node:2639771132",
+          "name": "GS25",
+          "position": [
+            126.9262904,
+            37.5453282
+          ],
+          "category": "상점",
+          "address": "토정로",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-01-11T17:58:56Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:4642118672",
+          "name": "GS25",
+          "position": [
+            126.9337536,
+            37.5637329
+          ],
+          "category": "상점",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-10-12T05:53:21Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:5582345422",
+          "name": "다이소",
+          "position": [
+            126.9355604,
+            37.5553233
+          ],
+          "category": "상점",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-10-07T12:16:34Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:5743148451",
+          "name": "술퍼마켓",
+          "position": [
+            126.9250146,
+            37.5589052
+          ],
+          "category": "상점",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-04-10T13:00:10Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:5782673271",
+          "name": "알라딘",
+          "position": [
+            126.9169041,
+            37.5514345
+          ],
+          "category": "상점",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-07-02T14:01:49Z",
+          "openingHours": "Mo-Su 09:30-22:00"
+        },
+        {
+          "id": "osm:node:11747581884",
+          "name": "POP MART",
+          "position": [
+            126.9237376,
+            37.5552955
+          ],
+          "category": "상점",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-09-04T06:10:12Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:12118218093",
+          "name": "베어 브레드",
+          "position": [
+            126.9296797,
+            37.5678478
+          ],
+          "category": "상점",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-01-11T18:01:39Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:12362113561",
+          "name": "Tap And Shop And Bar",
+          "position": [
+            126.9167544,
+            37.5520313
+          ],
+          "category": "상점",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-01-11T18:03:51Z",
+          "openingHours": "Mo-We,Su 11:00-24:00; Th-Sa 11:00-02:00"
+        },
+        {
+          "id": "osm:node:12511788435",
+          "name": "모닝글로리 연희점",
+          "position": [
+            126.9303965,
+            37.5672472
+          ],
+          "category": "상점",
+          "address": "연희맛로 28",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-04-13T15:28:03Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:12511788436",
+          "name": "오아시스마켓 연희점",
+          "position": [
+            126.9305826,
+            37.56747
+          ],
+          "category": "상점",
+          "address": "연희맛로 28",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-04-13T15:28:03Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:13380459016",
+          "name": "더쿠 홍대입구점",
+          "position": [
+            126.9238263,
+            37.5559169
+          ],
+          "category": "상점",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-04-26T16:05:27Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:14216433695",
+          "name": "My Jam - Self Service",
+          "position": [
+            126.9270007,
+            37.5543963
+          ],
+          "category": "상점",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-09-26T02:13:32Z",
+          "openingHours": "24/7"
+        },
+        {
+          "id": "osm:node:14216454560",
+          "name": "I Love Toyz",
+          "position": [
+            126.9267848,
+            37.5545779
+          ],
+          "category": "상점",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-09-26T02:13:11Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:14216482158",
+          "name": "Phoera",
+          "position": [
+            126.9265879,
+            37.5547104
+          ],
+          "category": "상점",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-09-26T02:11:52Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:14216489622",
+          "name": "Forest of 12 Months",
+          "position": [
+            126.9269811,
+            37.5544138
+          ],
+          "category": "상점",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-09-26T02:13:23Z",
+          "openingHours": "Mo-Fr 13:00-22:00"
+        }
+      ]
+    },
+    {
+      "query": "공공시설",
+      "status": 200,
+      "elapsedMs": 2.908900000000358,
+      "places": [
+        {
+          "id": "osm:node:368602462",
+          "name": "연남치안센터",
+          "position": [
+            126.923646,
+            37.56033
+          ],
+          "category": "공공시설",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-11-25T11:43:26Z",
+          "openingHours": null
+        },
+        {
+          "id": "osm:node:12570603182",
+          "name": "한국희귀·난치성질환연합회",
+          "position": [
+            126.9306323,
+            37.5638854
+          ],
+          "category": "공공시설",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2025-02-10T07:47:59Z",
+          "openingHours": "Mo-Fr 09:30-18:30"
+        }
+      ]
+    },
+    {
+      "query": "우체국",
+      "status": 200,
+      "elapsedMs": 3.214799999999741,
+      "places": [
+        {
+          "id": "osm:node:368875791",
+          "name": "서울연세대학교우체국",
+          "position": [
+            126.9384341,
+            37.5639216
+          ],
+          "category": "우체국",
+          "address": "연세로 50",
+          "source": "OpenStreetMap",
+          "dataUpdatedAt": "2026-03-15T15:21:18Z",
+          "openingHours": null
+        },
+        {
+          "id": "oa23030:20155840439",
+          "name": "별정우체국연금관리단빌딩",
+          "position": [
+            126.9529893,
+            37.54597292
+          ],
+          "source": "서울시 시설 목록",
+          "category": "금융업소 등 일반업무시설",
+          "address": "서울특별시 마포구 마포대로130(공덕동)",
+          "dataUpdatedAt": "2026-11-29"
+        }
+      ]
+    }
+  ],
+  "browser": {
+    "origin": "Sinchon Exit 3",
+    "destination": "Snow Mounteen",
+    "placeSearch": "real /api/places local index",
+    "kakaoSdk": true,
+    "searchMarker": true,
+    "approachMarker": true,
+    "placeFound": true,
+    "wheelchairCandidates": 3,
+    "selectedAlternative": true,
+    "groundedRankingChat": true,
+    "nearbyCafeChat": true,
+    "strategyControl": true,
+    "soloCompanionComparison": true,
+    "routeAwareCafe": {
+      "candidateListed": true,
+      "answer": "공차 561m · 실외 접근 후보공차 목적지로 선택"
+    },
+    "noHorizontalOverflow": true
+  },
+  "routeAwareSource": "local searchable OSM and real route API",
+  "routedPlaceBenchmarks": [
+    {
+      "id": "PLACE-3",
+      "origin": {
+        "id": "phase7:sinchon",
+        "name": "신촌역 2호선 3번 출구",
+        "position": [
+          126.9370061,
+          37.5555878
+        ],
+        "source": "OpenStreetMap",
+        "entranceId": "3404915395"
+      },
+      "destination": {
+        "id": "osm:node:1891008555",
+        "name": "Snow Mounteen",
+        "position": [
+          126.9248139,
+          37.5572672
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:45:15Z",
+        "openingHours": null
+      },
+      "conditions": {},
+      "status": "approach_only",
+      "failures": [
+        []
+      ],
+      "elapsedMs": [
+        420.8634999999995
+      ],
+      "count": 3,
+      "scope": [
+        {
+          "profile": {
+            "origin": {
+              "position": [
+                126.9370061,
+                37.5555878
+              ],
+              "entranceId": "3404915395",
+              "placeId": "phase7:sinchon"
+            },
+            "destination": {
+              "position": [
+                126.9248139,
+                37.5572672
+              ],
+              "type": "PLACE_APPROACH"
+            },
+            "wheelchair": true,
+            "avoidSteps": true,
+            "verifiedOnly": false,
+            "localOnly": true,
+            "allowApproach": false
+          },
+          "nearbyAudit": {
+            "126.9248139,37.5572672": {
+              "indexed": 26,
+              "nearestEligibleMeters": 8.911074749298457,
+              "widerDiagnosticMeters": null
+            }
+          },
+          "timing": {
+            "snap": 0.4702999999990425,
+            "graph": 21.88760000000002,
+            "searchAndEvidence": 332.52869999999893,
+            "ranking": 52.23979999999938
+          },
+          "officialNotice": "offline_replay",
+          "savedCandidates": 0
+        }
+      ],
+      "routes": [
+        {
+          "id": "phase55:1436159562:0-1436159563:0-1436159558:0-1436163432:0-1436163432:1-1436163436:0-541475569:3-541475569:2-541475569:1-541475569:0-1436163445:0-1436163445:1-1436163445:2-1436163445:3-1436163448:0-1436163448:1-1436163447:0-1436163447:1-1436163447:2-1436163447:3-1436163447:4-1436163449:0-1436163449:1-617411765:9-617411765:8-617411765:7-617411765:6-617411765:5-617411765:4-617411765:3-617411765:2-617411765:1-617411765:0-1491400571:0-1491400571:1-1504853349:1-1504853349:0-1504853350:0-1504853350:1-1491395824:1-1491395824:0-1421971226:21-1421971226:20-1421971226:19-1421971226:18-1421971226:17-1421971226:16-1421971226:15-596037758:2-596037758:1-596037758:0-596037749:1-596037749:2-596037749:3-596037749:4-596037749:5-596037749:6-596037749:7-596037749:8-596037749:9-596037749:10:split:0",
+          "distance": 1245.9661627194969,
+          "seconds": 1558,
+          "status": "approach_only",
+          "ranking": {
+            "grade": "B",
+            "rank": 1,
+            "score": 28.9,
+            "coverage": 0.03205312927274928,
+            "unknownRatio": 1,
+            "strategy": "balanced",
+            "evidence": {
+              "assessedMeters": 1245.9661627194969,
+              "anyRecordedMeters": 330.60822071949684,
+              "unresolvedMeters": 1245.9661627194969,
+              "estimatedMeters": 0,
+              "estimatedRisk": null,
+              "fieldVerified": false,
+              "byAttribute": {
+                "steps": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "slope": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "width": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "kerb": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "surface": {
+                  "meters": 249.68858371949676,
+                  "ratio": 0.20039756390696534
+                },
+                "smoothness": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "crossing": {
+                  "meters": 80.91963700000001,
+                  "ratio": 0.06494529259396699
+                },
+                "admission": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "wheelchair": {
+                  "meters": 0,
+                  "ratio": 0
+                }
+              }
+            },
+            "criticalCount": 8,
+            "comparisonUncertain": true,
+            "knownRisk": 0,
+            "criticalUnknownRatio": 1,
+            "observedObstacles": 0,
+            "closestOverlap": null,
+            "stability": 0.8571428571428571,
+            "relativeReason": "보행 형상은 확보됐지만 출발지 또는 목적지 접속은 미확인입니다. 근거가 제한되어 후보 간 순위가 불확실합니다. 접근성 정보 확보율은 0.8%p 낮습니다.",
+            "dominantFactors": [
+              "거리·시간",
+              "연결 근거"
+            ],
+            "decisiveUnknowns": [
+              "entrance",
+              "crossing",
+              "destination",
+              "kerb",
+              "slope",
+              "steps",
+              "width",
+              "two_sided_kerb"
+            ]
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9248139,
+                37.5572672
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:596037749:10:0.5099374859",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.92474345921156,
+                37.557324680440146
+              ],
+              "requestedToGraphMeters": 8.911074749298457
+            }
+          }
+        },
+        {
+          "id": "phase55:1436159562:0-1436159563:0-1436159558:0-1436163432:0-1436163432:1-1436163436:0-541475569:3-541475569:2-541475569:1-541475569:0-1436163445:0-1436163445:1-1436163445:2-1436163445:3-1436163448:0-1436163448:1-1436163447:0-1436163447:1-1436163447:2-1436163447:3-1436163447:4-1436163449:0-1436163449:1-617411765:9-617411765:8-617411765:7-617411765:6-617411765:5-617411765:4-617411765:3-617411765:2-617411765:1-617411765:0-1491400571:0-1491400571:1-1504853349:1-1504853349:0-1504853350:0-1504853350:1-1491395824:1-1491400581:2-1491400581:1-1491400581:0-1491400573:4-1491400578:0-1491400578:1-1491400577:0-1491400579:1-1491400579:0-1491400575:2-1491400575:1-1491400575:0-1491400576:0-1491400576:1-1491400574:0-596037749:0-596037749:1-596037749:2-596037749:3-596037749:4-596037749:5-596037749:6-596037749:7-596037749:8-596037749:9-596037749:10:split:0",
+          "distance": 1245.7801237194972,
+          "seconds": 1558,
+          "status": "approach_only",
+          "ranking": {
+            "grade": "B",
+            "rank": 2,
+            "score": 28.9,
+            "coverage": 0.03982997493969631,
+            "unknownRatio": 1,
+            "strategy": "balanced",
+            "evidence": {
+              "assessedMeters": 1245.7801237194972,
+              "anyRecordedMeters": 412.74209571949683,
+              "unresolvedMeters": 1245.7801237194972,
+              "estimatedMeters": 0,
+              "estimatedRisk": null,
+              "fieldVerified": false,
+              "byAttribute": {
+                "steps": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "slope": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "width": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "kerb": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "surface": {
+                  "meters": 308.4441487194968,
+                  "ratio": 0.24759116223381553
+                },
+                "smoothness": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "crossing": {
+                  "meters": 104.29794700000001,
+                  "ratio": 0.08372099138056563
+                },
+                "admission": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "wheelchair": {
+                  "meters": 0,
+                  "ratio": 0
+                }
+              }
+            },
+            "criticalCount": 11,
+            "comparisonUncertain": true,
+            "knownRisk": 0,
+            "criticalUnknownRatio": 1,
+            "observedObstacles": 0,
+            "closestOverlap": 0.626244248795713,
+            "stability": 0.14285714285714285,
+            "relativeReason": "보행 형상은 확보됐지만 출발지 또는 목적지 접속은 미확인입니다. 근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 3m 깁니다. 접근성 정보 확보율은 0.5%p 높습니다.",
+            "dominantFactors": [
+              "거리·시간",
+              "연결 근거"
+            ],
+            "decisiveUnknowns": [
+              "entrance",
+              "crossing",
+              "destination",
+              "kerb",
+              "slope",
+              "steps",
+              "width",
+              "two_sided_kerb"
+            ]
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9248139,
+                37.5572672
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:596037749:10:0.5099374859",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.92474345921156,
+                37.557324680440146
+              ],
+              "requestedToGraphMeters": 8.911074749298457
+            }
+          }
+        },
+        {
+          "id": "phase55:1436159562:0-1436159563:0-1436159558:0-1436163432:0-1436163432:1-1436163436:0-541475569:3-541475569:2-541475569:1-541475569:0-1436163445:0-1436163445:1-1436163445:2-1436163446:2-1436163446:1-1436163446:0-1436941336:1-1436941336:0-1436941337:2-1436941337:1-1436941337:0-1436170963:0-1436170964:0-1436170964:1-1436170962:2-1436170962:1-1436170962:0-1436170967:0-1436170967:1-1436170966:0-1436170966:1-1436170966:2-1436170966:3-1436381651:1-1436381651:0-1436381648:0-1436381648:1-1436381648:2-1436381653:0-1491400568:0-1491400568:1-1491400567:1-1491400567:0-1491400570:0-1491400570:1-1491400569:0-1491400582:0-1491400582:1-1491400572:0-1491400572:1-1491400572:2-1491400572:3-1491400572:4-1499881607:1-1499881607:0-1491400573:2-1491400573:3-1491400573:4-1491400578:0-1491400578:1-1491400577:0-1491400579:1-1491400579:0-1491400575:2-1491400575:1-1491400575:0-1491400576:0-1491400576:1-1491400574:0-596037749:0-596037749:1-596037749:2-596037749:3-596037749:4-596037749:5-596037749:6-596037749:7-596037749:8-596037749:9-596037749:10:split:0",
+          "distance": 1242.877649719497,
+          "seconds": 1554,
+          "status": "approach_only",
+          "ranking": {
+            "grade": "B",
+            "rank": 3,
+            "score": 28.8,
+            "coverage": 0.034375,
+            "unknownRatio": 1,
+            "strategy": "balanced",
+            "evidence": {
+              "assessedMeters": 1242.877649719497,
+              "anyRecordedMeters": 439.1411047194968,
+              "unresolvedMeters": 1242.877649719497,
+              "estimatedMeters": 0,
+              "estimatedRisk": null,
+              "fieldVerified": false,
+              "byAttribute": {
+                "steps": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "slope": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "width": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "kerb": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "surface": {
+                  "meters": 308.4441487194968,
+                  "ratio": 0.24816935825429726
+                },
+                "smoothness": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "crossing": {
+                  "meters": 130.696956,
+                  "ratio": 0.10515673528242847
+                },
+                "admission": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "wheelchair": {
+                  "meters": 0,
+                  "ratio": 0
+                }
+              }
+            },
+            "criticalCount": 15,
+            "comparisonUncertain": true,
+            "knownRisk": 0,
+            "criticalUnknownRatio": 1,
+            "observedObstacles": 0,
+            "closestOverlap": 0.6169861283951763,
+            "stability": 0,
+            "relativeReason": "보행 형상은 확보됐지만 출발지 또는 목적지 접속은 미확인입니다. 근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 225m 짧습니다. 접근성 정보 확보율은 2.0%p 낮습니다.",
+            "dominantFactors": [
+              "거리·시간",
+              "연결 근거"
+            ],
+            "decisiveUnknowns": [
+              "entrance",
+              "crossing",
+              "destination",
+              "kerb",
+              "slope",
+              "steps",
+              "width",
+              "two_sided_kerb"
+            ]
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9248139,
+                37.5572672
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:596037749:10:0.5099374859",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.92474345921156,
+                37.557324680440146
+              ],
+              "requestedToGraphMeters": 8.911074749298457
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PLACE-44",
+      "origin": {
+        "id": "phase7:sinchon",
+        "name": "신촌역 2호선 3번 출구",
+        "position": [
+          126.9370061,
+          37.5555878
+        ],
+        "source": "OpenStreetMap",
+        "entranceId": "3404915395"
+      },
+      "destination": {
+        "id": "osm:node:1585369995",
+        "name": "Cafe Grand",
+        "position": [
+          126.9232384,
+          37.5603958
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:46:16Z",
+        "openingHours": null
+      },
+      "conditions": {},
+      "status": "approach_only",
+      "failures": [
+        []
+      ],
+      "elapsedMs": [
+        467.32730000000447
+      ],
+      "count": 3,
+      "scope": [
+        {
+          "profile": {
+            "origin": {
+              "position": [
+                126.9370061,
+                37.5555878
+              ],
+              "entranceId": "3404915395",
+              "placeId": "phase7:sinchon"
+            },
+            "destination": {
+              "position": [
+                126.9232384,
+                37.5603958
+              ],
+              "type": "PLACE_APPROACH"
+            },
+            "wheelchair": true,
+            "avoidSteps": true,
+            "verifiedOnly": false,
+            "localOnly": true,
+            "allowApproach": false
+          },
+          "nearbyAudit": {
+            "126.9232384,37.5603958": {
+              "indexed": 18,
+              "nearestEligibleMeters": 7.511196144693189,
+              "widerDiagnosticMeters": null
+            }
+          },
+          "timing": {
+            "snap": 0.12110000000029686,
+            "graph": 7.333800000000338,
+            "searchAndEvidence": 391.3918000000049,
+            "ranking": 55.20019999999931
+          },
+          "officialNotice": "offline_replay",
+          "savedCandidates": 0
+        }
+      ],
+      "routes": [
+        {
+          "id": "phase55:1436159562:0-1436159563:0-1436159558:0-1436163432:0-1436163432:1-1436163436:0-541475569:3-541475569:2-541475569:1-541475569:0-1436163445:0-1436163445:1-1436163445:2-1436163445:3-1436163448:0-1436163448:1-1436163447:0-1436163447:1-1436163447:2-1436163447:3-1436163447:4-1436163449:0-1436163449:1-617411765:9-617411765:8-617411765:7-617411765:6-617411765:5-617411765:4-617411765:3-617411765:2-617411765:1-617411765:0-1491400571:0-1491400571:1-1504853349:1-1504853349:0-1504853350:0-1504853350:1-1491395824:1-1491395824:0-1421971226:21-1421971226:20-1421971226:19-1421971226:18-1421971226:17-1421971226:16-1421971226:15-596037758:2-596037758:1-596037758:0-596037749:1-596037749:2-596037749:3-596037749:4-596037749:5-596037753:3-596037753:2-596037753:1-596037753:0-608075858:2-608075855:2-608075855:1-608075855:0-596037731:2-596037731:3-596037731:4-596037731:5-596037731:6-596037731:7-596037731:8-596037731:9-596037731:10-596037731:11-596037731:12-596037731:13-596037731:14-596037732:2-605263267:0-605263267:1-605263267:2-596037733:1-605263268:0-605263268:1-605263268:2-605263268:3-605263268:4-605263268:5-605263268:6-605263268:7-617411770:7-617411770:8-617411770:9-617411770:10-617411770:11-617411770:12-617411770:13-617411770:14:split:0",
+          "distance": 2184.4672557806657,
+          "seconds": 2731,
+          "status": "approach_only",
+          "ranking": {
+            "grade": "B",
+            "rank": 1,
+            "score": 28.4,
+            "coverage": 0.015608256442368962,
+            "unknownRatio": 1,
+            "strategy": "balanced",
+            "evidence": {
+              "assessedMeters": 2184.4672557806657,
+              "anyRecordedMeters": 294.407169,
+              "unresolvedMeters": 2184.4672557806657,
+              "estimatedMeters": 0,
+              "estimatedRisk": null,
+              "fieldVerified": false,
+              "byAttribute": {
+                "steps": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "slope": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "width": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "kerb": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "surface": {
+                  "meters": 160.83721599999998,
+                  "ratio": 0.07362766165269041
+                },
+                "smoothness": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "crossing": {
+                  "meters": 133.569953,
+                  "ratio": 0.06114532165521792
+                },
+                "admission": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "wheelchair": {
+                  "meters": 0,
+                  "ratio": 0
+                }
+              }
+            },
+            "criticalCount": 10,
+            "comparisonUncertain": true,
+            "knownRisk": 0,
+            "criticalUnknownRatio": 1,
+            "observedObstacles": 0,
+            "closestOverlap": null,
+            "stability": 1,
+            "relativeReason": "보행 형상은 확보됐지만 출발지 또는 목적지 접속은 미확인입니다. 근거가 제한되어 후보 간 순위가 불확실합니다.",
+            "dominantFactors": [
+              "거리·시간",
+              "연결 근거"
+            ],
+            "decisiveUnknowns": [
+              "entrance",
+              "crossing",
+              "destination",
+              "kerb",
+              "slope",
+              "steps",
+              "width",
+              "two_sided_kerb"
+            ]
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9232384,
+                37.5603958
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:617411770:14:0.4500868635",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9234411166644,
+                37.56050025980227
+              ],
+              "requestedToGraphMeters": 21.31205203890142
+            }
+          }
+        },
+        {
+          "id": "phase55:1436159562:0-1436159563:0-1436159558:0-1436163432:0-1436163432:1-1436163436:0-541475569:3-541475569:2-541475569:1-541475569:0-1436163445:0-1436163445:1-1436163445:2-1436163445:3-1436163448:0-1436163448:1-1436163447:0-1436163447:1-1436163447:2-1436163447:3-1436163447:4-1436163449:0-1436163449:1-617411765:9-617411765:8-617411765:7-617411765:6-617411765:5-617411765:4-617411765:3-617411765:2-617411765:1-617411765:0-1491400571:0-1491400571:1-1504853349:1-1504853349:0-1504853350:0-1504853350:1-1491395824:1-1491400581:2-1491400581:1-1491400581:0-1491400573:4-1491400578:0-1491400578:1-1491400577:0-1491400579:1-1491400579:0-1491400575:2-1491400575:1-1491400575:0-1491400576:0-1491400576:1-1491400574:0-596037749:0-596037749:1-596037749:2-596037749:3-596037749:4-596037749:5-596037753:3-596037753:2-596037753:1-596037753:0-608075858:2-608075855:2-608075855:1-608075855:0-596037731:2-596037731:3-596037731:4-596037731:5-596037731:6-596037731:7-596037731:8-596037731:9-596037731:10-596037731:11-596037731:12-596037731:13-596037731:14-596037732:2-605263267:0-605263267:1-605263267:2-596037733:1-605263268:0-605263268:1-605263268:2-605263268:3-605263268:4-605263268:5-605263268:6-605263268:7-617411770:7-617411770:8-617411770:9-617411770:10-617411770:11-617411770:12-617411770:13-617411770:14:split:0",
+          "distance": 2184.2812167806655,
+          "seconds": 2731,
+          "status": "approach_only",
+          "ranking": {
+            "grade": "B",
+            "rank": 2,
+            "score": 28.3,
+            "coverage": 0.02004229190218687,
+            "unknownRatio": 1,
+            "strategy": "balanced",
+            "evidence": {
+              "assessedMeters": 2184.2812167806655,
+              "anyRecordedMeters": 376.541044,
+              "unresolvedMeters": 2184.2812167806655,
+              "estimatedMeters": 0,
+              "estimatedRisk": null,
+              "fieldVerified": false,
+              "byAttribute": {
+                "steps": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "slope": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "width": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "kerb": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "surface": {
+                  "meters": 219.59278099999997,
+                  "ratio": 0.10053320026422695
+                },
+                "smoothness": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "crossing": {
+                  "meters": 156.948263,
+                  "ratio": 0.07185350576393293
+                },
+                "admission": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "wheelchair": {
+                  "meters": 0,
+                  "ratio": 0
+                }
+              }
+            },
+            "criticalCount": 13,
+            "comparisonUncertain": true,
+            "knownRisk": 0,
+            "criticalUnknownRatio": 1,
+            "observedObstacles": 0,
+            "closestOverlap": 0.7870103580486655,
+            "stability": 0,
+            "relativeReason": "보행 형상은 확보됐지만 출발지 또는 목적지 접속은 미확인입니다. 근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 3m 깁니다.",
+            "dominantFactors": [
+              "거리·시간",
+              "연결 근거"
+            ],
+            "decisiveUnknowns": [
+              "entrance",
+              "crossing",
+              "destination",
+              "kerb",
+              "slope",
+              "steps",
+              "width",
+              "two_sided_kerb"
+            ]
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9232384,
+                37.5603958
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:617411770:14:0.4500868635",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9234411166644,
+                37.56050025980227
+              ],
+              "requestedToGraphMeters": 21.31205203890142
+            }
+          }
+        },
+        {
+          "id": "phase55:1436159562:0-1436159563:0-1436159558:0-1436163432:0-1436163432:1-1436163436:0-541475569:3-541475569:2-541475569:1-541475569:0-1436163445:0-1436163445:1-1436163445:2-1436163446:2-1436163446:1-1436163446:0-1436941336:1-1436941336:0-1436941337:2-1436941337:1-1436941337:0-1436170963:0-1436170964:0-1436170964:1-1436170962:2-1436170962:1-1436170962:0-1436170967:0-1436170967:1-1436170966:0-1436170966:1-1436170966:2-1436170966:3-1436381651:1-1436381651:0-1436381648:0-1436381648:1-1436381648:2-1436381653:0-1491400568:0-1491400568:1-1491400567:1-1491400567:0-1491400570:0-1491400570:1-1491400569:0-1491400582:0-1491400582:1-1491400572:0-1491400572:1-1491400572:2-1491400572:3-1491400572:4-1499881607:1-1499881607:0-1491400573:2-1491400573:3-1491400573:4-1491400578:0-1491400578:1-1491400577:0-1491400579:1-1491400579:0-1491400575:2-1491400575:1-1491400575:0-1491400576:0-1491400576:1-1491400574:0-596037749:0-596037749:1-596037749:2-596037749:3-596037749:4-596037749:5-596037753:3-596037753:2-596037753:1-596037753:0-608075858:2-608075855:2-608075855:1-608075855:0-596037731:2-596037731:3-596037731:4-596037731:5-596037731:6-596037731:7-596037731:8-596037731:9-596037731:10-596037731:11-596037731:12-596037731:13-596037731:14-596037732:2-605263267:0-605263267:1-605263267:2-596037733:1-605263268:0-605263268:1-605263268:2-605263268:3-605263268:4-605263268:5-605263268:6-605263268:7-617411770:7-617411770:8-617411770:9-617411770:10-617411770:11-617411770:12-617411770:13-617411770:14:split:0",
+          "distance": 2181.3787427806656,
+          "seconds": 2727,
+          "status": "approach_only",
+          "ranking": {
+            "grade": "B",
+            "rank": 3,
+            "score": 28.3,
+            "coverage": 0.021279157870591425,
+            "unknownRatio": 1,
+            "strategy": "balanced",
+            "evidence": {
+              "assessedMeters": 2181.3787427806656,
+              "anyRecordedMeters": 402.940053,
+              "unresolvedMeters": 2181.3787427806656,
+              "estimatedMeters": 0,
+              "estimatedRisk": null,
+              "fieldVerified": false,
+              "byAttribute": {
+                "steps": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "slope": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "width": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "kerb": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "surface": {
+                  "meters": 219.59278099999997,
+                  "ratio": 0.10066696658099768
+                },
+                "smoothness": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "crossing": {
+                  "meters": 183.347272,
+                  "ratio": 0.08405109502730462
+                },
+                "admission": {
+                  "meters": 0,
+                  "ratio": 0
+                },
+                "wheelchair": {
+                  "meters": 0,
+                  "ratio": 0
+                }
+              }
+            },
+            "criticalCount": 17,
+            "comparisonUncertain": true,
+            "knownRisk": 0,
+            "criticalUnknownRatio": 1,
+            "observedObstacles": 0,
+            "closestOverlap": 0.781749049397731,
+            "stability": 0,
+            "relativeReason": "보행 형상은 확보됐지만 출발지 또는 목적지 접속은 미확인입니다. 근거가 제한되어 후보 간 순위가 불확실합니다. 비교 후보보다 23m 짧습니다.",
+            "dominantFactors": [
+              "거리·시간",
+              "연결 근거"
+            ],
+            "decisiveUnknowns": [
+              "entrance",
+              "crossing",
+              "destination",
+              "kerb",
+              "slope",
+              "steps",
+              "width",
+              "two_sided_kerb"
+            ]
+          },
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9232384,
+                37.5603958
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:617411770:14:0.4500868635",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9234411166644,
+                37.56050025980227
+              ],
+              "requestedToGraphMeters": 21.31205203890142
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

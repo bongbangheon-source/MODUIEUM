@@ -1,0 +1,21 @@
+import type { Position } from "./network";
+import type { WheelchairMode } from "./wheelchair";
+
+export type RouteEndpoint = { position: Position; entranceId?: string };
+export type ExternalSearchInput = {
+  origin: RouteEndpoint; destination: RouteEndpoint; wheelchair: boolean;
+  avoidSteps: boolean; verifiedOnly: boolean; wheelchairMode?:WheelchairMode; maxSlope?: number; maxDistance?: number;
+};
+export type DisplayRoute = {
+  id: string; source: "phase55" | "ors" | "valhalla"; profile: "walk" | "wheelchair";
+  geometry: Position[]; distance: number; seconds: number; unknownRatio: number;
+  originConnected: boolean; destinationConnected: boolean; warnings: string[];
+  attribution: string; role?: string;
+};
+export type ExternalSearchResponse = {
+  routes: DisplayRoute[];
+  providers: { provider: string; status: string; attempted: boolean; elapsedMs: number }[];
+  reason?: string;
+  diagnostics?: {localFailure:string; originPartial:Position[]; destinationPartial:Position[];
+    originMapped:boolean; destinationMapped:boolean};
+};

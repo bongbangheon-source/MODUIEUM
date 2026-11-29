@@ -1,0 +1,105 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors (ODbL) | external geometry: Valhalla/FOSSGIS when labelled",
+  "crs": "WGS84",
+  "coordinateOrder": "longitude,latitude",
+  "coordinateUnit": "degree",
+  "distanceUnit": "m",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "5799952872",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9368064,
+          37.5604517
+        ]
+      },
+      "properties": {
+        "entranceId": "5799952872",
+        "placeId": "phase7:yonsei",
+        "connectedGraphNodeId": "5799952872",
+        "connectionStatus": "verified_osm_topology",
+        "accessibilityStatus": "unknown",
+        "existingBaseline": true,
+        "admittedNewConnection": false,
+        "connectionEvidence": {
+          "method": "Exact entrance node ID on admitted existing OSM way",
+          "osmNodeId": "5799952872",
+          "incidentOsmWayIds": [
+            "123432894"
+          ],
+          "admittedIncidentEdgeIds": [
+            "123432894:27",
+            "123432894:28"
+          ],
+          "latestParentWayCount": null,
+          "level": null,
+          "fieldSurvey": false,
+          "source": {
+            "sourceId": "osm-node:5799952872",
+            "sourceType": "osm",
+            "sourceUrl": "https://www.openstreetmap.org/node/5799952872",
+            "license": "https://www.openstreetmap.org/copyright",
+            "observedAt": null,
+            "collectedAt": "2026-11-29T13:30:21Z",
+            "lastUpdatedAt": "2025-10-28T07:16:23Z",
+            "evidenceLevel": "recorded_osm_tag",
+            "verificationMethod": "OSM tag or explicitly shared OSM node in saved snapshot",
+            "osmVersion": 5,
+            "sourceResponse": "sinchon_osm_expanded.json"
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "3404915395",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9370061,
+          37.5555878
+        ]
+      },
+      "properties": {
+        "entranceId": "3404915395",
+        "placeId": "phase7:sinchon",
+        "connectedGraphNodeId": "3404915395",
+        "connectionStatus": "verified_osm_topology",
+        "accessibilityStatus": "unknown",
+        "existingBaseline": true,
+        "admittedNewConnection": false,
+        "connectionEvidence": {
+          "method": "Exact entrance node ID on admitted existing OSM way",
+          "osmNodeId": "3404915395",
+          "incidentOsmWayIds": [
+            "1436159555",
+            "1436159562"
+          ],
+          "admittedIncidentEdgeIds": [
+            "1436159555:0",
+            "1436159562:0"
+          ],
+          "latestParentWayCount": null,
+          "level": null,
+          "fieldSurvey": false,
+          "source": {
+            "sourceId": "osm-node:3404915395",
+            "sourceType": "osm",
+            "sourceUrl": "https://www.openstreetmap.org/node/3404915395",
+            "license": "https://www.openstreetmap.org/copyright",
+            "observedAt": null,
+            "collectedAt": "2026-11-29T13:30:21Z",
+            "lastUpdatedAt": "2025-12-13T15:58:16Z",
+            "evidenceLevel": "recorded_osm_tag",
+            "verificationMethod": "OSM tag or explicitly shared OSM node in saved snapshot",
+            "osmVersion": 9,
+            "sourceResponse": "sinchon_osm_expanded.json"
+          }
+        }
+      }
+    }
+  ]
+}

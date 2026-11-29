@@ -1,0 +1,2225 @@
+{
+  "total": 21,
+  "matched": 8,
+  "connected": 0,
+  "approachOnly": 6,
+  "endpointUnverified": 2,
+  "diverseDisplayed": 8,
+  "verifiedWheelchair": 0,
+  "cases": [
+    {
+      "id": "PLACE-1",
+      "count": 2,
+      "elapsedMs": [
+        139.71839999999975
+      ],
+      "states": [
+        "endpoint_unverified"
+      ],
+      "origin": {
+        "id": "phase7:yonsei",
+        "name": "연세대학교 정문",
+        "position": [
+          126.9368064,
+          37.5604517
+        ],
+        "source": "OpenStreetMap",
+        "entranceId": "5799952872"
+      },
+      "destination": {
+        "id": "phase7:ewha",
+        "name": "이대역 2호선 1번 출구",
+        "position": [
+          126.9456142,
+          37.5568458
+        ],
+        "source": "OpenStreetMap"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "5799952872"
+          ],
+          "destination": []
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "routes": [
+        {
+          "id": "valhalla-977e54bd914fbd5c04741108",
+          "source": "valhalla",
+          "status": "endpoint_unverified",
+          "grade": "B",
+          "score": 31.5,
+          "rank": 1,
+          "meters": 1145.943,
+          "estimatedSeconds": 1135.356,
+          "coverage": 0,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null,
+              "entranceId": "5799952872",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "disconnected",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9456142,
+                37.5568458
+              ],
+              "providerSnappedPoint": [
+                126.945615,
+                37.556837
+              ],
+              "connectedGraphNodeId": null,
+              "entranceToSnapMeters": 0.9810545296204864,
+              "documentedOuterWidth": {
+                "meters": 2.47,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404904818",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404904818",
+              "alternativeEntrance": false
+            }
+          }
+        },
+        {
+          "id": "valhalla-2c51efb73d5f7891dc3e0c7f",
+          "source": "valhalla",
+          "status": "endpoint_unverified",
+          "grade": "B",
+          "score": 31,
+          "rank": 2,
+          "meters": 1184.943,
+          "estimatedSeconds": 1181.48,
+          "coverage": 0,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": [
+                126.936806,
+                37.560452
+              ],
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": 0.04853794652534969,
+              "documentedOuterWidth": null,
+              "entranceId": "5799952872",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "disconnected",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9456142,
+                37.5568458
+              ],
+              "providerSnappedPoint": [
+                126.945615,
+                37.556837
+              ],
+              "connectedGraphNodeId": null,
+              "entranceToSnapMeters": 0.9810545296204864,
+              "documentedOuterWidth": {
+                "meters": 2.47,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404904818",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404904818",
+              "alternativeEntrance": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PLACE-2",
+      "count": 0,
+      "elapsedMs": [
+        426.6404000000002
+      ],
+      "states": [
+        "no_route"
+      ],
+      "origin": {
+        "id": "phase7:sogang",
+        "name": "서강대학교 정문",
+        "position": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "source": "기존 장소 근거"
+      },
+      "destination": {
+        "id": "osm:node:1585369995",
+        "name": "Cafe Grand",
+        "position": [
+          126.9232384,
+          37.5603958
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:46:16Z",
+        "openingHours": null
+      },
+      "endpoints": [
+        {
+          "origin": [],
+          "destination": [
+            "projection:687753841:10:0.2184181261",
+            "12147253948",
+            "projection:617411770:14:0.4500868635"
+          ]
+        }
+      ],
+      "reasons": [
+        "선택한 위치와 이어지는 보행 접속점을 확인하지 못했습니다."
+      ],
+      "failureCodes": [
+        [
+          "ENTRANCE_SNAP_FAILED",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "PLACE-3",
+      "count": 3,
+      "elapsedMs": [
+        257.7579999999998
+      ],
+      "states": [
+        "approach_only"
+      ],
+      "origin": {
+        "id": "phase7:sinchon",
+        "name": "신촌역 2호선 3번 출구",
+        "position": [
+          126.9370061,
+          37.5555878
+        ],
+        "source": "OpenStreetMap",
+        "entranceId": "3404915395"
+      },
+      "destination": {
+        "id": "osm:node:1891008555",
+        "name": "Snow Mounteen",
+        "position": [
+          126.9248139,
+          37.5572672
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:45:15Z",
+        "openingHours": null
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "3404915395"
+          ],
+          "destination": [
+            "projection:596037749:10:0.5099374859"
+          ]
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "routes": [
+        {
+          "id": "phase55:1436159562:0-1436159563:0-1436159558:0-1436163432:0-1436163432:1-1436163436:0-541475569:3-541475569:2-541475569:1-541475569:0-1436163445:0-1436163445:1-1436163445:2-1436163445:3-1436163448:0-1436163448:1-1436163447:0-1436163447:1-1436163447:2-1436163447:3-1436163447:4-1436163449:0-1436163449:1-617411765:9-617411765:8-617411765:7-617411765:6-617411765:5-617411765:4-617411765:3-617411765:2-617411765:1-617411765:0-1491400571:0-1491400571:1-1504853349:1-1504853349:0-1504853350:0-1504853350:1-1491395824:1-1491395824:0-1421971226:21-1421971226:20-1421971226:19-1421971226:18-1421971226:17-1421971226:16-1421971226:15-596037758:2-596037758:1-596037758:0-596037749:1-596037749:2-596037749:3-596037749:4-596037749:5-596037749:6-596037749:7-596037749:8-596037749:9-596037749:10:split:0",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 28.9,
+          "rank": 1,
+          "meters": 1245.9661627194969,
+          "estimatedSeconds": 1558,
+          "coverage": 0.03205312927274928,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9248139,
+                37.5572672
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:596037749:10:0.5099374859",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.92474345921156,
+                37.557324680440146
+              ],
+              "requestedToGraphMeters": 8.911074749298457
+            }
+          }
+        },
+        {
+          "id": "phase55:1436159562:0-1436159563:0-1436159558:0-1436163432:0-1436163432:1-1436163436:0-541475569:3-541475569:2-541475569:1-541475569:0-1436163445:0-1436163445:1-1436163445:2-1436163445:3-1436163448:0-1436163448:1-1436163447:0-1436163447:1-1436163447:2-1436163447:3-1436163447:4-1436163449:0-1436163449:1-617411765:9-617411765:8-617411765:7-617411765:6-617411765:5-617411765:4-617411765:3-617411765:2-617411765:1-617411765:0-1491400571:0-1491400571:1-1504853349:1-1504853349:0-1504853350:0-1504853350:1-1491395824:1-1491400581:2-1491400581:1-1491400581:0-1491400573:4-1491400578:0-1491400578:1-1491400577:0-1491400579:1-1491400579:0-1491400575:2-1491400575:1-1491400575:0-1491400576:0-1491400576:1-1491400574:0-596037749:0-596037749:1-596037749:2-596037749:3-596037749:4-596037749:5-596037749:6-596037749:7-596037749:8-596037749:9-596037749:10:split:0",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 28.9,
+          "rank": 2,
+          "meters": 1245.7801237194972,
+          "estimatedSeconds": 1558,
+          "coverage": 0.03982997493969631,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9248139,
+                37.5572672
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:596037749:10:0.5099374859",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.92474345921156,
+                37.557324680440146
+              ],
+              "requestedToGraphMeters": 8.911074749298457
+            }
+          }
+        },
+        {
+          "id": "phase55:1436159562:0-1436159563:0-1436159558:0-1436163432:0-1436163432:1-1436163436:0-541475569:3-541475569:2-541475569:1-541475569:0-1436163445:0-1436163445:1-1436163445:2-1436163446:2-1436163446:1-1436163446:0-1436941336:1-1436941336:0-1436941337:2-1436941337:1-1436941337:0-1436170963:0-1436170964:0-1436170964:1-1436170962:2-1436170962:1-1436170962:0-1436170967:0-1436170967:1-1436170966:0-1436170966:1-1436170966:2-1436170966:3-1436381651:1-1436381651:0-1436381648:0-1436381648:1-1436381648:2-1436381653:0-1491400568:0-1491400568:1-1491400567:1-1491400567:0-1491400570:0-1491400570:1-1491400569:0-1491400582:0-1491400582:1-1491400572:0-1491400572:1-1491400572:2-1491400572:3-1491400572:4-1499881607:1-1499881607:0-1491400573:2-1491400573:3-1491400573:4-1491400578:0-1491400578:1-1491400577:0-1491400579:1-1491400579:0-1491400575:2-1491400575:1-1491400575:0-1491400576:0-1491400576:1-1491400574:0-596037749:0-596037749:1-596037749:2-596037749:3-596037749:4-596037749:5-596037749:6-596037749:7-596037749:8-596037749:9-596037749:10:split:0",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 28.8,
+          "rank": 3,
+          "meters": 1242.877649719497,
+          "estimatedSeconds": 1554,
+          "coverage": 0.034375,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9370061,
+                37.5555878
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "3404915395",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": {
+                "meters": 4.1,
+                "source": {
+                  "sourceId": "seoul-metro-canopy:15082999:3404915395",
+                  "sourceType": "official",
+                  "sourceUrl": "https://www.data.go.kr/data/15082999/fileData.do",
+                  "evidenceLevel": "documented",
+                  "verificationMethod": "station_line_and_exit_number_match"
+                }
+              },
+              "entranceId": "3404915395",
+              "alternativeEntrance": false
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9248139,
+                37.5572672
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:596037749:10:0.5099374859",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.92474345921156,
+                37.557324680440146
+              ],
+              "requestedToGraphMeters": 8.911074749298457
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PLACE-4",
+      "count": 0,
+      "elapsedMs": [
+        220.52790000000095
+      ],
+      "states": [
+        "no_route"
+      ],
+      "origin": {
+        "id": "phase7:ewha",
+        "name": "이대역 2호선 1번 출구",
+        "position": [
+          126.9456142,
+          37.5568458
+        ],
+        "source": "OpenStreetMap"
+      },
+      "destination": {
+        "id": "osm:node:4181423902",
+        "name": "Deux Copains",
+        "position": [
+          126.9218295,
+          37.5593683
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2019-05-18T07:51:08Z",
+        "openingHours": null
+      },
+      "endpoints": [
+        {
+          "origin": [],
+          "destination": []
+        }
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "failureCodes": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "PLACE-5",
+      "count": 3,
+      "elapsedMs": [
+        1066.3629999999994
+      ],
+      "states": [
+        "approach_only"
+      ],
+      "origin": {
+        "id": "osm:node:1585369995",
+        "name": "Cafe Grand",
+        "position": [
+          126.9232384,
+          37.5603958
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:46:16Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:4684976215",
+        "name": "공차",
+        "position": [
+          126.9374235,
+          37.5604343
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-30T05:08:57Z",
+        "openingHours": null
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "projection:687753841:10:0.2184181261",
+            "12147253948",
+            "projection:617411770:14:0.4500868635"
+          ],
+          "destination": [
+            "13269522514",
+            "10960666092",
+            "projection:1443390483:1:0.7543570556"
+          ]
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "routes": [
+        {
+          "id": "phase55:617411770:14:split:0-617411770:13-617411770:12-617411770:11-617411770:10-617411770:9-617411770:8-617411770:7-617411770:6-617411770:5-617411770:4-617411770:3-617411770:2-617411770:1-617411770:0-617411771:0-606344043:14-606344043:13-606344043:12-606344043:11-606344043:10-606344043:9-606344043:8-606344043:7-617411783:0-617411781:1-608075857:23-608075857:22-608075857:21-608075857:20-608075857:19-608075857:18-608075857:17-608075857:16-617411766:0-617411766:1-617411764:2-617411764:1-617411764:0-596037739:6-596037739:5-596037739:4-596037739:3-596037739:2-596037739:1-596037739:0-596370980:9-596370980:8-596370980:7-596370980:6-596370980:5-596370980:4-596370980:3-596370980:2-596370980:1-596370980:0-1497301806:0-1497301806:1-1497301806:2-1497301805:5-1497301805:4-1497301805:3-1497301805:2-1497301805:1-1497301805:0-1497298624:0-1497298624:1-1497298627:0-1497298623:2-1497298623:1-1497298623:0-1497298619:0-1497298620:1-1497298620:0-1497298617:0-1497298618:1-1497298618:0-1182081756:1-1358511841:1-1358511841:2-1358511841:3-1358511841:4-1358511841:5-1358511841:6-1182081755:1-1182081755:0-1442589223:0-1442589224:0-1442589224:1-1442589224:2-1356900705:2-1356900705:1-1356900705:0-1182081715:21-1182081715:20-1182081715:19-1182081715:18-1182081715:17-1182081715:16-1182081715:15-1182081715:14-1182081715:13-1182081715:12-1182081715:11-1182081715:10-1182081715:9-1182081715:8-1182081715:7-1182081715:6-1182081715:5-1182081715:4-1182081715:3-1182081715:2-1182081715:1-1182081715:0-1182081714:1-1182081714:0-1179640218:1-1179640218:0-1179640217:2-1179640217:1-1179640217:0-1359824960:1-1359824960:0-1359824959:0-1443390483:3-1443390483:2-1443390483:1:split:1",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 19.7,
+          "rank": 1,
+          "meters": 2284.832054130658,
+          "estimatedSeconds": 2857,
+          "coverage": 0,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9232384,
+                37.5603958
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:617411770:14:0.4500868635",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9234411166644,
+                37.56050025980227
+              ],
+              "requestedToGraphMeters": 21.31205203890142
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9374235,
+                37.5604343
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:1443390483:1:0.7543570556",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.93742581535003,
+                37.560253710621716
+              ],
+              "requestedToGraphMeters": 20.08168749643313
+            }
+          }
+        },
+        {
+          "id": "phase55:617411770:14:split:0-617411770:13-617411770:12-617411770:11-617411770:10-617411770:9-617411770:8-617411770:7-617411770:6-617411770:5-617411770:4-617411770:3-617411770:2-617411770:1-617411770:0-617411771:0-606344043:14-606344043:13-606344043:12-606344043:11-606344043:10-606344043:9-606344043:8-606344043:7-617411783:0-617411783:1-617411769:6-617411769:7-617411769:8-617411769:9-617411769:10-617411769:11-617411769:12-617411769:13-617411769:14-617411769:15-617411769:16-617411769:17-617411769:18-617411769:19-617411769:20-617411769:21-617411769:22-617411769:23-617411769:24-617411769:25-617411769:26-617411769:27-596370983:0-596370983:1-1497301812:0-596370985:0-596370985:1-596370985:2-1497301815:0-596370990:0-596370990:1-596370980:4-596370980:3-596370980:2-596370980:1-596370980:0-1497301806:0-1497301806:1-1497301806:2-1497301805:5-1497301805:4-1497301805:3-1497301805:2-1497301805:1-1497301805:0-1497298624:0-1497298624:1-1497298627:0-1497298623:2-1497298623:1-1497298623:0-1497298619:0-1497298620:1-1497298620:0-1497298617:0-1497298618:1-1497298618:0-1182081756:1-1358511841:1-1358511841:2-1358511841:3-1358511841:4-1358511841:5-1358511841:6-1182081755:1-1182081755:0-1442589223:0-1442589224:0-1442589224:1-1442589224:2-1356900705:2-1356900705:1-1356900705:0-1182081715:21-1182081715:20-1182081715:19-1182081715:18-1182081715:17-1182081715:16-1182081715:15-1182081715:14-1182081715:13-1182081715:12-1182081715:11-1182081715:10-1182081715:9-1182081715:8-1182081715:7-1182081715:6-1182081715:5-1182081715:4-1182081715:3-1182081715:2-1182081715:1-1182081715:0-1182081714:1-1182081714:0-1179640218:1-1179640218:0-1179640217:2-1179640217:1-1179640217:0-1359824960:1-1359824960:0-1359824959:0-1443390483:3-1443390483:2-1443390483:1:split:1",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 19.7,
+          "rank": 2,
+          "meters": 2282.997548130658,
+          "estimatedSeconds": 2854,
+          "coverage": 0,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9232384,
+                37.5603958
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:617411770:14:0.4500868635",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9234411166644,
+                37.56050025980227
+              ],
+              "requestedToGraphMeters": 21.31205203890142
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9374235,
+                37.5604343
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:1443390483:1:0.7543570556",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.93742581535003,
+                37.560253710621716
+              ],
+              "requestedToGraphMeters": 20.08168749643313
+            }
+          }
+        },
+        {
+          "id": "phase55:617411770:14:split:0-617411770:13-617411770:12-617411770:11-617411770:10-617411770:9-617411770:8-617411770:7-617411770:6-617411770:5-617411770:4-617411770:3-617411770:2-617411770:1-617411770:0-617411771:0-606344043:14-606344043:13-606344043:12-606344043:11-606344043:10-606344043:9-606344043:8-606344043:7-617411783:0-617411783:1-617411769:6-617411769:7-617411769:8-617411769:9-617411769:10-617411769:11-617411769:12-617411769:13-617411769:14-617411769:15-617411769:16-617411769:17-617411769:18-617411769:19-617411769:20-617411769:21-617411769:22-617411769:23-617411769:24-617411769:25-617411769:26-617411769:27-596370983:0-596370983:1-1497301812:0-596370985:0-596370985:1-596370985:2-1497301815:0-596370990:0-596370990:1-596370980:4-596370980:3-596370980:2-596370980:1-596370980:0-1497301806:0-1497301806:1-1497301806:2-1497301805:5-1497301805:4-1497301805:3-1497301805:2-1497301805:1-1497301805:0-1497298624:0-1497298624:1-1497298627:0-1497298623:2-1497298623:1-1497298623:0-1497298619:0-1497298620:1-1497298620:0-1497298617:0-1497298618:1-1497298618:0-1182081756:1-1182081756:0-1182081717:0-1182081717:1-1182081717:2-1182081718:0-1182081718:1-1182081718:2-1182081719:0-1182081719:1-1182081720:0-1182081720:1-1182081720:2-1182081720:3-1182081720:4-1182081720:5-1182081720:6-1182081720:7-1182081720:8-1182081720:9-1182081720:10-1182081720:11-1182081720:12-1182081720:13-1182081720:14-1182081720:15-1182081720:16-1182081720:17-1499253023:0-1182081724:0-1182081724:1-1182081724:2-1182081724:3-1182081724:4-1179640217:1-1179640217:0-1359824960:1-1359824960:0-1359824959:0-1443390483:3-1443390483:2-1443390483:1:split:1",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 19.4,
+          "rank": 3,
+          "meters": 2322.2502091306583,
+          "estimatedSeconds": 2903,
+          "coverage": 0,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9232384,
+                37.5603958
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:617411770:14:0.4500868635",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9234411166644,
+                37.56050025980227
+              ],
+              "requestedToGraphMeters": 21.31205203890142
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9374235,
+                37.5604343
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:1443390483:1:0.7543570556",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.93742581535003,
+                37.560253710621716
+              ],
+              "requestedToGraphMeters": 20.08168749643313
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PLACE-6",
+      "count": 0,
+      "elapsedMs": [
+        284.59939999999915
+      ],
+      "states": [
+        "no_route"
+      ],
+      "origin": {
+        "id": "osm:node:1891008555",
+        "name": "Snow Mounteen",
+        "position": [
+          126.9248139,
+          37.5572672
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:45:15Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:1891008553",
+        "name": "Popeyes",
+        "position": [
+          126.9210391,
+          37.5552177
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2024-04-08T18:27:07Z",
+        "openingHours": null
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "projection:596037749:10:0.5099374859"
+          ],
+          "destination": []
+        }
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "failureCodes": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "PLACE-7",
+      "count": 0,
+      "elapsedMs": [
+        297.5916999999972
+      ],
+      "states": [
+        "no_route"
+      ],
+      "origin": {
+        "id": "osm:node:4181423902",
+        "name": "Deux Copains",
+        "position": [
+          126.9218295,
+          37.5593683
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2019-05-18T07:51:08Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:1891008554",
+        "name": "Beluca's Table",
+        "position": [
+          126.9249266,
+          37.5573501
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:44:14Z",
+        "openingHours": null
+      },
+      "endpoints": [
+        {
+          "origin": [],
+          "destination": [
+            "projection:596037749:10:0.3753619063"
+          ]
+        }
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "failureCodes": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "PLACE-8",
+      "count": 0,
+      "elapsedMs": [
+        275.95240000000194
+      ],
+      "states": [
+        "no_route"
+      ],
+      "origin": {
+        "id": "osm:node:4684976215",
+        "name": "공차",
+        "position": [
+          126.9374235,
+          37.5604343
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-30T05:08:57Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:2637912677",
+        "name": "교동집",
+        "position": [
+          126.9236259,
+          37.5585615
+        ],
+        "category": "식당",
+        "address": "동교로 208",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-03-15T15:21:18Z",
+        "openingHours": "10:00-01:00"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "13269522514",
+            "10960666092",
+            "projection:1443390483:1:0.7543570556"
+          ],
+          "destination": []
+        }
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "failureCodes": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "PLACE-9",
+      "count": 0,
+      "elapsedMs": [
+        268.35159999999814
+      ],
+      "states": [
+        "no_route"
+      ],
+      "origin": {
+        "id": "osm:node:1891008553",
+        "name": "Popeyes",
+        "position": [
+          126.9210391,
+          37.5552177
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2024-04-08T18:27:07Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:4427891398",
+        "name": "부를샘 학식당",
+        "position": [
+          126.9383502,
+          37.5630111
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-04-23T08:32:56Z",
+        "openingHours": null
+      },
+      "endpoints": [
+        {
+          "origin": [],
+          "destination": [
+            "projection:445342842:1:0.4586750218",
+            "projection:1356624341:1:0.7757660454",
+            "4427891394"
+          ]
+        }
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "failureCodes": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "PLACE-10",
+      "count": 0,
+      "elapsedMs": [
+        310.09630000000107
+      ],
+      "states": [
+        "no_route"
+      ],
+      "origin": {
+        "id": "osm:node:1891008554",
+        "name": "Beluca's Table",
+        "position": [
+          126.9249266,
+          37.5573501
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:44:14Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:2639771132",
+        "name": "GS25",
+        "position": [
+          126.9262904,
+          37.5453282
+        ],
+        "category": "상점",
+        "address": "토정로",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-01-11T17:58:56Z",
+        "openingHours": null
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "projection:596037749:10:0.3753619063"
+          ],
+          "destination": []
+        }
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "failureCodes": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "PLACE-11",
+      "count": 0,
+      "elapsedMs": [
+        254.4659999999967
+      ],
+      "states": [
+        "no_route"
+      ],
+      "origin": {
+        "id": "osm:node:2637912677",
+        "name": "교동집",
+        "position": [
+          126.9236259,
+          37.5585615
+        ],
+        "category": "식당",
+        "address": "동교로 208",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-03-15T15:21:18Z",
+        "openingHours": "10:00-01:00"
+      },
+      "destination": {
+        "id": "osm:node:4642118672",
+        "name": "GS25",
+        "position": [
+          126.9337536,
+          37.5637329
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-12T05:53:21Z",
+        "openingHours": null
+      },
+      "endpoints": [
+        {
+          "origin": [],
+          "destination": [
+            "3825309167",
+            "10951396299",
+            "13227166649"
+          ]
+        }
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "failureCodes": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "PLACE-12",
+      "count": 3,
+      "elapsedMs": [
+        988.2617000000027
+      ],
+      "states": [
+        "approach_only"
+      ],
+      "origin": {
+        "id": "osm:node:4427891398",
+        "name": "부를샘 학식당",
+        "position": [
+          126.9383502,
+          37.5630111
+        ],
+        "category": "식당",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-04-23T08:32:56Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:5582345422",
+        "name": "다이소",
+        "position": [
+          126.9355604,
+          37.5553233
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-07T12:16:34Z",
+        "openingHours": null
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "projection:445342842:1:0.4586750218",
+            "projection:1356624341:1:0.7757660454",
+            "4427891394"
+          ],
+          "destination": [
+            "projection:1436170962:2:0.3345937988",
+            "13668404263",
+            "13200657140"
+          ]
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "routes": [
+        {
+          "id": "phase55:445342842:0-1356764789:0-1356624343:1-1356624343:2-1356624343:3-1356624343:4-1356624345:0-1356624345:1-1452267095:0-1356624346:1-1356777128:6-1356777128:5-1356777128:4-1356777128:3-1356777128:2-1356777128:1-1356777128:0-1443390481:0-1432487591:0-1432487591:1-1436636963:0-1436636963:1-1436636963:2-1436636963:3-1436636963:4-1182081724:4-1182081724:3-1182081724:2-1182081724:1-1182081724:0-1499253023:0-1434541121:0-1434541121:1-1436624982:1-1436624982:0-1436624981:0-475582066:0-1358559641:1-1358559641:0-1358559634:0-1358559634:1-1499249188:0-1382189534:0-1382189533:0-1436627686:0-1436627686:1-1382189531:1-1382189531:0-1382189537:0-1382189537:1-1382189530:9-1382189530:8-383258750:2-383258750:1-1436854917:0-1436854913:0-1436854913:1-1436854913:2-1436854914:0-1436854916:0-1436854916:1-1436854915:0-1436163445:3-1436163446:2-1436163446:1-1436163446:0-1436941336:1-1436941336:0-1436941337:2-1436941337:1-1436941337:0-1436170963:0-1436170964:0-1436170964:1",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 20.3,
+          "rank": 1,
+          "meters": 947.9057300000002,
+          "estimatedSeconds": 1185,
+          "coverage": 0.024485038717932395,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9383502,
+                37.5630111
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "4427891394",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9384444,
+                37.5629159
+              ],
+              "requestedToGraphMeters": 13.453580753803392
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9355604,
+                37.5553233
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13200657140",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9358375,
+                37.5553365
+              ],
+              "requestedToGraphMeters": 24.470861020577416
+            }
+          }
+        },
+        {
+          "id": "phase55:445342842:0-1356764789:0-1356624343:1-1356624343:2-1356624343:3-1356624343:4-1356624345:0-1356624345:1-1452267095:0-1356624346:1-1356777128:6-1356777128:5-1356777128:4-1356777128:3-1356777128:2-1356777128:1-1356777128:0-1443390481:0-1432487591:0-1432487591:1-1436636963:0-1436636963:1-1436636963:2-1436636963:3-1436636963:4-1182081724:4-1182081724:3-1182081724:2-1182081723:4-1182081723:5-1182081721:12-1182081721:13-1182081721:14-475582071:0-475582070:1-475582070:0-1358559636:0-1358559636:1-1358559633:0-1358559633:1-1358559633:2-1382189535:1-1382189535:0-1499250110:0-1499250110:1-1471868180:0-1471868180:1-1471868180:2-1471868180:3-1471868180:4-1499250107:0-1499250105:1-1499250105:0-1499250106:0-1382189531:0-1382189537:0-1382189537:1-1382189530:9-1382189530:8-383258750:2-383258750:1-1436854917:0-1436854913:0-1436854913:1-1436854913:2-1436854914:0-1436854916:0-1436854916:1-1436854915:0-1436163445:3-1436163446:2-1436163446:1-1436163446:0-1436941336:1-1436941336:0-1436941337:2-1436941337:1-1436941337:0-1436170963:0-1436170964:0-1436170964:1",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 20.2,
+          "rank": 2,
+          "meters": 961.0352640000003,
+          "estimatedSeconds": 1202,
+          "coverage": 0.027777777777777776,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9383502,
+                37.5630111
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "4427891394",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9384444,
+                37.5629159
+              ],
+              "requestedToGraphMeters": 13.453580753803392
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9355604,
+                37.5553233
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13200657140",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9358375,
+                37.5553365
+              ],
+              "requestedToGraphMeters": 24.470861020577416
+            }
+          }
+        },
+        {
+          "id": "phase55:1356624341:1:split:1-1356764789:0-1356624343:1-1356624353:0-1382174601:3-1382174601:2-1382174601:1-1382174601:0-1432482834:0-1452267095:0-1356624346:1-1356777128:6-1356777128:5-1356777128:4-1356777128:3-1356777128:2-1356777128:1-1356777128:0-1443390481:0-1432487591:0-1432487591:1-1436636963:0-1436636963:1-1436636963:2-1436636963:3-1436636963:4-1182081724:4-1182081724:3-1182081724:2-1182081724:1-1182081724:0-1499253023:0-1434541121:0-1434541121:1-1436624982:1-1436624982:0-1436624981:0-475582066:0-1358559641:1-1358559641:0-1358559634:0-1358559634:1-1499249188:0-1382189534:0-1382189533:0-1436627686:0-1436627686:1-1382189531:1-1382189531:0-1382189537:0-1382189537:1-1382189530:9-1382189530:8-383258750:2-383258750:1-1436854917:0-1436854913:0-1436854913:1-1436854913:2-1436854914:0-1436854916:0-1436854916:1-1436854915:0-1436163445:3-1436163446:2-1436163446:1-1436163446:0-1436941336:1-1436941336:0-1436941337:2-1436941337:1-1436941337:0-1436170963:0-1436170964:0-1436170964:1",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 20,
+          "rank": 3,
+          "meters": 963.5546627659949,
+          "estimatedSeconds": 1205,
+          "coverage": 0.024087381232087646,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9383502,
+                37.5630111
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:1356624341:1:0.7757660454",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.93831597508171,
+                37.56290093203107
+              ],
+              "requestedToGraphMeters": 12.616106542223244
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9355604,
+                37.5553233
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13200657140",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9358375,
+                37.5553365
+              ],
+              "requestedToGraphMeters": 24.470861020577416
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PLACE-13",
+      "count": 0,
+      "elapsedMs": [
+        320.9894999999997
+      ],
+      "states": [
+        "no_route"
+      ],
+      "origin": {
+        "id": "osm:node:2639771132",
+        "name": "GS25",
+        "position": [
+          126.9262904,
+          37.5453282
+        ],
+        "category": "상점",
+        "address": "토정로",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-01-11T17:58:56Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:5743148451",
+        "name": "술퍼마켓",
+        "position": [
+          126.9250146,
+          37.5589052
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-04-10T13:00:10Z",
+        "openingHours": null
+      },
+      "endpoints": [
+        {
+          "origin": [],
+          "destination": [
+            "3809415662",
+            "projection:596037731:3:0.6123925507",
+            "13068180300"
+          ]
+        }
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "failureCodes": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "PLACE-14",
+      "count": 0,
+      "elapsedMs": [
+        1618.1621999999988
+      ],
+      "states": [
+        "no_route"
+      ],
+      "origin": {
+        "id": "osm:node:4642118672",
+        "name": "GS25",
+        "position": [
+          126.9337536,
+          37.5637329
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-12T05:53:21Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:368602462",
+        "name": "연남치안센터",
+        "position": [
+          126.923646,
+          37.56033
+        ],
+        "category": "공공시설",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-11-25T11:43:26Z",
+        "openingHours": null
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "3825309167",
+            "10951396299",
+            "13227166649"
+          ],
+          "destination": [
+            "projection:617411770:14:0.6740687038",
+            "projection:687753841:10:0.5792448606",
+            "5679165559"
+          ]
+        }
+      ],
+      "reasons": [
+        "현재 보행망에서 두 접속점 사이의 연결이 확인되지 않았습니다."
+      ],
+      "failureCodes": [
+        [
+          "GRAPH_COMPONENT_DISCONNECTED",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "PLACE-15",
+      "count": 3,
+      "elapsedMs": [
+        1348.6152999999977
+      ],
+      "states": [
+        "approach_only"
+      ],
+      "origin": {
+        "id": "osm:node:5582345422",
+        "name": "다이소",
+        "position": [
+          126.9355604,
+          37.5553233
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-10-07T12:16:34Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:12570603182",
+        "name": "한국희귀·난치성질환연합회",
+        "position": [
+          126.9306323,
+          37.5638854
+        ],
+        "category": "공공시설",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-02-10T07:47:59Z",
+        "openingHours": "Mo-Fr 09:30-18:30"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "projection:1436170962:2:0.3345937988",
+            "13668404263",
+            "13200657140"
+          ],
+          "destination": [
+            "projection:1353890035:5:0.1709941864",
+            "12573539150",
+            "12573676091"
+          ]
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "routes": [
+        {
+          "id": "phase55:1436170964:1-1436170964:0-1436170963:0-1436941337:0-1436941337:1-1436941337:2-1436941336:0-1436941336:1-1436163446:0-1436163446:1-1436163446:2-1436163445:3-1436854915:0-1436854916:1-1436854916:0-1436854914:0-1436854913:2-1436854913:1-1436854913:0-1436854917:0-383258750:1-383258750:2-1382189530:8-1382189530:9-1382189537:1-1382189537:0-1382189531:0-1382189531:1-1436627686:1-1436627686:0-1382189533:0-1382189534:0-1499249188:0-1358559634:1-1358559634:0-1358559641:0-1358559641:1-475582066:0-1436624981:0-1436624982:0-1436624982:1-1434541121:1-1434541121:0-1182081720:17-1182081720:16-1182081720:15-1182081720:14-1182081720:13-1182081720:12-1182081720:11-1182081720:10-1182081720:9-1182081720:8-1182081720:7-1182081720:6-1182081720:5-1182081720:4-1182081720:3-1182081720:2-1182081720:1-1182081720:0-1182081719:1-1182081719:0-1182081718:2-1182081718:1-1182081718:0-1182081717:2-1182081717:1-1182081717:0-1182081756:0-1182081756:1-1497298618:0-1497298618:1-1497298617:0-1497298620:0-1497298620:1-1497298619:0-1497298623:0-1497298623:1-1497298623:2-1497298627:0-1497298624:1-1497298624:0-1497301805:0-1497301805:1-1497301805:2-1497301805:3-1497301805:4-1497301805:5-1497301806:2-1497301806:1-1497301806:0-596370980:0-596370980:1-596370980:2-596370980:3-596370980:4-596370990:1-596370990:0-1497301814:0-596370988:0-596370988:1-596370978:6-596370978:5-596370978:4-596370978:3-596370978:2-596370978:1-596370978:0-596370993:0-596370993:1-1494526682:0-596370995:0-596370995:1-596370969:6-596370969:7-596370969:8-1353890035:0-1353890035:1-1353890035:2-1353890035:3",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 19.6,
+          "rank": 1,
+          "meters": 1700.8219339999998,
+          "estimatedSeconds": 2127,
+          "coverage": 0,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9355604,
+                37.5553233
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13200657140",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9358375,
+                37.5553365
+              ],
+              "requestedToGraphMeters": 24.470861020577416
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9306323,
+                37.5638854
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573676091",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9302854,
+                37.5638211
+              ],
+              "requestedToGraphMeters": 31.401105814598758
+            }
+          }
+        },
+        {
+          "id": "phase55:1436170964:1-1436170964:0-1436170963:0-1436941337:0-1436941337:1-1436941337:2-1436941336:0-1436941336:1-1436163446:0-1436163446:1-1436163446:2-1436163445:2-1436163445:1-1436163445:0-541475569:0-541475569:1-541475569:2-541475569:3-1436163435:0-1436163433:0-1382189530:0-1382189530:1-1382189530:2-1382189530:3-1382189530:4-1382189530:5-1382189530:6-1382189530:7-1382189530:8-1382189530:9-1382189537:1-1382189537:0-1382189531:0-1382189531:1-1436627686:1-1436627686:0-1382189533:0-1382189534:0-1499249188:0-1358559634:1-1358559634:0-1358559641:0-1358559641:1-475582066:0-1436624981:0-1436624982:0-1436624982:1-1434541121:1-1434541121:0-1182081720:17-1182081720:16-1182081720:15-1182081720:14-1182081720:13-1182081720:12-1182081720:11-1182081720:10-1182081720:9-1182081720:8-1182081720:7-1182081720:6-1182081720:5-1182081720:4-1182081720:3-1182081720:2-1182081720:1-1182081720:0-1182081719:1-1182081719:0-1182081718:2-1182081718:1-1182081718:0-1182081717:2-1182081717:1-1182081717:0-1182081756:0-1182081756:1-1497298618:0-1497298618:1-1497298617:0-1497298620:0-1497298620:1-1497298619:0-1497298623:0-1497298623:1-1497298623:2-1497298627:0-1497298624:1-1497298624:0-1497301805:0-1497301805:1-1497301805:2-1497301805:3-1497301805:4-1497301805:5-1497301806:2-1497301806:1-1497301806:0-596370980:0-596370980:1-596370980:2-596370980:3-596370980:4-596370990:1-596370990:0-1497301814:0-596370988:0-596370988:1-596370978:6-596370978:5-596370978:4-596370978:3-596370978:2-596370978:1-596370978:0-596370993:0-596370993:1-1494526682:0-596370995:0-596370995:1-596370969:6-596370969:7-596370969:8-1353890035:0-1353890035:1-1353890035:2-1353890035:3",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 19.4,
+          "rank": 2,
+          "meters": 1725.5084559999998,
+          "estimatedSeconds": 2157,
+          "coverage": 0,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9355604,
+                37.5553233
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13200657140",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9358375,
+                37.5553365
+              ],
+              "requestedToGraphMeters": 24.470861020577416
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9306323,
+                37.5638854
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573676091",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9302854,
+                37.5638211
+              ],
+              "requestedToGraphMeters": 31.401105814598758
+            }
+          }
+        },
+        {
+          "id": "phase55:1436170964:1-1436170964:0-1436170963:0-1436941337:0-1436941337:1-1436941337:2-1436941336:0-1436941336:1-1436163446:0-1436163446:1-1436163446:2-1436163445:3-1436854915:0-1436854916:1-1436854916:0-1436854914:0-1436854913:2-1436854913:1-1436854913:0-1436854917:0-383258750:1-383258750:2-1382189530:8-1382189530:9-1382189537:1-1382189537:0-1382189531:0-1499250106:0-1499250105:0-1499250105:1-1499250107:0-1471868180:4-1471868180:3-1471868180:2-1471868180:1-1471868180:0-1499250110:1-1499250110:0-1382189535:0-1382189535:1-1358559633:2-1358559633:1-1358559633:0-1358559636:1-1358559632:4-1358559632:3-1358559632:2-1358559632:1-1358559632:0-1358559641:1-475582066:0-1436624981:0-1436624982:0-1436624982:1-1434541121:1-1434541121:0-1182081720:17-1182081720:16-1182081720:15-1182081720:14-1182081720:13-1182081720:12-1182081720:11-1182081720:10-1182081720:9-1182081720:8-1182081720:7-1182081720:6-1182081720:5-1182081720:4-1182081720:3-1182081720:2-1182081720:1-1182081720:0-1182081719:1-1182081719:0-1182081718:2-1182081718:1-1182081718:0-1182081717:2-1182081717:1-1182081717:0-1182081756:0-1182081756:1-1497298618:0-1497298618:1-1497298617:0-1497298620:0-1497298620:1-1497298619:0-1497298623:0-1497298623:1-1497298623:2-1497298627:0-1497298624:1-1497298624:0-1497301805:0-1497301805:1-1497301805:2-1497301805:3-1497301805:4-1497301805:5-1497301806:2-1497301806:1-1497301806:0-596370980:0-596370980:1-596370980:2-596370980:3-596370980:4-596370990:1-596370990:0-1497301814:0-596370988:0-596370988:1-596370978:6-596370978:5-596370978:4-596370978:3-596370978:2-596370978:1-596370978:0-596370993:0-596370993:1-1494526682:0-596370995:0-596370995:1-596370969:6-596370969:7-596370969:8-1353890035:0-1353890035:1-1353890035:2-1353890035:3",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 19.4,
+          "rank": 3,
+          "meters": 1729.5926679999998,
+          "estimatedSeconds": 2162,
+          "coverage": 0,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9355604,
+                37.5553233
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "13200657140",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9358375,
+                37.5553365
+              ],
+              "requestedToGraphMeters": 24.470861020577416
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9306323,
+                37.5638854
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573676091",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9302854,
+                37.5638211
+              ],
+              "requestedToGraphMeters": 31.401105814598758
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PLACE-16",
+      "count": 3,
+      "elapsedMs": [
+        1497.8891999999978
+      ],
+      "states": [
+        "approach_only"
+      ],
+      "origin": {
+        "id": "osm:node:5743148451",
+        "name": "술퍼마켓",
+        "position": [
+          126.9250146,
+          37.5589052
+        ],
+        "category": "상점",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-04-10T13:00:10Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "osm:node:368875791",
+        "name": "서울연세대학교우체국",
+        "position": [
+          126.9384341,
+          37.5639216
+        ],
+        "category": "우체국",
+        "address": "연세로 50",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-03-15T15:21:18Z",
+        "openingHours": null
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "3809415662",
+            "projection:596037731:3:0.6123925507",
+            "13068180300"
+          ],
+          "destination": [
+            "projection:1368560377:1:0.850280247",
+            "12557579816",
+            "13253656879"
+          ]
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "routes": [
+        {
+          "id": "phase55:596037731:3:split:0-596037731:2-608075855:0-608075855:1-608075855:2-608075858:2-596037753:0-596037753:1-596037753:2-596037753:3-596037749:5-596037749:4-596037749:3-596037749:2-596037749:1-596037758:0-596037758:1-596037758:2-1421971226:15-1421971226:16-1421971226:17-1421971226:18-1421971226:19-1421971226:20-1421971226:21-1491395824:0-1491395824:1-1504853350:1-1504853350:0-1504853349:0-1504853349:1-1491400571:1-1491400571:0-617411765:0-617411765:1-617411765:2-617411765:3-617411765:4-617411765:5-617411765:6-617411765:7-617411765:8-617411765:9-1436163449:1-1436163449:0-1436173297:0-1436173297:1-1436173298:0-1436173298:1-1436173299:0-1436173299:1-1436173301:0-1436173301:1-1436854917:0-383258750:1-383258750:2-1382189530:8-1382189530:9-1382189537:1-1382189537:0-1382189531:0-1382189531:1-1436627686:1-1436627686:0-1382189533:0-1382189534:0-1499249188:0-1358559634:1-1358559634:0-1358559641:0-1358559641:1-475582066:0-1436624981:0-1436624982:0-1436624982:1-1434541121:1-1434541121:0-1499253023:0-1182081724:0-1182081724:1-1182081724:2-1182081724:3-1182081724:4-1436636963:4-1436636963:3-1436636963:2-1436636963:1-1436636963:0-1432487591:1-1432487591:0-1443390481:0-1356777128:0-1356777128:1-1356777128:2-1356777128:3-1356777128:4-1356777128:5-1356777128:6-1356624346:1-1452267095:0-1356624345:1-1356624345:0-1356624343:4-1356624343:3-1356624343:2-1356624343:1-1356764789:0-445342842:0-445342842:1-445342842:2-445342842:3-445342842:4-445342842:5-445342842:6-445342842:7-1368560377:3-1368560377:2",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 20.1,
+          "rank": 1,
+          "meters": 2092.6315420847473,
+          "estimatedSeconds": 2616,
+          "coverage": 0.024484018170230826,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9250146,
+                37.5589052
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:596037731:3:0.6123925507",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.92511087671195,
+                37.5589580610531
+              ],
+              "requestedToGraphMeters": 10.32331524072458
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9384341,
+                37.5639216
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12557579816",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9384725,
+                37.564021
+              ],
+              "requestedToGraphMeters": 11.559407223224248
+            }
+          }
+        },
+        {
+          "id": "phase55:596037731:3:split:0-596037731:2-608075855:0-608075855:1-608075855:2-608075858:2-596037753:0-596037753:1-596037753:2-596037753:3-596037749:5-596037749:4-596037749:3-596037749:2-596037749:1-596037749:0-1491400574:0-1491400576:1-1491400576:0-1491400575:0-1491400575:1-1491400575:2-1491400579:0-1491400579:1-1491400577:0-1491400578:1-1491400578:0-1491400573:4-1491400581:0-1491400581:1-1491400581:2-1491395824:1-1504853350:1-1504853350:0-1504853349:0-1504853349:1-1491400571:1-1491400571:0-617411765:0-617411765:1-617411765:2-617411765:3-617411765:4-617411765:5-617411765:6-617411765:7-617411765:8-617411765:9-1436163449:1-1436163449:0-1436173297:0-1436173297:1-1436173298:0-1436173298:1-1436173299:0-1436173299:1-1436173301:0-1436173301:1-1436854917:0-383258750:1-383258750:2-1382189530:8-1382189530:9-1382189537:1-1382189537:0-1382189531:0-1499250106:0-1499250105:0-1499250105:1-1499250107:0-1471868180:4-1471868180:3-1471868180:2-1471868180:1-1471868180:0-1499250110:1-1499250110:0-1382189535:0-1382189535:1-1358559633:2-1358559633:1-1358559633:0-1358559636:1-1358559636:0-475582070:0-475582070:1-475582071:0-1182081721:14-1182081721:13-1182081721:12-1182081723:5-1182081723:4-1182081724:2-1182081724:3-1182081724:4-1436636963:4-1436636963:3-1436636963:2-1436636963:1-1436636963:0-1432487591:1-1432487591:0-1443390481:0-1356777128:0-1356777128:1-1356777128:2-1356777128:3-1356777128:4-1356777128:5-1356777128:6-1356624346:1-1452267095:0-1356624345:1-1356624345:0-1356624343:4-1356624343:3-1356624343:2-1356624343:1-1356764789:0-445342842:0-445342842:1-445342842:2-445342842:3-445342842:4-445342842:5-445342842:6-445342842:7-1368560377:3-1368560377:2",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 20.1,
+          "rank": 2,
+          "meters": 2105.5750370847463,
+          "estimatedSeconds": 2632,
+          "coverage": 0.030862683841926808,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9250146,
+                37.5589052
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:596037731:3:0.6123925507",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.92511087671195,
+                37.5589580610531
+              ],
+              "requestedToGraphMeters": 10.32331524072458
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9384341,
+                37.5639216
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12557579816",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9384725,
+                37.564021
+              ],
+              "requestedToGraphMeters": 11.559407223224248
+            }
+          }
+        },
+        {
+          "id": "phase55:596037731:3:split:0-596037731:2-608075855:0-608075855:1-608075855:2-608075858:2-596037753:0-596037753:1-596037753:2-596037753:3-596037749:5-596037749:4-596037749:3-596037749:2-596037749:1-596037749:0-1491400574:0-1491400576:1-1491400576:0-1491400575:0-1491400575:1-1491400575:2-1491400579:0-1491400579:1-1491400577:0-1491400578:1-1491400578:0-1491400573:4-1491400581:0-1491400581:1-1491400581:2-1491395824:1-1504853350:1-1504853350:0-1504853349:0-1504853349:1-1491400571:1-1491400571:0-617411765:0-617411765:1-617411765:2-617411765:3-617411765:4-617411765:5-617411765:6-617411765:7-617411765:8-617411765:9-1436163449:1-1436163449:0-1436173297:0-1436173297:1-1436173298:0-1436173298:1-1436173299:0-1436173299:1-1436173301:0-1436173301:1-1436854917:0-383258750:1-383258750:2-1382189530:8-1382189530:9-1382189537:1-1382189537:0-1382189531:0-1382189531:1-1436627686:1-1436627686:0-1382189533:0-1382189534:0-1499249188:0-1358559634:1-1358559634:0-1358559641:0-1358559641:1-475582066:0-1436624981:0-1436624982:0-1436624982:1-1434541121:1-1434541121:0-1499253023:0-1182081724:0-1182081724:1-1182081724:2-1182081724:3-1182081724:4-1436636963:4-1436636963:3-1436636963:2-1436636963:1-1436636963:0-1432487591:1-1432487591:0-1443390481:0-1356777128:0-1356777128:1-1356777128:2-1356777128:3-1356777128:4-1356777128:5-1356777128:6-1356624346:1-1452267095:0-1356624345:1-1356624345:0-1356624343:4-1356624343:3-1356624343:2-1356624343:1-1356764789:0-445342842:0-445342842:1-445342842:2-445342842:3-445342842:4-445342842:5-445342842:6-445342842:7-1368560377:3-1368560377:2",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 20.1,
+          "rank": 3,
+          "meters": 2092.445503084747,
+          "estimatedSeconds": 2616,
+          "coverage": 0.02911344894535739,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9250146,
+                37.5589052
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:596037731:3:0.6123925507",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.92511087671195,
+                37.5589580610531
+              ],
+              "requestedToGraphMeters": 10.32331524072458
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9384341,
+                37.5639216
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12557579816",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9384725,
+                37.564021
+              ],
+              "requestedToGraphMeters": 11.559407223224248
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PLACE-17",
+      "count": 0,
+      "elapsedMs": [
+        246.78910000000178
+      ],
+      "states": [
+        "no_route"
+      ],
+      "origin": {
+        "id": "osm:node:368602462",
+        "name": "연남치안센터",
+        "position": [
+          126.923646,
+          37.56033
+        ],
+        "category": "공공시설",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-11-25T11:43:26Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "oa23030:20155840439",
+        "name": "별정우체국연금관리단빌딩",
+        "position": [
+          126.9529893,
+          37.54597292
+        ],
+        "source": "서울시 시설 목록",
+        "category": "금융업소 등 일반업무시설",
+        "address": "서울특별시 마포구 마포대로130(공덕동)",
+        "dataUpdatedAt": "2026-11-29"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "projection:617411770:14:0.6740687038",
+            "projection:687753841:10:0.5792448606",
+            "5679165559"
+          ],
+          "destination": []
+        }
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "failureCodes": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "PLACE-18",
+      "count": 3,
+      "elapsedMs": [
+        357.78029999999853
+      ],
+      "states": [
+        "endpoint_unverified"
+      ],
+      "origin": {
+        "id": "osm:node:12570603182",
+        "name": "한국희귀·난치성질환연합회",
+        "position": [
+          126.9306323,
+          37.5638854
+        ],
+        "category": "공공시설",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2025-02-10T07:47:59Z",
+        "openingHours": "Mo-Fr 09:30-18:30"
+      },
+      "destination": {
+        "id": "phase7:yonsei",
+        "name": "연세대학교 정문",
+        "position": [
+          126.9368064,
+          37.5604517
+        ],
+        "source": "OpenStreetMap",
+        "entranceId": "5799952872"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "projection:1353890035:5:0.1709941864",
+            "12573539150",
+            "12573676091"
+          ],
+          "destination": [
+            "5799952872"
+          ]
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "routes": [
+        {
+          "id": "phase55:1353890035:4-1353890035:3-1353890035:2-1353890035:1-1353890035:0-596370969:8-596370969:7-596370969:6-596370995:1-596370995:0-1494526682:0-596370993:1-596370993:0-596370978:0-596370978:1-596370978:2-596370978:3-596370978:4-596370978:5-596370978:6-596370988:1-596370988:0-1497301814:0-596370990:0-596370990:1-596370980:4-596370980:3-596370980:2-596370980:1-596370980:0-1497301806:0-1497301806:1-1497301806:2-1497301805:5-1497301805:4-1497301805:3-1497301805:2-1497301805:1-1497301805:0-1497298624:0-1497298624:1-1497298627:0-1497298623:2-1497298623:1-1497298623:0-1497298619:0-1497298620:1-1497298620:0-1497298617:0-1497298618:1-1497298618:0-1182081756:1-1358511841:1-1358511841:2-1358511841:3-1358511841:4-1358511841:5-1358511841:6-1182081755:1-1182081755:0-1442589223:0-1442589224:0-1442589224:1-1442589224:2-1356900705:2-1356900705:1-1356900705:0-1182081715:21-1182081715:20-1182081715:19-1182081715:18-1182081715:17-1182081715:16-1182081715:15-1182081715:14-1182081715:13-1182081715:12-1182081715:11-1182081715:10-1182081715:9-1182081715:8-1182081715:7-1182081715:6-1182081715:5-1182081715:4-1182081715:3-1182081715:2-1182081715:1-1182081715:0-1182081714:1-1182081714:0-1179640218:1-1179640218:0-123432894:28",
+          "source": "phase55",
+          "status": "endpoint_unverified",
+          "grade": "B",
+          "score": 26.8,
+          "rank": 1,
+          "meters": 1163.9536479999997,
+          "estimatedSeconds": 1455,
+          "coverage": 0.0026595744680851063,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9306323,
+                37.5638854
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573539150",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9303077,
+                37.5637955
+              ],
+              "requestedToGraphMeters": 30.306812419242835
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": null,
+              "entranceId": "5799952872",
+              "alternativeEntrance": false
+            }
+          }
+        },
+        {
+          "id": "phase55:1353890035:4-1353890035:3-1353890035:2-1353890035:1-1353890035:0-596370969:8-596370969:7-596370969:6-596370995:1-596370995:0-1494526682:0-596370993:1-596370993:0-596370978:0-596370978:1-596370978:2-596370978:3-596370978:4-596370978:5-596370978:6-596370988:1-596370988:0-1497301814:0-596370990:0-596370990:1-596370980:4-596370980:3-596370980:2-596370980:1-596370980:0-1497301806:0-1497301806:1-1497301806:2-1497301805:5-1497301805:4-1497301805:3-1497301805:2-1497301805:1-1497301805:0-1497298624:0-1497298624:1-1497298627:0-1497298623:2-1497298623:1-1497298623:0-1497298619:0-1497298620:1-1497298620:0-1497298617:0-1497298618:1-1497298618:0-1182081756:1-1358511841:1-1358511841:2-1358511841:3-1358511841:4-1358511841:5-1358511841:6-1182081755:1-1182081755:0-1442589223:0-1442589224:0-1442589224:1-1442589224:2-1356900705:2-1356900705:1-1356900705:0-1182081715:21-1182081715:20-1182081715:19-1182081715:18-1182081715:17-1182081715:16-1182081715:15-1182081715:14-1182081715:13-1182081715:12-1182081715:11-1182081715:10-1182081730:0-1182081730:1-1182081735:1-1182081735:2-1182081735:3-1182081735:4-1182081735:5-1182081722:5-1182081722:6-1182081722:7-1179640218:0-123432894:28",
+          "source": "phase55",
+          "status": "endpoint_unverified",
+          "grade": "B",
+          "score": 26.3,
+          "rank": 2,
+          "meters": 1203.1675999999995,
+          "estimatedSeconds": 1504,
+          "coverage": 0.0027472527472527475,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9306323,
+                37.5638854
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573539150",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9303077,
+                37.5637955
+              ],
+              "requestedToGraphMeters": 30.306812419242835
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": null,
+              "entranceId": "5799952872",
+              "alternativeEntrance": false
+            }
+          }
+        },
+        {
+          "id": "phase55:1353890035:3-1353890035:2-1353890035:1-1353890035:0-596370969:8-596370969:7-596370969:6-596370995:1-596370995:0-1494526682:0-596370993:1-596370993:0-596370978:0-596370978:1-596370978:2-596370978:3-596370978:4-596370978:5-596370978:6-596370988:1-596370988:0-1497301814:0-596370990:0-596370990:1-596370980:4-596370980:3-596370980:2-596370980:1-596370980:0-1497301806:0-1497301806:1-1497301806:2-1497301805:5-1497301805:4-1497301805:3-1497301805:2-1497301805:1-1497301805:0-1497298624:0-1497298624:1-1497298627:0-1497298623:2-1497298623:1-1497298623:0-1497298619:0-1497298620:1-1497298620:0-1497298617:0-1497298618:1-1497298618:0-1182081756:1-1358511841:1-1358511841:2-1358511841:3-1358511841:4-1358511841:5-1358511841:6-1182081755:1-1182081755:0-1442589223:0-1442589224:0-1442589224:1-1442589224:2-1356900705:2-1356900705:1-1356900705:0-1182081715:21-1182081715:20-1182081715:19-1182081715:18-1182081715:17-1182081715:16-1182081715:15-1182081715:14-1182081715:13-1441572667:0-1441572667:1-553899191:0-553899191:1-553899191:2-553899191:3-553899191:4-553899191:5-553899191:6-553899191:7-553899191:8-553899191:9-553899191:10-553899192:0-553899192:1-553899192:2-553899192:3-123432894:27",
+          "source": "phase55",
+          "status": "endpoint_unverified",
+          "grade": "B",
+          "score": 26.2,
+          "rank": 3,
+          "meters": 1212.2837749999997,
+          "estimatedSeconds": 1516,
+          "coverage": 0.002688172043010753,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9306323,
+                37.5638854
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "12573676091",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9302854,
+                37.5638211
+              ],
+              "requestedToGraphMeters": 31.401105814598758
+            },
+            "destination": {
+              "status": "verified_osm_topology",
+              "representativePoint": null,
+              "entrancePoint": [
+                126.9368064,
+                37.5604517
+              ],
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "5799952872",
+              "entranceToSnapMeters": null,
+              "documentedOuterWidth": null,
+              "entranceId": "5799952872",
+              "alternativeEntrance": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "PLACE-19",
+      "count": 0,
+      "elapsedMs": [
+        226.6790000000001
+      ],
+      "states": [
+        "no_route"
+      ],
+      "origin": {
+        "id": "osm:node:368875791",
+        "name": "서울연세대학교우체국",
+        "position": [
+          126.9384341,
+          37.5639216
+        ],
+        "category": "우체국",
+        "address": "연세로 50",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2026-03-15T15:21:18Z",
+        "openingHours": null
+      },
+      "destination": {
+        "id": "phase7:sogang",
+        "name": "서강대학교 정문",
+        "position": [
+          126.937925314256,
+          37.5516352233547
+        ],
+        "source": "기존 장소 근거"
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "projection:1368560377:1:0.850280247",
+            "12557579816",
+            "13253656879"
+          ],
+          "destination": []
+        }
+      ],
+      "reasons": [
+        "선택한 위치와 이어지는 보행 접속점을 확인하지 못했습니다."
+      ],
+      "failureCodes": [
+        [
+          "ENTRANCE_SNAP_FAILED",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "PLACE-20",
+      "count": 0,
+      "elapsedMs": [
+        215.52939999999944
+      ],
+      "states": [
+        "no_route"
+      ],
+      "origin": {
+        "id": "oa23030:20155840439",
+        "name": "별정우체국연금관리단빌딩",
+        "position": [
+          126.9529893,
+          37.54597292
+        ],
+        "source": "서울시 시설 목록",
+        "category": "금융업소 등 일반업무시설",
+        "address": "서울특별시 마포구 마포대로130(공덕동)",
+        "dataUpdatedAt": "2026-11-29"
+      },
+      "destination": {
+        "id": "phase7:sinchon",
+        "name": "신촌역 2호선 3번 출구",
+        "position": [
+          126.9370061,
+          37.5555878
+        ],
+        "source": "OpenStreetMap",
+        "entranceId": "3404915395"
+      },
+      "endpoints": [
+        {
+          "origin": [],
+          "destination": [
+            "3404915395"
+          ]
+        }
+      ],
+      "reasons": [
+        "선택 위치 주변에서 이 조건에 맞는 실외 보행망 접속 후보를 찾지 못했습니다."
+      ],
+      "failureCodes": [
+        [
+          "OUTDOOR_NETWORK_NOT_FOUND",
+          "PROVIDER_NO_CANDIDATE"
+        ]
+      ],
+      "routes": []
+    },
+    {
+      "id": "PLACE-21",
+      "count": 3,
+      "elapsedMs": [
+        551.4912000000004
+      ],
+      "states": [
+        "approach_only"
+      ],
+      "origin": {
+        "id": "audited-sidewalk-point",
+        "name": "OSM 보행 간선 위 지도 선택 위치",
+        "position": [
+          126.93690795,
+          37.5605791
+        ],
+        "source": "Phase 13.5 OSM 실제 후보 폴리라인",
+        "category": "보도"
+      },
+      "destination": {
+        "id": "osm:node:1585369995",
+        "name": "Cafe Grand",
+        "position": [
+          126.9232384,
+          37.5603958
+        ],
+        "category": "카페",
+        "source": "OpenStreetMap",
+        "dataUpdatedAt": "2012-09-07T01:46:16Z",
+        "openingHours": null
+      },
+      "endpoints": [
+        {
+          "origin": [
+            "projection:1436636965:0:0.5000000001"
+          ],
+          "destination": [
+            "projection:687753841:10:0.2184181261",
+            "12147253948",
+            "projection:617411770:14:0.4500868635"
+          ]
+        }
+      ],
+      "reasons": [],
+      "failureCodes": [
+        []
+      ],
+      "routes": [
+        {
+          "id": "phase55:1436636965:0:split:0-553899192:3-553899192:2-553899192:1-553899192:0-553899191:10-553899191:9-553899191:8-553899191:7-553899191:6-553899191:5-553899191:4-553899191:3-553899191:2-553899191:1-553899191:0-1441572667:1-1441572667:0-1182081715:13-1182081715:14-1182081715:15-1182081715:16-1182081715:17-1182081715:18-1182081715:19-1182081715:20-1182081715:21-1356900705:0-1356900705:1-1356900705:2-1442589224:2-1442589224:1-1442589224:0-1442589223:0-1182081755:0-1182081755:1-1358511841:6-1358511841:5-1358511841:4-1358511841:3-1358511841:2-1358511841:1-1182081756:1-1497298618:0-1497298618:1-1497298617:0-1497298620:0-1497298620:1-1497298619:0-1497298623:0-1497298623:1-1497298623:2-1497298627:0-1497298624:1-1497298624:0-1497301805:0-1497301805:1-1497301805:2-1497301805:3-1497301805:4-1497301805:5-1497301806:2-1497301806:1-1497301806:0-596370980:0-596370980:1-596370980:2-596370980:3-596370980:4-596370990:1-596370990:0-1497301815:0-596370985:2-596370985:1-596370985:0-1497301812:0-596370983:1-596370983:0-617411769:27-617411769:26-617411769:25-617411769:24-617411769:23-617411769:22-617411769:21-617411769:20-617411769:19-617411769:18-617411769:17-617411769:16-617411769:15-617411769:14-617411769:13-617411769:12-617411769:11-617411769:10-617411769:9-617411769:8-617411769:7-617411769:6-617411783:1-617411783:0-606344043:7-606344043:8-606344043:9-606344043:10-606344043:11-606344043:12-606344043:13-606344043:14-617411771:0-617411770:0-617411770:1-617411770:2-617411770:3-617411770:4-617411770:5-617411770:6-617411770:7-617411770:8-617411770:9-617411770:10-617411770:11-617411770:12-617411770:13-617411770:14:split:0",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 28,
+          "rank": 1,
+          "meters": 2285.107754281689,
+          "estimatedSeconds": 2857,
+          "coverage": 0,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.93690795,
+                37.5605791
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:1436636965:0:0.5000000001",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.93690795,
+                37.5605791
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9232384,
+                37.5603958
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:617411770:14:0.4500868635",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9234411166644,
+                37.56050025980227
+              ],
+              "requestedToGraphMeters": 21.31205203890142
+            }
+          }
+        },
+        {
+          "id": "phase55:1436636965:0:split:1-1432487591:1-1436636963:0-1436636963:1-1436636963:2-1436636963:3-1436636963:4-1179640217:2-1179640218:0-1179640218:1-1182081714:0-1182081714:1-1182081715:0-1182081715:1-1182081715:2-1182081715:3-1182081715:4-1182081715:5-1182081715:6-1182081715:7-1182081715:8-1182081715:9-1182081715:10-1182081715:11-1182081715:12-1182081715:13-1182081715:14-1182081715:15-1182081715:16-1182081715:17-1182081715:18-1182081715:19-1182081715:20-1182081715:21-1356900705:0-1356900705:1-1356900705:2-1442589224:2-1442589224:1-1442589224:0-1442589223:0-1182081755:0-1182081755:1-1358511841:6-1358511841:5-1358511841:4-1358511841:3-1358511841:2-1358511841:1-1182081756:1-1497298618:0-1497298618:1-1497298617:0-1497298620:0-1497298620:1-1497298619:0-1497298623:0-1497298623:1-1497298623:2-1497298627:0-1497298624:1-1497298624:0-1497301805:0-1497301805:1-1497301805:2-1497301805:3-1497301805:4-1497301805:5-1497301806:2-1497301806:1-1497301806:0-596370980:0-596370980:1-596370980:2-596370980:3-596370980:4-596370990:1-596370990:0-1497301815:0-596370985:2-596370985:1-596370985:0-1497301812:0-596370983:1-596370983:0-617411769:27-617411769:26-617411769:25-617411769:24-617411769:23-617411769:22-617411769:21-617411769:20-617411769:19-617411769:18-617411769:17-617411769:16-617411769:15-617411769:14-617411769:13-617411769:12-617411769:11-617411769:10-617411769:9-617411769:8-617411769:7-617411769:6-617411783:1-617411783:0-606344043:7-606344043:8-606344043:9-606344043:10-606344043:11-606344043:12-606344043:13-606344043:14-617411771:0-617411770:0-617411770:1-617411770:2-617411770:3-617411770:4-617411770:5-617411770:6-617411770:7-617411770:8-617411770:9-617411770:10-617411770:11-617411770:12-617411770:13-617411770:14:split:0",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 27.9,
+          "rank": 2,
+          "meters": 2284.5086412796413,
+          "estimatedSeconds": 2856,
+          "coverage": 0,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.93690795,
+                37.5605791
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:1436636965:0:0.5000000001",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.93690795,
+                37.5605791
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9232384,
+                37.5603958
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:617411770:14:0.4500868635",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9234411166644,
+                37.56050025980227
+              ],
+              "requestedToGraphMeters": 21.31205203890142
+            }
+          }
+        },
+        {
+          "id": "phase55:1436636965:0:split:0-553899192:3-553899192:2-1182081727:4-1182081727:3-1182081727:2-1182081727:1-1182081727:0-1356777133:1-1356777133:2-1444467457:0-1368561181:0-1382504467:1-1382504467:0-1358894381:1-1358894381:0-1358894380:2-1358894380:1-1358894380:0-1356900705:21-1356900705:20-1356900705:19-1356900705:18-1356900705:17-1356900705:16-1356900705:15-1356900705:14-1356900705:13-1356900705:12-1356900705:11-1356900705:10-1356900705:9-1356900705:8-1356900705:7-1356900705:6-1356900705:5-1356900705:4-1356900705:3-1442589224:2-1442589224:1-1442589224:0-1442589223:0-1182081755:0-1182081755:1-1358511841:6-1358511841:5-1358511841:4-1358511841:3-1358511841:2-1358511841:1-1182081756:1-1497298618:0-1497298618:1-1497298617:0-1497298620:0-1497298620:1-1497298619:0-1497298623:0-1497298623:1-1497298623:2-1497298627:0-1497298624:1-1497298624:0-1497301805:0-1497301805:1-1497301805:2-1497301805:3-1497301805:4-1497301805:5-1497301806:2-1497301806:1-1497301806:0-596370980:0-596370980:1-596370980:2-596370980:3-596370980:4-596370990:1-596370990:0-1497301815:0-596370985:2-596370985:1-596370985:0-1497301812:0-596370983:1-596370983:0-617411769:27-617411769:26-617411769:25-617411769:24-617411769:23-617411769:22-617411769:21-617411769:20-617411769:19-617411769:18-617411769:17-617411769:16-617411769:15-617411769:14-617411769:13-617411769:12-617411769:11-617411769:10-617411769:9-617411769:8-617411769:7-617411769:6-617411783:1-617411783:0-606344043:7-606344043:8-606344043:9-606344043:10-606344043:11-606344043:12-606344043:13-606344043:14-617411771:0-617411770:0-617411770:1-617411770:2-617411770:3-617411770:4-617411770:5-617411770:6-617411770:7-617411770:8-617411770:9-617411770:10-617411770:11-617411770:12-617411770:13-617411770:14:split:0",
+          "source": "phase55",
+          "status": "approach_only",
+          "grade": "B",
+          "score": 27.8,
+          "rank": 3,
+          "meters": 2309.402061281689,
+          "estimatedSeconds": 2887,
+          "coverage": 0,
+          "unknownRatio": 1,
+          "facilityEntryVerified": false,
+          "lastMeter": {
+            "origin": {
+              "status": "verified_osm_topology",
+              "representativePoint": [
+                126.93690795,
+                37.5605791
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:1436636965:0:0.5000000001",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.93690795,
+                37.5605791
+              ],
+              "requestedToGraphMeters": 0
+            },
+            "destination": {
+              "status": "candidate_connection",
+              "representativePoint": [
+                126.9232384,
+                37.5603958
+              ],
+              "entrancePoint": null,
+              "providerSnappedPoint": null,
+              "connectedGraphNodeId": "projection:617411770:14:0.4500868635",
+              "entranceToSnapMeters": null,
+              "graphPoint": [
+                126.9234411166644,
+                37.56050025980227
+              ],
+              "requestedToGraphMeters": 21.31205203890142
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

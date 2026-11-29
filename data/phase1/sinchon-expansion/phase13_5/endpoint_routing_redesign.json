@@ -1,0 +1,7 @@
+{
+  "mode": "existing ground-level graph nodes within 35m; max three per end",
+  "uniqueCoincidentVertex": "documented topological endpoint",
+  "nonCoincident": "unverified gap, omitted from geometry and duration",
+  "fallbackRequiresOptIn": true,
+  "blockAtOriginPreserved": true
+}

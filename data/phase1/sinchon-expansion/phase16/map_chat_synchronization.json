@@ -1,0 +1,23 @@
+{
+  "origin": "Sinchon Exit 3",
+  "destination": "Snow Mounteen",
+  "placeSearch": "real /api/places local index",
+  "kakaoSdk": true,
+  "searchMarker": true,
+  "approachMarker": true,
+  "addressSearch": true,
+  "keyboardAutocomplete": true,
+  "placeFound": true,
+  "selectedFromMap": true,
+  "wheelchairCandidates": 3,
+  "selectedAlternative": true,
+  "groundedRankingChat": true,
+  "nearbyCafeChat": true,
+  "stairPreference": true,
+  "strategyChanged": true,
+  "profileComparison": true,
+  "keepsNoRoutePlaces": true,
+  "chatChangedDestination": true,
+  "noHorizontalOverflow": true,
+  "sessionRestored": true
+}
