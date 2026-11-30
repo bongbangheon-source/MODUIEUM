@@ -21,9 +21,7 @@ import { accessLabels, CENTER, lanes, types, type Edge, type Network, type Point
 
 type Pick = "start" | "end";
 const titles = {start:"출발지", end:"목적지"};
-const defaultFilters = {walk:true, steps:true, unknown:true};
-const connectionLabels={verified_osm_topology:"OSM 접속 근거",authoritative_mapped_connection:"공식 연결 자료",
-  field_verified_connection:"현장 확인",candidate_connection:"접속 후보",disconnected:"OSM 접속 없음",unknown:"접속 미확인"};
+const defaultFilters = {walk:false, steps:false, unknown:false};
 const fieldLabels:Record<string,string>={slope:"경사",kerb:"연석",width:"폭",surface:"노면",smoothness:"노면 상태",
   crossing:"횡단",entrance:"출입구",steps:"계단",ramp:"경사로",barrier:"장애물",elevator:"승강기",
   wheelchair:"휠체어 통행",admission:"보행 허용",access:"보행 허용",elevatorOperation:"승강기 운행",elevatorLevels:"승강기 연결 층"};
@@ -53,9 +51,9 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
   const externalRequest=useRef<AbortController|null>(null);
   const [travel,setTravel] = useState(createTravel);
   const [preferencesReady,setPreferencesReady]=useState(false);
-  const [routeChoice,setRouteChoice] = useState(0);
   const [detail, setDetail] = useState<{point?: Point; edge?: Edge}>();
   const [showPublicPoints,setShowPublicPoints] = useState(false);
+  const [showBuildings,setShowBuildings] = useState(false);
   const [showPublicWalk,setShowPublicWalk] = useState(false);
   const [showPublicCrossings,setShowPublicCrossings] = useState(false);
   const [supportCenter,setSupportCenter] = useState<SupportCenter>();
@@ -78,7 +76,6 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
       const body = await response.json();
       if (!response.ok) throw new Error(body.error || "보행 데이터를 불러오지 못했습니다.");
       setData(body);
-      setRouteChoice(0);
     }).catch((e: Error) => {
       if (!controller.signal.aborted) setError(e.message);
     }).finally(() => { if (!controller.signal.aborted) setLoading(false); });
@@ -86,7 +83,7 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
   },[request]);
 
   const resetView = useCallback(() => {
-    setRouteChoice(0);setExternalChoice(undefined);setAlternateRequest(undefined);
+    setExternalChoice(undefined);setAlternateRequest(undefined);
   }, []);
   const select = useCallback((point:Point, slot:Pick, place?:PlaceGroup) => {
     const grouped=place??(point.kind==="building"&&data?groupPlaces([{
@@ -125,7 +122,7 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
     setMobile(tab);
     requestAnimationFrame(()=>document.getElementById(tab==="map"?"map-title":"chat-title")?.focus({preventScroll:true}));
   };
-  const {input,endpoints,result,comparison,wheelchairComparison}=useMemo(()=>{
+  const {input,endpoints,result,comparison}=useMemo(()=>{
     const points=data?.points??[];
     const picked={start:points.find(p=>p.id===travel.points.start),end:points.find(p=>p.id===travel.points.end)};
     const {conditions}=travel;
@@ -152,9 +149,9 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
       const context=routeInput(alternative,points,picked);
       return {conditions:alternative,result:context.ready&&data?planRoute(data,context.start.id,context.end.id,context.options):undefined};
     };
-    return {input,endpoints,result,wheelchairComparison,comparison:{solo:compare("solo"),accompanied:compare("accompanied")}};
+    return {input,endpoints,result,comparison:{solo:compare("solo"),accompanied:compare("accompanied")}};
   },[data,travel,endpointLabels]);
-  const route=routeChoice===1?result?.alternative??result?.primary:result?.primary;
+  const route=result?.primary;
   const selectedPlace=(slot:Pick) => {
     const named=slot==="start"?travel.conditions.origin:travel.conditions.destination;
     if(named)return matchPhase7Landmarks(named,true)[0];
@@ -238,11 +235,11 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
     return ()=>controller.abort();
   },[externalPayload,readyForWheelchair,readyForOutdoor,autoAlternate]);
   const shownExternal=external?.key===externalPayload?external:undefined;
-  const rankedRoutes=shownExternal?.response?.routes;
+  const rankedRoutes=shownExternal?.response?.routes.slice(0,1);
   const diagnostics=shownExternal?.response?.diagnostics;
   const hasPartial=!!diagnostics&&(diagnostics.originPartial.length>1||diagnostics.destinationPartial.length>1);
   const displayExternal=externalChoice===null?undefined:
-    rankedRoutes?.find(r=>r.id===externalChoice)??(autoAlternate?rankedRoutes?.[1]??rankedRoutes?.[0]:
+    rankedRoutes?.find(r=>r.id===externalChoice)??(autoAlternate?rankedRoutes?.[0]:
       readyForWheelchair||readyForOutdoor?rankedRoutes?.[0]:undefined);
   const findExternal=async(localOnly=false)=>{
     externalRequest.current?.abort();
@@ -326,17 +323,17 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
           onCenter={setMapCenter}
           searchPins={pick?searchPins:[]} onSearchPin={selectSearchPin}
           supportCenter={supportCenter} onClearSupport={()=>setSupportCenter(undefined)}
-          showPublicPoints={showPublicPoints}
+          showPublicPoints={showPublicPoints} showBuildings={showBuildings}
           showPublicWalk={showPublicWalk} showPublicCrossings={showPublicCrossings}
           endpoints={[mapEndpoint("start",origin),mapEndpoint("end",destination)]} route={displayExternal ? undefined : route}
-          externalRoute={displayExternal} externalAlternatives={rankedRoutes} diagnostics={route ? undefined : diagnostics}
+          externalRoute={displayExternal} diagnostics={route ? undefined : diagnostics}
           onPoint={handlePoint} onEdge={handleEdge}/>
         <div className="map-heading">
           <div className="map-heading-icon"><MapIcon size={19}/></div>
           <div><h1 id="map-title" tabIndex={-1}>캠퍼스 보행 지도</h1><p>연세대학교 신촌캠퍼스</p></div>
         </div>
         <div className="legend">
-          <div className="legend-title"><Layers3 size={16}/> 지도 범례</div>
+          <div className="legend-title"><Layers3 size={16}/> 지도 레이어</div>
           {(Object.keys(lanes) as (keyof typeof lanes)[]).map(key=>
             <button className="filter" key={key} aria-pressed={filters[key]} onClick={()=>setFilters(f=>({...f,[key]:!f[key]}))}>
               <i className={key}/>{lanes[key].label}
@@ -344,6 +341,7 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
           <button className="filter" aria-pressed={showPublicPoints} onClick={()=>setShowPublicPoints(value=>!value)}>
             공공 출입구·승강기 자료
           </button>
+          <button type="button" className="filter" aria-pressed={showBuildings} onClick={()=>setShowBuildings(value=>!value)}>건물 이름</button>
           <button type="button" className="filter" aria-pressed={showPublicWalk} onClick={()=>setShowPublicWalk(v=>!v)}>공공 보행망 후보</button>
           <button type="button" className="filter" aria-pressed={showPublicCrossings} onClick={()=>setShowPublicCrossings(v=>!v)}>공공 횡단보도</button>
           {(showPublicWalk||showPublicCrossings)&&<div className="wheelchair-legend">
@@ -354,7 +352,7 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
           <button type="button" className="filter" onClick={openSupport}>교통약자 이동지원</button>
           {displayExternal&&<div className="wheelchair-legend">
             {displayExternal.source==="phase55"?"로컬 후보 그래프":"외부 보행 후보"}<br/>
-            점선은 접근성 정보가 부족한 구간, ! 표시는 접속 미확인 지점
+            ! 표시는 접속 미확인 지점
           </div>}
           {route?.uncertainty&&!displayExternal&&<div className="wheelchair-legend"><i/> 명시 가능 구간<br/><i/> 접근성 미확인 구간</div>}
         </div>
@@ -420,18 +418,19 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
             canCalculate={!missingSlope&&(usePlaceRouting||!!(data&&endpoints.start&&endpoints.end))}
             calculating={shownExternal?.pending===true}
             conditions={travel.conditions} profile={travel.profile} question={question}
-            wheelchairComparison={wheelchairComparison} result={result} selected={routeChoice}
+            result={displayExternal?undefined:result}
             onConditions={changeConditions} onProfile={chooseProfile}
-            onSelect={index=>{setRouteChoice(index);setExternalChoice(null);}}
             onCalculate={()=>{
               if(origin&&destination&&(usePlaceRouting||readyForWheelchair||readyForOutdoor||!route)){void findExternal(true);return;}
-              setRouteChoice(0);setExternalChoice(null);document.getElementById("route-results-title")?.focus();
+              setExternalChoice(null);document.getElementById("route-results-title")?.focus();
             }}/>
           <section aria-label="신촌 보행 후보" className="route-results">
-            {displayExternal&&<p className="route-note" role="status"><strong>
-              {displayExternal.id===rankedRoutes?.[0]?.id?"추천 경로":"선택한 대안"} · {(displayExternal.distance/1000).toFixed(2)}km
-            </strong>{(!displayExternal.originConnected||!displayExternal.destinationConnected)&&
-              " · 지도는 계산된 보행망 구간을 표시합니다. 출발지나 목적지까지의 접속은 미확인입니다."}</p>}
+            {displayExternal&&<div className="route-card" role="status">
+              <strong>추천 경로 · {(displayExternal.distance/1000).toFixed(2)}km · 약 {Math.ceil(displayExternal.seconds/60)}분</strong>
+              {(!displayExternal.originConnected||!displayExternal.destinationConnected)&&
+                <span>출발지 또는 목적지까지의 접속은 미확인입니다.</span>}
+              <span>{displayExternal.profile==="wheelchair"?"예상 시간 · 현장 통행 미검증":"예상 시간"} · {displayExternal.attribution}</span>
+            </div>}
             {shownExternal?.pending&&<p role="status">보행 후보를 계산 중입니다.</p>}
             {shownExternal?.error&&<p className="route-note" role="status">{shownExternal.error}</p>}
             {shownExternal?.response?.routes.length===0&&<p className="route-note" role="status">
@@ -474,48 +473,6 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
             </div>}
             {!!shownExternal?.response?.rejectedChecks?.length&&<p className="route-note">알려진 통행 제약으로 제외한 후보 · {
               shownExternal.response.rejectedChecks.map(key=>fieldLabels[key]??key).join(", ")}</p>}
-            {rankedRoutes?.map(candidate=><button key={candidate.id} type="button"
-              className="route-card" aria-pressed={candidate.id===displayExternal?.id}
-              onClick={()=>{setExternalChoice(candidate.id);}}>
-              <strong>{candidate.source==="phase55"?"신촌 로컬 후보":candidate.source==="ors"?"openrouteservice 보행 후보":"Valhalla 보행 후보"} · {candidate.distance.toFixed(1)}m</strong>
-              {candidate.role&&<span>{candidate.role} · 약 {Math.ceil(candidate.seconds/60)}분 ({candidate.source==="phase55"?"속도 가정":"공급자 추정"})</span>}
-              {candidate.recommendationReason&&<span>{candidate.recommendationReason}</span>}
-              {candidate.movement?.status==="approach_only"&&<span>{candidate.movement.destinationEntry==="restricted"?
-                "선택 출입구의 이용이 제한됩니다. 지도는 시설 주변까지의 실외 구간을 표시합니다.":
-                "목적지 주변까지의 보행 경로입니다. 시설 출입구와 내부 진입은 미확인입니다."}</span>}
-              {candidate.movement?.status==="endpoint_unverified"&&<span>보행망까지의 미확인 접속은 지도에 선으로 표시하지 않습니다.</span>}
-              {candidate.ranking&&<>
-                {candidate.ranking.evidence&&<><span>평가 형상 {Math.round(candidate.ranking.evidence.assessedMeters)}m 기준 · 속성 기록 {Math.round(candidate.ranking.evidence.anyRecordedMeters)}m · 주요 조건 미확인 {Math.round(candidate.ranking.evidence.unresolvedMeters)}m · 현장 통행 미검증</span>
-                  <span>{Object.entries(candidate.ranking.evidence.byAttribute).map(([field,value])=>
-                    (fieldLabels[field]??field)+" "+(value.ratio===null?"미평가":(value.ratio*100).toFixed(0)+"%")).join(" · ")}</span></>}
-                <span>{candidate.ranking.grade}등급 {candidate.ranking.rank}순위 · {candidate.ranking.grade==="A"?"양 끝 접속 근거 있음":"끝점 접속 미확인"} · 점수 {candidate.ranking.score.toFixed(1)} / 100</span>
-                <span>정보 확보율 {(candidate.ranking.coverage*100).toFixed(1)}% · 평가상 미확인 거리 {(candidate.ranking.unknownRatio*100).toFixed(1)}%</span>
-                <span>주요 미확인 연결부 {candidate.ranking.criticalCount}곳 · 기록된 장애물 표시 {candidate.ranking.observedObstacles}개 구간 · 확인된 요청 조건 위반 0건</span>
-                <span>{candidate.ranking.comparisonUncertain?"근거가 부족하거나 점수 차이가 작아 순위 차이는 불확실합니다. ":""}점수는 통행 성공 확률이 아닙니다.</span>
-                <span>{candidate.ranking.relativeReason}{candidate.ranking.stability!==null?` 가중치 변경 시 같은 등급 1위 비율 ${Math.round(candidate.ranking.stability*100)}%.`:""}</span>
-              </>}
-              <span>{candidate.profile==="wheelchair"?"휠체어 조건 프로필":"일반 보행 프로필"}</span>
-              {candidate.routeAssessment&&<span>{candidate.routeAssessment.classification==="A"?"요청 접근성 조건에 대한 증거 충족":
-                candidate.routeAssessment.classification==="B"?"접근성 미확인 경로 후보":"완전 접속 미확인 · 접근 구간만 표시"}</span>}
-              {!!candidate.routeAssessment?.unresolved.length&&<span>조건 확인 필요 · {candidate.routeAssessment.unresolved.map(key=>fieldLabels[key]??key).join(", ")}</span>}
-              {candidate.routeAssessment?.unknownDistanceRatio!=null&&<span>요청 조건 미확인 거리 {
-                (candidate.routeAssessment.unknownDistanceRatio*100).toFixed(0)}% · 기록된 점검 항목 {
-                candidate.routeAssessment.knownChecks}/{candidate.routeAssessment.totalChecks}</span>}
-              <span>휠체어 접근성 미확인 {Math.round(candidate.distance*candidate.unknownRatio)}m ({(candidate.unknownRatio*100).toFixed(0)}%)</span>
-              <span>출발지 {candidate.lastMeter?connectionLabels[candidate.lastMeter.origin.status]:candidate.originConnected?"OSM 접속 근거":"접속 미확인"} ·
-                {" "}목적지 {candidate.lastMeter?connectionLabels[candidate.lastMeter.destination.status]:candidate.destinationConnected?"OSM 접속 근거":"접속 미확인"}</span>
-              {(candidate.lastMeter?.origin.alternativeEntrance||candidate.lastMeter?.destination.alternativeEntrance)&&
-                <span>같은 시설의 다른 출입구 후보 · 원래 선택 지점까지 시설 내부 접속 미확인</span>}
-              <span>계단 {candidate.knownSteps===true?"기록 있음":candidate.knownSteps===false?"자료상 없음":"미확인"}
-                {candidate.lastMeter?.destination.entranceToSnapMeters!=null&&!candidate.destinationConnected&&
-                  ` · 목적지 출입구와 스냅점 간 ${candidate.lastMeter.destination.entranceToSnapMeters.toFixed(1)}m`}</span>
-              {candidate.lastMeter?.destination.documentedOuterWidth&&<span>목적지 외부출입구 목록 폭 {candidate.lastMeter.destination.documentedOuterWidth.meters.toFixed(2)}m · 유효 통과 폭 미확인</span>}
-              {!!candidate.unknownItems?.length&&<span>주요 확인 항목 {candidate.unknownItems.map(field=>fieldLabels[field]??field).join(", ")}</span>}
-              <span>데이터 기준 {candidate.dataUpdatedAt?.slice(0,10)??"미제공"}
-                {candidate.collectedAt&&` · 조회 기록 ${new Date(candidate.collectedAt).toLocaleDateString("ko-KR",{timeZone:"Asia/Seoul"})}`}</span>
-              {candidate.warnings.length>0&&<span>{candidate.warnings.join(" · ")}</span>}
-              <span>{candidate.attribution}</span>
-            </button>)}
           </section>
         </section>
         <MobilityPanel supportAreas={{origin:supportOrigin,destination:supportDestination}} onSupport={openSupport}
@@ -530,7 +487,7 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
           onRanked={id=>{setExternalChoice(id);showMobile("map");}}
           question={question} onApply={acceptConditions}
           onClear={()=>{setTravel(state=>({...createTravel(),points:state.points}));resetView();}} onMap={()=>showMobile("map")}
-          onShow={index=>{setRouteChoice(index);setExternalChoice(null);setDetail(undefined);showMobile("map");}}/>
+          onShow={()=>{setExternalChoice(null);setDetail(undefined);showMobile("map");}}/>
       </aside>
     </main>
   </div>;

@@ -269,9 +269,9 @@ export function MobilityPanel({selected,conditions,comparison,current,externalCa
       <p role="status">{externalCandidate ?
         `${externalCandidate.source==="phase55"?"신촌 로컬 후보":"외부 보행 후보"} ${externalCandidate.distance.toFixed(1)}m · 접근성 미확인 ${(externalCandidate.unknownRatio*100).toFixed(0)}%${externalCandidate.originConnected&&externalCandidate.destinationConnected?"":" · 출입구 접속 확인 필요"}`
         : current?.primary ? explainRoute(current.primary) : current?.reason ? routeFailures[current.reason] : question}</p>
-      {[current?.primary,current?.alternative].map((route,i)=>route&&<button type="button" className="chat-route" key={i} onClick={()=>onShow(i)}>
-        <MapPin size={14}/>{i?"대안":"계산 경로"} · {route.distance.toFixed(1)}m 지도에 표시
-      </button>)}
+      {!externalCandidate&&current?.primary&&<button type="button" className="chat-route" onClick={()=>onShow(0)}>
+        <MapPin size={14}/> 추천 경로 지도에 표시
+      </button>}
     </div>}
     <details className="travel-comparison">
       <summary>혼자 이동 · 동행 비교</summary>

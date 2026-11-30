@@ -70,12 +70,13 @@ import { publicAccessibilityPoints } from "./public-accessibility-points";
 import {supportPosition,type SupportCenter} from "./mobility-support";
 import municipal from "../data/phase1/sinchon-expansion/phase10/map_public_evidence.json" with {type:"json"};
 
-export default function CampusMap({kakaoKey, data, filters, endpoints, route, externalRoute, externalAlternatives, diagnostics, showPublicPoints, showPublicWalk, showPublicCrossings, supportCenter, onClearSupport, onPoint, onEdge,searchPins,onSearchPin,onCenter}: {
+export default function CampusMap({kakaoKey, data, filters, endpoints, route, externalRoute, externalAlternatives, diagnostics, showPublicPoints, showBuildings, showPublicWalk, showPublicCrossings, supportCenter, onClearSupport, onPoint, onEdge,searchPins,onSearchPin,onCenter}: {
   kakaoKey: string; data?: Network; filters: Record<keyof typeof lanes, boolean>;
   endpoints: [Point | undefined, Point | undefined]; route?: Route; externalRoute?:DisplayRoute;
   externalAlternatives?:DisplayRoute[];
   diagnostics?:ExternalSearchResponse["diagnostics"];
   showPublicPoints: boolean;
+  showBuildings: boolean;
   showPublicWalk: boolean;
   showPublicCrossings: boolean;
   supportCenter?: SupportCenter;
@@ -159,8 +160,8 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
     const shapes = paths.map(({edge,a,b}) => {
       const type = lane(edge);
       const shape = new sdk.Polyline({map, path: [latlng(a.position), latlng(b.position)],
-        strokeWeight: type === "steps" ? 5 : 3, strokeColor: lanes[type].color,
-        strokeOpacity: .91, strokeStyle: type === "unknown" ? "shortdash" : "solid",
+        strokeWeight: type === "steps" ? 2 : 1, strokeColor: lanes[type].color,
+        strokeOpacity: .76, strokeStyle: type === "unknown" ? "shortdash" : "solid",
         zIndex: type === "steps" ? 3 : type === "walk" ? 2 : 1 });
       const click = (event: {latLng: Coord}) => {
         sdk.event.preventMap();
@@ -175,7 +176,7 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
       if (target) onPoint(target);
     };
     sdk.event.addListener(map,"click",click);
-    const buildings = data.points.filter(p => p.kind === "building").map(point => {
+    const buildings = (showBuildings?data.points.filter(p => p.kind === "building"):[]).map(point => {
       const content = document.createElement("button");
       content.className = "building-pin";
       content.textContent = point.name;
@@ -191,7 +192,7 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
       }
       buildings.forEach(marker => marker.setMap(null));
     };
-  }, [instance, paths, data, onPoint, onEdge]);
+  }, [instance, paths, data, onPoint, onEdge,showBuildings]);
 
   useEffect(() => {
     if (!instance) return;
@@ -239,7 +240,7 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
     if (!instance || (!showPublicWalk&&!showPublicCrossings)) return;
     const {sdk,map}=instance;
     const links=showPublicWalk?municipal.walkLinks.map(link=>new sdk.Polyline({
-      path:link.geometry.map(([x,y])=>new sdk.LatLng(y,x)),strokeColor:"#526f40",strokeWeight:3,
+      path:link.geometry.map(([x,y])=>new sdk.LatLng(y,x)),strokeColor:"#526f40",strokeWeight:1,
       strokeOpacity:.68,strokeStyle:"shortdash",zIndex:2,
     })):[];
     const crossings=showPublicCrossings?municipal.crossings.map(point=>{
@@ -284,21 +285,23 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
   useEffect(() => {
     if (!instance || !route) return;
     const {sdk,map} = instance;
+    const shape = new sdk.Polyline({
+      map,path:route.positions.map(([x,y])=>new sdk.LatLng(y,x)),
+      strokeWeight:7,strokeColor:routeColor(route),strokeOpacity:.98,strokeStyle:"solid",zIndex:10,
+    });
     if(routeLegs){
       const layers=routeLegs.map(leg=>{
         const shape=new sdk.Polyline({map,path:leg.positions.map(([x,y])=>new sdk.LatLng(y,x)),strokeWeight:7,
-          strokeColor:accessColor(leg.state),strokeStyle:leg.state==="unknown"?"shortdash":"solid",strokeOpacity:.98,zIndex:10});
+          strokeColor:accessColor(leg.state),strokeStyle:"solid",strokeOpacity:.98,zIndex:11});
         const activate=()=>{sdk.event.preventMap();onEdge(leg.edge);};
         sdk.event.addListener(shape,"click",activate);
         return {shape,activate};
       });
-      return ()=>layers.forEach(({shape,activate})=>{sdk.event.removeListener(shape,"click",activate);shape.setMap(null);});
+      return ()=>{
+        shape.setMap(null);
+        layers.forEach(({shape,activate})=>{sdk.event.removeListener(shape,"click",activate);shape.setMap(null);});
+      };
     }
-    const path = route.positions.map(([x,y])=>new sdk.LatLng(y,x));
-    const shape = new sdk.Polyline({
-      map, path, strokeWeight: 7, strokeColor: routeColor(route), strokeOpacity: .98,
-      strokeStyle: route.level === "candidate" ? "shortdash" : "solid", zIndex: 10,
-    });
     return () => shape.setMap(null);
   }, [instance, route, routeLegs, onEdge]);
 
@@ -330,14 +333,13 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
   useEffect(()=>{
     if(!instance||!externalFrame)return;
     const {sdk,map}=instance;
-    const legs=externalRoute?.evidenceLegs?.length?externalRoute.evidenceLegs:
-      (externalRoute?[externalRoute.geometry]:partialLegs).map(geometry=>({geometry,recorded:false}));
+    const paths=externalRoute?[externalRoute.geometry]:partialLegs;
     const layers:Overlay[]=(externalAlternatives??[]).filter(candidate=>candidate.id!==externalRoute?.id).map(candidate=>new sdk.Polyline({
       map,path:candidate.geometry.map(point=>new sdk.LatLng(...providerMapPoint(point))),
       strokeWeight:4,strokeColor:"#65507c",strokeStyle:"dot",strokeOpacity:.62,zIndex:9}));
-    layers.push(...legs.map(leg=>new sdk.Polyline({map,
-      path:leg.geometry.map(point=>new sdk.LatLng(...providerMapPoint(point))),
-      strokeWeight:7,strokeColor:!externalRoute?"#a35c09":leg.recorded?"#087557":externalColor,strokeStyle:leg.recorded?"solid":"dash",
+    layers.push(...paths.map(geometry=>new sdk.Polyline({map,
+      path:geometry.map(point=>new sdk.LatLng(...providerMapPoint(point))),
+      strokeWeight:7,strokeColor:externalRoute?externalColor:"#a35c09",strokeStyle:externalRoute?"solid":"dash",
       strokeOpacity:.95,zIndex:11})));
     for(const mark of externalFrame.marks){
       const content=document.createElement("span");
@@ -392,7 +394,7 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
       {sorted.map(({edge,a,b}) => {
         const [x1,y1] = project(a.position), [x2,y2] = project(b.position), type=lane(edge);
         return <line key={edge.id} data-edge-id={edge.id} x1={x1} y1={y1} x2={x2} y2={y2} stroke={lanes[type].color}
-          strokeWidth={type==="steps"?3:2} strokeDasharray={type==="unknown"?"4 3":undefined}
+          strokeWidth={type==="steps"?2:1} strokeDasharray={type==="unknown"?"4 3":undefined}
           strokeOpacity={type==="unknown"?.76:.95} strokeLinecap="round" vectorEffect="non-scaling-stroke"
           onClick={event => {
             event.stopPropagation();
@@ -402,24 +404,22 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
             if (node) onPoint(node); else onEdge(edge);
           }} />;
       })}
+      {route&&<polyline aria-label="계산한 경로" points={route.positions.map(p=>project(p).join(",")).join(" ")}
+        fill="none" stroke={routeColor(route)} strokeWidth={7}
+        strokeLinejoin="round" vectorEffect="non-scaling-stroke" pointerEvents="none"/>}
       {routeLegs?.map(({edge,state,positions},index)=><polyline key={edge.id+":"+index}
         aria-label={state==="unknown"?"접근성 미확인 경로 구간":"명시 가능 경로 구간"}
         points={positions.map(p=>project(p).join(",")).join(" ")} fill="none" stroke={accessColor(state)} strokeWidth={7}
-        strokeDasharray={state==="unknown"?"7 4":undefined} vectorEffect="non-scaling-stroke" pointerEvents="stroke"
+        vectorEffect="non-scaling-stroke" pointerEvents="stroke"
         onClick={event=>{event.stopPropagation();onEdge(edge);}}/>)}
-      {route && !routeLegs && <polyline aria-label="계산한 경로" points={route.positions.map(p=>project(p).join(",")).join(" ")}
-        fill="none" stroke={routeColor(route)} strokeWidth={6}
-        strokeDasharray={route.level==="candidate"?"8 4":undefined}
-        strokeLinejoin="round" vectorEffect="non-scaling-stroke" pointerEvents="none"/>}
       {externalRoute&&<g aria-label={externalRoute.source==="phase55"?"신촌 로컬 보행 후보":"외부 보행 경로 후보"}>
         {externalAlternatives?.filter(candidate=>candidate.id!==externalRoute.id).map(candidate=>
           <polyline key={candidate.id} aria-label="다른 보행 후보"
             points={candidate.geometry.map(p=>project(p).join(",")).join(" ")} fill="none" stroke="#65507c"
             strokeWidth={4} strokeOpacity={.65} strokeDasharray="2 6" vectorEffect="non-scaling-stroke" pointerEvents="none"/>)}
-        {(externalRoute.evidenceLegs?.length?externalRoute.evidenceLegs:[{geometry:externalRoute.geometry,recorded:false}]).map((leg,i)=>
-          <polyline key={i} aria-label={leg.recorded?"접근성 항목이 기록된 구간":"접근성 정보가 부족한 구간"}
-            points={leg.geometry.map(p=>project(p).join(",")).join(" ")} fill="none" stroke={leg.recorded?"#087557":externalColor}
-            strokeWidth={7} strokeDasharray={leg.recorded?undefined:"9 5"} vectorEffect="non-scaling-stroke" pointerEvents="none"/>)}
+        <polyline aria-label="추천 경로" points={externalRoute.geometry.map(p=>project(p).join(",")).join(" ")}
+          fill="none" stroke={externalColor} strokeWidth={7} strokeLinejoin="round"
+          vectorEffect="non-scaling-stroke" pointerEvents="none"/>
         {externalFrame?.marks.map(mark=>{
           const [x,y]=project(mark.point);
           return <g key={mark.index} pointerEvents="none" className="svg-end" aria-label={mark.index?"목적지 접속 미확인":"출발지 접속 미확인"}>
@@ -449,7 +449,7 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
           <circle cx={x} cy={y} r={7}/><title>{place.name}</title>
         </g>;
       })}
-      {data?.points.filter(p=>p.kind==="building").map(point => {
+      {showBuildings&&data?.points.filter(p=>p.kind==="building").map(point => {
         const [x,y] = project(point.position);
         return <g key={point.id} role="button" tabIndex={0} aria-label={point.name} className="svg-building"
           onKeyDown={event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();onPoint(point);}}}
@@ -469,7 +469,7 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
       {showPublicWalk&&zoom>=1&&<g aria-label="공공 보행망 후보" pointerEvents="none">
         {municipal.walkLinks.map(link=><polyline key={link.id}
           points={link.geometry.map(([x,y])=>project([x,y]).join(",")).join(" ")} fill="none" stroke="#526f40"
-          strokeWidth={2} strokeDasharray="4 4" vectorEffect="non-scaling-stroke"/>)}
+          strokeWidth={1} strokeDasharray="4 4" vectorEffect="non-scaling-stroke"/>)}
       </g>}
       {showPublicCrossings&&zoom>=1&&<g aria-label="공공 횡단보도" pointerEvents="none">
         {municipal.crossings.map(point=>{
