@@ -83,3 +83,17 @@ h1,h2,h3,p{margin:0}button{color:inherit}a{color:inherit}
 .support-center dt { font-weight:600; }
 .support-center dd { margin:0 0 .45rem; }
 .municipal-crossing { display:inline-block; border:1px solid white; border-radius:50%; background:#a44f0d; color:white; padding:2px 4px; font-size:.7rem; }
+.picker.place-picker{padding:12px;background:#f7faf8;border:1px solid #dbe8e0}
+.place-picker .search-row{gap:6px;margin-top:8px}
+.place-picker .search-row input{min-height:42px;padding:8px 10px;background:#fff}
+.place-picker .search-row button{display:grid;place-items:center;min-width:38px;color:var(--muted)}
+.place-picker-actions{display:flex;flex-wrap:wrap;align-items:start;gap:2px 14px;margin:6px 0}
+.place-picker-actions .use-map,.place-picker-options summary{display:flex;align-items:center;gap:5px;min-height:36px;font-size:12px;font-weight:700;color:var(--green)}
+.place-picker-options summary{cursor:pointer;list-style:none}
+.place-picker-options summary::-webkit-details-marker{display:none}
+.place-picker-options[open]{flex-basis:100%}
+.place-filter-active{font-size:10px;color:var(--muted)}
+.place-picker-filters{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:10px;border:1px solid #dbe8e0;border-radius:8px;background:#fff}
+.place-picker-filters label{width:100%}
+.place-picker-filters select{display:block;width:100%;min-height:36px;margin-top:4px;padding:4px 8px;border:1px solid #cadfd4;border-radius:6px;background:#fff;color:inherit;font:inherit}
+.place-picker>[role=status]{color:var(--muted)}

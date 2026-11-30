@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { ArrowRight, MapPin, X } from "lucide-react";
+import { MapPin, SlidersHorizontal, X } from "lucide-react";
 import { matchPhase7Landmarks } from "./phase7-landmarks";
 import { CENTER, type Network, type Point, type Position } from "./network";
 import { groupPlaces, namedNetworkPlaces, placeTerm, type Place, type PlaceGroup } from "./places";
@@ -93,6 +93,11 @@ export function PlacePicker({title,network,onSelect,onUnlinked,onClose,onMap,onS
       }}/>
       <button type="button" onClick={onClose} aria-label="지점 선택 닫기"><X size={16}/></button>
     </div>
+    <div className="place-picker-actions">
+      <button type="button" className="use-map" onClick={onMap}><MapPin size={14} aria-hidden="true"/> 지도에서 선택</button>
+      <details className="place-picker-options">
+        <summary><SlidersHorizontal size={14} aria-hidden="true"/> 검색 옵션{(facilityFilter!=="all"||category||area)&&<span className="place-filter-active">적용 중</span>}</summary>
+        <div className="place-picker-filters">
     {!rampOnly&&!facilityOnly&&<><label>장소 유형 <select value={category} onChange={e=>{setCategory(e.target.value);setSuggestion(-1);}}>
       <option value="">모든 유형</option>{["카페","식당","상점","공공시설","우체국","약국"].map(kind=><option key={kind}>{kind}</option>)}
     </select></label><button type="button" className="secondary-action" onClick={()=>{setArea(mapCenter);setSuggestion(-1);}}>지도 중심 주변 검색</button>
@@ -105,6 +110,10 @@ export function PlacePicker({title,network,onSelect,onUnlinked,onClose,onMap,onS
       <option value="ramp">공개 자료에 경사로 설치가 기록된 출입구</option>
     </select></label>
     {facilityOnly&&<p className="route-note">시설명이나 주소를 입력하세요. 개별 편의시설과 휠체어 접근성은 확인된 상세 자료가 필요합니다.</p>}
+          <button type="button" className="use-map" onClick={()=>{onClose();onSupport();}}>교통약자 이동지원</button>
+        </div>
+      </details>
+    </div>
     {help&&<p role="status">{help}</p>}
     {node&&<button type="button" className="use-map" onClick={()=>selectNode(node)}>{node.name}</button>}
     {groups.length>0&&<ul aria-label="보행 지점별 장소 검색 결과">{groups.map(group=>
@@ -128,7 +137,5 @@ export function PlacePicker({title,network,onSelect,onUnlinked,onClose,onMap,onS
           {place.dataUpdatedAt&&<small>자료 기준 {place.dataUpdatedAt}</small>}
           {place.evidenceNote&&<small>{place.evidenceNote}</small>}</span>
       </button></li>)}</ul>}
-    <button type="button" className="use-map" onClick={onMap}>지도에서 보행 지점 선택 <ArrowRight size={14}/></button>
-    <button type="button" className="use-map" onClick={()=>{onClose();onSupport();}}>교통약자 이동지원 <ArrowRight size={14}/></button>
   </div>;
 }
