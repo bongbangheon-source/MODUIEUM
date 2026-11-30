@@ -32,6 +32,13 @@ async function build() {
   const elements=(JSON.parse(rawText).elements as OsmElement[]);
   const rawTags=new Map(elements.filter(e=>e.type==="node").map(e=>[String(e.id),e.tags??{}]));
   const ways=elements.filter(e=>e.type==="way"&&e.nodes?.length===e.geometry?.length&&e.nodes?.length);
+  const connectorObstacles=ways.filter(({tags})=>tags&&(prohibited(tags)||Boolean(tags.barrier&&tags.barrier!=="no")||
+    Boolean(tags.railway)||/^(motorway|trunk|primary|secondary|tertiary|residential|unclassified|service|steps)(_|$)/.test(tags.highway??"")))
+    .flatMap(({geometry})=>geometry!.slice(1).map((point,index):[Position,Position]=>[
+      [geometry![index].lon,geometry![index].lat],[point.lon,point.lat],
+    ]));
+  const connectorBarriers=elements.filter(e=>e.type==="node"&&e.tags?.barrier&&e.tags.barrier!=="no")
+    .flatMap(e=>{const node=e as OsmElement&{lon?:number;lat?:number};return typeof node.lon==="number"&&typeof node.lat==="number"?[[node.lon,node.lat] as Position]:[];});
   const additions=auditTier2(byNode,edges,ways).additions as Edge[];
   const admitted=new Set([...edges,...additions].map(edge=>edge.id));
   const restrictions:Edge[]=[];
@@ -53,7 +60,7 @@ async function build() {
   }
   const entrances=new Set(phase7Landmarks.flatMap(place=>place.entranceId?[place.entranceId]:[]));
   return {graph:{points,edges},expanded:additions.length?{points,edges:[...edges,...additions]}:null,
-    byNode,entrances,index:createExternalGraphIndex({
+    byNode,entrances,connectorObstacles,connectorBarriers,index:createExternalGraphIndex({
     points:[...forMatching.values()],edges:[...edges,...additions,...restrictions],
   })};
 }

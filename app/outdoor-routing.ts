@@ -45,6 +45,20 @@ function project(point:Position,a:Position,b:Position) {
   const position:Position=[a[0]+fraction*(b[0]-a[0]),a[1]+fraction*(b[1]-a[1])];
   return {fraction,position,meters:externalDistance(point,position)};
 }
+export const experimentalConnectorLimit=12;
+
+export function allowsExperimentalConnector(entranceTags:Tags|undefined,from:Position,to:Position,
+  obstacles:readonly [Position,Position][],barriers:readonly Position[]) {
+  const meters=externalDistance(from,to);
+  if(!entranceTags?.entrance||entranceTags.entrance==="no"||entranceTags.barrier||separated(entranceTags)||
+    meters<=0.05||meters>experimentalConnectorLimit)return false;
+  if(barriers.some(point=>project(point,from,to).meters<=2))return false;
+  const overlaps=(a:number,b:number,c:number,d:number)=>
+    Math.min(a,b)<=Math.max(c,d)&&Math.min(c,d)<=Math.max(a,b);
+  const side=(a:Position,b:Position,c:Position)=>(b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]);
+  return !obstacles.some(([a,b])=>overlaps(from[0],to[0],a[0],b[0])&&overlaps(from[1],to[1],a[1],b[1])&&
+    side(from,to,a)*side(from,to,b)<=0&&side(a,b,from)*side(a,b,to)<=0);
+}
 export const endpointTypes=["OUTDOOR_POINT","PLACE_APPROACH","FACILITY_ENTRANCE","INDOOR_DESTINATION","TRANSIT_ACCESS"] as const;
 export function endpointType(endpoint:RouteEndpoint):EndpointType {
   return endpoint.type??(endpoint.placeId?.startsWith("phase8:")?"INDOOR_DESTINATION":

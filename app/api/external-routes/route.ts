@@ -15,7 +15,7 @@ import { wheelchairModes } from "../../wheelchair";
 import type { Position } from "../../network";
 import { cachedStationPublicData, hasActiveExitClosure } from "../../station-public-data";
 import { rankWheelchairRoutes, type CriticalGap } from "../../wheelchair-ranking";
-import {endpointType,indexedOutdoorEdges,movementStatus,outdoorCandidates,outdoorLastMeter,splitProjectedEdges} from "../../outdoor-routing";
+import {allowsExperimentalConnector,endpointType,experimentalConnectorLimit,indexedOutdoorEdges,movementStatus,outdoorCandidates,outdoorLastMeter,splitProjectedEdges} from "../../outdoor-routing";
 import type {RouteEndpoint} from "../../external-route-types";
 import { recordedLandmarkRoutes } from "../../recorded-wheelchair-routes";
 import type { ExternalRoute } from "../../external-providers";
@@ -50,9 +50,9 @@ function alternatives(items:Ranked[]){
 }
 function displayLastMeter(value:DisplayLastMeter):DisplayLastMeter {
   const {status,representativePoint,entrancePoint,providerSnappedPoint,connectedGraphNodeId,entranceToSnapMeters,documentedOuterWidth,
-    entranceId,alternativeEntrance,graphPoint,requestedToGraphMeters}=value;
+    entranceId,alternativeEntrance,graphPoint,requestedToGraphMeters,experimentalConnector}=value;
   return {status,representativePoint,entrancePoint,providerSnappedPoint,connectedGraphNodeId,entranceToSnapMeters,documentedOuterWidth,
-    entranceId,alternativeEntrance,graphPoint,requestedToGraphMeters};
+    entranceId,alternativeEntrance,graphPoint,requestedToGraphMeters,experimentalConnector};
 }
 function evidenceLegs(parts:{geometry:Position[];score:number}[]) {
   const legs:{geometry:Position[];recorded:boolean}[]=[];
@@ -195,9 +195,9 @@ export async function POST(request:Request) {
     const approachOnly=restrictedApproach||destinationType==="PLACE_APPROACH"||destinationType==="INDOOR_DESTINATION";
     const graphStart=performance.now();
     let core=getCore(),expanded=candidate.expanded?admitted(candidate.expanded):null;
+    const outdoorGraph=(graph:typeof candidate.graph)=>({...graph,edges:graph.edges.filter(edge=>
+      (!edge.tags.indoor||edge.tags.indoor==="no")&&edge.highway!=="corridor"&&edge.highway!=="elevator")});
     if(restrictedApproach||outdoor(originType)||outdoor(destinationType)){
-      const outdoorGraph=(graph:typeof candidate.graph)=>({...graph,edges:graph.edges.filter(edge=>
-        (!edge.tags.indoor||edge.tags.indoor==="no")&&edge.highway!=="corridor"&&edge.highway!=="elevator")});
       core=outdoorGraph(core);
       expanded=expanded?outdoorGraph(expanded):null;
     }
@@ -206,10 +206,11 @@ export async function POST(request:Request) {
     timing.graph=performance.now()-graphStart;
     const searchStart=performance.now();
     let localFailure="endpoint";
-    const searchLocal=(fallback=false)=>{
+    let usedExperimentalConnector=false;
+    const searchLocal=(fallback=false,experimental=false)=>{
       const snaps=[...start.snaps,...end.snaps];
-      core=splitProjectedEdges(baseCore,snaps);
-      expanded=baseExpanded?splitProjectedEdges(baseExpanded,snaps):null;
+      core=splitProjectedEdges(experimental?outdoorGraph(baseCore):baseCore,snaps);
+      expanded=baseExpanded?splitProjectedEdges(experimental?outdoorGraph(baseExpanded):baseExpanded,snaps):null;
       const edges=new Map((expanded??core).edges.map(edge=>[edge.id,edge]));
       const primaryRouter=settings.wheelchair||fallback?prepareRouting(core,options):null;
       let expandedRouter:ReturnType<typeof prepareRouting>|undefined;
@@ -229,6 +230,8 @@ export async function POST(request:Request) {
             if(!local)continue;
             const knowledge=assessLocalContext(local,edges,candidate.byNode);
             const origin=displayLastMeter(start.summary(null,a.id)),destination=displayLastMeter(end.summary(null,b.id));
+            const connectorMeters=(origin.experimentalConnector?.meters??0)+(destination.experimentalConnector?.meters??0);
+            if(settings.maxDistance!==undefined&&local.distance+connectorMeters>settings.maxDistance)continue;
             const unknownRatio=local.uncertainty?.unknownRatio??local.segments.reduce((n,x)=>n+(x.wheelchair===null?x.distance:0),0)/local.distance;
             const segments=knowledge.segments.map((s,i)=>({...s,geometry:local.positions.slice(i,i+2)}));
             items.push({cost:local.distance*(1+policy.alpha*knowledge.score),display:{
@@ -260,14 +263,41 @@ export async function POST(request:Request) {
     };
     searchLocal();
     if(!items.length&&input.allowApproach&&!input.verifiedOnly&&!request.signal.aborted){
-      const widerStart=needsOutdoorSnap(input.origin,originType)?resolve(input.origin,true,120,5):start;
-      const widerEnd=needsOutdoorSnap(input.destination,destinationType)?resolve(input.destination,true,120,5):end;
-      const added=(next:typeof start,previous:typeof start)=>next.nodes.some(node=>!previous.nodes.some(old=>old.id===node.id));
-      if(added(widerStart,start)||added(widerEnd,end)){
-        start=widerStart;
-        end=widerEnd;
-        trace.outdoorSnaps={origin:snapTrace(start.snaps),destination:snapTrace(end.snaps)};
-        searchLocal(true);
+      const withConnector=(resolved:typeof start)=>{
+        const last=resolved.summary();
+        const node=last.entranceId?candidate.byNode.get(last.entranceId):undefined;
+        if(!node||resolved.blocked||resolved.trace.identityMismatch||restrictedApproach||
+          resolved.trace.entranceAudit.some(audit=>audit.entranceId===node.id&&audit.codes.some(code=>code!=="ENTRANCE_STATUS_UNKNOWN")))return resolved;
+        const point={position:node.position};
+        const nearby=resolve(point,true,experimentalConnectorLimit);
+        const snaps=nearby.snaps.filter(snap=>allowsExperimentalConnector(node.tags,node.position,snap.node.position,
+          candidate.connectorObstacles,candidate.connectorBarriers));
+        if(!snaps.length)return resolved;
+        return {...resolved,snaps,nodes:snaps.map(snap=>snap.node),
+          summary:(_provider?:Position|null,id?:string):DisplayLastMeter=>{
+            const snap=snaps.find(snap=>snap.node.id===id);
+            return snap?{...outdoorLastMeter(point,snap),entrancePoint:node.position,entranceId:node.id,
+              experimentalConnector:{from:node.position,to:snap.node.position,meters:snap.meters}}:last;
+          }};
+      };
+      const originalStart=start,originalEnd=end,originalCore=core,originalExpanded=expanded;
+      start=withConnector(start);
+      end=withConnector(end);
+      if(start!==originalStart||end!==originalEnd){
+        searchLocal(true,true);
+        usedExperimentalConnector=items.length>0;
+        if(!usedExperimentalConnector){start=originalStart;end=originalEnd;core=originalCore;expanded=originalExpanded;}
+      }
+      if(!usedExperimentalConnector){
+        const widerStart=needsOutdoorSnap(input.origin,originType)?resolve(input.origin,true,120,5):start;
+        const widerEnd=needsOutdoorSnap(input.destination,destinationType)?resolve(input.destination,true,120,5):end;
+        const added=(next:typeof start,previous:typeof start)=>next.nodes.some(node=>!previous.nodes.some(old=>old.id===node.id));
+        if(added(widerStart,start)||added(widerEnd,end)){
+          start=widerStart;
+          end=widerEnd;
+          trace.outdoorSnaps={origin:snapTrace(start.snaps),destination:snapTrace(end.snaps)};
+          searchLocal(true);
+        }
       }
     }
     timing.searchAndEvidence=performance.now()-searchStart;
@@ -374,7 +404,7 @@ export async function POST(request:Request) {
       }
       return picked.length;
     }
-    if(!input.localOnly&&!restrictedApproach&&(!outdoor(originType)||start.nodes.length)&&(!outdoor(destinationType)||end.nodes.length)){
+    if(!input.localOnly&&!usedExperimentalConnector&&!restrictedApproach&&(!outdoor(originType)||start.nodes.length)&&(!outdoor(destinationType)||end.nodes.length)){
       for(const name of ["ors","valhalla"] as const){
         if(request.signal.aborted)break;
         if(input.wheelchair&&currentRanking().routes.filter(route=>route.originConnected&&route.destinationConnected).length>=3)break;

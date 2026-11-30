@@ -1,6 +1,17 @@
 import assert from "node:assert/strict";
 import {test} from "node:test";
-import {endpointType,movementStatus,outdoorCandidates,outdoorLastMeter} from "../app/outdoor-routing.ts";
+import {allowsExperimentalConnector,endpointType,movementStatus,outdoorCandidates,outdoorLastMeter} from "../app/outdoor-routing.ts";
+
+test("experimental entrance connector rejects separation, mapped obstacles and excessive distance",()=>{
+  const entrance=[126.94,37.56], walkway=[126.94006,37.56];
+  const tags={entrance:"yes"};
+  assert.equal(allowsExperimentalConnector(tags,entrance,walkway,[],[]),true);
+  assert.equal(allowsExperimentalConnector({...tags,level:"1"},entrance,walkway,[],[]),false);
+  assert.equal(allowsExperimentalConnector(tags,entrance,[126.941,37.56],[],[]),false);
+  assert.equal(allowsExperimentalConnector(tags,entrance,walkway,[],[[126.94003,37.56]]),false);
+  assert.equal(allowsExperimentalConnector(tags,entrance,walkway,
+    [[[126.94003,37.55999],[126.94003,37.56001]]],[]),false);
+});
 import {parseExternalSearch} from "../app/external-input.ts";
 import {rankedAnswer} from "../app/ranked-route-chat.ts";
 

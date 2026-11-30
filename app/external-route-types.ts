@@ -25,6 +25,7 @@ export type DisplayLastMeter = {
   documentedOuterWidth?:{meters:number;source:{sourceUrl?:string}}|null;
   entranceId?:string|null; alternativeEntrance?:boolean;
   graphPoint?:Position|null; requestedToGraphMeters?:number|null;
+  experimentalConnector?:{from:Position;to:Position;meters:number};
 };
 export type DisplayRoute = {
   id: string; source: "phase55" | "ors" | "valhalla"; profile: "walk" | "wheelchair";

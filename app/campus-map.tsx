@@ -316,6 +316,8 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
         const connected=index?externalRoute.destinationConnected:externalRoute.originConnected;
         return !connected&&point?[{point,index}]:[];
       }):[];
+    const connectors=externalRoute?.lastMeter?[externalRoute.lastMeter.origin,externalRoute.lastMeter.destination]
+      .flatMap(last=>last.experimentalConnector?[last.experimentalConnector]:[]):[];
     const gapLabels={crossing:"횡단 양쪽 연석 확인 필요",entrance:"출입구 연결 확인 필요",elevator:"승강기 연결·운행 근거 확인 필요"};
     const internal=(externalRoute?.criticalGaps??[]).flatMap(gap=>gap.kind==="origin"||gap.kind==="destination"?[]:
       [{point:gap.position,label:gapLabels[gap.kind]}]);
@@ -328,7 +330,7 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
     const bounds=positions.reduce(([w,s,e,n],[x,y])=>
       [Math.min(w,x),Math.min(s,y),Math.max(e,x),Math.max(n,y)],[Infinity,Infinity,-Infinity,-Infinity]);
     const [w,s,e,n]=bounds;
-    return {marks,internal,corners:[[w,s],[e,n]] as Position[],center:[(w+e)/2,(s+n)/2] as Position,zoom:Math.min(1,0.75/Math.max((e-w)*55,(n-s)*88))};
+    return {marks,internal,connectors,corners:[[w,s],[e,n]] as Position[],center:[(w+e)/2,(s+n)/2] as Position,zoom:Math.min(1,0.75/Math.max((e-w)*55,(n-s)*88))};
   },[externalRoute,externalAlternatives,partialLegs]);
   useEffect(()=>{
     if(!instance||!externalFrame)return;
@@ -341,6 +343,9 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
       path:geometry.map(point=>new sdk.LatLng(...providerMapPoint(point))),
       strokeWeight:7,strokeColor:externalRoute?externalColor:"#a35c09",strokeStyle:externalRoute?"solid":"dash",
       strokeOpacity:.95,zIndex:11})));
+    for(const {from,to} of externalFrame.connectors)layers.push(new sdk.Polyline({map,
+      path:[from,to].map(point=>new sdk.LatLng(...providerMapPoint(point))),
+      strokeWeight:5,strokeColor:"#a35c09",strokeStyle:"dash",strokeOpacity:.95,zIndex:12}));
     for(const mark of externalFrame.marks){
       const content=document.createElement("span");
       content.className="endpoint-pin end";
@@ -420,6 +425,9 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
         <polyline aria-label="추천 경로" points={externalRoute.geometry.map(p=>project(p).join(",")).join(" ")}
           fill="none" stroke={externalColor} strokeWidth={7} strokeLinejoin="round"
           vectorEffect="non-scaling-stroke" pointerEvents="none"/>
+        {externalFrame?.connectors.map(({from,to},i)=><polyline key={i} aria-label="현장 연결 미확인"
+          points={[from,to].map(p=>project(p).join(",")).join(" ")} fill="none" stroke="#a35c09"
+          strokeWidth={5} strokeDasharray="5 4" vectorEffect="non-scaling-stroke" pointerEvents="none"/>)}
         {externalFrame?.marks.map(mark=>{
           const [x,y]=project(mark.point);
           return <g key={mark.index} pointerEvents="none" className="svg-end" aria-label={mark.index?"목적지 접속 미확인":"출발지 접속 미확인"}>

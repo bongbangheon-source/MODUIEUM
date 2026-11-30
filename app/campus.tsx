@@ -428,7 +428,9 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
             {displayExternal&&<div className="route-card" role="status">
               <strong>추천 경로 · {(displayExternal.distance/1000).toFixed(2)}km · 약 {Math.ceil(displayExternal.seconds/60)}분</strong>
               {(!displayExternal.originConnected||!displayExternal.destinationConnected)&&
-                <span>출발지 또는 목적지까지의 접속은 미확인입니다.</span>}
+                <span>{displayExternal.lastMeter?.origin.experimentalConnector||displayExternal.lastMeter?.destination.experimentalConnector?
+                  "주황색 점선은 현장 연결이 확인되지 않은 출입구 접속입니다.":
+                  "출발지 또는 목적지까지의 접속은 미확인입니다."}</span>}
               <span>{displayExternal.profile==="wheelchair"?"예상 시간 · 현장 통행 미검증":"예상 시간"} · {displayExternal.attribution}</span>
             </div>}
             {shownExternal?.pending&&<p role="status">보행 후보를 계산 중입니다.</p>}
