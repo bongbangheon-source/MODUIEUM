@@ -5,7 +5,7 @@ import { LocateFixed, Minus, Plus } from "lucide-react";
 import { CENTER, lane, lanes, nearest, type Edge, type Network, type Point, type Position } from "./network";
 
 import type { Route } from "./routing";
-import type { DisplayRoute } from "./external-route-types";
+import type { DisplayRoute, ExternalSearchResponse } from "./external-route-types";
 import type {Place} from "./places";
 import { providerMapPoint } from "./external-input";
 
@@ -70,10 +70,11 @@ import { publicAccessibilityPoints } from "./public-accessibility-points";
 import {supportPosition,type SupportCenter} from "./mobility-support";
 import municipal from "../data/phase1/sinchon-expansion/phase10/map_public_evidence.json" with {type:"json"};
 
-export default function CampusMap({kakaoKey, data, filters, endpoints, route, externalRoute, externalAlternatives, showPublicPoints, showPublicWalk, showPublicCrossings, supportCenter, onClearSupport, onPoint, onEdge,searchPins,onSearchPin,onCenter}: {
+export default function CampusMap({kakaoKey, data, filters, endpoints, route, externalRoute, externalAlternatives, diagnostics, showPublicPoints, showPublicWalk, showPublicCrossings, supportCenter, onClearSupport, onPoint, onEdge,searchPins,onSearchPin,onCenter}: {
   kakaoKey: string; data?: Network; filters: Record<keyof typeof lanes, boolean>;
   endpoints: [Point | undefined, Point | undefined]; route?: Route; externalRoute?:DisplayRoute;
   externalAlternatives?:DisplayRoute[];
+  diagnostics?:ExternalSearchResponse["diagnostics"];
   showPublicPoints: boolean;
   showPublicWalk: boolean;
   showPublicCrossings: boolean;
@@ -302,38 +303,41 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
   }, [instance, route, routeLegs, onEdge]);
 
 
+  const partialLegs=useMemo(()=>diagnostics?[diagnostics.originPartial,diagnostics.destinationPartial]
+    .filter(geometry=>geometry.length>1):[],[diagnostics]);
   const externalFrame = useMemo(()=>{
-    if(!externalRoute)return;
-    const marks=externalRoute.lastMeter?
+    if(!externalRoute&&!partialLegs.length)return;
+    const marks=externalRoute?.lastMeter?
       [externalRoute.lastMeter.origin,externalRoute.lastMeter.destination].flatMap((last,index)=>{
         const point=last.entrancePoint??last.representativePoint;
         const connected=index?externalRoute.destinationConnected:externalRoute.originConnected;
         return !connected&&point?[{point,index}]:[];
       }):[];
     const gapLabels={crossing:"횡단 양쪽 연석 확인 필요",entrance:"출입구 연결 확인 필요",elevator:"승강기 연결·운행 근거 확인 필요"};
-    const internal=(externalRoute.criticalGaps??[]).flatMap(gap=>gap.kind==="origin"||gap.kind==="destination"?[]:
+    const internal=(externalRoute?.criticalGaps??[]).flatMap(gap=>gap.kind==="origin"||gap.kind==="destination"?[]:
       [{point:gap.position,label:gapLabels[gap.kind]}]);
-    if(externalRoute.movement?.status==="approach_only"||externalRoute.movement?.status==="endpoint_unverified"){
+    if(externalRoute?.movement?.status==="approach_only"||externalRoute?.movement?.status==="endpoint_unverified"){
       const last=externalRoute.geometry.at(-1);
       if(last&&!externalRoute.destinationConnected)internal.push({point:last,label:"실외 보행 경로 끝점"});
     }
-    const positions=[...externalRoute.geometry,...marks.map(mark=>mark.point),...internal.map(mark=>mark.point),
+    const positions=[...(externalRoute?.geometry??partialLegs.flat()),...marks.map(mark=>mark.point),...internal.map(mark=>mark.point),
       ...(externalAlternatives??[]).flatMap(route=>route.geometry)];
     const bounds=positions.reduce(([w,s,e,n],[x,y])=>
       [Math.min(w,x),Math.min(s,y),Math.max(e,x),Math.max(n,y)],[Infinity,Infinity,-Infinity,-Infinity]);
     const [w,s,e,n]=bounds;
     return {marks,internal,corners:[[w,s],[e,n]] as Position[],center:[(w+e)/2,(s+n)/2] as Position,zoom:Math.min(1,0.75/Math.max((e-w)*55,(n-s)*88))};
-  },[externalRoute,externalAlternatives]);
+  },[externalRoute,externalAlternatives,partialLegs]);
   useEffect(()=>{
-    if(!instance||!externalRoute||!externalFrame)return;
+    if(!instance||!externalFrame)return;
     const {sdk,map}=instance;
-    const legs=externalRoute.evidenceLegs?.length?externalRoute.evidenceLegs:[{geometry:externalRoute.geometry,recorded:false}];
-    const layers:Overlay[]=(externalAlternatives??[]).filter(candidate=>candidate.id!==externalRoute.id).map(candidate=>new sdk.Polyline({
+    const legs=externalRoute?.evidenceLegs?.length?externalRoute.evidenceLegs:
+      (externalRoute?[externalRoute.geometry]:partialLegs).map(geometry=>({geometry,recorded:false}));
+    const layers:Overlay[]=(externalAlternatives??[]).filter(candidate=>candidate.id!==externalRoute?.id).map(candidate=>new sdk.Polyline({
       map,path:candidate.geometry.map(point=>new sdk.LatLng(...providerMapPoint(point))),
       strokeWeight:4,strokeColor:"#65507c",strokeStyle:"dot",strokeOpacity:.62,zIndex:9}));
     layers.push(...legs.map(leg=>new sdk.Polyline({map,
       path:leg.geometry.map(point=>new sdk.LatLng(...providerMapPoint(point))),
-      strokeWeight:7,strokeColor:leg.recorded?"#087557":externalColor,strokeStyle:leg.recorded?"solid":"dash",
+      strokeWeight:7,strokeColor:!externalRoute?"#a35c09":leg.recorded?"#087557":externalColor,strokeStyle:leg.recorded?"solid":"dash",
       strokeOpacity:.95,zIndex:11})));
     for(const mark of externalFrame.marks){
       const content=document.createElement("span");
@@ -355,7 +359,7 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
     for(const point of externalFrame.corners)bounds.extend(new sdk.LatLng(...providerMapPoint(point)));
     map.setBounds(bounds,64,40,64,40);
     return ()=>layers.forEach(layer=>layer.setMap(null));
-  },[instance,externalRoute,externalFrame,externalAlternatives]);
+  },[instance,externalRoute,externalFrame,externalAlternatives,partialLegs]);
 
   const supportMapPoint = supportPosition(supportCenter?.position);
   const [cx,cy] = project(supportMapPoint??externalFrame?.center??center);
@@ -429,6 +433,10 @@ export default function CampusMap({kakaoKey, data, filters, endpoints, route, ex
           </g>;
         })}
       </g>}
+      {!externalRoute&&partialLegs.map((geometry,i)=><polyline key={i}
+        aria-label="양 끝점이 이어지지 않은 일부 구간" points={geometry.map(p=>project(p).join(",")).join(" ")}
+        fill="none" stroke="#a35c09" strokeWidth={7} strokeDasharray="9 5"
+        vectorEffect="non-scaling-stroke" pointerEvents="none"/>)}
       <g pointerEvents="none" className="campus-label">
         <circle cx="500" cy="390" r="5" />
         <text x="512" y="386">연세대학교</text><text x="512" y="404" className="campus-label-sub">신촌캠퍼스</text>

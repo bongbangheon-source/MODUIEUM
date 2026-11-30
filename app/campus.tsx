@@ -238,6 +238,8 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
   },[externalPayload,readyForWheelchair,readyForOutdoor,autoAlternate]);
   const shownExternal=external?.key===externalPayload?external:undefined;
   const rankedRoutes=shownExternal?.response?.routes;
+  const diagnostics=shownExternal?.response?.diagnostics;
+  const hasPartial=!!diagnostics&&(diagnostics.originPartial.length>1||diagnostics.destinationPartial.length>1);
   const displayExternal=externalChoice===null?undefined:
     rankedRoutes?.find(r=>r.id===externalChoice)??(autoAlternate?rankedRoutes?.[1]??rankedRoutes?.[0]:
       readyForWheelchair||readyForOutdoor?rankedRoutes?.[0]:undefined);
@@ -326,7 +328,7 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
           showPublicPoints={showPublicPoints}
           showPublicWalk={showPublicWalk} showPublicCrossings={showPublicCrossings}
           endpoints={[mapEndpoint("start",origin),mapEndpoint("end",destination)]} route={displayExternal ? undefined : route}
-          externalRoute={displayExternal} externalAlternatives={rankedRoutes}
+          externalRoute={displayExternal} externalAlternatives={rankedRoutes} diagnostics={route ? undefined : diagnostics}
           onPoint={handlePoint} onEdge={handleEdge}/>
         <div className="map-heading">
           <div className="map-heading-icon"><MapIcon size={19}/></div>
@@ -415,16 +417,22 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
           <p className="route-note">장소를 선택하면 지도에 인근 보행 지점을 표시합니다. 건물 출입구까지의 연결은 확인되지 않았습니다.</p>
           <RouteControls
             canCalculate={!missingSlope&&(usePlaceRouting||!!(data&&endpoints.start&&endpoints.end))}
-            calculating={usePlaceRouting&&shownExternal?.pending===true}
+            calculating={shownExternal?.pending===true}
             conditions={travel.conditions} profile={travel.profile} question={question}
             wheelchairComparison={wheelchairComparison} result={result} selected={routeChoice}
             onConditions={changeConditions} onProfile={chooseProfile}
             onSelect={index=>{setRouteChoice(index);setExternalChoice(null);}}
             onCalculate={()=>{
-              if(usePlaceRouting){void findExternal(true);return;}
+              if(usePlaceRouting||readyForWheelchair||readyForOutdoor){void findExternal(true);return;}
               setRouteChoice(0);setExternalChoice(null);document.getElementById("route-results-title")?.focus();
             }}/>
           <section aria-label="신촌 보행 후보" className="route-results">
+            {shownExternal?.pending&&<p role="status">보행 후보를 계산 중입니다.</p>}
+            {shownExternal?.error&&<p className="route-note" role="status">{shownExternal.error}</p>}
+            {shownExternal?.response?.routes.length===0&&<p className="route-note" role="status">
+              {shownExternal.response.reason||"추가 보행 후보를 찾지 못했습니다."}
+              {hasPartial&&!route&&" 지도 주황색 점선은 계산된 일부 구간입니다. 출발지와 목적지 사이의 연결과 휠체어 통행은 확인되지 않았습니다."}
+            </p>}
             <MetroElevatorPanel />
             {(readyForWheelchair||readyForOutdoor)&&!shownExternal&&<p role="status">보행 후보를 계산 중입니다.</p>}
             {exterior&&<p className="route-note">목적지 주변만 별도로 검색 중입니다. <button type="button" onClick={()=>setOutdoorScope(undefined)}>원래 목적지 조건으로 돌아가기</button></p>}
@@ -455,17 +463,10 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
               const place=accessPlace(slot);
               return place&&<PlaceAccessibility key={slot+place.id} title={titles[slot]} place={place} entrance={!!place.entranceId}/>;
             })}
-            {shownExternal?.error&&<p className="route-note" role="status">{shownExternal.error}</p>}
-            {shownExternal?.response?.routes.length===0&&<p className="route-note" role="status">
-              {shownExternal.response.reason||"추가 보행 후보를 찾지 못했습니다."}
-            </p>}
             {shownExternal?.response?.routes.length===0&&<div>
               <button type="button" className="secondary-action" onClick={()=>setPick("end")}>주변 다른 장소 검색</button>
               {!exterior&&destination&&<button type="button" className="secondary-action" onClick={()=>setOutdoorScope(scopeKey)}>목적지 주변 실외 접근만 조회</button>}
             </div>}
-            {shownExternal?.response?.diagnostics&&
-              (shownExternal.response.diagnostics.originPartial.length>1||shownExternal.response.diagnostics.destinationPartial.length>1)&&
-              <p className="route-note">일부 구간은 계산됐습니다. 양 끝점을 잇는 후보는 확보되지 않았습니다.</p>}
             {!!shownExternal?.response?.rejectedChecks?.length&&<p className="route-note">알려진 통행 제약으로 제외한 후보 · {
               shownExternal.response.rejectedChecks.map(key=>fieldLabels[key]??key).join(", ")}</p>}
             {rankedRoutes?.map(candidate=><button key={candidate.id} type="button"

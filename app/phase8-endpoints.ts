@@ -1,7 +1,7 @@
 import { externalDistance } from "./external-validation.ts";
 import { assessLastMeter, documentedConnection, entranceOpening, rankEntrances, type ConnectorEvidence, type EntranceEvidence,
   type PlaceEvidence } from "./entrance-evidence.ts";
-import { phase8Facilities } from "./phase8-facilities.ts";
+import { daewooMainBuilding, phase8Facilities } from "./phase8-facilities.ts";
 import { phase7Landmarks } from "./phase7-landmarks.ts";
 import type { EvidenceSource } from "./accessibility-evidence";
 import type { RouteEndpoint } from "./external-route-types";
@@ -21,6 +21,9 @@ const restriction=new Set(["no","private","customers","destination","delivery","
 const explicitEntrance=(node:Point,official:Set<string>)=>official.has(node.id)||
   node.tags?.railway==="subway_entrance"||!!node.tags?.entrance&&node.tags.entrance!=="no";
 
+export const isDaewooMainBuilding=(endpoint:RouteEndpoint)=>endpoint.placeId===daewooMainBuilding.id&&
+  !endpoint.entranceId&&externalDistance(endpoint.position,daewooMainBuilding.position)<=2;
+
 function recordEntrance(placeId:string,node:Point):EntranceEvidence {
   const t=node.tags??{};
   const restricted=restriction.has(t.foot??t.access??"")||t.locked==="yes"||
@@ -35,7 +38,7 @@ function recordEntrance(placeId:string,node:Point):EntranceEvidence {
 export function phase8Endpoint(endpoint:RouteEndpoint,byNode:ReadonlyMap<string,Point>,official:Set<string>,
   at:Date,wheelchair:boolean) {
   const landmark=phase7Landmarks.find(place=>place.id===endpoint.placeId&&externalDistance(place.position,endpoint.position)<=2);
-  const facility=phase8Facilities.find(item=>item.id===endpoint.placeId&&
+  const facility=isDaewooMainBuilding(endpoint)?daewooMainBuilding:phase8Facilities.find(item=>item.id===endpoint.placeId&&
     item.entrances.some(e=>externalDistance(e.position,endpoint.position)<=2));
   const requestedId=landmark?.entranceId??endpoint.entranceId;
   const direct=requestedId?byNode.get(requestedId):undefined;
@@ -55,7 +58,7 @@ export function phase8Endpoint(endpoint:RouteEndpoint,byNode:ReadonlyMap<string,
   const entries=facility?facility.entrances.flatMap(item=>{
     const node=byNode.get(item.id);
     if(!node||externalDistance(item.position,node.position)>.25||
-      (node.tags?.level&&!node.tags.level.split(";").map(level=>level.trim()).includes(facility.level)))return [];
+      (facility.level&&node.tags?.level&&!node.tags.level.split(";").map(level=>level.trim()).includes(facility.level)))return [];
     return [{...recordEntrance(place.placeId,node),level:node.tags?.level??facility.level}];
   }):exact&&explicitEntrance(exact,official)?[recordEntrance(place.placeId,exact)]:[];
   const connectors:ConnectorEvidence[]=entries.map(e=>({entranceId:e.entranceId,connectedGraphNodeId:e.entranceId,

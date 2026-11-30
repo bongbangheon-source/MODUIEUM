@@ -17,3 +17,16 @@ export const phase8Facilities = [
 export const phase8FacilityChoices:Place[]=phase8Facilities.map(facility=>({
   id:facility.id,name:facility.name+" 출입구",position:facility.entrances[0].position,source:"OpenStreetMap",
 }));
+
+// Kakao building centroid and named OSM entrances from the expanded snapshot.
+export const daewooMainBuilding = {
+  id:"kakao:keyword:17561304",name:"연세대학교 대우관 본관",
+  position:[126.939382954899,37.5683476696648] as Position,
+  level:undefined,
+  entrances:[
+    {id:"12799895037",position:[126.9389666,37.568389] as Position},
+    {id:"12799895039",position:[126.939259,37.5680385] as Position},
+    {id:"12799895042",position:[126.9393505,37.5682403] as Position},
+    {id:"13310876316",position:[126.9397145,37.568255] as Position},
+  ],
+};

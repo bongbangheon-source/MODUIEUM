@@ -6,7 +6,7 @@ import { selectExternalRoutes, validateExternalRoute } from "../../external-vali
 import { phase7Graph } from "../../phase7-graph";
 import { diagnoseRouting, planRoute, prepareRouting } from "../../routing";
 import { documentedConnection, entranceOpening } from "../../entrance-evidence";
-import { phase8Endpoint } from "../../phase8-endpoints";
+import { isDaewooMainBuilding, phase8Endpoint } from "../../phase8-endpoints";
 import { assessExternalContext, assessLocalContext, externalObservations } from "../../accessibility-evidence";
 import { evaluateWheelchairSegment } from "../../wheelchair-segment-risk";
 import { evaluateArchivedEvidence, phase12Evidence } from "../../phase12-evidence";
@@ -141,7 +141,9 @@ export async function POST(request:Request) {
           outdoorLastMeter(endpoint,id?snaps.find(s=>s.node.id===id):snaps[0],providerSnap):original.summary(providerSnap,id)};
     };
     const start=resolve(input.origin,outdoor(originType));
-    let end=resolve(input.destination,outdoor(destinationType));
+    const knownBuildingApproach=destinationType==="PLACE_APPROACH"&&input.allowApproach&&!input.verifiedOnly&&
+      isDaewooMainBuilding(input.destination);
+    let end=resolve(input.destination,outdoor(destinationType)&&!knownBuildingApproach);
     const entranceTrace=end.trace;
     let restrictedApproach=false;
     const approachRestrictions=new Set<RouteFailureCode>();
