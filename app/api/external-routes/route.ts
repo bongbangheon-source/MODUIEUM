@@ -122,14 +122,14 @@ export async function POST(request:Request) {
     const nearbyAudit:Record<string,{indexed:number;nearestEligibleMeters:number|null;widerDiagnosticMeters:number|null}>={};
     const originType=endpointType(input.origin),destinationType=endpointType(input.destination);
     const outdoor=(type:string)=>type==="OUTDOOR_POINT"||type==="PLACE_APPROACH";
-    const resolve=(endpoint:RouteEndpoint, useOutdoor:boolean)=>{
+    const resolve=(endpoint:RouteEndpoint, useOutdoor:boolean,radius=35,limit=3)=>{
       const original=phase8Endpoint(useOutdoor?{position:endpoint.position}:endpoint,candidate.byNode,candidate.entrances,at,input!.wheelchair);
       // Outdoor access uses admitted ground-level graph nodes without adding a connector.
       const started=performance.now();
       const search=(radius:number)=>new Map([...indexedOutdoorEdges(candidate.graph.edges,candidate.byNode,endpoint.position,radius)]
         .filter(([,edge])=>allowedAt(edge)));
-      const nearby=useOutdoor?search(35):new Map();
-      const snaps=useOutdoor?outdoorCandidates(endpoint.position,nearby,candidate.byNode,options):[];
+      const nearby=useOutdoor?search(radius):new Map();
+      const snaps=useOutdoor?outdoorCandidates(endpoint.position,nearby,candidate.byNode,options,radius,limit):[];
       timing.snap=(timing.snap??0)+performance.now()-started;
       if(replayAt&&useOutdoor)nearbyAudit[endpoint.position.join(",")]={indexed:nearby.size,
         nearestEligibleMeters:snaps[0]?.meters??null,widerDiagnosticMeters:snaps.length?null:
@@ -140,10 +140,10 @@ export async function POST(request:Request) {
         summary:(providerSnap?:Position|null,id?:string):DisplayLastMeter=>useOutdoor?
           outdoorLastMeter(endpoint,id?snaps.find(s=>s.node.id===id):snaps[0],providerSnap):original.summary(providerSnap,id)};
     };
-    const start=resolve(input.origin,outdoor(originType));
-    const knownBuildingApproach=destinationType==="PLACE_APPROACH"&&input.allowApproach&&!input.verifiedOnly&&
-      isDaewooMainBuilding(input.destination);
-    let end=resolve(input.destination,outdoor(destinationType)&&!knownBuildingApproach);
+    const needsOutdoorSnap=(endpoint:RouteEndpoint,type:string)=>outdoor(type)&&
+      !(type==="PLACE_APPROACH"&&settings.allowApproach&&!settings.verifiedOnly&&isDaewooMainBuilding(endpoint));
+    let start=resolve(input.origin,needsOutdoorSnap(input.origin,originType));
+    let end=resolve(input.destination,needsOutdoorSnap(input.destination,destinationType));
     const entranceTrace=end.trace;
     let restrictedApproach=false;
     const approachRestrictions=new Set<RouteFailureCode>();
@@ -201,58 +201,73 @@ export async function POST(request:Request) {
       core=outdoorGraph(core);
       expanded=expanded?outdoorGraph(expanded):null;
     }
-    const allSnaps=[...start.snaps,...end.snaps];
-    core=splitProjectedEdges(core,allSnaps);
-    expanded=expanded?splitProjectedEdges(expanded,allSnaps):null;
-    const edges=new Map((expanded??core).edges.map(edge=>[edge.id,edge]));
+    const baseCore=core,baseExpanded=expanded;
     const items:Ranked[]=[];
     timing.graph=performance.now()-graphStart;
     const searchStart=performance.now();
-    const primaryRouter=input.wheelchair?prepareRouting(core,options):null;
-    let expandedRouter:ReturnType<typeof prepareRouting>|undefined;
     let localFailure="endpoint";
-    for(const a of start.nodes.slice(0,3)){
-      for(const b of end.nodes.slice(0,3)){
-        const primary=primaryRouter?.candidates(a.id,b.id);
-        const extra=primary&&!primary.length&&expanded?(expandedRouter??=prepareRouting(expanded,options)).candidates(a.id,b.id):undefined;
-        const baseline=!primary||!primary.length&&!extra?.length?planRoute(core,a.id,b.id,options):undefined;
-        const secondary=!primary?.length&&!extra?.length&&!baseline?.primary&&expanded?
-          planRoute(expanded,a.id,b.id,options):undefined;
-        localFailure=secondary?.reason??baseline?.reason??localFailure;
-        if(replayAt)trace.pairs.push({originId:a.id,destinationId:b.id,
-          candidateCount:primary?.length||extra?.length||Number(Boolean(baseline?.primary??secondary?.primary)),
-          failure:secondary?.reason??baseline?.reason});
-        for(const local of primary?.length?primary:extra?.length?extra:
-          [baseline?.primary??secondary?.primary,baseline?.alternative??secondary?.alternative]){
-          if(!local)continue;
-          const knowledge=assessLocalContext(local,edges,candidate.byNode);
-          const origin=displayLastMeter(start.summary(null,a.id)),destination=displayLastMeter(end.summary(null,b.id));
-          const unknownRatio=local.uncertainty?.unknownRatio??local.segments.reduce((n,x)=>n+(x.wheelchair===null?x.distance:0),0)/local.distance;
-          const segments=knowledge.segments.map((s,i)=>({...s,geometry:local.positions.slice(i,i+2)}));
-          items.push({cost:local.distance*(1+policy.alpha*knowledge.score),display:{
-            id:"phase55:"+local.segments.map(segment=>segment.id).join("-"),source:"phase55",profile,
-            geometry:local.positions,distance:local.distance,seconds:local.seconds,unknownRatio,
-            originConnected:documentedConnection(origin.status),destinationConnected:documentedConnection(destination.status),
-            warnings:[secondary?.primary||extra?.length?"근거 확장 그래프":"OSM 후보 스냅샷"],attribution:"© OpenStreetMap contributors",
-            lastMeter:{origin,destination},evidenceScore:knowledge.score,
-            routeAssessment:assessRouteEvidence(local.segments.flatMap(s=>s.passage?[s.passage]:[]),{
+    const searchLocal=(fallback=false)=>{
+      const snaps=[...start.snaps,...end.snaps];
+      core=splitProjectedEdges(baseCore,snaps);
+      expanded=baseExpanded?splitProjectedEdges(baseExpanded,snaps):null;
+      const edges=new Map((expanded??core).edges.map(edge=>[edge.id,edge]));
+      const primaryRouter=settings.wheelchair||fallback?prepareRouting(core,options):null;
+      let expandedRouter:ReturnType<typeof prepareRouting>|undefined;
+      for(const a of start.nodes){
+        for(const b of end.nodes){
+          const primary=primaryRouter?.candidates(a.id,b.id,fallback);
+          const extra=primary&&!primary.length&&expanded?(expandedRouter??=prepareRouting(expanded,options)).candidates(a.id,b.id,fallback):undefined;
+          const baseline=!fallback&&(!primary||!primary.length&&!extra?.length)?planRoute(core,a.id,b.id,options):undefined;
+          const secondary=!fallback&&!primary?.length&&!extra?.length&&!baseline?.primary&&expanded?
+            planRoute(expanded,a.id,b.id,options):undefined;
+          localFailure=secondary?.reason??baseline?.reason??localFailure;
+          if(replayAt)trace.pairs.push({originId:a.id,destinationId:b.id,
+            candidateCount:primary?.length||extra?.length||Number(Boolean(baseline?.primary??secondary?.primary)),
+            failure:secondary?.reason??baseline?.reason});
+          for(const local of primary?.length?primary:extra?.length?extra:
+            [baseline?.primary??secondary?.primary,baseline?.alternative??secondary?.alternative]){
+            if(!local)continue;
+            const knowledge=assessLocalContext(local,edges,candidate.byNode);
+            const origin=displayLastMeter(start.summary(null,a.id)),destination=displayLastMeter(end.summary(null,b.id));
+            const unknownRatio=local.uncertainty?.unknownRatio??local.segments.reduce((n,x)=>n+(x.wheelchair===null?x.distance:0),0)/local.distance;
+            const segments=knowledge.segments.map((s,i)=>({...s,geometry:local.positions.slice(i,i+2)}));
+            items.push({cost:local.distance*(1+policy.alpha*knowledge.score),display:{
+              id:"phase55:"+local.segments.map(segment=>segment.id).join("-"),source:"phase55",profile,
+              geometry:local.positions,distance:local.distance,seconds:local.seconds,unknownRatio,
               originConnected:documentedConnection(origin.status),destinationConnected:documentedConnection(destination.status),
-              allFactsVerified:local.verification.unverified===0&&knowledge.score===0,
-              segmentDistances:local.segments.map(s=>s.distance),
-            }),
-            unknownItems:knowledge.missing.slice(0,5),knownSteps:local.constraints.steps>0?true:null,
-            dataUpdatedAt:snapshot,
-            evidenceLegs:evidenceLegs(segments.map((s,i)=>({...s,score:local.segments[i].passage?.unresolved.length?1:s.score}))),
-            criticalGaps:criticalGaps(local.positions,origin,destination,segments),
-            ...(input.wheelchair?{segmentRisks:segments.map((segment,i)=>{
-              const evidenceId=edges.get(segment.edgeId)?.parentEdgeId??segment.edgeId;
-              const audit=evaluateArchivedEvidence(segment.facts,archived[evidenceId]??[],options);
-              return evaluateWheelchairSegment(segment.edgeId,local.positions[i],segment.distance,segment.kind,
-                audit.observations,local.segments[i].passage,options,audit.failed);
-            })}:{}),
-            observedObstacles:knowledge.segments.filter(s=>s.facts.some(f=>f.attribute==="barrier"&&f.value!=="no")).length,
-          }});
+              warnings:[secondary?.primary||extra?.length?"근거 확장 그래프":"OSM 후보 스냅샷"],attribution:"© OpenStreetMap contributors",
+              lastMeter:{origin,destination},evidenceScore:knowledge.score,
+              routeAssessment:assessRouteEvidence(local.segments.flatMap(s=>s.passage?[s.passage]:[]),{
+                originConnected:documentedConnection(origin.status),destinationConnected:documentedConnection(destination.status),
+                allFactsVerified:local.verification.unverified===0&&knowledge.score===0,
+                segmentDistances:local.segments.map(s=>s.distance),
+              }),
+              unknownItems:knowledge.missing.slice(0,5),knownSteps:local.constraints.steps>0?true:null,
+              dataUpdatedAt:snapshot,
+              evidenceLegs:evidenceLegs(segments.map((s,i)=>({...s,score:local.segments[i].passage?.unresolved.length?1:s.score}))),
+              criticalGaps:criticalGaps(local.positions,origin,destination,segments),
+              ...(settings.wheelchair?{segmentRisks:segments.map((segment,i)=>{
+                const evidenceId=edges.get(segment.edgeId)?.parentEdgeId??segment.edgeId;
+                const audit=evaluateArchivedEvidence(segment.facts,archived[evidenceId]??[],options);
+                return evaluateWheelchairSegment(segment.edgeId,local.positions[i],segment.distance,segment.kind,
+                  audit.observations,local.segments[i].passage,options,audit.failed);
+              })}:{}),
+              observedObstacles:knowledge.segments.filter(s=>s.facts.some(f=>f.attribute==="barrier"&&f.value!=="no")).length,
+            }});
+          }
         }
+      }
+    };
+    searchLocal();
+    if(!items.length&&input.allowApproach&&!input.verifiedOnly&&!request.signal.aborted){
+      const widerStart=needsOutdoorSnap(input.origin,originType)?resolve(input.origin,true,120,5):start;
+      const widerEnd=needsOutdoorSnap(input.destination,destinationType)?resolve(input.destination,true,120,5):end;
+      const added=(next:typeof start,previous:typeof start)=>next.nodes.some(node=>!previous.nodes.some(old=>old.id===node.id));
+      if(added(widerStart,start)||added(widerEnd,end)){
+        start=widerStart;
+        end=widerEnd;
+        trace.outdoorSnaps={origin:snapTrace(start.snaps),destination:snapTrace(end.snaps)};
+        searchLocal(true);
       }
     }
     timing.searchAndEvidence=performance.now()-searchStart;

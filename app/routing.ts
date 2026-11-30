@@ -252,7 +252,7 @@ export function prepareRouting(network: Graph, options: Options = {}) {
     return summarize(path,positions,options);
   }
 
-  function candidates(start:string,end:string) {
+  function candidates(start:string,end:string,firstOnly=false) {
     if (!positions.has(start)||!positions.has(end)||start===end) return [];
     const limit=options.maxDistance??Infinity;
     const mode=options.wheelchairMode??"balanced";
@@ -260,6 +260,7 @@ export function prepareRouting(network: Graph, options: Options = {}) {
       ? arc=>wheelchairCost(arc.edge.distance,arc.evidence!,mode):undefined;
     const first=shortest(graph,start,end,limit,undefined,cost);
     if(!first)return [];
+    if(firstOnly)return [summarize(first,positions,options)];
     const distanceRoute=shortest(graph,start,end,limit);
     const found=new Map<string,Path>();
     const key=(path:Path)=>path.arcs.map(a=>a.edge.id).join("|");

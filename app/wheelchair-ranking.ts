@@ -32,11 +32,13 @@ function metrics(route:DisplayRoute) {
     .35*segments.reduce((n,s)=>n+s.length*s.knownRisk,0)/length:0;
   const criticalUnknownRatio=criticalLength?critical.reduce((n,s)=>n+(s.unknownRiskIndicators.length?s.length:0),0)/criticalLength:null;
   const gaps=new Set((route.criticalGaps??[]).map(gapKey)).size;
+  const endpointGapMeters=(route.originConnected?0:route.lastMeter?.origin.requestedToGraphMeters??0)+
+    (route.destinationConnected?0:route.lastMeter?.destination.requestedToGraphMeters??0);
   const unknownRatio=clamp(Math.max(route.unknownRatio,assessment?.unknownDistanceRatio??0));
   const attributeCoverage=Object.fromEntries(["slope","width","surface","crossing","entrance"].map(attribute=>[
     attribute,length?segments.reduce((n,s)=>n+(s.accessibilityEvidence.some(e=>e.attribute===attribute&&
       (e.state==="recorded"||e.state==="verified")&&!s.unknownRiskIndicators.includes(attribute))?s.length:0),0)/length:null]));
-  return {route,coverage,quality,knownRisk,criticalUnknownRatio,gaps,unknownRatio,attributeCoverage};
+  return {route,coverage,quality,knownRisk,criticalUnknownRatio,gaps,endpointGapMeters,unknownRatio,attributeCoverage};
 }
 
 type Metrics=ReturnType<typeof metrics>;
@@ -60,10 +62,10 @@ function rankTier(items:Metrics[], weight:number[], comparisonPool=items, distan
   const bestDistance=Math.min(...comparisonPool.map(x=>x.route.distance));
   const bestTime=Math.min(...comparisonPool.filter(x=>Number.isFinite(x.route.seconds)&&x.route.seconds>0).map(x=>x.route.seconds));
   return items.map(item=>{
-    const {route,quality,gaps,knownRisk,criticalUnknownRatio,unknownRatio}=item;
+    const {route,quality,gaps,endpointGapMeters,knownRisk,criticalUnknownRatio,unknownRatio}=item;
     const attached=Number(route.originConnected)+Number(route.destinationConnected);
     const points=[(1-knownRisk)*(.2+.8*quality)*(1-.5*unknownRatio),
-      (attached+1/(1+gaps+(criticalUnknownRatio??0)))/3,quality,
+      (attached+1/(1+gaps+endpointGapMeters/35+(criticalUnknownRatio??0)))/3,quality,
       .5*bestDistance/route.distance+.5*(Number.isFinite(route.seconds)&&route.seconds>0?bestTime/route.seconds:0)].map((x,i)=>x*weight[i]);
     const raw=Math.min(points.reduce((n,x)=>n+x,0),40+60*quality);
     const score=Math.round((distanceFirst?100*bestDistance/route.distance:Math.max(0,raw-(knownRisk>=.45?35:0)))*10)/10;

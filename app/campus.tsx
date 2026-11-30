@@ -164,7 +164,8 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
     const place=selectedPlace(slot), node=endpoints[slot];
     if(place){
       const catalogued=/^phase[78]:/.test(place.id);
-      return {position:place.position,placeId:catalogued?place.id:undefined,entranceId:place.entranceId,
+      const placeId=/^[a-zA-Z0-9:_-]{1,100}$/.test(place.id)?place.id:undefined;
+      return {position:place.position,placeId,entranceId:place.entranceId,
         type:(!catalogued&&!place.entranceId)||place.id==="phase7:yonseiro"?"PLACE_APPROACH":undefined};
     }
     return node?{position:node.position,type:"OUTDOOR_POINT"}:undefined;
@@ -269,7 +270,7 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
   };
   const usePlaceRouting=!!origin&&!!destination&&(!endpoints.start||!endpoints.end);
   const missingSlope=travel.conditions.avoidSteep===true&&travel.conditions.maxSlope===null;
-  const question=usePlaceRouting&&!missingSlope?"선택한 장소 좌표로 보행 후보를 조회할 수 있습니다.":
+  const question=usePlaceRouting&&!missingSlope?undefined:
     loading?"보행 데이터를 불러오는 중입니다.":error?"지도 데이터를 다시 불러와 주세요.":input.ready?undefined:input.question;
   const handlePoint = useCallback((point: Point) => {
     setDetail({point});
@@ -423,10 +424,14 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
             onConditions={changeConditions} onProfile={chooseProfile}
             onSelect={index=>{setRouteChoice(index);setExternalChoice(null);}}
             onCalculate={()=>{
-              if(usePlaceRouting||readyForWheelchair||readyForOutdoor){void findExternal(true);return;}
+              if(origin&&destination&&(usePlaceRouting||readyForWheelchair||readyForOutdoor||!route)){void findExternal(true);return;}
               setRouteChoice(0);setExternalChoice(null);document.getElementById("route-results-title")?.focus();
             }}/>
           <section aria-label="신촌 보행 후보" className="route-results">
+            {displayExternal&&<p className="route-note" role="status"><strong>
+              {displayExternal.id===rankedRoutes?.[0]?.id?"추천 경로":"선택한 대안"} · {(displayExternal.distance/1000).toFixed(2)}km
+            </strong>{(!displayExternal.originConnected||!displayExternal.destinationConnected)&&
+              " · 지도는 계산된 보행망 구간을 표시합니다. 출발지나 목적지까지의 접속은 미확인입니다."}</p>}
             {shownExternal?.pending&&<p role="status">보행 후보를 계산 중입니다.</p>}
             {shownExternal?.error&&<p className="route-note" role="status">{shownExternal.error}</p>}
             {shownExternal?.response?.routes.length===0&&<p className="route-note" role="status">
@@ -452,7 +457,7 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
             <button type="button" className="find-route" onClick={()=>void findExternal()}
               disabled={!origin||!destination||shownExternal?.pending===true||
                 (travel.conditions.avoidSteep===true&&travel.conditions.maxSlope===null)}>
-              {shownExternal?.pending?"후보 조회 중":"신촌 보행 후보 조회"}
+              {shownExternal?.pending?"후보 조회 중":"외부 보행 후보도 조회"}
             </button>
             <button type="button" className="secondary-action" disabled={!origin||!destination}
               onClick={()=>{void compareProfiles().then(text=>setProfileResult({key:externalPayload,text}))

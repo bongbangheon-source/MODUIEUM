@@ -54,7 +54,7 @@ export function endpointType(endpoint:RouteEndpoint):EndpointType {
 }
 
 export function outdoorCandidates(position:Position,edges:ReadonlyMap<string,Edge>,points:ReadonlyMap<string,Point>,
-  options:Options,maxMeters=35) {
+  options:Options,maxMeters=35,limit=3) {
   const choices=new Map<string,SnapChoice>();
   for(const edge of edges.values()){
     if(!pedestrian.has(edge.highway)||separated(edge.tags)||edge.status==="rejected"||
@@ -82,7 +82,13 @@ export function outdoorCandidates(position:Position,edges:ReadonlyMap<string,Edg
   }
   const sorted=[...choices.values()].sort((a,b)=>a.meters-b.meters||a.node.id.localeCompare(b.node.id));
   const exact=sorted.filter(item=>item.meters<.01);
-  return (exact.length?exact:sorted).slice(0,3).map(item=>({...item,documented:exact.length===1&&item.meters<.01}));
+  const selected:typeof sorted=[];
+  for(const item of exact.length?exact:sorted){
+    if(limit>3&&!exact.length&&selected.some(other=>externalDistance(other.node.position,item.node.position)<12))continue;
+    selected.push(item);
+    if(selected.length===limit)break;
+  }
+  return selected.map(item=>({...item,documented:exact.length===1&&item.meters<.01}));
 }
 
 type Snap=ReturnType<typeof outdoorCandidates>[number];
