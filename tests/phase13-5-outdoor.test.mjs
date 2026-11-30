@@ -1,6 +1,15 @@
 import assert from "node:assert/strict";
 import {test} from "node:test";
 import {allowsExperimentalConnector,endpointType,movementStatus,outdoorCandidates,outdoorLastMeter} from "../app/outdoor-routing.ts";
+import {routeReference} from "../app/route-reference.ts";
+
+test("reference joins both partial paths and their endpoints with separate gaps",()=>{
+  const a=[126.93,37.55], b=[126.931,37.55], c=[126.932,37.55], d=[126.933,37.55];
+  const e=[126.934,37.55], f=[126.935,37.55];
+  assert.deepEqual(routeReference(a,f,{originPartial:[b,c],destinationPartial:[d,e]}),
+    {sections:[[b,c],[d,e]],gaps:[[a,b],[c,d],[e,f]]});
+  assert.deepEqual(routeReference(a,f),{sections:[],gaps:[[a,f]]});
+});
 
 test("experimental entrance connector rejects separation, mapped obstacles and excessive distance",()=>{
   const entrance=[126.94,37.56], walkway=[126.94006,37.56];

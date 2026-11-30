@@ -237,7 +237,7 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
   const shownExternal=external?.key===externalPayload?external:undefined;
   const rankedRoutes=shownExternal?.response?.routes.slice(0,1);
   const diagnostics=shownExternal?.response?.diagnostics;
-  const hasPartial=!!diagnostics&&(diagnostics.originPartial.length>1||diagnostics.destinationPartial.length>1);
+  const showReference=!!origin&&!!destination&&!route&&shownExternal?.response?.routes.length===0;
   const displayExternal=externalChoice===null?undefined:
     rankedRoutes?.find(r=>r.id===externalChoice)??(autoAlternate?rankedRoutes?.[0]:
       readyForWheelchair||readyForOutdoor?rankedRoutes?.[0]:undefined);
@@ -326,7 +326,7 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
           showPublicPoints={showPublicPoints} showBuildings={showBuildings}
           showPublicWalk={showPublicWalk} showPublicCrossings={showPublicCrossings}
           endpoints={[mapEndpoint("start",origin),mapEndpoint("end",destination)]} route={displayExternal ? undefined : route}
-          externalRoute={displayExternal} diagnostics={route ? undefined : diagnostics}
+          externalRoute={displayExternal} diagnostics={diagnostics} showReference={showReference}
           onPoint={handlePoint} onEdge={handleEdge}/>
         <div className="map-heading">
           <div className="map-heading-icon"><MapIcon size={19}/></div>
@@ -436,8 +436,8 @@ export default function Campus({kakaoKey}: {kakaoKey: string}) {
             {shownExternal?.pending&&<p role="status">보행 후보를 계산 중입니다.</p>}
             {shownExternal?.error&&<p className="route-note" role="status">{shownExternal.error}</p>}
             {shownExternal?.response?.routes.length===0&&<p className="route-note" role="status">
-              {shownExternal.response.reason||"추가 보행 후보를 찾지 못했습니다."}
-              {hasPartial&&!route&&" 지도 주황색 점선은 계산된 일부 구간입니다. 출발지와 목적지 사이의 연결과 휠체어 통행은 확인되지 않았습니다."}
+              {showReference?<><strong>연결 참고도</strong>{" · 주황색 점선은 실제 보행 연결과 통행 가능 여부가 확인되지 않은 구간입니다."}</>:
+                shownExternal.response.reason||"추가 보행 후보를 찾지 못했습니다."}
             </p>}
             <MetroElevatorPanel />
             {(readyForWheelchair||readyForOutdoor)&&!shownExternal&&<p role="status">보행 후보를 계산 중입니다.</p>}
